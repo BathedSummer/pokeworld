@@ -1,0 +1,201 @@
+{
+  "schema": "pokemonworld.littleroot-assets/1",
+  "name": "PokemonWorld M1 - Littleroot outdoor asset pack",
+  "tool": {
+    "path": "tools/assets/extract_littleroot.py",
+    "version": "1.1.0",
+    "license_for_tool_code": "project code; ported ROM format logic uses hypercutter MIT option"
+  },
+  "source": {
+    "reference_package": {
+      "path": "D:\\Pokemon.onl\\绿宝石.gba",
+      "container_format": "ZIP with a .gba extension (not a raw GBA image)",
+      "size_bytes": 7282268,
+      "sha256": "88cbe026221d6350d7c095819f8560cdd1261cbca34e938f2c43750347a6b867"
+    },
+    "rom": {
+      "zip_entry_name_utf8": "精灵宝可梦+绿宝石.gba",
+      "zip_entry_crc32": "a4bb8693",
+      "zip_entry_compressed_bytes": 7280776,
+      "size_bytes": 33554432,
+      "md5": "e17d3b8ee49627158627c040abc7ca45",
+      "sha1": "1f083cf5f0f4b40cd6f50d876b862ee70d4cf3c5",
+      "sha256": "1dfac09e1e6cbc9c269f84344d77f4c17a2fb7f3977aef4b61e551abd2769e2d",
+      "internal_title": "POKEMON EMER",
+      "game_code": "BPEE",
+      "maker_code": "01",
+      "software_version": 0,
+      "official_pokeemerald_sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7",
+      "digest_note": "Local ROM differs from the official decomp SHA-1, yet its selected layout, map blocks, metatiles and metatile attributes match pinned pokeemerald data; all pointers and LZ10 streams are validated before rendering."
+    },
+    "layout_id": "LAYOUT_LITTLEROOT_TOWN",
+    "layout_index": 9
+  },
+  "render_summary": {
+    "map_px": [
+      320,
+      320
+    ],
+    "cell_px": [
+      16,
+      16
+    ],
+    "cells": [
+      20,
+      20
+    ],
+    "opaque_pixels": 102400,
+    "total_pixels": 102400,
+    "opaque_ratio": 1.0,
+    "backdrop_rgb": [
+      24,
+      41,
+      82
+    ],
+    "primary_tile_count": 512,
+    "secondary_tile_count": 159,
+    "primary_metatile_count": 512,
+    "secondary_metatile_count": 144,
+    "combined_metatile_count": 656,
+    "unavailable_secondary_entries_in_bank": 8,
+    "unavailable_secondary_entries_in_map": 8,
+    "palette_banks": {
+      "0..5": "General[0:6]",
+      "6..15": "Petalburg[6:16]"
+    },
+    "out_of_range_secondary_policy": "transparent"
+  },
+  "artifacts": [
+    {
+      "path": "littleroot_bottom.png",
+      "role": "runtime-layer-bottom",
+      "media_type": "image/png",
+      "bytes": 12004,
+      "sha256": "6c9c5795ff865cdf8aaa9d9eb9a9864fc4179b47f9820c2d806d24d372b9896c",
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "pixel_format": "8-bit RGBA, straight alpha, index 0 transparent"
+    },
+    {
+      "path": "littleroot_top.png",
+      "role": "runtime-layer-top-overlay",
+      "media_type": "image/png",
+      "bytes": 5830,
+      "sha256": "cc876f97aacf97a771f56fa45c462fc253346a9c36b46c51272a4882ea356a8b",
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "pixel_format": "8-bit RGBA, straight alpha, index 0 transparent"
+    },
+    {
+      "path": "littleroot_full.png",
+      "role": "runtime-composited-rgba",
+      "media_type": "image/png",
+      "bytes": 15214,
+      "sha256": "cd22f3820f78d7ca5d310909c18e4b44677a46c7af62f1b317182c2138e2279a",
+      "width": 320,
+      "height": 320,
+      "mode": "RGBA",
+      "notes": "bottom then top; transparent where all contributing pixels use palette index 0"
+    },
+    {
+      "path": "littleroot_opaque.png",
+      "role": "runtime-single-image-static",
+      "media_type": "image/png",
+      "bytes": 13515,
+      "sha256": "b91e4e535a65902fb65bd765a7f2819a21d4ec4a27cfb98364977fdd9c950d9e",
+      "width": 320,
+      "height": 320,
+      "mode": "RGB",
+      "backdrop_rgb": [
+        24,
+        41,
+        82
+      ],
+      "notes": "static single-ground image: full composited over GBA palette slot 0 colour 0"
+    },
+    {
+      "path": "littleroot_preview.png",
+      "role": "docs-preview-only-4x-nearest",
+      "media_type": "image/png",
+      "bytes": 34278,
+      "sha256": "ec4216b6cdf67ba07ef78cce22aa4089d7d0b2af35b54ec7f325d91ba8867321",
+      "width": 1280,
+      "height": 1280,
+      "mode": "RGB"
+    },
+    {
+      "path": "littleroot_tileset.png",
+      "role": "runtime-metatile-atlas",
+      "media_type": "image/png",
+      "bytes": 61114,
+      "sha256": "97a9477d88769feeb7c366bf4ffe4483b40c3c05dd049d6cb144c7fd978719a1",
+      "width": 128,
+      "height": 1312,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 82,
+      "cell_px": 16,
+      "metatile_count": 656
+    },
+    {
+      "path": "littleroot_map.bin",
+      "role": "source-layout-blockdata",
+      "media_type": "application/octet-stream",
+      "bytes": 800,
+      "sha256": "9bc2d52ac0f515a2af3a12483e3913aee3948531f91ca0547513f53ce92acf9d",
+      "width": 20,
+      "height": 20,
+      "words": 16
+    },
+    {
+      "path": "littleroot_border.bin",
+      "role": "source-layout-border",
+      "media_type": "application/octet-stream",
+      "bytes": 8,
+      "sha256": "aa298641e3346d9c7ac51454222ff057768946e61980fd82e4db65912df412fe",
+      "words": 4
+    },
+    {
+      "path": "littleroot_map.json",
+      "role": "machine-readable-map-and-provenance",
+      "media_type": "application/json",
+      "bytes": 21449,
+      "sha256": "633c60060b748e72cf6bda5c0837e68f8568a41ed94f3cb90d4572f43646d298"
+    }
+  ],
+  "references": [
+    {
+      "project": "cuebitt/hypercutter",
+      "url": "https://github.com/cuebitt/hypercutter",
+      "commit": "e8c4e137950ae0a071634472af3d97c743cf1b1a",
+      "license": "MIT OR Apache-2.0 (notice in tools/assets/THIRD_PARTY_NOTICES.md)",
+      "used": "symbol table constants and ROM tileset/render format semantics; minimal subset independently ported to Python",
+      "local_modifications": "No Rust build; only emerald symbols gMapLayouts/gTileset_* and LZ10/4bpp/tile-flip/palette-merge rules. Added layout pointer validation, complete metatile bank compositing and artifact manifest."
+    },
+    {
+      "project": "pret/pokeemerald",
+      "url": "https://github.com/pret/pokeemerald",
+      "commit": "d2e25d26edb99e4341377c8c42af1c41e452a635",
+      "license": "No SPDX license declared in repository; reference only, no source or assets copied into the deliverable",
+      "used": "Research validation only: confirmed layout index/order and dimensions, and that local map.bin, border.bin, metatiles.bin and attributes match the decomp; the pinned tree was also the temporary input for the independent poryeasy golden preview. The generator never reads this repository."
+    },
+    {
+      "project": "eonlynx/poryeasy",
+      "url": "https://github.com/eonlynx/poryeasy",
+      "commit": "21f57e120a81b2bdc301a7f059c2d9763c3e0b9a",
+      "license": "MIT",
+      "used": "Independent golden reference only: exported LittlerootTown from a temporary decomp tree to check the static map appearance and palette-bank semantics. No poryeasy code or exported assets are copied into this deliverable; it is not a runtime dependency and does not produce these artifacts.",
+      "reason_not_used_as_generator": "The deliverable must derive from the local reference ROM without requiring a decomp checkout; direct extraction is smaller and reproducible."
+    },
+    {
+      "project": "huderlem/porymap",
+      "url": "https://github.com/huderlem/porymap",
+      "commit": "26b919d7ff4b54152de010abd5bf344af2ebe116",
+      "license": "LGPL-3.0",
+      "used": "Read-only survey of tile/palette index semantics and out-of-range secondary index behavior; not adopted, no source copied, not a dependency."
+    }
+  ],
+  "rights_note": "Open-source licenses cover tools/code only. Extracted Nintendo/Game Freak art and map data come from the user's private reference ROM and are not relicensed by this pipeline; confirm distribution rights before shipping or replace with original art."
+}

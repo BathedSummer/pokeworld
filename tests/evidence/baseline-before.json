@@ -1,0 +1,79 @@
+﻿{
+    "recorded_at":  "2026-12-25T02:06:16.8272357+08:00",
+    "root":  "D:\\Code\\pokemworld",
+    "files":  [
+                  {
+                      "path":  "project.godot",
+                      "length":  4190,
+                      "mtime":  "2026-12-25T01:42:44.0505542+08:00",
+                      "sha256":  "C539F19AC48FEE3006B2472E79C25C9D355DF5E59D2B2E04C0CF86D32540A1ED"
+                  },
+                  {
+                      "path":  "scenes\\main.tscn",
+                      "length":  2316,
+                      "mtime":  "2026-12-25T01:24:40.6663752+08:00",
+                      "sha256":  "619916819F30FE9D98AA08FCE13EB52F3D8E361B11BDA6DF2D5BC9C5886A827F"
+                  },
+                  {
+                      "path":  "scripts\\main.gd",
+                      "length":  2855,
+                      "mtime":  "2026-12-25T01:24:40.6872880+08:00",
+                      "sha256":  "0FF724BC28EBF331AFB5F047EB5FD8F2F9BAB56529EFBDECB1564F74A8BA1561"
+                  },
+                  {
+                      "path":  "scripts\\player_controller.gd",
+                      "length":  6327,
+                      "mtime":  "2026-12-25T00:37:02.0684893+08:00",
+                      "sha256":  "4FD6019969EE84FDA853770620252A690680E08A869200AEA1CBA995EFB97102"
+                  },
+                  {
+                      "path":  "scripts\\isometric_camera_rig.gd",
+                      "length":  4030,
+                      "mtime":  "2026-12-25T00:40:37.4145480+08:00",
+                      "sha256":  "33528CB9F51E51705893A8D921C5FC8E4A58675B8415839B35C067A236933DE7"
+                  },
+                  {
+                      "path":  "scenes\\littleroot\\scripts\\littleroot.gd",
+                      "length":  26560,
+                      "mtime":  "2026-12-25T01:31:50.5525309+08:00",
+                      "sha256":  "133559D544E6D1C6BD77BA7B60C9160983DA4615D5491C7C484D4CB85043B5A0"
+                  },
+                  {
+                      "path":  "scenes\\littleroot\\scripts\\littleroot_buildings.gd",
+                      "length":  26316,
+                      "mtime":  "2026-12-25T01:17:14.7726522+08:00",
+                      "sha256":  "FD36AF8674F0280166C2ECF58F7A3127A21B9F95FF03EB0E9D3F53E8954E4F5F"
+                  },
+                  {
+                      "path":  "scenes\\littleroot\\scripts\\littleroot_kit.gd",
+                      "length":  12117,
+                      "mtime":  "2026-12-25T01:16:26.9066127+08:00",
+                      "sha256":  "294D306AC767682C7D8967ADD1489F35C36F1887919581CB03E52BA525265238"
+                  },
+                  {
+                      "path":  "scenes\\littleroot\\scripts\\littleroot_nature.gd",
+                      "length":  14481,
+                      "mtime":  "2026-12-25T01:10:45.3618890+08:00",
+                      "sha256":  "460A66C43C99A6F14C237F64F75325E0C0DFA777E6162B07AF58E71F56584A12"
+                  },
+                  {
+                      "path":  "scenes\\littleroot\\scripts\\littleroot_occluders.gd",
+                      "length":  7389,
+                      "mtime":  "2026-12-25T01:32:46.5030590+08:00",
+                      "sha256":  "4E99155E1028FF3C44DA1CF7AB34CB0427BE158B5684689FAFEB8ACFD3226014"
+                  },
+                  {
+                      "path":  "tests\\m1_smoke.gd",
+                      "length":  29210,
+                      "mtime":  "2026-12-25T01:33:30.6351005+08:00",
+                      "sha256":  "BB500C0DC40684E089A87F5D502590D394BB1D2F78790B5EAEAE22B12C8C414B"
+                  },
+                  {
+                      "path":  "tests\\littleroot_smoke.gd",
+                      "length":  17229,
+                      "mtime":  "2026-12-25T01:17:55.6882326+08:00",
+                      "sha256":  "FE9EC267EE69101C51A0D201096DC3063B7B2D64BC278A416DDB686DF8B1B6E1"
+                  }
+              ],
+    "git_dir":  false
+}

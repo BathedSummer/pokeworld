@@ -1,0 +1,77 @@
+# ── Godot 4 ────────────────────────────────────────────────────────────────
+.godot/
+/android/
+*.translation
+export_presets.cfg.bak
+
+# ── ROMs, keys, extracted official assets: NEVER commit ────────────────────
+*.cci
+*.3ds
+*.cia
+*.xci
+*.nca
+*.nro
+*.nso
+*.gba
+*.nds
+*.rom
+*.sav
+*.keys
+boot9.bin
+user/
+cache/
+caches/
+*.usumcache
+
+# — extracted / generated official content and import caches —
+cache/usum/
+user/usum/
+tools/usum/out/
+tests/usum/out/
+docs/usum/qa/screenshots-*
+*.ktx2
+*.bflim
+*.bclim
+*.bch
+
+# ── Java / Gradle / Android ────────────────────────────────────────────────
+.gradle/
+build/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.apk
+*.aab
+*.dex
+*.keystore
+*.jks
+local.properties
+captures/
+importer-java/**/build/
+server/build/
+
+# ── Node ───────────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ── Python / tools ─────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# ── Editors / OS ───────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Local scratch ──────────────────────────────────────────────────────────
+godot-ai-plugin.zip
+*.log
+/tmp/
