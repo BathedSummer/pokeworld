@@ -48,6 +48,9 @@ signal connection_state_changed(state: String)
 signal pong(payload: Dictionary)
 signal response(request_id: String, msg_type: String, payload: Dictionary)
 signal message_received(msg_type: String, payload: Dictionary)
+signal battle_started(payload: Dictionary)
+signal battle_event(payload: Dictionary)
+signal battle_ended(payload: Dictionary)
 
 const PROTOCOL_VERSION := 1
 
@@ -124,6 +127,10 @@ var _reconnect_delay_left: float = 0.0
 var _total_reconnect_attempts: int = 0
 
 # Diagnostics.
+## G3 battle: current battleId ("" when not in a battle) and last event seq.
+var _battle_id: String = ""
+var _battle_last_seq: int = -1
+
 var _send_count: int = 0
 var _receive_count: int = 0
 var _bad_frame_count: int = 0
@@ -196,6 +203,7 @@ func disconnect_from_server() -> void:
 	_username = ""
 	_password = ""
 	_token = ""
+	_clear_battle_state()
 	_last_disconnect_reason = "manual_disconnect"
 	_set_state(STATE_DISCONNECTED)
 	if was_active:
@@ -280,6 +288,50 @@ func send_ping(nonce: String = "") -> String:
 	if nonce != "":
 		payload["nonce"] = nonce
 	return send_message("ping", payload)
+
+
+## G3: send a battle action. Only the player's CHOICE is sent — never any
+## damage / HP value; the server stays authoritative.
+##   action "move" -> payload {battleId, action:"move", moveId}
+##   action "item" -> payload {battleId, action:"item", itemId}
+##   action "run"  -> payload {battleId, action:"run"}
+## Returns the envelope id, or "" when not in a battle / missing option / not sent.
+func send_battle_action(action: String, opts: Dictionary = {}) -> String:
+	if _battle_id == "":
+		return ""
+	var clean_action := action.strip_edges()
+	var payload: Dictionary = {"battleId": _battle_id, "action": clean_action}
+	match clean_action:
+		"move":
+			var move_id := str(opts.get("moveId", ""))
+			if move_id == "":
+				return ""
+			payload["moveId"] = move_id
+		"item":
+			var item_id := str(opts.get("itemId", ""))
+			if item_id == "":
+				return ""
+			payload["itemId"] = item_id
+		"run":
+			pass
+		_:
+			return ""
+	return send_message("battle.action", payload)
+
+
+## G3: current battleId, "" when no battle is active.
+func get_battle_id() -> String:
+	return _battle_id
+
+
+## G3: true while a battle is considered active on this client.
+func has_active_battle() -> bool:
+	return _battle_id != ""
+
+
+## G3: highest battle.event seq seen for the current battle (-1 at start).
+func get_battle_last_seq() -> int:
+	return _battle_last_seq
 
 
 ## Low-level: wrap `payload` in a v1 envelope and send it as a text frame.
@@ -622,6 +674,7 @@ func _handle_socket_closed(reason: String) -> void:
 	_last_disconnect_reason = reason
 	if _manual_close:
 		_set_state(STATE_DISCONNECTED)
+		_clear_battle_state()
 		disconnected.emit(reason)
 	elif _reconnecting:
 		disconnected.emit(reason)
@@ -631,6 +684,7 @@ func _handle_socket_closed(reason: String) -> void:
 		disconnected.emit(reason)
 	else:
 		_set_state(STATE_DISCONNECTED)
+		_clear_battle_state()
 		disconnected.emit(reason)
 
 
@@ -644,6 +698,7 @@ func _can_reconnect() -> bool:
 func _mark_failed(reason: String) -> void:
 	_last_disconnect_reason = reason
 	_set_state(STATE_FAILED)
+	_clear_battle_state()
 	disconnected.emit(reason)
 
 
@@ -772,12 +827,45 @@ func _handle_message(msg: Dictionary, msg_type: String, payload: Dictionary) -> 
 			var message := str(payload.get("message", ""))
 			var ref_id := str(payload.get("refId", ""))
 			server_error.emit(code, message, ref_id)
-		"battle.start", "battle.event", "battle.end":
-			# G3 battle messages are forwarded via message_received only.
-			pass
+		"battle.start":
+			_on_battle_start(payload)
+		"battle.event":
+			_on_battle_event(payload)
+		"battle.end":
+			_on_battle_end(payload)
 		_:
 			_unknown_type_count += 1
 			push_warning("UsumNetClient: ignoring unknown server message type '%s'" % msg_type)
+
+
+func _clear_battle_state() -> void:
+	_battle_id = ""
+	_battle_last_seq = -1
+
+
+## G3 battle.start (also used for resume): remember battleId and forward.
+func _on_battle_start(payload: Dictionary) -> void:
+	_battle_id = str(payload.get("battleId", ""))
+	_battle_last_seq = int(payload.get("lastSeq", -1))
+	battle_started.emit(payload)
+
+
+## G3 battle.event: ignore events that belong to another battleId.
+func _on_battle_event(payload: Dictionary) -> void:
+	var bid := str(payload.get("battleId", ""))
+	if bid != "" and _battle_id != "" and bid != _battle_id:
+		return
+	_battle_last_seq = maxi(_battle_last_seq, int(payload.get("seq", _battle_last_seq)))
+	battle_event.emit(payload)
+
+
+## G3 battle.end: clear the active battle first, then forward.
+func _on_battle_end(payload: Dictionary) -> void:
+	var bid := str(payload.get("battleId", ""))
+	if bid != "" and _battle_id != "" and bid != _battle_id:
+		return
+	_clear_battle_state()
+	battle_ended.emit(payload)
 
 
 func _resolve_pending(inbound_id: String, msg_type: String, payload: Dictionary) -> void:

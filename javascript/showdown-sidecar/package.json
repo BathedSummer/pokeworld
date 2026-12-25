@@ -1,0 +1,17 @@
+{
+  "name": "pokeworld-showdown-sidecar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "G3 Showdown sidecar: 1v1 wild PvE rules engine over stdio NDJSON (pokemon-showdown@0.11.11, gen7customgame)",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test tests/protocol.test.js tests/dex.test.js tests/vectors.test.js tests/events.test.js tests/battle.test.js tests/determinism.test.js",
+    "gen:mapping": "node tools/gen-mapping.js",
+    "fetch:pokeapi": "node tools/fetch-pokeapi.js"
+  },
+  "dependencies": {
+    "pokemon-showdown": "0.11.11"
+  }
+}

@@ -3,6 +3,49 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## v3.3.0 — G3 / Phase 3：1v1 野生 PvE 战斗闭环（2026-12-26）
+
+**主线**：Showdown Gen7 sidecar（Node stdio JSON 行）+ Java 服务端战斗接入（遇敌、`battle.start/action/event/end`、捕获/逃跑、写回与战斗日志、断线恢复）+ Godot 客户端战斗 UI（血条、招式、精灵球、逃跑、中文战报、1x/2x 加速）三方联调打通；**真实服务端 + 真实 sidecar + Godot 端到端 `usum_battle_live` 34/0**（第 1 场击败、第 2 场丢球失败后逃跑），固定种子规则向量全部符合预期。
+
+### 新增
+
+- **Showdown Gen7 sidecar（`javascript/showdown-sidecar/`）**：`src/main.js`（stdio JSON 行入口）、`service.js`（ping/dex/start/action/stop/shutdown 生命周期，单场并发生命周期管理）、`battle.js`（封装 pokemon-showdown `BattleStream`，`>start/>player p1/>player p2/>p1 team/>p2 team`、gen7customgame、固定种子、野生对手随机选招、隐藏第 5 招 filler、捕获/逃跑结算）、`normalize.js`（Showdown `|...|` 行 → 契约结构化事件，去重 `|split|`、丢弃未知行）、`dex.js`（默认招式按 Gen7 learnset 推导、名称/PP/速度查询）、`data.js`（读取 `data/usum/mapping/*.json`）、`rng.js`（由战斗种子派生的独立捕获 PRNG）、`showdown.js`、`errors.js`；依赖 `pokemon-showdown@0.11.11`（`node_modules/` 已忽略）；`package.json` 的 `npm test` 跑 9 个套件（69 项，全部经真实子进程 stdio）。
+- **映射数据（`data/usum/mapping/`）**：`species.json` 96 条（84 条带 `alolaDex`）、`moves.json` 377、`abilities.json` 95、`items.json` 4（pokeball/greatball/ultraball/masterball），`schema: 1`；生成/补全工具在 `javascript/showdown-sidecar/tools/`（`gen-mapping.js`、`catalog.js`、`fetch-pokeapi.js`、`fill-cache-pokeapi.mjs`、`dump-test-vectors-doc.mjs`、`pokeapi-cache.json`）。
+- **服务端战斗（`java/server/`）**：新增 `SidecarClient.java`（懒启动 Node sidecar 进程、一行 JSON 请求/响应、超时与崩溃检测、`SIDECAR_UNAVAILABLE`）、`BattleService.java`（遇敌步数计数、`battle.start`/`event`/`action`/`end` 编解码、捕获球扣减、party/battle_sessions/battle_log 写回、断线 `resume:true` 补发、重启标记放弃）；`ServerConfig`/`Main` 新参数 `--encounter-steps`（默认 8，0 关闭）、`--encounter-species`（rattata）、`--encounter-level`（3）、`--battle-seed`（20261226）、`--starter-species`（pikachu）、`--starter-level`（5）、`--node`、`--sidecar`（默认 `<repo>/javascript/showdown-sidecar/src/main.js`）；`Db` 新增 `battle_log(battle_id, seq, at, event, PRIMARY KEY(battle_id, seq))`，`battle_sessions` 记录开战/结束状态；`GameHub`/`ProtocolHandler` 接 `battle.action`，新错误码 `BATTLE_ACTIVE`、`BATTLE_ACTION_INVALID`、`BATTLE_NOT_FOUND`、`SIDECAR_UNAVAILABLE`；首次登录赠 `pokeball×10`，首次进图惰性建 starter（pikachu L5）到 party 槽 0；`BattleTestSuite.java` + `src/test/resources/mock-sidecar.js`（92 项 G3 用例，`build.ps1 -Clean -Test` 共 144 项）。
+- **客户端战斗（`gdscript/battle/`、`gdscript/net/`）**：`usum_net_client.gd` 新增 `battle_started`/`battle_event`/`battle_ended` 信号、`send_battle_action(action, opts)`、`get_battle_id()/has_active_battle()/get_battle_last_seq()`；`usum_net_session.gd` 转发三信号、战斗镜像 `get_active_battle()/is_in_battle()/send_battle_action()`、统一输入锁 `_apply_battle_input_lock()`（不覆盖转场锁/聊天焦点锁）、动态装配 `NetSession/BattleUi`、战斗中不上报 `player.move`、resume 重建 UI、断线/错过恢复以 `result:"abandoned"` 关闭；新增 `usum_battle_data.gd`（`data/usum/mapping/*.json` 中文名，缺失回退）与 `usum_battle_ui.gd`（CanvasLayer 纯代码 UI：名字/HP 条/状态、招式与精灵球按钮（数量不足/无 PP 禁用）、逃跑、1x/2x 加速、节流中文战报队列、**不发送任何伤害数值**）。
+- **测试**：`gdscript/tests/usum_battle_ui_smoke.*`（130 项）、`usum_battle_live_dryrun.*`（进程内 mock 服务端，34 项）、`usum_battle_live.*`（真实服务端 + 真实 sidecar 端到端，34 项，无服务端 SKIP）。
+- **文档**：`docs/usum/battle/g3-contract.md`（Lead 定稿的三方契约）、`sidecar-protocol.md`、`event-normalization.md`、`data-mapping.md`、`test-vectors.md`（由真实 sidecar 生成）、`differences.md`（USUM ↔ Showdown 差异与范围）；`docs/usum/qa/g3-server.md`、`g3-client.md`、`g3-acceptance.md`（G3 验收汇总）；`javascript/showdown-sidecar/README.md`、`java/server/README.md` 更新。
+
+### 变更
+
+- 协议 v1 战斗消息沿用既有 `battle.start/action/event/end` 形状；线上实现追加字段（`battle.start.resume/lastSeq/balls/self.moves/self.status`、`battle.end.state` 取 sidecar 的 `end.state`），`battle.action` 只接受 `move|switch|item|run` 且服务端对 `switch` 等返回 `BATTLE_ACTION_INVALID`。
+- `usum_net_session.gd` 不再于战斗期间上报 `player.move`；`usum_test.tscn` 不新增节点（BattleUi 由 session 动态装配）。
+- 服务端 `run.ps1` 仍只透传 `-Port/-Database/-Maps`；G3 新增参数直接走 `java/server/README.md` 的 `Main` 命令行。
+
+### 修复
+
+- `gdscript/tests/usum_battle_live.gd`：触发遇敌循环改为每发一步等 4.0 s（直到收到 `battle.start` 或错误）——首次遇敌懒启动 sidecar 约 2 s，原 0.8 s 间隔会多发 `player.move` 被服务端正确以 `BATTLE_ACTIVE` 拒绝，脚本误判 FAIL。
+- 临时 live 启动脚本：`$ErrorActionPreference='Stop'` + `2>&1` 把 sidecar 的 stderr 就绪日志（`[sidecar] ready`）当终止错误导致服务端被杀 → 改为 `Continue` 且不经管道（正式流程无此脚本）。
+- `usum_net_session.gd`：服务器驱动的 `world.load_map` 期间禁止 `world.map_changed` 回环（`_loading_from_server` 守卫，G2 遗留防护，G3 沿用）。
+- 客户端朝向插值沿用 G1 修复（归一化叉积轴的 `rotated()`，规避 Godot 4.8 slerp 报错）。
+
+### 验证（2026-12-26，本机）
+
+- **sidecar**：`cd javascript/showdown-sidecar && npm test` → tests 69 / suites 9 / **pass 69 / fail 0**；规则向量 22 例（effectiveness 5、par 4、slp 4、sunnyday 4、raindance 4）；完整战斗 5 条（win/lose/master 捕获/多球捕获失败后成功/run）；确定性两新进程同输入 stdout 逐字节一致。
+- **服务端**：`powershell -NoProfile -ExecutionPolicy Bypass -File java/server/build.ps1 -Clean -Test` → `SUMMARY pass=144 fail=0`，`BUILD OK`（52 G2 + 92 G3，mock sidecar），`-Xlint:all` 无告警；真实 sidecar 冒烟通过（17 事件、win、turn 3、selfHp 14、oppHp 0）。
+- **客户端**：`usum_battle_ui_smoke` **130/130**；`usum_battle_live_dryrun` **34/34**；7 个相关 `.gd` 脚本 `godot_validate_script` 全部 valid；`usum_test.tscn` headless 30 帧退出 0 无 stderr。
+- **端到端 live**（真实服务端 `--port 7777 --db java/server/build/g3-live.db --maps area_3070,area_3080 --encounter-steps 1` + 真实 sidecar + `usum_battle_live.tscn`）→ exit 0、stderr 空、`LIVE RESULT pass=34 fail=0 skip=0`、`QUIT_OK`：battle#1 `b-c5160880` 17 事件 seq 0..16（`switch,switch,turn,move,damage,move,boost,turn,move,damage,move,damage,turn,move,damage,faint,end`）`result=win turns=3 selfHp=14 opponentHp=0`；战后移动不报 `BATTLE_ACTIVE` 并立刻触发 battle#2 `b-cb5d1128`（丢球 → 破 Ball 回合 → `run` → `result=run`，8 事件 seq 0..7）。
+- **回归**：`usum_world_smoke` 54/54、`usum_cache_smoke` 17/17、`usum_net_client_smoke` 120/120。
+
+### 已知限制 / 下一步
+
+- 规则/范围差异见 [`docs/usum/battle/differences.md`](docs/usum/battle/differences.md)：只做 1v1 野生、无换人、无携带道具、无经验/升级、无 Mega/Z、无天气手/场地；PP 取 Showdown 强化值；捕获失败用 filler 招式；对手 AI 均匀随机。
+- sidecar `end` 响应无 `winner`（`winner` 只在事件 `end`）；`capture`/`run` 无 `end` 事件；重复 `battleId` start → `BAD_REQUEST`。
+- 服务端：`battle.action` 限速 10 s/20 次 → `RATE_LIMITED`；球先扣后调（sidecar 失败不退）；捕获入队需 `caught` 带数值 hp 且队伍 < 6；`battle.event` 原样透传。
+- 断线重连仅服务端 mock sidecar 用例覆盖（`g3.reconnect.*`/`g3.restart.*`）与客户端 UI smoke 覆盖，未做「真实服务端 + 真实 sidecar 断线重连打完整场」端到端；live 未覆盖「捕获成功」真实链路（由服务端 mock + sidecar 单测覆盖）；战斗主线程卡顿未做帧时间采样。
+- Android AAR/APK/真机验证仍是 G2 遗留（环境阻塞，见 `docs/usum/qa/g2-acceptance.md` §8）。
+- 下一步：G4 / Phase 4（规划 §9.6：第二/三岛、更多宝可梦、训练家战等，需用户确认范围），同时补 Android 构建链与真机。
+
 ## v3.2.0 — G2 / Phase 2：局域网联机 + Android 导入插件层（2026-12-26）
 
 **主线**：Java 局域网服务端（登录/角色/世界入口/切图/玩家同步/聊天/SQLite 存档）+ Godot 网络客户端（连接/自动重连/快照插值/远端占位/聊天 HUD）在 PC 上真实联调打通；Android 导入插件层（SAF 选 CCI、流式导入、缓存清理、GDScript 桥、导出插件模板）代码完成，离线编译检查与 JVM 单测通过；**AAR/APK 构建与真机验证因环境阻塞列为 G2 遗留**。

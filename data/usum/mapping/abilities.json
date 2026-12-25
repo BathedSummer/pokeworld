@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "abilities": [
+    {
+      "abilityId": "adaptability",
+      "nameZh": "适应力"
+    },
+    {
+      "abilityId": "angerpoint",
+      "nameZh": "愤怒穴位"
+    },
+    {
+      "abilityId": "anticipation",
+      "nameZh": "危险预知"
+    },
+    {
+      "abilityId": "arenatrap",
+      "nameZh": "沙穴"
+    },
+    {
+      "abilityId": "battery",
+      "nameZh": "蓄电池"
+    },
+    {
+      "abilityId": "battlearmor",
+      "nameZh": "战斗盔甲"
+    },
+    {
+      "abilityId": "bigpecks",
+      "nameZh": "健壮胸肌"
+    },
+    {
+      "abilityId": "blaze",
+      "nameZh": "猛火"
+    },
+    {
+      "abilityId": "chlorophyll",
+      "nameZh": "叶绿素"
+    },
+    {
+      "abilityId": "cloudnine",
+      "nameZh": "无关天气"
+    },
+    {
+      "abilityId": "compoundeyes",
+      "nameZh": "复眼"
+    },
+    {
+      "abilityId": "contrary",
+      "nameZh": "唱反调"
+    },
+    {
+      "abilityId": "corrosion",
+      "nameZh": "腐蚀"
+    },
+    {
+      "abilityId": "damp",
+      "nameZh": "湿气"
+    },
+    {
+      "abilityId": "dancer",
+      "nameZh": "舞者"
+    },
+    {
+      "abilityId": "drizzle",
+      "nameZh": "降雨"
+    },
+    {
+      "abilityId": "drought",
+      "nameZh": "日照"
+    },
+    {
+      "abilityId": "dryskin",
+      "nameZh": "干燥皮肤"
+    },
+    {
+      "abilityId": "effectspore",
+      "nameZh": "孢子"
+    },
+    {
+      "abilityId": "flashfire",
+      "nameZh": "引火"
+    },
+    {
+      "abilityId": "forecast",
+      "nameZh": "阴晴不定"
+    },
+    {
+      "abilityId": "gluttony",
+      "nameZh": "贪吃鬼"
+    },
+    {
+      "abilityId": "guts",
+      "nameZh": "毅力"
+    },
+    {
+      "abilityId": "harvest",
+      "nameZh": "收获"
+    },
+    {
+      "abilityId": "honeygather",
+      "nameZh": "采蜜"
+    },
+    {
+      "abilityId": "hustle",
+      "nameZh": "活力"
+    },
+    {
+      "abilityId": "hydration",
+      "nameZh": "湿润之躯"
+    },
+    {
+      "abilityId": "hypercutter",
+      "nameZh": "怪力钳"
+    },
+    {
+      "abilityId": "illuminate",
+      "nameZh": "发光"
+    },
+    {
+      "abilityId": "immunity",
+      "nameZh": "免疫"
+    },
+    {
+      "abilityId": "infiltrator",
+      "nameZh": "穿透"
+    },
+    {
+      "abilityId": "innerfocus",
+      "nameZh": "精神力"
+    },
+    {
+      "abilityId": "intimidate",
+      "nameZh": "威吓"
+    },
+    {
+      "abilityId": "ironfist",
+      "nameZh": "铁拳"
+    },
+    {
+      "abilityId": "keeneye",
+      "nameZh": "锐利目光"
+    },
+    {
+      "abilityId": "leafguard",
+      "nameZh": "叶子防守"
+    },
+    {
+      "abilityId": "levitate",
+      "nameZh": "飘浮"
+    },
+    {
+      "abilityId": "lightningrod",
+      "nameZh": "避雷针"
+    },
+    {
+      "abilityId": "limber",
+      "nameZh": "柔软"
+    },
+    {
+      "abilityId": "liquidvoice",
+      "nameZh": "湿润之声"
+    },
+    {
+      "abilityId": "longreach",
+      "nameZh": "远隔"
+    },
+    {
+      "abilityId": "magicguard",
+      "nameZh": "魔法防守"
+    },
+    {
+      "abilityId": "merciless",
+      "nameZh": "不仁不义"
+    },
+    {
+      "abilityId": "moody",
+      "nameZh": "心情不定"
+    },
+    {
+      "abilityId": "moxie",
+      "nameZh": "自信过度"
+    },
+    {
+      "abilityId": "noguard",
+      "nameZh": "无防守"
+    },
+    {
+      "abilityId": "oblivious",
+      "nameZh": "迟钝"
+    },
+    {
+      "abilityId": "overgrow",
+      "nameZh": "茂盛"
+    },
+    {
+      "abilityId": "owntempo",
+      "nameZh": "我行我素"
+    },
+    {
+      "abilityId": "pickup",
+      "nameZh": "捡拾"
+    },
+    {
+      "abilityId": "poisontouch",
+      "nameZh": "毒手"
+    },
+    {
+      "abilityId": "pressure",
+      "nameZh": "压迫感"
+    },
+    {
+      "abilityId": "raindish",
+      "nameZh": "雨盘"
+    },
+    {
+      "abilityId": "rattled",
+      "nameZh": "胆怯"
+    },
+    {
+      "abilityId": "regenerator",
+      "nameZh": "再生力"
+    },
+    {
+      "abilityId": "rockhead",
+      "nameZh": "坚硬脑袋"
+    },
+    {
+      "abilityId": "runaway",
+      "nameZh": "逃跑"
+    },
+    {
+      "abilityId": "sandforce",
+      "nameZh": "沙之力"
+    },
+    {
+      "abilityId": "sandrush",
+      "nameZh": "拨沙"
+    },
+    {
+      "abilityId": "sandveil",
+      "nameZh": "沙隐"
+    },
+    {
+      "abilityId": "schooling",
+      "nameZh": "鱼群"
+    },
+    {
+      "abilityId": "serenegrace",
+      "nameZh": "天恩"
+    },
+    {
+      "abilityId": "shedskin",
+      "nameZh": "蜕皮"
+    },
+    {
+      "abilityId": "sheerforce",
+      "nameZh": "强行"
+    },
+    {
+      "abilityId": "shellarmor",
+      "nameZh": "硬壳盔甲"
+    },
+    {
+      "abilityId": "shielddust",
+      "nameZh": "鳞粉"
+    },
+    {
+      "abilityId": "skilllink",
+      "nameZh": "连续攻击"
+    },
+    {
+      "abilityId": "slushrush",
+      "nameZh": "拨雪"
+    },
+    {
+      "abilityId": "sniper",
+      "nameZh": "狙击手"
+    },
+    {
+      "abilityId": "snowcloak",
+      "nameZh": "雪隐"
+    },
+    {
+      "abilityId": "snowwarning",
+      "nameZh": "降雪"
+    },
+    {
+      "abilityId": "solarpower",
+      "nameZh": "太阳之力"
+    },
+    {
+      "abilityId": "stakeout",
+      "nameZh": "蹲守"
+    },
+    {
+      "abilityId": "stamina",
+      "nameZh": "持久力"
+    },
+    {
+      "abilityId": "static",
+      "nameZh": "静电"
+    },
+    {
+      "abilityId": "steadfast",
+      "nameZh": "不屈之心"
+    },
+    {
+      "abilityId": "stench",
+      "nameZh": "恶臭"
+    },
+    {
+      "abilityId": "stickyhold",
+      "nameZh": "黏着"
+    },
+    {
+      "abilityId": "strongjaw",
+      "nameZh": "强壮之颚"
+    },
+    {
+      "abilityId": "sturdy",
+      "nameZh": "结实"
+    },
+    {
+      "abilityId": "surgesurfer",
+      "nameZh": "冲浪之尾"
+    },
+    {
+      "abilityId": "swarm",
+      "nameZh": "虫之预感"
+    },
+    {
+      "abilityId": "sweetveil",
+      "nameZh": "甜幕"
+    },
+    {
+      "abilityId": "swiftswim",
+      "nameZh": "悠游自如"
+    },
+    {
+      "abilityId": "synchronize",
+      "nameZh": "同步"
+    },
+    {
+      "abilityId": "tangledfeet",
+      "nameZh": "蹒跚"
+    },
+    {
+      "abilityId": "tanglinghair",
+      "nameZh": "卷发"
+    },
+    {
+      "abilityId": "technician",
+      "nameZh": "技术高手"
+    },
+    {
+      "abilityId": "thickfat",
+      "nameZh": "厚脂肪"
+    },
+    {
+      "abilityId": "tintedlens",
+      "nameZh": "有色眼镜"
+    },
+    {
+      "abilityId": "torrent",
+      "nameZh": "激流"
+    },
+    {
+      "abilityId": "unnerve",
+      "nameZh": "紧张感"
+    },
+    {
+      "abilityId": "vitalspirit",
+      "nameZh": "干劲"
+    },
+    {
+      "abilityId": "waterabsorb",
+      "nameZh": "储水"
+    },
+    {
+      "abilityId": "waterbubble",
+      "nameZh": "水泡"
+    }
+  ]
+}

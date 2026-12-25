@@ -40,6 +40,8 @@ public final class GameHub implements WsServer.Listener {
         long tokenExpiresAt;
         /** 聊天限速滑动窗口（单调时钟纳秒）。 */
         final ArrayDeque<Long> chatNanos = new ArrayDeque<>();
+        /** battle.action 限速滑动窗口（单调时钟纳秒）。 */
+        final ArrayDeque<Long> battleActionNanos = new ArrayDeque<>();
 
         Session(WsServer.ClientConn conn) {
             this.conn = conn;
@@ -58,15 +60,28 @@ public final class GameHub implements WsServer.Listener {
     private final Map<String, Session> tokens = new HashMap<>();
     private final AtomicLong msgCounter = new AtomicLong();
     private final SecureRandom random = new SecureRandom();
+    private final SidecarClient sidecar;
+    private final BattleService battles;
     private boolean shutDown;
 
     public GameHub(ServerConfig cfg, Db db) {
         this.cfg = cfg;
         this.db = db;
+        this.sidecar = new SidecarClient(cfg.node(), cfg.sidecarScript(), ServerConfig.SIDECAR_TIMEOUT_MS);
+        this.battles = new BattleService(this, db, cfg, sidecar);
+        int abandoned = db.abandonOpenBattles(System.currentTimeMillis());
+        if (abandoned > 0) {
+            System.err.println("[battle] 启动时放弃 " + abandoned + " 条未结束的 battle_sessions（ended_at=now）");
+        }
     }
 
     public ServerConfig config() {
         return cfg;
+    }
+
+    /** 测试/诊断用：战斗服务（需在外部同步外调用）。 */
+    BattleService battleService() {
+        return battles;
     }
 
     // ---- message helpers --------------------------------------------------
@@ -151,6 +166,8 @@ public final class GameHub implements WsServer.Listener {
         s.authenticated = true;
         s.characterId = c.id();
         s.name = c.name();
+        // 首次登录（背包无球）发放 pokeball × 10；已有球行则不动
+        db.ensureStarterBalls(c.id(), ServerConfig.STARTER_BALLS);
         byte[] tb = new byte[ServerConfig.TOKEN_BYTES];
         random.nextBytes(tb);
         s.token = Db.toHex(tb);
@@ -202,6 +219,8 @@ public final class GameHub implements WsServer.Listener {
         roomFor(mapId).put(s.conn.id(), s);
         persist(s, true);
         sendSnapshot(s, mapId);
+        // 断线重连：world.snapshot 之后紧接着补发进行中的战斗（resume:true），不重发旧事件
+        battles.sendResume(s);
         broadcastSnapshots(mapId, s.conn.id());
     }
 
@@ -286,7 +305,18 @@ public final class GameHub implements WsServer.Listener {
                 }
             }
         }
-        return null;
+        // 移动已广播之后再判定遇敌（不卡住广播）
+        return battles.onMoveAccepted(s);
+    }
+
+    /** 该会话角色是否有进行中的战斗。 */
+    boolean battleActive(Session s) {
+        return battles.hasBattle(s.characterId);
+    }
+
+    /** battle.action 入口：交给 BattleService（已认证、已校验 payload 形状）。返回 null 或错误码。 */
+    String battleAction(Session s, String battleId, String action, String moveId, String itemId) {
+        return battles.action(s, battleId, action, moveId, itemId);
     }
 
     /** chat.send：先按滑动窗口限速，通过后广播给同图全部成员（含发送者）。 */
@@ -335,6 +365,8 @@ public final class GameHub implements WsServer.Listener {
             }
             rooms.clear();
         }
+        battles.onShutdown();
+        sidecar.close();
     }
 
     // ---- internals (called under lock) ------------------------------------

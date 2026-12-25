@@ -14,6 +14,11 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 import javax.crypto.SecretKeyFactory;
 import javax.crypto.spec.PBEKeySpec;
 
@@ -30,6 +35,10 @@ public final class Db implements AutoCloseable {
 
     /** player_state 行。 */
     public record StateRow(String mapId, double x, double y, double z, double yaw, long seq, long updatedAt) {
+    }
+
+    /** party 行（species_id 列是 INTEGER 亲和性，实际存小写物种 id 文本）。 */
+    public record PartyRow(int slot, String speciesId, int level, int hp, int maxHp) {
     }
 
     private static final SecureRandom RANDOM = new SecureRandom();
@@ -91,6 +100,9 @@ public final class Db implements AutoCloseable {
             "CREATE TABLE IF NOT EXISTS battle_sessions ("
                 + "id TEXT PRIMARY KEY, character_id INTEGER NOT NULL, state TEXT NOT NULL, "
                 + "started_at INTEGER NOT NULL, ended_at INTEGER)",
+            "CREATE TABLE IF NOT EXISTS battle_log ("
+                + "battle_id TEXT NOT NULL, seq INTEGER NOT NULL, at INTEGER NOT NULL, event TEXT NOT NULL, "
+                + "PRIMARY KEY(battle_id, seq))",
             "CREATE INDEX IF NOT EXISTS idx_characters_account ON characters(account)"
         };
         try (Statement st = conn.createStatement()) {
@@ -252,6 +264,252 @@ public final class Db implements AutoCloseable {
                     // 连接已坏时由后续调用报错
                 }
             }
+        }
+    }
+
+    // ---- party / inventory / battle (G3) ----------------------------------
+
+    /** 角色队伍，按 slot 升序。 */
+    public synchronized List<PartyRow> listParty(long characterId) {
+        List<PartyRow> out = new ArrayList<>();
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT slot, species_id, level, hp, max_hp FROM party WHERE character_id = ? ORDER BY slot")) {
+            ps.setLong(1, characterId);
+            try (ResultSet rs = ps.executeQuery()) {
+                while (rs.next()) {
+                    out.add(new PartyRow(rs.getInt(1), rs.getString(2), rs.getInt(3), rs.getInt(4), rs.getInt(5)));
+                }
+            }
+            return out;
+        } catch (SQLException e) {
+            throw new IllegalStateException("db listParty failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 队伍槽 0（首发）；不存在返回 null。 */
+    public synchronized PartyRow partySlot0(long characterId) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT slot, species_id, level, hp, max_hp FROM party WHERE character_id = ? AND slot = 0")) {
+            ps.setLong(1, characterId);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (!rs.next()) {
+                    return null;
+                }
+                return new PartyRow(rs.getInt(1), rs.getString(2), rs.getInt(3), rs.getInt(4), rs.getInt(5));
+            }
+        } catch (SQLException e) {
+            throw new IllegalStateException("db partySlot0 failed: " + e.getMessage(), e);
+        }
+    }
+
+    public synchronized int partyCount(long characterId) {
+        try (PreparedStatement ps = conn.prepareStatement("SELECT COUNT(*) FROM party WHERE character_id = ?")) {
+            ps.setLong(1, characterId);
+            try (ResultSet rs = ps.executeQuery()) {
+                rs.next();
+                return rs.getInt(1);
+            }
+        } catch (SQLException e) {
+            throw new IllegalStateException("db partyCount failed: " + e.getMessage(), e);
+        }
+    }
+
+    /**
+     * 把一只宝可梦放进队伍第一个空槽（0..5）；队伍已满 6 只时返回 false。
+     */
+    public synchronized boolean addPartyMember(long characterId, String speciesId, int level, int hp, int maxHp) {
+        List<PartyRow> party = listParty(characterId);
+        if (party.size() >= ServerConfig.PARTY_MAX) {
+            return false;
+        }
+        boolean[] used = new boolean[ServerConfig.PARTY_MAX];
+        for (PartyRow r : party) {
+            if (r.slot() >= 0 && r.slot() < ServerConfig.PARTY_MAX) {
+                used[r.slot()] = true;
+            }
+        }
+        int slot = -1;
+        for (int i = 0; i < ServerConfig.PARTY_MAX; i++) {
+            if (!used[i]) {
+                slot = i;
+                break;
+            }
+        }
+        if (slot < 0) {
+            return false;
+        }
+        try (PreparedStatement ps = conn.prepareStatement(
+                "INSERT INTO party(character_id, slot, species_id, level, hp, max_hp) VALUES(?,?,?,?,?,?)")) {
+            ps.setLong(1, characterId);
+            ps.setInt(2, slot);
+            ps.setString(3, speciesId);
+            ps.setInt(4, level);
+            ps.setInt(5, hp);
+            ps.setInt(6, maxHp);
+            ps.executeUpdate();
+            return true;
+        } catch (SQLException e) {
+            throw new IllegalStateException("db addPartyMember failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 开战前把槽 0 回满（hp = max_hp）。 */
+    public synchronized void healPartySlot0(long characterId) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "UPDATE party SET hp = max_hp WHERE character_id = ? AND slot = 0")) {
+            ps.setLong(1, characterId);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db healPartySlot0 failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 战斗结束后写回槽 0 的 hp（允许 0）。 */
+    public synchronized void updatePartySlot0Hp(long characterId, int hp) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "UPDATE party SET hp = ? WHERE character_id = ? AND slot = 0")) {
+            ps.setInt(1, hp);
+            ps.setLong(2, characterId);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db updatePartySlot0Hp failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 背包里 4 种球的数量（按 BALL_IDS 顺序，仅包含 count > 0 的条目）。 */
+    public synchronized Map<String, Integer> ballCounts(long characterId) {
+        Map<String, Integer> found = new HashMap<>();
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT item_id, count FROM inventory WHERE character_id = ?")) {
+            ps.setLong(1, characterId);
+            try (ResultSet rs = ps.executeQuery()) {
+                while (rs.next()) {
+                    found.put(rs.getString(1), rs.getInt(2));
+                }
+            }
+        } catch (SQLException e) {
+            throw new IllegalStateException("db ballCounts failed: " + e.getMessage(), e);
+        }
+        LinkedHashMap<String, Integer> out = new LinkedHashMap<>();
+        for (String id : ServerConfig.BALL_IDS) {
+            Integer n = found.get(id);
+            if (n != null && n > 0) {
+                out.put(id, n);
+            }
+        }
+        return out;
+    }
+
+    public synchronized int ballCount(long characterId, String itemId) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "SELECT count FROM inventory WHERE character_id = ? AND item_id = ?")) {
+            ps.setLong(1, characterId);
+            ps.setString(2, itemId);
+            try (ResultSet rs = ps.executeQuery()) {
+                return rs.next() ? rs.getInt(1) : 0;
+            }
+        } catch (SQLException e) {
+            throw new IllegalStateException("db ballCount failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 首次登录发放：背包里没有任何球行时插入 pokeball × count；已有任意球行则不动。 */
+    public synchronized void ensureStarterBalls(long characterId, int count) {
+        try {
+            try (PreparedStatement ps = conn.prepareStatement(
+                    "SELECT COUNT(*) FROM inventory WHERE character_id = ? AND item_id IN (?,?,?,?)")) {
+                ps.setLong(1, characterId);
+                ps.setString(2, ServerConfig.BALL_IDS.get(0));
+                ps.setString(3, ServerConfig.BALL_IDS.get(1));
+                ps.setString(4, ServerConfig.BALL_IDS.get(2));
+                ps.setString(5, ServerConfig.BALL_IDS.get(3));
+                try (ResultSet rs = ps.executeQuery()) {
+                    rs.next();
+                    if (rs.getInt(1) > 0) {
+                        return;
+                    }
+                }
+            }
+            try (PreparedStatement ps = conn.prepareStatement(
+                    "INSERT OR IGNORE INTO inventory(character_id, item_id, count) VALUES(?,?,?)")) {
+                ps.setLong(1, characterId);
+                ps.setString(2, "pokeball");
+                ps.setInt(3, count);
+                ps.executeUpdate();
+            }
+        } catch (SQLException e) {
+            throw new IllegalStateException("db ensureStarterBalls failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 扣 1 个球（最低 0；保留数量为 0 的行，避免下次登录被当成「无球」重新发放）。 */
+    public synchronized boolean consumeBall(long characterId, String itemId) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "UPDATE inventory SET count = count - 1 WHERE character_id = ? AND item_id = ? AND count > 0")) {
+            ps.setLong(1, characterId);
+            ps.setString(2, itemId);
+            return ps.executeUpdate() > 0;
+        } catch (SQLException e) {
+            throw new IllegalStateException("db consumeBall failed: " + e.getMessage(), e);
+        }
+    }
+
+    public synchronized void insertBattleSession(String id, long characterId, String state, long startedAt) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "INSERT INTO battle_sessions(id, character_id, state, started_at, ended_at) VALUES(?,?,?,?,NULL)")) {
+            ps.setString(1, id);
+            ps.setLong(2, characterId);
+            ps.setString(3, state);
+            ps.setLong(4, startedAt);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db insertBattleSession failed: " + e.getMessage(), e);
+        }
+    }
+
+    public synchronized void updateBattleSessionState(String id, String state) {
+        try (PreparedStatement ps = conn.prepareStatement("UPDATE battle_sessions SET state = ? WHERE id = ?")) {
+            ps.setString(1, state);
+            ps.setString(2, id);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db updateBattleSessionState failed: " + e.getMessage(), e);
+        }
+    }
+
+    public synchronized void endBattleSession(String id, String state, long endedAt) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "UPDATE battle_sessions SET state = ?, ended_at = ? WHERE id = ?")) {
+            ps.setString(1, state);
+            ps.setLong(2, endedAt);
+            ps.setString(3, id);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db endBattleSession failed: " + e.getMessage(), e);
+        }
+    }
+
+    public synchronized void insertBattleLog(String battleId, long seq, long at, String event) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "INSERT OR REPLACE INTO battle_log(battle_id, seq, at, event) VALUES(?,?,?,?)")) {
+            ps.setString(1, battleId);
+            ps.setLong(2, seq);
+            ps.setLong(3, at);
+            ps.setString(4, event);
+            ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db insertBattleLog failed: " + e.getMessage(), e);
+        }
+    }
+
+    /** 启动时放弃遗留的未结束战斗：把 ended_at IS NULL 的行标成 now。返回受影响行数。 */
+    public synchronized int abandonOpenBattles(long now) {
+        try (PreparedStatement ps = conn.prepareStatement(
+                "UPDATE battle_sessions SET ended_at = ? WHERE ended_at IS NULL")) {
+            ps.setLong(1, now);
+            return ps.executeUpdate();
+        } catch (SQLException e) {
+            throw new IllegalStateException("db abandonOpenBattles failed: " + e.getMessage(), e);
         }
     }
 

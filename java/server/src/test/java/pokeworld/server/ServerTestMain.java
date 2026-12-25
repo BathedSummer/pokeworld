@@ -410,6 +410,11 @@ public final class ServerTestMain {
             deleteDb(db);
         }
 
+        // G3 战斗接入测试（真实服务端 + 真实 WebSocket 客户端 + mock sidecar；无 Node 时跳过）
+        BattleTestSuite.Result battle = BattleTestSuite.run();
+        pass += battle.pass;
+        fail += battle.fail;
+
         System.out.println("SUMMARY pass=" + pass + " fail=" + fail);
         System.exit(fail == 0 ? 0 : 1);
     }

@@ -20,10 +20,18 @@ extends Node
 ## player.move sent at MOVE_SEND_INTERVAL when the local player moved/turned.
 ## On reconnect the client re-sends auth.login + world.enter by itself; the
 ## next snapshot again teleports the player (server-restored position).
+##
+## G3 battle: forwards client battle_started/battle_event/battle_ended to a
+## UsumBattleUi (created as a child "BattleUi" in _setup), locks
+## _world.player.input_locked while a battle is active and stops sending
+## player.move during battle. battle.end unlocks only when no transition is
+## running and the chat input is not focused (never overrides the transition
+## lock); the world map is left untouched (no scene switch / world reset).
 
 const NetClientScript := preload("res://gdscript/net/usum_net_client.gd")
 const PeerViewScript := preload("res://gdscript/net/usum_net_peer_view.gd")
 const PlaceholderMaps := preload("res://gdscript/usum/usum_placeholder_maps.gd")
+const BattleUiScript := preload("res://gdscript/battle/usum_battle_ui.gd")
 
 const MOVE_SEND_INTERVAL := 0.1
 const MOVE_POS_EPSILON := 0.01
@@ -31,6 +39,13 @@ const MOVE_YAW_EPSILON := 0.02
 const CHAT_LINES_MAX := 8
 const STATUS_REFRESH := 0.25
 const STATE_IN_WORLD := "in_world"
+## After a reconnect snapshot: seconds to wait for a resume battle.start before
+## closing the stale battle locally (result "abandoned").
+const BATTLE_RESUME_GRACE := 2.0
+
+signal battle_started(payload: Dictionary)
+signal battle_event(payload: Dictionary)
+signal battle_ended(payload: Dictionary)
 
 @export var auto_connect := false
 @export var server_url := "ws://127.0.0.1:7777"
@@ -55,6 +70,12 @@ var _status_label: Label
 var _chat_label: Label
 var _chat_input: LineEdit
 var _hud: CanvasLayer
+## G3 battle state: {} when not in a battle, otherwise
+## {battleId, state:{self,opponent}, balls:{itemId:count}, turn, lastSeq, resume}.
+var _battle: Dictionary = {}
+var _battle_ui = null
+var _awaiting_battle_resume := false
+var _battle_resume_grace := 0.0
 
 
 func _ready() -> void:
@@ -80,6 +101,7 @@ func _setup() -> void:
 	add_child(_peer_view)
 	_build_hud()
 	_wire_client()
+	_build_battle_ui()
 	if _world.has_signal("map_changed"):
 		_world.map_changed.connect(_on_world_map_changed)
 	_apply_env_and_args()
@@ -164,6 +186,10 @@ func start_session(url := "", user := "", secret := "", map := "", generate_if_e
 func stop_session() -> void:
 	if _client == null:
 		return
+	if is_in_battle():
+		_abandon_battle("")
+	_awaiting_battle_resume = false
+	_battle_resume_grace = 0.0
 	_started = false
 	_client.disconnect_from_server()
 	if _peer_view != null:
@@ -179,6 +205,19 @@ func _wire_client() -> void:
 	_client.map_changed.connect(_on_map_changed)
 	_client.chat_message.connect(_on_chat)
 	_client.server_error.connect(_on_server_error)
+	_client.battle_started.connect(_on_battle_started)
+	_client.battle_event.connect(_on_battle_event)
+	_client.battle_ended.connect(_on_battle_ended)
+
+
+## G3: create the battle UI as a child CanvasLayer and wire it to this session.
+func _build_battle_ui() -> void:
+	if _battle_ui != null:
+		return
+	_battle_ui = BattleUiScript.new()
+	_battle_ui.name = "BattleUi"
+	add_child(_battle_ui)
+	_battle_ui.setup(self)
 
 
 func _physics_process(delta: float) -> void:
@@ -188,9 +227,18 @@ func _physics_process(delta: float) -> void:
 	if _status_accum >= STATUS_REFRESH:
 		_status_accum = 0.0
 		_refresh_status()
+	# Reconnect watch: the server must resume battle.start within the grace
+	# window, otherwise the stale battle is closed locally ("abandoned").
+	if _battle_resume_grace > 0.0 and is_in_battle():
+		_battle_resume_grace -= delta
+		if _battle_resume_grace <= 0.0:
+			_awaiting_battle_resume = false
+			_abandon_battle("重连后服务器未恢复战斗，战斗结束。")
 	if not _started or _client.get_state() != STATE_IN_WORLD:
 		return
 	if _world.player == null:
+		return
+	if is_in_battle():
 		return
 	if _world.has_method("is_player_locked") and _world.is_player_locked():
 		return
@@ -214,8 +262,15 @@ func _physics_process(delta: float) -> void:
 func _on_state_changed(state: String) -> void:
 	if _started and (state == "reconnecting" or state == "connecting"):
 		_need_snap = true
+		if is_in_battle():
+			_awaiting_battle_resume = true
 	if state == "failed":
 		_append_chat("[系统] 服务器不可用：%s" % _client.get_last_disconnect_reason())
+	if state == "disconnected" or state == "failed":
+		_awaiting_battle_resume = false
+		_battle_resume_grace = 0.0
+		if is_in_battle():
+			_abandon_battle("与服务器的连接已断开，战斗结束。")
 	_refresh_status()
 
 
@@ -227,6 +282,10 @@ func _on_auth_ok(character: Dictionary) -> void:
 
 func _on_snapshot(snapshot: Dictionary) -> void:
 	_peer_view.on_snapshot(snapshot)
+	if _awaiting_battle_resume and is_in_battle() \
+			and _client != null and _client.get_state() == STATE_IN_WORLD:
+		_awaiting_battle_resume = false
+		_battle_resume_grace = BATTLE_RESUME_GRACE
 	var snap_map := str(snapshot.get("mapId", ""))
 	var self_state: Dictionary = {}
 	if snapshot.get("self") is Dictionary:
@@ -270,7 +329,141 @@ func _on_chat(payload: Dictionary) -> void:
 
 func _on_server_error(code: String, message: String, _ref_id: String) -> void:
 	_append_chat("[错误] %s：%s" % [code, message])
+	if _battle_ui != null and code.begins_with("BATTLE_"):
+		_battle_ui.on_server_error(code)
 	_refresh_status()
+
+
+# --- G3 battle ---------------------------------------------------------------
+
+## battle.start (fresh or resume:true): remember the battle, lock the player's
+## movement input, then forward so the UI rebuilds itself.
+func _on_battle_started(payload: Dictionary) -> void:
+	_awaiting_battle_resume = false
+	_battle_resume_grace = 0.0
+	var self_d: Dictionary = {}
+	if payload.get("self") is Dictionary:
+		self_d = (payload["self"] as Dictionary).duplicate(true)
+	var opp_d: Dictionary = {}
+	if payload.get("opponent") is Dictionary:
+		opp_d = (payload["opponent"] as Dictionary).duplicate(true)
+	var balls: Dictionary = {}
+	if payload.get("balls") is Dictionary:
+		var bd: Dictionary = payload["balls"]
+		for key in bd:
+			balls[str(key)] = int(bd[key])
+	_battle = {
+		"battleId": str(payload.get("battleId", "")),
+		"state": {"self": self_d, "opponent": opp_d},
+		"balls": balls,
+		"turn": int(payload.get("turn", 1)),
+		"lastSeq": int(payload.get("lastSeq", -1)),
+		"resume": bool(payload.get("resume", false)),
+	}
+	_apply_battle_input_lock()
+	_refresh_status()
+	battle_started.emit(payload)
+
+
+## battle.event: mirror the server-authoritative hp / status / ball count into
+## _battle, then forward to the UI. Nothing is computed client-side.
+func _on_battle_event(payload: Dictionary) -> void:
+	if _battle.is_empty():
+		return
+	var my_bid := str(_battle.get("battleId", ""))
+	var bid := str(payload.get("battleId", ""))
+	if bid != "" and my_bid != "" and bid != my_bid:
+		return
+	var ev_v = payload.get("event", null)
+	if ev_v is Dictionary:
+		var ev: Dictionary = ev_v
+		var state: Dictionary = _battle["state"]
+		match str(ev.get("type", "")):
+			"damage", "heal":
+				var tgt := str(ev.get("target", ""))
+				if tgt == "self" or tgt == "opponent":
+					var sd: Dictionary = state[tgt]
+					if ev.has("hp"):
+						sd["hp"] = int(ev.get("hp"))
+					if ev.has("maxHp"):
+						sd["maxHp"] = int(ev.get("maxHp"))
+			"switch":
+				var side := str(ev.get("side", ""))
+				if side == "self" or side == "opponent":
+					var sd2: Dictionary = state[side]
+					if ev.has("speciesId"):
+						sd2["speciesId"] = str(ev.get("speciesId"))
+					if ev.has("hp"):
+						sd2["hp"] = int(ev.get("hp"))
+					if ev.has("maxHp"):
+						sd2["maxHp"] = int(ev.get("maxHp"))
+					sd2["status"] = null
+			"status":
+				var side2 := str(ev.get("target", ""))
+				if side2 == "self" or side2 == "opponent":
+					(state[side2] as Dictionary)["status"] = str(ev.get("status", ""))
+			"curestatus":
+				var side3 := str(ev.get("target", ""))
+				if side3 == "self" or side3 == "opponent":
+					(state[side3] as Dictionary)["status"] = null
+			"ball":
+				var item_id := str(ev.get("itemId", ""))
+				var b: Dictionary = _battle["balls"]
+				if item_id != "" and b.has(item_id):
+					b[item_id] = maxi(0, int(b[item_id]) - 1)
+			"turn":
+				if ev.has("turn"):
+					_battle["turn"] = int(ev.get("turn", 1))
+			_:
+				pass
+	var seq := int(payload.get("seq", int(_battle.get("lastSeq", -1))))
+	_battle["lastSeq"] = maxi(int(_battle.get("lastSeq", -1)), seq)
+	battle_event.emit(payload)
+
+
+## battle.end: clear the battle, forward (the UI shows the result and closes),
+## then unlock movement unless a transition or the chat input still owns input.
+func _on_battle_ended(payload: Dictionary) -> void:
+	_awaiting_battle_resume = false
+	_battle_resume_grace = 0.0
+	var had_battle := not _battle.is_empty()
+	_battle = {}
+	if had_battle:
+		_apply_battle_input_lock()
+		_refresh_status()
+	battle_ended.emit(payload)
+
+
+## Closes a battle that the server will no longer finish (disconnect / session
+## stop / missed resume) with result "abandoned".
+func _abandon_battle(reason: String) -> void:
+	if _battle.is_empty():
+		return
+	var state_v = _battle.get("state", {})
+	var state_copy: Dictionary = (state_v as Dictionary).duplicate(true) if state_v is Dictionary else {}
+	var payload := {
+		"battleId": str(_battle.get("battleId", "")),
+		"result": "abandoned",
+		"state": state_copy,
+	}
+	if reason != "":
+		_append_chat("[系统] %s" % reason)
+	_on_battle_ended(payload)
+
+
+## Battle owns the player's movement input while active. Unlocking happens only
+## when no chat input is focused and no world transition is running.
+func _apply_battle_input_lock() -> void:
+	if _world == null or _world.player == null:
+		return
+	if is_in_battle():
+		_world.player.input_locked = true
+		return
+	if _chat_input != null and _chat_input.has_focus():
+		return
+	if _world.has_method("is_transitioning") and _world.is_transitioning():
+		return
+	_world.player.input_locked = false
 
 
 ## Server-driven map load: the resulting world map_changed signal must not be
@@ -354,6 +547,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	var key: int = (event as InputEventKey).keycode
 	if key == KEY_ENTER or key == KEY_KP_ENTER:
 		if _client != null and _client.get_state() == STATE_IN_WORLD \
+				and not is_in_battle() \
 				and _chat_input != null and not _chat_input.has_focus():
 			_chat_input.show()
 			_chat_input.grab_focus()
@@ -364,8 +558,12 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func _on_chat_focus_changed(focused: bool) -> void:
-	if _world != null and _world.player != null:
-		_world.player.input_locked = focused
+	if _world == null or _world.player == null:
+		return
+	if focused:
+		_world.player.input_locked = true
+		return
+	_apply_battle_input_lock()
 
 
 func _on_chat_submitted(text: String) -> void:
@@ -410,6 +608,8 @@ func _refresh_status() -> void:
 				var peers: int = _peer_view.get_peer_count() if _peer_view != null else 0
 				text = "联机：%s · 房间 %s · 在线 %d 人（Enter 聊天）" % [
 					server_url, _client.get_current_map_id(), peers + 1]
+				if is_in_battle():
+					text += " · 战斗中"
 			"failed":
 				text = "联机：服务器不可用（%s）" % _client.get_last_disconnect_reason()
 	_status_label.text = text
@@ -441,3 +641,25 @@ func get_status_text() -> String:
 
 func is_started() -> bool:
 	return _started
+
+
+## G3: the battle UI node (CanvasLayer) created in _setup; null before setup.
+func get_battle_ui():
+	return _battle_ui
+
+
+## G3: active battle snapshot ({} when not in a battle).
+func get_active_battle() -> Dictionary:
+	return _battle.duplicate(true)
+
+
+## G3: true while a battle is active.
+func is_in_battle() -> bool:
+	return not _battle.is_empty()
+
+
+## G3: passthrough to the client; "" when not in battle / not sent.
+func send_battle_action(action: String, opts: Dictionary = {}) -> String:
+	if _client == null or not is_in_battle():
+		return ""
+	return str(_client.send_battle_action(action, opts))

@@ -1,0 +1,3398 @@
+{
+  "schema": 1,
+  "moves": [
+    {
+      "moveId": "absorb",
+      "nameZh": "吸取",
+      "type": "grass",
+      "category": "special",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "accelerock",
+      "nameZh": "冲岩",
+      "type": "rock",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "acidarmor",
+      "nameZh": "溶化",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "acrobatics",
+      "nameZh": "杂技",
+      "type": "flying",
+      "category": "physical",
+      "power": 55,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "aerialace",
+      "nameZh": "燕返",
+      "type": "flying",
+      "category": "physical",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "agility",
+      "nameZh": "高速移动",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "aircutter",
+      "nameZh": "空气利刃",
+      "type": "flying",
+      "category": "special",
+      "power": 60,
+      "accuracy": 95,
+      "pp": 25
+    },
+    {
+      "moveId": "airslash",
+      "nameZh": "空气之刃",
+      "type": "flying",
+      "category": "special",
+      "power": 75,
+      "accuracy": 95,
+      "pp": 15
+    },
+    {
+      "moveId": "amnesia",
+      "nameZh": "瞬间失忆",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "ancientpower",
+      "nameZh": "原始之力",
+      "type": "rock",
+      "category": "special",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "aquajet",
+      "nameZh": "水流喷射",
+      "type": "water",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "aquaring",
+      "nameZh": "水流环",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "aquatail",
+      "nameZh": "水流尾",
+      "type": "water",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "aromatherapy",
+      "nameZh": "芳香治疗",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "assurance",
+      "nameZh": "恶意追击",
+      "type": "dark",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "astonish",
+      "nameZh": "惊吓",
+      "type": "ghost",
+      "category": "physical",
+      "power": 30,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "aurasphere",
+      "nameZh": "波导弹",
+      "type": "fighting",
+      "category": "special",
+      "power": 80,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "aurorabeam",
+      "nameZh": "极光束",
+      "type": "ice",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "avalanche",
+      "nameZh": "雪崩",
+      "type": "ice",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "babydolleyes",
+      "nameZh": "圆瞳",
+      "type": "fairy",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "banefulbunker",
+      "nameZh": "碉堡",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "barrage",
+      "nameZh": "投球",
+      "type": "normal",
+      "category": "physical",
+      "power": 15,
+      "accuracy": 85,
+      "pp": 20
+    },
+    {
+      "moveId": "barrier",
+      "nameZh": "屏障",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "batonpass",
+      "nameZh": "接棒",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "beakblast",
+      "nameZh": "鸟嘴加农炮",
+      "type": "flying",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "beatup",
+      "nameZh": "围攻",
+      "type": "dark",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "belch",
+      "nameZh": "打嗝",
+      "type": "poison",
+      "category": "special",
+      "power": 120,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "bellydrum",
+      "nameZh": "腹鼓",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "bide",
+      "nameZh": "忍耐",
+      "type": "normal",
+      "category": "physical",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "bite",
+      "nameZh": "咬住",
+      "type": "dark",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "blizzard",
+      "nameZh": "暴风雪",
+      "type": "ice",
+      "category": "special",
+      "power": 110,
+      "accuracy": 70,
+      "pp": 5
+    },
+    {
+      "moveId": "block",
+      "nameZh": "挡路",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "bodyslam",
+      "nameZh": "泰山压顶",
+      "type": "normal",
+      "category": "physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "boneclub",
+      "nameZh": "骨棒",
+      "type": "ground",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 85,
+      "pp": 20
+    },
+    {
+      "moveId": "bonemerang",
+      "nameZh": "骨头回力镖",
+      "type": "ground",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "bonerush",
+      "nameZh": "骨棒乱打",
+      "type": "ground",
+      "category": "physical",
+      "power": 25,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "bravebird",
+      "nameZh": "勇鸟猛攻",
+      "type": "flying",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "brine",
+      "nameZh": "盐水",
+      "type": "water",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "bubble",
+      "nameZh": "泡沫",
+      "type": "water",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "bubblebeam",
+      "nameZh": "泡沫光线",
+      "type": "water",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "bugbite",
+      "nameZh": "虫咬",
+      "type": "bug",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "bugbuzz",
+      "nameZh": "虫鸣",
+      "type": "bug",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "bulkup",
+      "nameZh": "健美",
+      "type": "fighting",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "bulldoze",
+      "nameZh": "重踏",
+      "type": "ground",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "bulletseed",
+      "nameZh": "种子机关枪",
+      "type": "grass",
+      "category": "physical",
+      "power": 25,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "calmmind",
+      "nameZh": "冥想",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "captivate",
+      "nameZh": "诱惑",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "celebrate",
+      "nameZh": "庆祝",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "charge",
+      "nameZh": "充电",
+      "type": "electric",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "charm",
+      "nameZh": "撒娇",
+      "type": "fairy",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "chipaway",
+      "nameZh": "逐步击破",
+      "type": "normal",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "closecombat",
+      "nameZh": "近身战",
+      "type": "fighting",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "coil",
+      "nameZh": "盘蜷",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "confuseray",
+      "nameZh": "奇异之光",
+      "type": "ghost",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "confusion",
+      "nameZh": "念力",
+      "type": "psychic",
+      "category": "special",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "counter",
+      "nameZh": "双倍奉还",
+      "type": "fighting",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "covet",
+      "nameZh": "渴望",
+      "type": "normal",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "crabhammer",
+      "nameZh": "蟹钳锤",
+      "type": "water",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "crosschop",
+      "nameZh": "十字劈",
+      "type": "fighting",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 80,
+      "pp": 5
+    },
+    {
+      "moveId": "crunch",
+      "nameZh": "咬碎",
+      "type": "dark",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "curse",
+      "nameZh": "咒术",
+      "type": "ghost",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "darkestlariat",
+      "nameZh": "ＤＤ金勾臂",
+      "type": "dark",
+      "category": "physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "darkpulse",
+      "nameZh": "恶之波动",
+      "type": "dark",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "dazzlinggleam",
+      "nameZh": "魔法闪耀",
+      "type": "fairy",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "defensecurl",
+      "nameZh": "变圆",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "destinybond",
+      "nameZh": "同命",
+      "type": "ghost",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "dig",
+      "nameZh": "挖洞",
+      "type": "ground",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "disable",
+      "nameZh": "定身法",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "disarmingvoice",
+      "nameZh": "魅惑之声",
+      "type": "fairy",
+      "category": "special",
+      "power": 40,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "discharge",
+      "nameZh": "放电",
+      "type": "electric",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "dive",
+      "nameZh": "潜水",
+      "type": "water",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "dizzypunch",
+      "nameZh": "迷昏拳",
+      "type": "normal",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "doubleedge",
+      "nameZh": "舍身冲撞",
+      "type": "normal",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "doublekick",
+      "nameZh": "二连踢",
+      "type": "fighting",
+      "category": "physical",
+      "power": 30,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "doubleslap",
+      "nameZh": "连环巴掌",
+      "type": "normal",
+      "category": "physical",
+      "power": 15,
+      "accuracy": 85,
+      "pp": 10
+    },
+    {
+      "moveId": "doubleteam",
+      "nameZh": "影子分身",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "dragondance",
+      "nameZh": "龙之舞",
+      "type": "dragon",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "dragonpulse",
+      "nameZh": "龙之波动",
+      "type": "dragon",
+      "category": "special",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "dragonrage",
+      "nameZh": "龙之怒",
+      "type": "dragon",
+      "category": "special",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "dragonrush",
+      "nameZh": "龙之俯冲",
+      "type": "dragon",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 75,
+      "pp": 10
+    },
+    {
+      "moveId": "drainingkiss",
+      "nameZh": "吸取之吻",
+      "type": "fairy",
+      "category": "special",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "dreameater",
+      "nameZh": "食梦",
+      "type": "psychic",
+      "category": "special",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "drillpeck",
+      "nameZh": "啄钻",
+      "type": "flying",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "drillrun",
+      "nameZh": "直冲钻",
+      "type": "ground",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 95,
+      "pp": 10
+    },
+    {
+      "moveId": "dualchop",
+      "nameZh": "二连劈",
+      "type": "dragon",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 90,
+      "pp": 15
+    },
+    {
+      "moveId": "dynamicpunch",
+      "nameZh": "爆裂拳",
+      "type": "fighting",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 50,
+      "pp": 5
+    },
+    {
+      "moveId": "earthpower",
+      "nameZh": "大地之力",
+      "type": "ground",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "earthquake",
+      "nameZh": "地震",
+      "type": "ground",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "echoedvoice",
+      "nameZh": "回声",
+      "type": "normal",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "eggbomb",
+      "nameZh": "炸蛋",
+      "type": "normal",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 75,
+      "pp": 10
+    },
+    {
+      "moveId": "electroball",
+      "nameZh": "电球",
+      "type": "electric",
+      "category": "special",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "ember",
+      "nameZh": "火花",
+      "type": "fire",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "encore",
+      "nameZh": "再来一次",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "endeavor",
+      "nameZh": "蛮干",
+      "type": "normal",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "endure",
+      "nameZh": "挺住",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "entrainment",
+      "nameZh": "找伙伴",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "eruption",
+      "nameZh": "喷火",
+      "type": "fire",
+      "category": "special",
+      "power": 150,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "explosion",
+      "nameZh": "大爆炸",
+      "type": "normal",
+      "category": "physical",
+      "power": 250,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "extrasensory",
+      "nameZh": "神通力",
+      "type": "psychic",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "fairywind",
+      "nameZh": "妖精之风",
+      "type": "fairy",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "fakeout",
+      "nameZh": "击掌奇袭",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "falseswipe",
+      "nameZh": "点到为止",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 40
+    },
+    {
+      "moveId": "featherdance",
+      "nameZh": "羽毛舞",
+      "type": "flying",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "feint",
+      "nameZh": "佯攻",
+      "type": "normal",
+      "category": "physical",
+      "power": 30,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "feintattack",
+      "nameZh": "出奇一击",
+      "type": "dark",
+      "category": "physical",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "fellstinger",
+      "nameZh": "致命针刺",
+      "type": "bug",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "fireblast",
+      "nameZh": "大字爆炎",
+      "type": "fire",
+      "category": "special",
+      "power": 110,
+      "accuracy": 85,
+      "pp": 5
+    },
+    {
+      "moveId": "firefang",
+      "nameZh": "火焰牙",
+      "type": "fire",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 95,
+      "pp": 15
+    },
+    {
+      "moveId": "firespin",
+      "nameZh": "火焰旋涡",
+      "type": "fire",
+      "category": "special",
+      "power": 35,
+      "accuracy": 85,
+      "pp": 15
+    },
+    {
+      "moveId": "fissure",
+      "nameZh": "地裂",
+      "type": "ground",
+      "category": "physical",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5
+    },
+    {
+      "moveId": "flail",
+      "nameZh": "抓狂",
+      "type": "normal",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "flameburst",
+      "nameZh": "烈焰溅射",
+      "type": "fire",
+      "category": "special",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "flamethrower",
+      "nameZh": "喷射火焰",
+      "type": "fire",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "flareblitz",
+      "nameZh": "闪焰冲锋",
+      "type": "fire",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "flash",
+      "nameZh": "闪光",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "fling",
+      "nameZh": "投掷",
+      "type": "dark",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "focusenergy",
+      "nameZh": "聚气",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "foresight",
+      "nameZh": "识破",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "furyattack",
+      "nameZh": "乱击",
+      "type": "normal",
+      "category": "physical",
+      "power": 15,
+      "accuracy": 85,
+      "pp": 20
+    },
+    {
+      "moveId": "furycutter",
+      "nameZh": "连斩",
+      "type": "bug",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 95,
+      "pp": 20
+    },
+    {
+      "moveId": "furyswipes",
+      "nameZh": "乱抓",
+      "type": "normal",
+      "category": "physical",
+      "power": 18,
+      "accuracy": 80,
+      "pp": 15
+    },
+    {
+      "moveId": "futuresight",
+      "nameZh": "预知未来",
+      "type": "psychic",
+      "category": "special",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "gigadrain",
+      "nameZh": "终极吸取",
+      "type": "grass",
+      "category": "special",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "gigaimpact",
+      "nameZh": "终极冲击",
+      "type": "normal",
+      "category": "physical",
+      "power": 150,
+      "accuracy": 90,
+      "pp": 5
+    },
+    {
+      "moveId": "glare",
+      "nameZh": "大蛇瞪眼",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "growl",
+      "nameZh": "叫声",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 40
+    },
+    {
+      "moveId": "growth",
+      "nameZh": "生长",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "grudge",
+      "nameZh": "怨念",
+      "type": "ghost",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "guardswap",
+      "nameZh": "防守互换",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "guillotine",
+      "nameZh": "极落钳",
+      "type": "normal",
+      "category": "physical",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5
+    },
+    {
+      "moveId": "gunkshot",
+      "nameZh": "垃圾射击",
+      "type": "poison",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 80,
+      "pp": 5
+    },
+    {
+      "moveId": "gust",
+      "nameZh": "起风",
+      "type": "flying",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "gyroball",
+      "nameZh": "陀螺球",
+      "type": "steel",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "hail",
+      "nameZh": "冰雹",
+      "type": "ice",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "hammerarm",
+      "nameZh": "臂锤",
+      "type": "fighting",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "harden",
+      "nameZh": "变硬",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "haze",
+      "nameZh": "黑雾",
+      "type": "ice",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "headbutt",
+      "nameZh": "头锤",
+      "type": "normal",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "heavyslam",
+      "nameZh": "重磅冲撞",
+      "type": "steel",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "helpinghand",
+      "nameZh": "帮助",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "hex",
+      "nameZh": "祸不单行",
+      "type": "ghost",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "highhorsepower",
+      "nameZh": "十万马力",
+      "type": "ground",
+      "category": "physical",
+      "power": 95,
+      "accuracy": 95,
+      "pp": 10
+    },
+    {
+      "moveId": "holdhands",
+      "nameZh": "牵手",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "howl",
+      "nameZh": "长嚎",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "hurricane",
+      "nameZh": "暴风",
+      "type": "flying",
+      "category": "special",
+      "power": 110,
+      "accuracy": 70,
+      "pp": 10
+    },
+    {
+      "moveId": "hydropump",
+      "nameZh": "水炮",
+      "type": "water",
+      "category": "special",
+      "power": 110,
+      "accuracy": 80,
+      "pp": 5
+    },
+    {
+      "moveId": "hyperbeam",
+      "nameZh": "破坏光线",
+      "type": "normal",
+      "category": "special",
+      "power": 150,
+      "accuracy": 90,
+      "pp": 5
+    },
+    {
+      "moveId": "hyperfang",
+      "nameZh": "终结门牙",
+      "type": "normal",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 90,
+      "pp": 15
+    },
+    {
+      "moveId": "hypervoice",
+      "nameZh": "巨声",
+      "type": "normal",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "hypnosis",
+      "nameZh": "催眠术",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": 60,
+      "pp": 20
+    },
+    {
+      "moveId": "iceball",
+      "nameZh": "冰球",
+      "type": "ice",
+      "category": "physical",
+      "power": 30,
+      "accuracy": 90,
+      "pp": 20
+    },
+    {
+      "moveId": "icebeam",
+      "nameZh": "冰冻光束",
+      "type": "ice",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "icefang",
+      "nameZh": "冰冻牙",
+      "type": "ice",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 95,
+      "pp": 15
+    },
+    {
+      "moveId": "icehammer",
+      "nameZh": "冰锤",
+      "type": "ice",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "icepunch",
+      "nameZh": "冰冻拳",
+      "type": "ice",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "iceshard",
+      "nameZh": "冰砾",
+      "type": "ice",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "icywind",
+      "nameZh": "冰冻之风",
+      "type": "ice",
+      "category": "special",
+      "power": 55,
+      "accuracy": 95,
+      "pp": 15
+    },
+    {
+      "moveId": "imprison",
+      "nameZh": "封印",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "inferno",
+      "nameZh": "烈火深渊",
+      "type": "fire",
+      "category": "special",
+      "power": 100,
+      "accuracy": 50,
+      "pp": 5
+    },
+    {
+      "moveId": "infestation",
+      "nameZh": "纠缠不休",
+      "type": "bug",
+      "category": "special",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "ingrain",
+      "nameZh": "扎根",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "irondefense",
+      "nameZh": "铁壁",
+      "type": "steel",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "ironhead",
+      "nameZh": "铁头",
+      "type": "steel",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "karatechop",
+      "nameZh": "空手劈",
+      "type": "fighting",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "knockoff",
+      "nameZh": "拍落",
+      "type": "dark",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "laserfocus",
+      "nameZh": "磨砺",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "lastresort",
+      "nameZh": "珍藏",
+      "type": "normal",
+      "category": "physical",
+      "power": 140,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "lavaplume",
+      "nameZh": "喷烟",
+      "type": "fire",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "leafage",
+      "nameZh": "树叶",
+      "type": "grass",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 40
+    },
+    {
+      "moveId": "leafblade",
+      "nameZh": "叶刃",
+      "type": "grass",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "leafstorm",
+      "nameZh": "飞叶风暴",
+      "type": "grass",
+      "category": "special",
+      "power": 130,
+      "accuracy": 90,
+      "pp": 5
+    },
+    {
+      "moveId": "leechlife",
+      "nameZh": "汲取",
+      "type": "bug",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "leechseed",
+      "nameZh": "寄生种子",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "leer",
+      "nameZh": "瞪眼",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "lick",
+      "nameZh": "舌舔",
+      "type": "ghost",
+      "category": "physical",
+      "power": 30,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "lightscreen",
+      "nameZh": "光墙",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "liquidation",
+      "nameZh": "水流裂破",
+      "type": "water",
+      "category": "physical",
+      "power": 85,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "lowkick",
+      "nameZh": "踢倒",
+      "type": "fighting",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "lowsweep",
+      "nameZh": "下盘踢",
+      "type": "fighting",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "lunge",
+      "nameZh": "猛扑",
+      "type": "bug",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "magnitude",
+      "nameZh": "震级",
+      "type": "ground",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "meanlook",
+      "nameZh": "黑色目光",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "mefirst",
+      "nameZh": "抢先一步",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "megadrain",
+      "nameZh": "超级吸取",
+      "type": "grass",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "megakick",
+      "nameZh": "百万吨重踢",
+      "type": "normal",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 75,
+      "pp": 5
+    },
+    {
+      "moveId": "memento",
+      "nameZh": "临别礼物",
+      "type": "dark",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "metalclaw",
+      "nameZh": "金属爪",
+      "type": "steel",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 95,
+      "pp": 35
+    },
+    {
+      "moveId": "minimize",
+      "nameZh": "变小",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "miracleeye",
+      "nameZh": "奇迹之眼",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "mirrorcoat",
+      "nameZh": "镜面反射",
+      "type": "psychic",
+      "category": "special",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "mirrormove",
+      "nameZh": "鹦鹉学舌",
+      "type": "flying",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "mist",
+      "nameZh": "白雾",
+      "type": "ice",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 30
+    },
+    {
+      "moveId": "mistyterrain",
+      "nameZh": "薄雾场地",
+      "type": "fairy",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "moonblast",
+      "nameZh": "月亮之力",
+      "type": "fairy",
+      "category": "special",
+      "power": 95,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "moonlight",
+      "nameZh": "月光",
+      "type": "fairy",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "mudbomb",
+      "nameZh": "泥巴炸弹",
+      "type": "ground",
+      "category": "special",
+      "power": 65,
+      "accuracy": 85,
+      "pp": 10
+    },
+    {
+      "moveId": "muddywater",
+      "nameZh": "浊流",
+      "type": "water",
+      "category": "special",
+      "power": 90,
+      "accuracy": 85,
+      "pp": 10
+    },
+    {
+      "moveId": "mudshot",
+      "nameZh": "泥巴射击",
+      "type": "ground",
+      "category": "special",
+      "power": 55,
+      "accuracy": 95,
+      "pp": 15
+    },
+    {
+      "moveId": "mudslap",
+      "nameZh": "掷泥",
+      "type": "ground",
+      "category": "special",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "mudsport",
+      "nameZh": "玩泥巴",
+      "type": "ground",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "nastyplot",
+      "nameZh": "诡计",
+      "type": "dark",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "nightmare",
+      "nameZh": "恶梦",
+      "type": "ghost",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "nightshade",
+      "nameZh": "黑夜魔影",
+      "type": "ghost",
+      "category": "special",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "nightslash",
+      "nameZh": "暗袭要害",
+      "type": "dark",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "nuzzle",
+      "nameZh": "蹭蹭脸颊",
+      "type": "electric",
+      "category": "physical",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "odorsleuth",
+      "nameZh": "气味侦测",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "ominouswind",
+      "nameZh": "奇异之风",
+      "type": "ghost",
+      "category": "special",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "originpulse",
+      "nameZh": "根源波动",
+      "type": "water",
+      "category": "special",
+      "power": 110,
+      "accuracy": 85,
+      "pp": 10
+    },
+    {
+      "moveId": "outrage",
+      "nameZh": "逆鳞",
+      "type": "dragon",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "payback",
+      "nameZh": "以牙还牙",
+      "type": "dark",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "payday",
+      "nameZh": "聚宝功",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "peck",
+      "nameZh": "啄",
+      "type": "flying",
+      "category": "physical",
+      "power": 35,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "perishsong",
+      "nameZh": "终焉之歌",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "petalblizzard",
+      "nameZh": "落英缤纷",
+      "type": "grass",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "phantomforce",
+      "nameZh": "潜灵奇袭",
+      "type": "ghost",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "pinmissile",
+      "nameZh": "飞弹针",
+      "type": "bug",
+      "category": "physical",
+      "power": 25,
+      "accuracy": 95,
+      "pp": 20
+    },
+    {
+      "moveId": "playnice",
+      "nameZh": "和睦相处",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "playrough",
+      "nameZh": "嬉闹",
+      "type": "fairy",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "pluck",
+      "nameZh": "啄食",
+      "type": "flying",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "poisonfang",
+      "nameZh": "剧毒牙",
+      "type": "poison",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "poisongas",
+      "nameZh": "毒瓦斯",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": 90,
+      "pp": 40
+    },
+    {
+      "moveId": "poisonjab",
+      "nameZh": "毒击",
+      "type": "poison",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "poisonpowder",
+      "nameZh": "毒粉",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": 75,
+      "pp": 35
+    },
+    {
+      "moveId": "poisonsting",
+      "nameZh": "毒针",
+      "type": "poison",
+      "category": "physical",
+      "power": 15,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "pollenpuff",
+      "nameZh": "花粉团",
+      "type": "bug",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "pound",
+      "nameZh": "拍击",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "powdersnow",
+      "nameZh": "细雪",
+      "type": "ice",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "powergem",
+      "nameZh": "力量宝石",
+      "type": "rock",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "powerswap",
+      "nameZh": "力量互换",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "poweruppunch",
+      "nameZh": "增强拳",
+      "type": "fighting",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "precipiceblades",
+      "nameZh": "断崖之剑",
+      "type": "ground",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 85,
+      "pp": 10
+    },
+    {
+      "moveId": "protect",
+      "nameZh": "守住",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "psybeam",
+      "nameZh": "幻象光线",
+      "type": "psychic",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "psychic",
+      "nameZh": "精神强念",
+      "type": "psychic",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "psychocut",
+      "nameZh": "精神利刃",
+      "type": "psychic",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "psychup",
+      "nameZh": "自我暗示",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "psyshock",
+      "nameZh": "精神冲击",
+      "type": "psychic",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "psystrike",
+      "nameZh": "精神击破",
+      "type": "psychic",
+      "category": "special",
+      "power": 100,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "psywave",
+      "nameZh": "精神波",
+      "type": "psychic",
+      "category": "special",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "pursuit",
+      "nameZh": "追打",
+      "type": "dark",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "quickattack",
+      "nameZh": "电光一闪",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "quickguard",
+      "nameZh": "快速防守",
+      "type": "fighting",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "quiverdance",
+      "nameZh": "蝶舞",
+      "type": "bug",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "rage",
+      "nameZh": "愤怒",
+      "type": "normal",
+      "category": "physical",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "ragepowder",
+      "nameZh": "愤怒粉",
+      "type": "bug",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "raindance",
+      "nameZh": "求雨",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "rapidspin",
+      "nameZh": "高速旋转",
+      "type": "normal",
+      "category": "physical",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 40
+    },
+    {
+      "moveId": "razorleaf",
+      "nameZh": "飞叶快刀",
+      "type": "grass",
+      "category": "physical",
+      "power": 55,
+      "accuracy": 95,
+      "pp": 25
+    },
+    {
+      "moveId": "recover",
+      "nameZh": "自我再生",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "refresh",
+      "nameZh": "焕然一新",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "rest",
+      "nameZh": "睡觉",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "retaliate",
+      "nameZh": "报仇",
+      "type": "normal",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "revelationdance",
+      "nameZh": "觉醒之舞",
+      "type": "normal",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "revenge",
+      "nameZh": "报复",
+      "type": "fighting",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "reversal",
+      "nameZh": "绝处逢生",
+      "type": "fighting",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "roar",
+      "nameZh": "吼叫",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "rockblast",
+      "nameZh": "岩石爆击",
+      "type": "rock",
+      "category": "physical",
+      "power": 25,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "rockclimb",
+      "nameZh": "攀岩",
+      "type": "normal",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 85,
+      "pp": 20
+    },
+    {
+      "moveId": "rockpolish",
+      "nameZh": "岩石打磨",
+      "type": "rock",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "rockslide",
+      "nameZh": "岩崩",
+      "type": "rock",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "rocksmash",
+      "nameZh": "碎岩",
+      "type": "fighting",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "rockthrow",
+      "nameZh": "落石",
+      "type": "rock",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 90,
+      "pp": 15
+    },
+    {
+      "moveId": "rocktomb",
+      "nameZh": "岩石封锁",
+      "type": "rock",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 95,
+      "pp": 15
+    },
+    {
+      "moveId": "rollout",
+      "nameZh": "滚动",
+      "type": "rock",
+      "category": "physical",
+      "power": 30,
+      "accuracy": 90,
+      "pp": 20
+    },
+    {
+      "moveId": "roost",
+      "nameZh": "羽栖",
+      "type": "flying",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "rototiller",
+      "nameZh": "耕地",
+      "type": "ground",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "safeguard",
+      "nameZh": "神秘守护",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 25
+    },
+    {
+      "moveId": "sandattack",
+      "nameZh": "泼沙",
+      "type": "ground",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "sandstorm",
+      "nameZh": "沙暴",
+      "type": "rock",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "sandtomb",
+      "nameZh": "流沙深渊",
+      "type": "ground",
+      "category": "physical",
+      "power": 35,
+      "accuracy": 85,
+      "pp": 15
+    },
+    {
+      "moveId": "scaryface",
+      "nameZh": "可怕面孔",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "scratch",
+      "nameZh": "抓",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "screech",
+      "nameZh": "刺耳声",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 85,
+      "pp": 40
+    },
+    {
+      "moveId": "seedbomb",
+      "nameZh": "种子炸弹",
+      "type": "grass",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "seismictoss",
+      "nameZh": "地球上投",
+      "type": "fighting",
+      "category": "physical",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "selfdestruct",
+      "nameZh": "玉石俱碎",
+      "type": "normal",
+      "category": "physical",
+      "power": 200,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "shadowball",
+      "nameZh": "暗影球",
+      "type": "ghost",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "shadowsneak",
+      "nameZh": "影子偷袭",
+      "type": "ghost",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "sheercold",
+      "nameZh": "绝对零度",
+      "type": "ice",
+      "category": "special",
+      "power": null,
+      "accuracy": 30,
+      "pp": 5
+    },
+    {
+      "moveId": "silverwind",
+      "nameZh": "银色旋风",
+      "type": "bug",
+      "category": "special",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "sing",
+      "nameZh": "唱歌",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 55,
+      "pp": 15
+    },
+    {
+      "moveId": "sketch",
+      "nameZh": "写生",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 1
+    },
+    {
+      "moveId": "skullbash",
+      "nameZh": "火箭头锤",
+      "type": "normal",
+      "category": "physical",
+      "power": 130,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "slam",
+      "nameZh": "摔打",
+      "type": "normal",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 75,
+      "pp": 20
+    },
+    {
+      "moveId": "slash",
+      "nameZh": "劈开",
+      "type": "normal",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "sleeppowder",
+      "nameZh": "催眠粉",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 75,
+      "pp": 15
+    },
+    {
+      "moveId": "sleeptalk",
+      "nameZh": "梦话",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "sludge",
+      "nameZh": "污泥攻击",
+      "type": "poison",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "sludgebomb",
+      "nameZh": "污泥炸弹",
+      "type": "poison",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "sludgewave",
+      "nameZh": "污泥波",
+      "type": "poison",
+      "category": "special",
+      "power": 95,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "smackdown",
+      "nameZh": "击落",
+      "type": "rock",
+      "category": "physical",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "smog",
+      "nameZh": "浊雾",
+      "type": "poison",
+      "category": "special",
+      "power": 30,
+      "accuracy": 70,
+      "pp": 20
+    },
+    {
+      "moveId": "smokescreen",
+      "nameZh": "烟幕",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "snore",
+      "nameZh": "打鼾",
+      "type": "normal",
+      "category": "special",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "soak",
+      "nameZh": "浸水",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "solarbeam",
+      "nameZh": "日光束",
+      "type": "grass",
+      "category": "special",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "solarblade",
+      "nameZh": "日光刃",
+      "type": "grass",
+      "category": "physical",
+      "power": 125,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "spark",
+      "nameZh": "电光",
+      "type": "electric",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "sparklingaria",
+      "nameZh": "泡影的咏叹调",
+      "type": "water",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "speedswap",
+      "nameZh": "速度互换",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "spiderweb",
+      "nameZh": "蛛网",
+      "type": "bug",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "spikecannon",
+      "nameZh": "尖刺加农炮",
+      "type": "normal",
+      "category": "physical",
+      "power": 20,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "spiritshackle",
+      "nameZh": "缝影",
+      "type": "ghost",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "spite",
+      "nameZh": "怨恨",
+      "type": "ghost",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "splash",
+      "nameZh": "跃起",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "spore",
+      "nameZh": "蘑菇孢子",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "spotlight",
+      "nameZh": "聚光灯",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "stealthrock",
+      "nameZh": "隐形岩",
+      "type": "rock",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "steamroller",
+      "nameZh": "疯狂滚压",
+      "type": "bug",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "stomp",
+      "nameZh": "踩踏",
+      "type": "normal",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "stompingtantrum",
+      "nameZh": "跺脚",
+      "type": "ground",
+      "category": "physical",
+      "power": 75,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "stoneedge",
+      "nameZh": "尖石攻击",
+      "type": "rock",
+      "category": "physical",
+      "power": 100,
+      "accuracy": 80,
+      "pp": 5
+    },
+    {
+      "moveId": "strengthsap",
+      "nameZh": "吸取力量",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "stringshot",
+      "nameZh": "吐丝",
+      "type": "bug",
+      "category": "status",
+      "power": null,
+      "accuracy": 95,
+      "pp": 40
+    },
+    {
+      "moveId": "strugglebug",
+      "nameZh": "虫之抵抗",
+      "type": "bug",
+      "category": "special",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "stunspore",
+      "nameZh": "麻痹粉",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 75,
+      "pp": 30
+    },
+    {
+      "moveId": "submission",
+      "nameZh": "深渊翻滚",
+      "type": "fighting",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 80,
+      "pp": 20
+    },
+    {
+      "moveId": "suckerpunch",
+      "nameZh": "突袭",
+      "type": "dark",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "sunnyday",
+      "nameZh": "大晴天",
+      "type": "fire",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "superfang",
+      "nameZh": "愤怒门牙",
+      "type": "normal",
+      "category": "physical",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "superpower",
+      "nameZh": "蛮力",
+      "type": "fighting",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "supersonic",
+      "nameZh": "超音波",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 55,
+      "pp": 20
+    },
+    {
+      "moveId": "surf",
+      "nameZh": "冲浪",
+      "type": "water",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "swagger",
+      "nameZh": "虚张声势",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 85,
+      "pp": 15
+    },
+    {
+      "moveId": "sweetkiss",
+      "nameZh": "天使之吻",
+      "type": "fairy",
+      "category": "status",
+      "power": null,
+      "accuracy": 75,
+      "pp": 10
+    },
+    {
+      "moveId": "sweetscent",
+      "nameZh": "甜甜香气",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "swift",
+      "nameZh": "高速星星",
+      "type": "normal",
+      "category": "special",
+      "power": 60,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "switcheroo",
+      "nameZh": "掉包",
+      "type": "dark",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "swordsdance",
+      "nameZh": "剑舞",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "synthesis",
+      "nameZh": "光合作用",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "tackle",
+      "nameZh": "撞击",
+      "type": "normal",
+      "category": "physical",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "tailwhip",
+      "nameZh": "摇尾巴",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "tailwind",
+      "nameZh": "顺风",
+      "type": "flying",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "takedown",
+      "nameZh": "猛撞",
+      "type": "normal",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 85,
+      "pp": 20
+    },
+    {
+      "moveId": "taunt",
+      "nameZh": "挑衅",
+      "type": "dark",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "tearfullook",
+      "nameZh": "泪眼汪汪",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "teeterdance",
+      "nameZh": "摇晃舞",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "teleport",
+      "nameZh": "瞬间移动",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "thrash",
+      "nameZh": "大闹一番",
+      "type": "normal",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "throatchop",
+      "nameZh": "深渊突刺",
+      "type": "dark",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "thunder",
+      "nameZh": "打雷",
+      "type": "electric",
+      "category": "special",
+      "power": 110,
+      "accuracy": 70,
+      "pp": 10
+    },
+    {
+      "moveId": "thunderbolt",
+      "nameZh": "十万伏特",
+      "type": "electric",
+      "category": "special",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "thundershock",
+      "nameZh": "电击",
+      "type": "electric",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "thunderwave",
+      "nameZh": "电磁波",
+      "type": "electric",
+      "category": "status",
+      "power": null,
+      "accuracy": 90,
+      "pp": 20
+    },
+    {
+      "moveId": "torment",
+      "nameZh": "无理取闹",
+      "type": "dark",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "toxic",
+      "nameZh": "剧毒",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": 90,
+      "pp": 10
+    },
+    {
+      "moveId": "toxicspikes",
+      "nameZh": "毒菱",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "triattack",
+      "nameZh": "三重攻击",
+      "type": "normal",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "trumpcard",
+      "nameZh": "王牌",
+      "type": "normal",
+      "category": "special",
+      "power": null,
+      "accuracy": null,
+      "pp": 5
+    },
+    {
+      "moveId": "twineedle",
+      "nameZh": "双针",
+      "type": "bug",
+      "category": "physical",
+      "power": 25,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "twister",
+      "nameZh": "龙卷风",
+      "type": "dragon",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "uturn",
+      "nameZh": "急速折返",
+      "type": "bug",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "venomdrench",
+      "nameZh": "毒液陷阱",
+      "type": "poison",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "venoshock",
+      "nameZh": "毒液冲击",
+      "type": "poison",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "vinewhip",
+      "nameZh": "藤鞭",
+      "type": "grass",
+      "category": "physical",
+      "power": 45,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "visegrip",
+      "nameZh": "夹住",
+      "type": "normal",
+      "category": "physical",
+      "power": 55,
+      "accuracy": 100,
+      "pp": 30
+    },
+    {
+      "moveId": "vitalthrow",
+      "nameZh": "借力摔",
+      "type": "fighting",
+      "category": "physical",
+      "power": 70,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "wakeupslap",
+      "nameZh": "唤醒巴掌",
+      "type": "fighting",
+      "category": "physical",
+      "power": 70,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "waterfall",
+      "nameZh": "攀瀑",
+      "type": "water",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "watergun",
+      "nameZh": "水枪",
+      "type": "water",
+      "category": "special",
+      "power": 40,
+      "accuracy": 100,
+      "pp": 25
+    },
+    {
+      "moveId": "waterpulse",
+      "nameZh": "水之波动",
+      "type": "water",
+      "category": "special",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 20
+    },
+    {
+      "moveId": "watersport",
+      "nameZh": "玩水",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 15
+    },
+    {
+      "moveId": "waterspout",
+      "nameZh": "喷水",
+      "type": "water",
+      "category": "special",
+      "power": 150,
+      "accuracy": 100,
+      "pp": 5
+    },
+    {
+      "moveId": "weatherball",
+      "nameZh": "气象球",
+      "type": "normal",
+      "category": "special",
+      "power": 50,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "whirlwind",
+      "nameZh": "吹飞",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 20
+    },
+    {
+      "moveId": "wideguard",
+      "nameZh": "广域防守",
+      "type": "rock",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "wildcharge",
+      "nameZh": "疯狂伏特",
+      "type": "electric",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "willowisp",
+      "nameZh": "磷火",
+      "type": "fire",
+      "category": "status",
+      "power": null,
+      "accuracy": 85,
+      "pp": 15
+    },
+    {
+      "moveId": "wingattack",
+      "nameZh": "翅膀攻击",
+      "type": "flying",
+      "category": "physical",
+      "power": 60,
+      "accuracy": 100,
+      "pp": 35
+    },
+    {
+      "moveId": "withdraw",
+      "nameZh": "缩入壳中",
+      "type": "water",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 40
+    },
+    {
+      "moveId": "wonderroom",
+      "nameZh": "奇妙空间",
+      "type": "psychic",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "woodhammer",
+      "nameZh": "木槌",
+      "type": "grass",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "worryseed",
+      "nameZh": "烦恼种子",
+      "type": "grass",
+      "category": "status",
+      "power": null,
+      "accuracy": 100,
+      "pp": 10
+    },
+    {
+      "moveId": "xscissor",
+      "nameZh": "十字剪",
+      "type": "bug",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 100,
+      "pp": 15
+    },
+    {
+      "moveId": "yawn",
+      "nameZh": "哈欠",
+      "type": "normal",
+      "category": "status",
+      "power": null,
+      "accuracy": null,
+      "pp": 10
+    },
+    {
+      "moveId": "zapcannon",
+      "nameZh": "电磁炮",
+      "type": "electric",
+      "category": "special",
+      "power": 120,
+      "accuracy": 50,
+      "pp": 5
+    },
+    {
+      "moveId": "zenheadbutt",
+      "nameZh": "意念头锤",
+      "type": "psychic",
+      "category": "physical",
+      "power": 80,
+      "accuracy": 90,
+      "pp": 15
+    }
+  ]
+}

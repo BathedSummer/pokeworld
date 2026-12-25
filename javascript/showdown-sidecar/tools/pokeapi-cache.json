@@ -1,0 +1,2351 @@
+{
+  "source": "https://github.com/PokeAPI/pokeapi data/v2/csv + pokeapi.co API (incremental fill)",
+  "fetchedAt": "2026-12-25T17:20:23.210Z",
+  "species": {
+    "rowlet": {
+      "nameZh": "木木枭",
+      "captureRate": 45
+    },
+    "dartrix": {
+      "nameZh": "投羽枭",
+      "captureRate": 45
+    },
+    "decidueye": {
+      "nameZh": "狙射树枭",
+      "captureRate": 45
+    },
+    "litten": {
+      "nameZh": "火斑喵",
+      "captureRate": 45
+    },
+    "torracat": {
+      "nameZh": "炎热喵",
+      "captureRate": 45
+    },
+    "incineroar": {
+      "nameZh": "炽焰咆哮虎",
+      "captureRate": 45
+    },
+    "popplio": {
+      "nameZh": "球球海狮",
+      "captureRate": 45
+    },
+    "brionne": {
+      "nameZh": "花漾海狮",
+      "captureRate": 45
+    },
+    "primarina": {
+      "nameZh": "西狮海壬",
+      "captureRate": 45
+    },
+    "pikipek": {
+      "nameZh": "小笃儿",
+      "captureRate": 255
+    },
+    "trumbeak": {
+      "nameZh": "喇叭啄鸟",
+      "captureRate": 120
+    },
+    "toucannon": {
+      "nameZh": "铳嘴大鸟",
+      "captureRate": 45
+    },
+    "yungoos": {
+      "nameZh": "猫鼬少",
+      "captureRate": 255
+    },
+    "gumshoos": {
+      "nameZh": "猫鼬探长",
+      "captureRate": 127
+    },
+    "grubbin": {
+      "nameZh": "强颚鸡母虫",
+      "captureRate": 255
+    },
+    "charjabug": {
+      "nameZh": "虫电宝",
+      "captureRate": 120
+    },
+    "vikavolt": {
+      "nameZh": "锹农炮虫",
+      "captureRate": 45
+    },
+    "crabrawler": {
+      "nameZh": "好胜蟹",
+      "captureRate": 225
+    },
+    "crabominable": {
+      "nameZh": "好胜毛蟹",
+      "captureRate": 60
+    },
+    "oricorio": {
+      "nameZh": "花舞鸟",
+      "captureRate": 45
+    },
+    "cutiefly": {
+      "nameZh": "萌虻",
+      "captureRate": 190
+    },
+    "ribombee": {
+      "nameZh": "蝶结萌虻",
+      "captureRate": 75
+    },
+    "rockruff": {
+      "nameZh": "岩狗狗",
+      "captureRate": 190
+    },
+    "lycanroc": {
+      "nameZh": "鬃岩狼人",
+      "captureRate": 90
+    },
+    "wishiwashi": {
+      "nameZh": "弱丁鱼",
+      "captureRate": 60
+    },
+    "mareanie": {
+      "nameZh": "好坏星",
+      "captureRate": 190
+    },
+    "toxapex": {
+      "nameZh": "超坏星",
+      "captureRate": 75
+    },
+    "mudbray": {
+      "nameZh": "泥驴仔",
+      "captureRate": 190
+    },
+    "mudsdale": {
+      "nameZh": "重泥挽马",
+      "captureRate": 60
+    },
+    "dewpider": {
+      "nameZh": "滴蛛",
+      "captureRate": 200
+    },
+    "araquanid": {
+      "nameZh": "滴蛛霸",
+      "captureRate": 100
+    },
+    "fomantis": {
+      "nameZh": "伪螳草",
+      "captureRate": 190
+    },
+    "lurantis": {
+      "nameZh": "兰螳花",
+      "captureRate": 75
+    },
+    "morelull": {
+      "nameZh": "睡睡菇",
+      "captureRate": 190
+    },
+    "shiinotic": {
+      "nameZh": "灯罩夜菇",
+      "captureRate": 75
+    },
+    "salandit": {
+      "nameZh": "夜盗火蜥",
+      "captureRate": 120
+    },
+    "salazzle": {
+      "nameZh": "焰后蜥",
+      "captureRate": 45
+    },
+    "caterpie": {
+      "nameZh": "绿毛虫",
+      "captureRate": 255
+    },
+    "metapod": {
+      "nameZh": "铁甲蛹",
+      "captureRate": 120
+    },
+    "butterfree": {
+      "nameZh": "巴大蝶",
+      "captureRate": 45
+    },
+    "weedle": {
+      "nameZh": "独角虫",
+      "captureRate": 255
+    },
+    "kakuna": {
+      "nameZh": "铁壳蛹",
+      "captureRate": 120
+    },
+    "beedrill": {
+      "nameZh": "大针蜂",
+      "captureRate": 45
+    },
+    "pidgey": {
+      "nameZh": "波波",
+      "captureRate": 255
+    },
+    "pidgeotto": {
+      "nameZh": "比比鸟",
+      "captureRate": 120
+    },
+    "pidgeot": {
+      "nameZh": "大比鸟",
+      "captureRate": 45
+    },
+    "rattata": {
+      "nameZh": "小拉达",
+      "captureRate": 255
+    },
+    "raticate": {
+      "nameZh": "拉达",
+      "captureRate": 127
+    },
+    "pichu": {
+      "nameZh": "皮丘",
+      "captureRate": 190
+    },
+    "pikachu": {
+      "nameZh": "皮卡丘",
+      "captureRate": 190
+    },
+    "raichu": {
+      "nameZh": "雷丘",
+      "captureRate": 75
+    },
+    "zubat": {
+      "nameZh": "超音蝠",
+      "captureRate": 255
+    },
+    "golbat": {
+      "nameZh": "大嘴蝠",
+      "captureRate": 90
+    },
+    "spearow": {
+      "nameZh": "烈雀",
+      "captureRate": 255
+    },
+    "fearow": {
+      "nameZh": "大嘴雀",
+      "captureRate": 90
+    },
+    "magikarp": {
+      "nameZh": "鲤鱼王",
+      "captureRate": 255
+    },
+    "gyarados": {
+      "nameZh": "暴鲤龙",
+      "captureRate": 45
+    },
+    "eevee": {
+      "nameZh": "伊布",
+      "captureRate": 45
+    },
+    "snorlax": {
+      "nameZh": "卡比兽",
+      "captureRate": 25
+    },
+    "lapras": {
+      "nameZh": "拉普拉斯",
+      "captureRate": 45
+    },
+    "smeargle": {
+      "nameZh": "图图犬",
+      "captureRate": 45
+    },
+    "diglett": {
+      "nameZh": "地鼠",
+      "captureRate": 255
+    },
+    "meowth": {
+      "nameZh": "喵喵",
+      "captureRate": 255
+    },
+    "psyduck": {
+      "nameZh": "可达鸭",
+      "captureRate": 190
+    },
+    "abra": {
+      "nameZh": "凯西",
+      "captureRate": 200
+    },
+    "machop": {
+      "nameZh": "腕力",
+      "captureRate": 180
+    },
+    "geodude": {
+      "nameZh": "小拳石",
+      "captureRate": 255
+    },
+    "grimer": {
+      "nameZh": "臭泥",
+      "captureRate": 190
+    },
+    "gastly": {
+      "nameZh": "鬼斯",
+      "captureRate": 190
+    },
+    "vulpix": {
+      "nameZh": "六尾",
+      "captureRate": 190
+    },
+    "sandshrew": {
+      "nameZh": "穿山鼠",
+      "captureRate": 255
+    },
+    "marowak": {
+      "nameZh": "嘎啦嘎啦",
+      "captureRate": 75
+    },
+    "exeggutor": {
+      "nameZh": "椰蛋树",
+      "captureRate": 45
+    },
+    "muk": {
+      "nameZh": "臭臭泥",
+      "captureRate": 75
+    },
+    "persian": {
+      "nameZh": "猫老大",
+      "captureRate": 90
+    },
+    "golem": {
+      "nameZh": "隆隆岩",
+      "captureRate": 45
+    },
+    "dugtrio": {
+      "nameZh": "三地鼠",
+      "captureRate": 50
+    },
+    "bulbasaur": {
+      "nameZh": "妙蛙种子",
+      "captureRate": 45
+    },
+    "charmander": {
+      "nameZh": "小火龙",
+      "captureRate": 45
+    },
+    "squirtle": {
+      "nameZh": "杰尼龟",
+      "captureRate": 45
+    },
+    "poliwag": {
+      "nameZh": "蚊香蝌蚪",
+      "captureRate": 255
+    },
+    "paras": {
+      "nameZh": "派拉斯",
+      "captureRate": 190
+    },
+    "dunsparce": {
+      "nameZh": "土龙弟弟",
+      "captureRate": 190
+    },
+    "castform": {
+      "nameZh": "飘浮泡泡",
+      "captureRate": 45
+    },
+    "ninetales": {
+      "nameZh": "九尾",
+      "captureRate": 75
+    },
+    "wingull": {
+      "nameZh": "长翅鸥",
+      "captureRate": 190
+    },
+    "groudon": {
+      "nameZh": "固拉多",
+      "captureRate": 3
+    },
+    "kyogre": {
+      "nameZh": "盖欧卡",
+      "captureRate": 3
+    },
+    "mewtwo": {
+      "nameZh": "超梦",
+      "captureRate": 3
+    }
+  },
+  "moves": {
+    "absorb": {
+      "nameZh": "吸取",
+      "moveId": "absorb"
+    },
+    "accelerock": {
+      "nameZh": "冲岩",
+      "moveId": "accelerock"
+    },
+    "acid-armor": {
+      "nameZh": "溶化",
+      "moveId": "acidarmor"
+    },
+    "acrobatics": {
+      "nameZh": "杂技",
+      "moveId": "acrobatics"
+    },
+    "aerial-ace": {
+      "nameZh": "燕返",
+      "moveId": "aerialace"
+    },
+    "agility": {
+      "nameZh": "高速移动",
+      "moveId": "agility"
+    },
+    "air-cutter": {
+      "nameZh": "空气利刃",
+      "moveId": "aircutter"
+    },
+    "air-slash": {
+      "nameZh": "空气之刃",
+      "moveId": "airslash"
+    },
+    "amnesia": {
+      "nameZh": "瞬间失忆",
+      "moveId": "amnesia"
+    },
+    "aqua-jet": {
+      "nameZh": "水流喷射",
+      "moveId": "aquajet"
+    },
+    "aqua-ring": {
+      "nameZh": "水流环",
+      "moveId": "aquaring"
+    },
+    "aqua-tail": {
+      "nameZh": "水流尾",
+      "moveId": "aquatail"
+    },
+    "aromatherapy": {
+      "nameZh": "芳香治疗",
+      "moveId": "aromatherapy"
+    },
+    "assurance": {
+      "nameZh": "恶意追击",
+      "moveId": "assurance"
+    },
+    "astonish": {
+      "nameZh": "惊吓",
+      "moveId": "astonish"
+    },
+    "aurora-beam": {
+      "nameZh": "极光束",
+      "moveId": "aurorabeam"
+    },
+    "avalanche": {
+      "nameZh": "雪崩",
+      "moveId": "avalanche"
+    },
+    "baby-doll-eyes": {
+      "nameZh": "圆瞳",
+      "moveId": "babydolleyes"
+    },
+    "baneful-bunker": {
+      "nameZh": "碉堡",
+      "moveId": "banefulbunker"
+    },
+    "barrage": {
+      "nameZh": "投球",
+      "moveId": "barrage"
+    },
+    "baton-pass": {
+      "nameZh": "接棒",
+      "moveId": "batonpass"
+    },
+    "beak-blast": {
+      "nameZh": "鸟嘴加农炮",
+      "moveId": "beakblast"
+    },
+    "beat-up": {
+      "nameZh": "围攻",
+      "moveId": "beatup"
+    },
+    "belch": {
+      "nameZh": "打嗝",
+      "moveId": "belch"
+    },
+    "belly-drum": {
+      "nameZh": "腹鼓",
+      "moveId": "bellydrum"
+    },
+    "bide": {
+      "nameZh": "忍耐",
+      "moveId": "bide"
+    },
+    "bite": {
+      "nameZh": "咬住",
+      "moveId": "bite"
+    },
+    "blizzard": {
+      "nameZh": "暴风雪",
+      "moveId": "blizzard"
+    },
+    "block": {
+      "nameZh": "挡路",
+      "moveId": "block"
+    },
+    "body-slam": {
+      "nameZh": "泰山压顶",
+      "moveId": "bodyslam"
+    },
+    "bone-club": {
+      "nameZh": "骨棒",
+      "moveId": "boneclub"
+    },
+    "bone-rush": {
+      "nameZh": "骨棒乱打",
+      "moveId": "bonerush"
+    },
+    "bonemerang": {
+      "nameZh": "骨头回力镖",
+      "moveId": "bonemerang"
+    },
+    "brave-bird": {
+      "nameZh": "勇鸟猛攻",
+      "moveId": "bravebird"
+    },
+    "brine": {
+      "nameZh": "盐水",
+      "moveId": "brine"
+    },
+    "bubble": {
+      "nameZh": "泡沫",
+      "moveId": "bubble"
+    },
+    "bubble-beam": {
+      "nameZh": "泡沫光线",
+      "moveId": "bubblebeam"
+    },
+    "bug-bite": {
+      "nameZh": "虫咬",
+      "moveId": "bugbite"
+    },
+    "bug-buzz": {
+      "nameZh": "虫鸣",
+      "moveId": "bugbuzz"
+    },
+    "bulk-up": {
+      "nameZh": "健美",
+      "moveId": "bulkup"
+    },
+    "bulldoze": {
+      "nameZh": "重踏",
+      "moveId": "bulldoze"
+    },
+    "bullet-seed": {
+      "nameZh": "种子机关枪",
+      "moveId": "bulletseed"
+    },
+    "captivate": {
+      "nameZh": "诱惑",
+      "moveId": "captivate"
+    },
+    "celebrate": {
+      "nameZh": "庆祝",
+      "moveId": "celebrate"
+    },
+    "charge": {
+      "nameZh": "充电",
+      "moveId": "charge"
+    },
+    "charm": {
+      "nameZh": "撒娇",
+      "moveId": "charm"
+    },
+    "chip-away": {
+      "nameZh": "逐步击破",
+      "moveId": "chipaway"
+    },
+    "close-combat": {
+      "nameZh": "近身战",
+      "moveId": "closecombat"
+    },
+    "confuse-ray": {
+      "nameZh": "奇异之光",
+      "moveId": "confuseray"
+    },
+    "confusion": {
+      "nameZh": "念力",
+      "moveId": "confusion"
+    },
+    "counter": {
+      "nameZh": "双倍奉还",
+      "moveId": "counter"
+    },
+    "covet": {
+      "nameZh": "渴望",
+      "moveId": "covet"
+    },
+    "crabhammer": {
+      "nameZh": "蟹钳锤",
+      "moveId": "crabhammer"
+    },
+    "cross-chop": {
+      "nameZh": "十字劈",
+      "moveId": "crosschop"
+    },
+    "crunch": {
+      "nameZh": "咬碎",
+      "moveId": "crunch"
+    },
+    "curse": {
+      "nameZh": "咒术",
+      "moveId": "curse"
+    },
+    "dark-pulse": {
+      "nameZh": "恶之波动",
+      "moveId": "darkpulse"
+    },
+    "darkest-lariat": {
+      "nameZh": "ＤＤ金勾臂",
+      "moveId": "darkestlariat"
+    },
+    "dazzling-gleam": {
+      "nameZh": "魔法闪耀",
+      "moveId": "dazzlinggleam"
+    },
+    "defense-curl": {
+      "nameZh": "变圆",
+      "moveId": "defensecurl"
+    },
+    "destiny-bond": {
+      "nameZh": "同命",
+      "moveId": "destinybond"
+    },
+    "dig": {
+      "nameZh": "挖洞",
+      "moveId": "dig"
+    },
+    "disable": {
+      "nameZh": "定身法",
+      "moveId": "disable"
+    },
+    "disarming-voice": {
+      "nameZh": "魅惑之声",
+      "moveId": "disarmingvoice"
+    },
+    "discharge": {
+      "nameZh": "放电",
+      "moveId": "discharge"
+    },
+    "dive": {
+      "nameZh": "潜水",
+      "moveId": "dive"
+    },
+    "dizzy-punch": {
+      "nameZh": "迷昏拳",
+      "moveId": "dizzypunch"
+    },
+    "double-edge": {
+      "nameZh": "舍身冲撞",
+      "moveId": "doubleedge"
+    },
+    "double-kick": {
+      "nameZh": "二连踢",
+      "moveId": "doublekick"
+    },
+    "double-slap": {
+      "nameZh": "连环巴掌",
+      "moveId": "doubleslap"
+    },
+    "double-team": {
+      "nameZh": "影子分身",
+      "moveId": "doubleteam"
+    },
+    "dragon-dance": {
+      "nameZh": "龙之舞",
+      "moveId": "dragondance"
+    },
+    "dragon-pulse": {
+      "nameZh": "龙之波动",
+      "moveId": "dragonpulse"
+    },
+    "dragon-rage": {
+      "nameZh": "龙之怒",
+      "moveId": "dragonrage"
+    },
+    "draining-kiss": {
+      "nameZh": "吸取之吻",
+      "moveId": "drainingkiss"
+    },
+    "dream-eater": {
+      "nameZh": "食梦",
+      "moveId": "dreameater"
+    },
+    "drill-peck": {
+      "nameZh": "啄钻",
+      "moveId": "drillpeck"
+    },
+    "drill-run": {
+      "nameZh": "直冲钻",
+      "moveId": "drillrun"
+    },
+    "dual-chop": {
+      "nameZh": "二连劈",
+      "moveId": "dualchop"
+    },
+    "dynamic-punch": {
+      "nameZh": "爆裂拳",
+      "moveId": "dynamicpunch"
+    },
+    "earth-power": {
+      "nameZh": "大地之力",
+      "moveId": "earthpower"
+    },
+    "earthquake": {
+      "nameZh": "地震",
+      "moveId": "earthquake"
+    },
+    "echoed-voice": {
+      "nameZh": "回声",
+      "moveId": "echoedvoice"
+    },
+    "egg-bomb": {
+      "nameZh": "炸蛋",
+      "moveId": "eggbomb"
+    },
+    "electro-ball": {
+      "nameZh": "电球",
+      "moveId": "electroball"
+    },
+    "ember": {
+      "nameZh": "火花",
+      "moveId": "ember"
+    },
+    "encore": {
+      "nameZh": "再来一次",
+      "moveId": "encore"
+    },
+    "endeavor": {
+      "nameZh": "蛮干",
+      "moveId": "endeavor"
+    },
+    "entrainment": {
+      "nameZh": "找伙伴",
+      "moveId": "entrainment"
+    },
+    "explosion": {
+      "nameZh": "大爆炸",
+      "moveId": "explosion"
+    },
+    "extrasensory": {
+      "nameZh": "神通力",
+      "moveId": "extrasensory"
+    },
+    "fairy-wind": {
+      "nameZh": "妖精之风",
+      "moveId": "fairywind"
+    },
+    "fake-out": {
+      "nameZh": "击掌奇袭",
+      "moveId": "fakeout"
+    },
+    "false-swipe": {
+      "nameZh": "点到为止",
+      "moveId": "falseswipe"
+    },
+    "feather-dance": {
+      "nameZh": "羽毛舞",
+      "moveId": "featherdance"
+    },
+    "feint": {
+      "nameZh": "佯攻",
+      "moveId": "feint"
+    },
+    "feint-attack": {
+      "nameZh": "出奇一击",
+      "moveId": "feintattack"
+    },
+    "fell-stinger": {
+      "nameZh": "致命针刺",
+      "moveId": "fellstinger"
+    },
+    "fire-blast": {
+      "nameZh": "大字爆炎",
+      "moveId": "fireblast"
+    },
+    "fire-fang": {
+      "nameZh": "火焰牙",
+      "moveId": "firefang"
+    },
+    "fire-spin": {
+      "nameZh": "火焰旋涡",
+      "moveId": "firespin"
+    },
+    "fissure": {
+      "nameZh": "地裂",
+      "moveId": "fissure"
+    },
+    "flail": {
+      "nameZh": "抓狂",
+      "moveId": "flail"
+    },
+    "flame-burst": {
+      "nameZh": "烈焰溅射",
+      "moveId": "flameburst"
+    },
+    "flamethrower": {
+      "nameZh": "喷射火焰",
+      "moveId": "flamethrower"
+    },
+    "flare-blitz": {
+      "nameZh": "闪焰冲锋",
+      "moveId": "flareblitz"
+    },
+    "flash": {
+      "nameZh": "闪光",
+      "moveId": "flash"
+    },
+    "fling": {
+      "nameZh": "投掷",
+      "moveId": "fling"
+    },
+    "focus-energy": {
+      "nameZh": "聚气",
+      "moveId": "focusenergy"
+    },
+    "foresight": {
+      "nameZh": "识破",
+      "moveId": "foresight"
+    },
+    "fury-attack": {
+      "nameZh": "乱击",
+      "moveId": "furyattack"
+    },
+    "fury-cutter": {
+      "nameZh": "连斩",
+      "moveId": "furycutter"
+    },
+    "fury-swipes": {
+      "nameZh": "乱抓",
+      "moveId": "furyswipes"
+    },
+    "giga-drain": {
+      "nameZh": "终极吸取",
+      "moveId": "gigadrain"
+    },
+    "giga-impact": {
+      "nameZh": "终极冲击",
+      "moveId": "gigaimpact"
+    },
+    "glare": {
+      "nameZh": "大蛇瞪眼",
+      "moveId": "glare"
+    },
+    "growl": {
+      "nameZh": "叫声",
+      "moveId": "growl"
+    },
+    "growth": {
+      "nameZh": "生长",
+      "moveId": "growth"
+    },
+    "grudge": {
+      "nameZh": "怨念",
+      "moveId": "grudge"
+    },
+    "guillotine": {
+      "nameZh": "极落钳",
+      "moveId": "guillotine"
+    },
+    "gunk-shot": {
+      "nameZh": "垃圾射击",
+      "moveId": "gunkshot"
+    },
+    "gust": {
+      "nameZh": "起风",
+      "moveId": "gust"
+    },
+    "gyro-ball": {
+      "nameZh": "陀螺球",
+      "moveId": "gyroball"
+    },
+    "hail": {
+      "nameZh": "冰雹",
+      "moveId": "hail"
+    },
+    "harden": {
+      "nameZh": "变硬",
+      "moveId": "harden"
+    },
+    "haze": {
+      "nameZh": "黑雾",
+      "moveId": "haze"
+    },
+    "headbutt": {
+      "nameZh": "头锤",
+      "moveId": "headbutt"
+    },
+    "heavy-slam": {
+      "nameZh": "重磅冲撞",
+      "moveId": "heavyslam"
+    },
+    "helping-hand": {
+      "nameZh": "帮助",
+      "moveId": "helpinghand"
+    },
+    "hex": {
+      "nameZh": "祸不单行",
+      "moveId": "hex"
+    },
+    "high-horsepower": {
+      "nameZh": "十万马力",
+      "moveId": "highhorsepower"
+    },
+    "hold-hands": {
+      "nameZh": "牵手",
+      "moveId": "holdhands"
+    },
+    "howl": {
+      "nameZh": "长嚎",
+      "moveId": "howl"
+    },
+    "hurricane": {
+      "nameZh": "暴风",
+      "moveId": "hurricane"
+    },
+    "hydro-pump": {
+      "nameZh": "水炮",
+      "moveId": "hydropump"
+    },
+    "hyper-beam": {
+      "nameZh": "破坏光线",
+      "moveId": "hyperbeam"
+    },
+    "hyper-fang": {
+      "nameZh": "终结门牙",
+      "moveId": "hyperfang"
+    },
+    "hyper-voice": {
+      "nameZh": "巨声",
+      "moveId": "hypervoice"
+    },
+    "hypnosis": {
+      "nameZh": "催眠术",
+      "moveId": "hypnosis"
+    },
+    "ice-ball": {
+      "nameZh": "冰球",
+      "moveId": "iceball"
+    },
+    "ice-beam": {
+      "nameZh": "冰冻光束",
+      "moveId": "icebeam"
+    },
+    "ice-fang": {
+      "nameZh": "冰冻牙",
+      "moveId": "icefang"
+    },
+    "ice-hammer": {
+      "nameZh": "冰锤",
+      "moveId": "icehammer"
+    },
+    "ice-punch": {
+      "nameZh": "冰冻拳",
+      "moveId": "icepunch"
+    },
+    "ice-shard": {
+      "nameZh": "冰砾",
+      "moveId": "iceshard"
+    },
+    "icy-wind": {
+      "nameZh": "冰冻之风",
+      "moveId": "icywind"
+    },
+    "imprison": {
+      "nameZh": "封印",
+      "moveId": "imprison"
+    },
+    "inferno": {
+      "nameZh": "烈火深渊",
+      "moveId": "inferno"
+    },
+    "infestation": {
+      "nameZh": "纠缠不休",
+      "moveId": "infestation"
+    },
+    "ingrain": {
+      "nameZh": "扎根",
+      "moveId": "ingrain"
+    },
+    "iron-defense": {
+      "nameZh": "铁壁",
+      "moveId": "irondefense"
+    },
+    "iron-head": {
+      "nameZh": "铁头",
+      "moveId": "ironhead"
+    },
+    "karate-chop": {
+      "nameZh": "空手劈",
+      "moveId": "karatechop"
+    },
+    "knock-off": {
+      "nameZh": "拍落",
+      "moveId": "knockoff"
+    },
+    "last-resort": {
+      "nameZh": "珍藏",
+      "moveId": "lastresort"
+    },
+    "leaf-blade": {
+      "nameZh": "叶刃",
+      "moveId": "leafblade"
+    },
+    "leaf-storm": {
+      "nameZh": "飞叶风暴",
+      "moveId": "leafstorm"
+    },
+    "leafage": {
+      "nameZh": "树叶",
+      "moveId": "leafage"
+    },
+    "leech-life": {
+      "nameZh": "汲取",
+      "moveId": "leechlife"
+    },
+    "leer": {
+      "nameZh": "瞪眼",
+      "moveId": "leer"
+    },
+    "lick": {
+      "nameZh": "舌舔",
+      "moveId": "lick"
+    },
+    "light-screen": {
+      "nameZh": "光墙",
+      "moveId": "lightscreen"
+    },
+    "liquidation": {
+      "nameZh": "水流裂破",
+      "moveId": "liquidation"
+    },
+    "low-kick": {
+      "nameZh": "踢倒",
+      "moveId": "lowkick"
+    },
+    "low-sweep": {
+      "nameZh": "下盘踢",
+      "moveId": "lowsweep"
+    },
+    "lunge": {
+      "nameZh": "猛扑",
+      "moveId": "lunge"
+    },
+    "magnitude": {
+      "nameZh": "震级",
+      "moveId": "magnitude"
+    },
+    "mean-look": {
+      "nameZh": "黑色目光",
+      "moveId": "meanlook"
+    },
+    "mega-drain": {
+      "nameZh": "超级吸取",
+      "moveId": "megadrain"
+    },
+    "mega-kick": {
+      "nameZh": "百万吨重踢",
+      "moveId": "megakick"
+    },
+    "memento": {
+      "nameZh": "临别礼物",
+      "moveId": "memento"
+    },
+    "metal-claw": {
+      "nameZh": "金属爪",
+      "moveId": "metalclaw"
+    },
+    "minimize": {
+      "nameZh": "变小",
+      "moveId": "minimize"
+    },
+    "mirror-coat": {
+      "nameZh": "镜面反射",
+      "moveId": "mirrorcoat"
+    },
+    "mirror-move": {
+      "nameZh": "鹦鹉学舌",
+      "moveId": "mirrormove"
+    },
+    "mist": {
+      "nameZh": "白雾",
+      "moveId": "mist"
+    },
+    "misty-terrain": {
+      "nameZh": "薄雾场地",
+      "moveId": "mistyterrain"
+    },
+    "moonblast": {
+      "nameZh": "月亮之力",
+      "moveId": "moonblast"
+    },
+    "moonlight": {
+      "nameZh": "月光",
+      "moveId": "moonlight"
+    },
+    "mud-bomb": {
+      "nameZh": "泥巴炸弹",
+      "moveId": "mudbomb"
+    },
+    "mud-slap": {
+      "nameZh": "掷泥",
+      "moveId": "mudslap"
+    },
+    "mud-sport": {
+      "nameZh": "玩泥巴",
+      "moveId": "mudsport"
+    },
+    "nasty-plot": {
+      "nameZh": "诡计",
+      "moveId": "nastyplot"
+    },
+    "night-shade": {
+      "nameZh": "黑夜魔影",
+      "moveId": "nightshade"
+    },
+    "night-slash": {
+      "nameZh": "暗袭要害",
+      "moveId": "nightslash"
+    },
+    "nightmare": {
+      "nameZh": "恶梦",
+      "moveId": "nightmare"
+    },
+    "nuzzle": {
+      "nameZh": "蹭蹭脸颊",
+      "moveId": "nuzzle"
+    },
+    "odor-sleuth": {
+      "nameZh": "气味侦测",
+      "moveId": "odorsleuth"
+    },
+    "ominous-wind": {
+      "nameZh": "奇异之风",
+      "moveId": "ominouswind"
+    },
+    "outrage": {
+      "nameZh": "逆鳞",
+      "moveId": "outrage"
+    },
+    "pay-day": {
+      "nameZh": "聚宝功",
+      "moveId": "payday"
+    },
+    "payback": {
+      "nameZh": "以牙还牙",
+      "moveId": "payback"
+    },
+    "peck": {
+      "nameZh": "啄",
+      "moveId": "peck"
+    },
+    "perish-song": {
+      "nameZh": "终焉之歌",
+      "moveId": "perishsong"
+    },
+    "petal-blizzard": {
+      "nameZh": "落英缤纷",
+      "moveId": "petalblizzard"
+    },
+    "phantom-force": {
+      "nameZh": "潜灵奇袭",
+      "moveId": "phantomforce"
+    },
+    "pin-missile": {
+      "nameZh": "飞弹针",
+      "moveId": "pinmissile"
+    },
+    "play-nice": {
+      "nameZh": "和睦相处",
+      "moveId": "playnice"
+    },
+    "play-rough": {
+      "nameZh": "嬉闹",
+      "moveId": "playrough"
+    },
+    "pluck": {
+      "nameZh": "啄食",
+      "moveId": "pluck"
+    },
+    "poison-fang": {
+      "nameZh": "剧毒牙",
+      "moveId": "poisonfang"
+    },
+    "poison-gas": {
+      "nameZh": "毒瓦斯",
+      "moveId": "poisongas"
+    },
+    "poison-jab": {
+      "nameZh": "毒击",
+      "moveId": "poisonjab"
+    },
+    "poison-powder": {
+      "nameZh": "毒粉",
+      "moveId": "poisonpowder"
+    },
+    "poison-sting": {
+      "nameZh": "毒针",
+      "moveId": "poisonsting"
+    },
+    "pollen-puff": {
+      "nameZh": "花粉团",
+      "moveId": "pollenpuff"
+    },
+    "pound": {
+      "nameZh": "拍击",
+      "moveId": "pound"
+    },
+    "powder-snow": {
+      "nameZh": "细雪",
+      "moveId": "powdersnow"
+    },
+    "power-gem": {
+      "nameZh": "力量宝石",
+      "moveId": "powergem"
+    },
+    "power-up-punch": {
+      "nameZh": "增强拳",
+      "moveId": "poweruppunch"
+    },
+    "protect": {
+      "nameZh": "守住",
+      "moveId": "protect"
+    },
+    "psybeam": {
+      "nameZh": "幻象光线",
+      "moveId": "psybeam"
+    },
+    "psych-up": {
+      "nameZh": "自我暗示",
+      "moveId": "psychup"
+    },
+    "psychic": {
+      "nameZh": "精神强念",
+      "moveId": "psychic"
+    },
+    "psyshock": {
+      "nameZh": "精神冲击",
+      "moveId": "psyshock"
+    },
+    "pursuit": {
+      "nameZh": "追打",
+      "moveId": "pursuit"
+    },
+    "quick-attack": {
+      "nameZh": "电光一闪",
+      "moveId": "quickattack"
+    },
+    "quick-guard": {
+      "nameZh": "快速防守",
+      "moveId": "quickguard"
+    },
+    "quiver-dance": {
+      "nameZh": "蝶舞",
+      "moveId": "quiverdance"
+    },
+    "rage": {
+      "nameZh": "愤怒",
+      "moveId": "rage"
+    },
+    "rage-powder": {
+      "nameZh": "愤怒粉",
+      "moveId": "ragepowder"
+    },
+    "rain-dance": {
+      "nameZh": "求雨",
+      "moveId": "raindance"
+    },
+    "rapid-spin": {
+      "nameZh": "高速旋转",
+      "moveId": "rapidspin"
+    },
+    "razor-leaf": {
+      "nameZh": "飞叶快刀",
+      "moveId": "razorleaf"
+    },
+    "recover": {
+      "nameZh": "自我再生",
+      "moveId": "recover"
+    },
+    "refresh": {
+      "nameZh": "焕然一新",
+      "moveId": "refresh"
+    },
+    "rest": {
+      "nameZh": "睡觉",
+      "moveId": "rest"
+    },
+    "retaliate": {
+      "nameZh": "报仇",
+      "moveId": "retaliate"
+    },
+    "revelation-dance": {
+      "nameZh": "觉醒之舞",
+      "moveId": "revelationdance"
+    },
+    "revenge": {
+      "nameZh": "报复",
+      "moveId": "revenge"
+    },
+    "reversal": {
+      "nameZh": "绝处逢生",
+      "moveId": "reversal"
+    },
+    "roar": {
+      "nameZh": "吼叫",
+      "moveId": "roar"
+    },
+    "rock-blast": {
+      "nameZh": "岩石爆击",
+      "moveId": "rockblast"
+    },
+    "rock-climb": {
+      "nameZh": "攀岩",
+      "moveId": "rockclimb"
+    },
+    "rock-polish": {
+      "nameZh": "岩石打磨",
+      "moveId": "rockpolish"
+    },
+    "rock-slide": {
+      "nameZh": "岩崩",
+      "moveId": "rockslide"
+    },
+    "rock-smash": {
+      "nameZh": "碎岩",
+      "moveId": "rocksmash"
+    },
+    "rock-throw": {
+      "nameZh": "落石",
+      "moveId": "rockthrow"
+    },
+    "rock-tomb": {
+      "nameZh": "岩石封锁",
+      "moveId": "rocktomb"
+    },
+    "rollout": {
+      "nameZh": "滚动",
+      "moveId": "rollout"
+    },
+    "roost": {
+      "nameZh": "羽栖",
+      "moveId": "roost"
+    },
+    "rototiller": {
+      "nameZh": "耕地",
+      "moveId": "rototiller"
+    },
+    "safeguard": {
+      "nameZh": "神秘守护",
+      "moveId": "safeguard"
+    },
+    "sand-attack": {
+      "nameZh": "泼沙",
+      "moveId": "sandattack"
+    },
+    "sand-tomb": {
+      "nameZh": "流沙深渊",
+      "moveId": "sandtomb"
+    },
+    "sandstorm": {
+      "nameZh": "沙暴",
+      "moveId": "sandstorm"
+    },
+    "scary-face": {
+      "nameZh": "可怕面孔",
+      "moveId": "scaryface"
+    },
+    "scratch": {
+      "nameZh": "抓",
+      "moveId": "scratch"
+    },
+    "screech": {
+      "nameZh": "刺耳声",
+      "moveId": "screech"
+    },
+    "seed-bomb": {
+      "nameZh": "种子炸弹",
+      "moveId": "seedbomb"
+    },
+    "seismic-toss": {
+      "nameZh": "地球上投",
+      "moveId": "seismictoss"
+    },
+    "self-destruct": {
+      "nameZh": "玉石俱碎",
+      "moveId": "selfdestruct"
+    },
+    "shadow-ball": {
+      "nameZh": "暗影球",
+      "moveId": "shadowball"
+    },
+    "shadow-sneak": {
+      "nameZh": "影子偷袭",
+      "moveId": "shadowsneak"
+    },
+    "sheer-cold": {
+      "nameZh": "绝对零度",
+      "moveId": "sheercold"
+    },
+    "silver-wind": {
+      "nameZh": "银色旋风",
+      "moveId": "silverwind"
+    },
+    "sing": {
+      "nameZh": "唱歌",
+      "moveId": "sing"
+    },
+    "sketch": {
+      "nameZh": "写生",
+      "moveId": "sketch"
+    },
+    "slam": {
+      "nameZh": "摔打",
+      "moveId": "slam"
+    },
+    "slash": {
+      "nameZh": "劈开",
+      "moveId": "slash"
+    },
+    "sleep-powder": {
+      "nameZh": "催眠粉",
+      "moveId": "sleeppowder"
+    },
+    "sleep-talk": {
+      "nameZh": "梦话",
+      "moveId": "sleeptalk"
+    },
+    "sludge": {
+      "nameZh": "污泥攻击",
+      "moveId": "sludge"
+    },
+    "sludge-bomb": {
+      "nameZh": "污泥炸弹",
+      "moveId": "sludgebomb"
+    },
+    "sludge-wave": {
+      "nameZh": "污泥波",
+      "moveId": "sludgewave"
+    },
+    "smack-down": {
+      "nameZh": "击落",
+      "moveId": "smackdown"
+    },
+    "smog": {
+      "nameZh": "浊雾",
+      "moveId": "smog"
+    },
+    "snore": {
+      "nameZh": "打鼾",
+      "moveId": "snore"
+    },
+    "soak": {
+      "nameZh": "浸水",
+      "moveId": "soak"
+    },
+    "solar-beam": {
+      "nameZh": "日光束",
+      "moveId": "solarbeam"
+    },
+    "solar-blade": {
+      "nameZh": "日光刃",
+      "moveId": "solarblade"
+    },
+    "spark": {
+      "nameZh": "电光",
+      "moveId": "spark"
+    },
+    "sparkling-aria": {
+      "nameZh": "泡影的咏叹调",
+      "moveId": "sparklingaria"
+    },
+    "speed-swap": {
+      "nameZh": "速度互换",
+      "moveId": "speedswap"
+    },
+    "spider-web": {
+      "nameZh": "蛛网",
+      "moveId": "spiderweb"
+    },
+    "spike-cannon": {
+      "nameZh": "尖刺加农炮",
+      "moveId": "spikecannon"
+    },
+    "spirit-shackle": {
+      "nameZh": "缝影",
+      "moveId": "spiritshackle"
+    },
+    "spite": {
+      "nameZh": "怨恨",
+      "moveId": "spite"
+    },
+    "splash": {
+      "nameZh": "跃起",
+      "moveId": "splash"
+    },
+    "spore": {
+      "nameZh": "蘑菇孢子",
+      "moveId": "spore"
+    },
+    "spotlight": {
+      "nameZh": "聚光灯",
+      "moveId": "spotlight"
+    },
+    "stealth-rock": {
+      "nameZh": "隐形岩",
+      "moveId": "stealthrock"
+    },
+    "steamroller": {
+      "nameZh": "疯狂滚压",
+      "moveId": "steamroller"
+    },
+    "stomp": {
+      "nameZh": "踩踏",
+      "moveId": "stomp"
+    },
+    "stomping-tantrum": {
+      "nameZh": "跺脚",
+      "moveId": "stompingtantrum"
+    },
+    "stone-edge": {
+      "nameZh": "尖石攻击",
+      "moveId": "stoneedge"
+    },
+    "strength-sap": {
+      "nameZh": "吸取力量",
+      "moveId": "strengthsap"
+    },
+    "string-shot": {
+      "nameZh": "吐丝",
+      "moveId": "stringshot"
+    },
+    "struggle-bug": {
+      "nameZh": "虫之抵抗",
+      "moveId": "strugglebug"
+    },
+    "stun-spore": {
+      "nameZh": "麻痹粉",
+      "moveId": "stunspore"
+    },
+    "submission": {
+      "nameZh": "深渊翻滚",
+      "moveId": "submission"
+    },
+    "sucker-punch": {
+      "nameZh": "突袭",
+      "moveId": "suckerpunch"
+    },
+    "sunny-day": {
+      "nameZh": "大晴天",
+      "moveId": "sunnyday"
+    },
+    "super-fang": {
+      "nameZh": "愤怒门牙",
+      "moveId": "superfang"
+    },
+    "superpower": {
+      "nameZh": "蛮力",
+      "moveId": "superpower"
+    },
+    "supersonic": {
+      "nameZh": "超音波",
+      "moveId": "supersonic"
+    },
+    "surf": {
+      "nameZh": "冲浪",
+      "moveId": "surf"
+    },
+    "swagger": {
+      "nameZh": "虚张声势",
+      "moveId": "swagger"
+    },
+    "sweet-kiss": {
+      "nameZh": "天使之吻",
+      "moveId": "sweetkiss"
+    },
+    "sweet-scent": {
+      "nameZh": "甜甜香气",
+      "moveId": "sweetscent"
+    },
+    "swift": {
+      "nameZh": "高速星星",
+      "moveId": "swift"
+    },
+    "switcheroo": {
+      "nameZh": "掉包",
+      "moveId": "switcheroo"
+    },
+    "swords-dance": {
+      "nameZh": "剑舞",
+      "moveId": "swordsdance"
+    },
+    "synthesis": {
+      "nameZh": "光合作用",
+      "moveId": "synthesis"
+    },
+    "tackle": {
+      "nameZh": "撞击",
+      "moveId": "tackle"
+    },
+    "tail-whip": {
+      "nameZh": "摇尾巴",
+      "moveId": "tailwhip"
+    },
+    "tailwind": {
+      "nameZh": "顺风",
+      "moveId": "tailwind"
+    },
+    "take-down": {
+      "nameZh": "猛撞",
+      "moveId": "takedown"
+    },
+    "taunt": {
+      "nameZh": "挑衅",
+      "moveId": "taunt"
+    },
+    "tearful-look": {
+      "nameZh": "泪眼汪汪",
+      "moveId": "tearfullook"
+    },
+    "teeter-dance": {
+      "nameZh": "摇晃舞",
+      "moveId": "teeterdance"
+    },
+    "teleport": {
+      "nameZh": "瞬间移动",
+      "moveId": "teleport"
+    },
+    "thrash": {
+      "nameZh": "大闹一番",
+      "moveId": "thrash"
+    },
+    "throat-chop": {
+      "nameZh": "深渊突刺",
+      "moveId": "throatchop"
+    },
+    "thunder": {
+      "nameZh": "打雷",
+      "moveId": "thunder"
+    },
+    "thunder-shock": {
+      "nameZh": "电击",
+      "moveId": "thundershock"
+    },
+    "thunder-wave": {
+      "nameZh": "电磁波",
+      "moveId": "thunderwave"
+    },
+    "thunderbolt": {
+      "nameZh": "十万伏特",
+      "moveId": "thunderbolt"
+    },
+    "torment": {
+      "nameZh": "无理取闹",
+      "moveId": "torment"
+    },
+    "toxic": {
+      "nameZh": "剧毒",
+      "moveId": "toxic"
+    },
+    "toxic-spikes": {
+      "nameZh": "毒菱",
+      "moveId": "toxicspikes"
+    },
+    "tri-attack": {
+      "nameZh": "三重攻击",
+      "moveId": "triattack"
+    },
+    "trump-card": {
+      "nameZh": "王牌",
+      "moveId": "trumpcard"
+    },
+    "twineedle": {
+      "nameZh": "双针",
+      "moveId": "twineedle"
+    },
+    "twister": {
+      "nameZh": "龙卷风",
+      "moveId": "twister"
+    },
+    "u-turn": {
+      "nameZh": "急速折返",
+      "moveId": "uturn"
+    },
+    "venom-drench": {
+      "nameZh": "毒液陷阱",
+      "moveId": "venomdrench"
+    },
+    "venoshock": {
+      "nameZh": "毒液冲击",
+      "moveId": "venoshock"
+    },
+    "vice-grip": {
+      "nameZh": "夹住",
+      "moveId": "visegrip"
+    },
+    "vital-throw": {
+      "nameZh": "借力摔",
+      "moveId": "vitalthrow"
+    },
+    "wake-up-slap": {
+      "nameZh": "唤醒巴掌",
+      "moveId": "wakeupslap"
+    },
+    "water-gun": {
+      "nameZh": "水枪",
+      "moveId": "watergun"
+    },
+    "water-pulse": {
+      "nameZh": "水之波动",
+      "moveId": "waterpulse"
+    },
+    "water-sport": {
+      "nameZh": "玩水",
+      "moveId": "watersport"
+    },
+    "waterfall": {
+      "nameZh": "攀瀑",
+      "moveId": "waterfall"
+    },
+    "whirlwind": {
+      "nameZh": "吹飞",
+      "moveId": "whirlwind"
+    },
+    "wide-guard": {
+      "nameZh": "广域防守",
+      "moveId": "wideguard"
+    },
+    "wild-charge": {
+      "nameZh": "疯狂伏特",
+      "moveId": "wildcharge"
+    },
+    "will-o-wisp": {
+      "nameZh": "磷火",
+      "moveId": "willowisp"
+    },
+    "wing-attack": {
+      "nameZh": "翅膀攻击",
+      "moveId": "wingattack"
+    },
+    "wonder-room": {
+      "nameZh": "奇妙空间",
+      "moveId": "wonderroom"
+    },
+    "wood-hammer": {
+      "nameZh": "木槌",
+      "moveId": "woodhammer"
+    },
+    "x-scissor": {
+      "nameZh": "十字剪",
+      "moveId": "xscissor"
+    },
+    "yawn": {
+      "nameZh": "哈欠",
+      "moveId": "yawn"
+    },
+    "zap-cannon": {
+      "nameZh": "电磁炮",
+      "moveId": "zapcannon"
+    },
+    "zen-headbutt": {
+      "nameZh": "意念头锤",
+      "moveId": "zenheadbutt"
+    },
+    "ancient-power": {
+      "nameZh": "原始之力",
+      "moveId": "ancientpower"
+    },
+    "aura-sphere": {
+      "nameZh": "波导弹",
+      "moveId": "aurasphere"
+    },
+    "barrier": {
+      "nameZh": "屏障",
+      "moveId": "barrier"
+    },
+    "calm-mind": {
+      "nameZh": "冥想",
+      "moveId": "calmmind"
+    },
+    "coil": {
+      "nameZh": "盘蜷",
+      "moveId": "coil"
+    },
+    "dragon-rush": {
+      "nameZh": "龙之俯冲",
+      "moveId": "dragonrush"
+    },
+    "endure": {
+      "nameZh": "挺住",
+      "moveId": "endure"
+    },
+    "eruption": {
+      "nameZh": "喷火",
+      "moveId": "eruption"
+    },
+    "future-sight": {
+      "nameZh": "预知未来",
+      "moveId": "futuresight"
+    },
+    "guard-swap": {
+      "nameZh": "防守互换",
+      "moveId": "guardswap"
+    },
+    "hammer-arm": {
+      "nameZh": "臂锤",
+      "moveId": "hammerarm"
+    },
+    "laser-focus": {
+      "nameZh": "磨砺",
+      "moveId": "laserfocus"
+    },
+    "lava-plume": {
+      "nameZh": "喷烟",
+      "moveId": "lavaplume"
+    },
+    "leech-seed": {
+      "nameZh": "寄生种子",
+      "moveId": "leechseed"
+    },
+    "me-first": {
+      "nameZh": "抢先一步",
+      "moveId": "mefirst"
+    },
+    "miracle-eye": {
+      "nameZh": "奇迹之眼",
+      "moveId": "miracleeye"
+    },
+    "muddy-water": {
+      "nameZh": "浊流",
+      "moveId": "muddywater"
+    },
+    "mud-shot": {
+      "nameZh": "泥巴射击",
+      "moveId": "mudshot"
+    },
+    "origin-pulse": {
+      "nameZh": "根源波动",
+      "moveId": "originpulse"
+    },
+    "power-swap": {
+      "nameZh": "力量互换",
+      "moveId": "powerswap"
+    },
+    "precipice-blades": {
+      "nameZh": "断崖之剑",
+      "moveId": "precipiceblades"
+    },
+    "psycho-cut": {
+      "nameZh": "精神利刃",
+      "moveId": "psychocut"
+    },
+    "psystrike": {
+      "nameZh": "精神击破",
+      "moveId": "psystrike"
+    },
+    "psywave": {
+      "nameZh": "精神波",
+      "moveId": "psywave"
+    },
+    "skull-bash": {
+      "nameZh": "火箭头锤",
+      "moveId": "skullbash"
+    },
+    "smokescreen": {
+      "nameZh": "烟幕",
+      "moveId": "smokescreen"
+    },
+    "vine-whip": {
+      "nameZh": "藤鞭",
+      "moveId": "vinewhip"
+    },
+    "water-spout": {
+      "nameZh": "喷水",
+      "moveId": "waterspout"
+    },
+    "weather-ball": {
+      "nameZh": "气象球",
+      "moveId": "weatherball"
+    },
+    "withdraw": {
+      "nameZh": "缩入壳中",
+      "moveId": "withdraw"
+    },
+    "worry-seed": {
+      "nameZh": "烦恼种子",
+      "moveId": "worryseed"
+    }
+  },
+  "abilities": {
+    "adaptability": {
+      "nameZh": "适应力",
+      "abilityId": "adaptability"
+    },
+    "anger-point": {
+      "nameZh": "愤怒穴位",
+      "abilityId": "angerpoint"
+    },
+    "anticipation": {
+      "nameZh": "危险预知",
+      "abilityId": "anticipation"
+    },
+    "arena-trap": {
+      "nameZh": "沙穴",
+      "abilityId": "arenatrap"
+    },
+    "battery": {
+      "nameZh": "蓄电池",
+      "abilityId": "battery"
+    },
+    "battle-armor": {
+      "nameZh": "战斗盔甲",
+      "abilityId": "battlearmor"
+    },
+    "big-pecks": {
+      "nameZh": "健壮胸肌",
+      "abilityId": "bigpecks"
+    },
+    "blaze": {
+      "nameZh": "猛火",
+      "abilityId": "blaze"
+    },
+    "chlorophyll": {
+      "nameZh": "叶绿素",
+      "abilityId": "chlorophyll"
+    },
+    "cloud-nine": {
+      "nameZh": "无关天气",
+      "abilityId": "cloudnine"
+    },
+    "compound-eyes": {
+      "nameZh": "复眼",
+      "abilityId": "compoundeyes"
+    },
+    "contrary": {
+      "nameZh": "唱反调",
+      "abilityId": "contrary"
+    },
+    "corrosion": {
+      "nameZh": "腐蚀",
+      "abilityId": "corrosion"
+    },
+    "damp": {
+      "nameZh": "湿气",
+      "abilityId": "damp"
+    },
+    "dancer": {
+      "nameZh": "舞者",
+      "abilityId": "dancer"
+    },
+    "drought": {
+      "nameZh": "日照",
+      "abilityId": "drought"
+    },
+    "effect-spore": {
+      "nameZh": "孢子",
+      "abilityId": "effectspore"
+    },
+    "flash-fire": {
+      "nameZh": "引火",
+      "abilityId": "flashfire"
+    },
+    "gluttony": {
+      "nameZh": "贪吃鬼",
+      "abilityId": "gluttony"
+    },
+    "guts": {
+      "nameZh": "毅力",
+      "abilityId": "guts"
+    },
+    "harvest": {
+      "nameZh": "收获",
+      "abilityId": "harvest"
+    },
+    "honey-gather": {
+      "nameZh": "采蜜",
+      "abilityId": "honeygather"
+    },
+    "hustle": {
+      "nameZh": "活力",
+      "abilityId": "hustle"
+    },
+    "hydration": {
+      "nameZh": "湿润之躯",
+      "abilityId": "hydration"
+    },
+    "hyper-cutter": {
+      "nameZh": "怪力钳",
+      "abilityId": "hypercutter"
+    },
+    "illuminate": {
+      "nameZh": "发光",
+      "abilityId": "illuminate"
+    },
+    "immunity": {
+      "nameZh": "免疫",
+      "abilityId": "immunity"
+    },
+    "infiltrator": {
+      "nameZh": "穿透",
+      "abilityId": "infiltrator"
+    },
+    "inner-focus": {
+      "nameZh": "精神力",
+      "abilityId": "innerfocus"
+    },
+    "intimidate": {
+      "nameZh": "威吓",
+      "abilityId": "intimidate"
+    },
+    "iron-fist": {
+      "nameZh": "铁拳",
+      "abilityId": "ironfist"
+    },
+    "keen-eye": {
+      "nameZh": "锐利目光",
+      "abilityId": "keeneye"
+    },
+    "leaf-guard": {
+      "nameZh": "叶子防守",
+      "abilityId": "leafguard"
+    },
+    "levitate": {
+      "nameZh": "飘浮",
+      "abilityId": "levitate"
+    },
+    "lightning-rod": {
+      "nameZh": "避雷针",
+      "abilityId": "lightningrod"
+    },
+    "limber": {
+      "nameZh": "柔软",
+      "abilityId": "limber"
+    },
+    "liquid-voice": {
+      "nameZh": "湿润之声",
+      "abilityId": "liquidvoice"
+    },
+    "long-reach": {
+      "nameZh": "远隔",
+      "abilityId": "longreach"
+    },
+    "magic-guard": {
+      "nameZh": "魔法防守",
+      "abilityId": "magicguard"
+    },
+    "merciless": {
+      "nameZh": "不仁不义",
+      "abilityId": "merciless"
+    },
+    "moody": {
+      "nameZh": "心情不定",
+      "abilityId": "moody"
+    },
+    "moxie": {
+      "nameZh": "自信过度",
+      "abilityId": "moxie"
+    },
+    "no-guard": {
+      "nameZh": "无防守",
+      "abilityId": "noguard"
+    },
+    "oblivious": {
+      "nameZh": "迟钝",
+      "abilityId": "oblivious"
+    },
+    "overgrow": {
+      "nameZh": "茂盛",
+      "abilityId": "overgrow"
+    },
+    "own-tempo": {
+      "nameZh": "我行我素",
+      "abilityId": "owntempo"
+    },
+    "pickup": {
+      "nameZh": "捡拾",
+      "abilityId": "pickup"
+    },
+    "poison-touch": {
+      "nameZh": "毒手",
+      "abilityId": "poisontouch"
+    },
+    "rain-dish": {
+      "nameZh": "雨盘",
+      "abilityId": "raindish"
+    },
+    "rattled": {
+      "nameZh": "胆怯",
+      "abilityId": "rattled"
+    },
+    "regenerator": {
+      "nameZh": "再生力",
+      "abilityId": "regenerator"
+    },
+    "rock-head": {
+      "nameZh": "坚硬脑袋",
+      "abilityId": "rockhead"
+    },
+    "run-away": {
+      "nameZh": "逃跑",
+      "abilityId": "runaway"
+    },
+    "sand-force": {
+      "nameZh": "沙之力",
+      "abilityId": "sandforce"
+    },
+    "sand-rush": {
+      "nameZh": "拨沙",
+      "abilityId": "sandrush"
+    },
+    "sand-veil": {
+      "nameZh": "沙隐",
+      "abilityId": "sandveil"
+    },
+    "schooling": {
+      "nameZh": "鱼群",
+      "abilityId": "schooling"
+    },
+    "shed-skin": {
+      "nameZh": "蜕皮",
+      "abilityId": "shedskin"
+    },
+    "sheer-force": {
+      "nameZh": "强行",
+      "abilityId": "sheerforce"
+    },
+    "shell-armor": {
+      "nameZh": "硬壳盔甲",
+      "abilityId": "shellarmor"
+    },
+    "shield-dust": {
+      "nameZh": "鳞粉",
+      "abilityId": "shielddust"
+    },
+    "skill-link": {
+      "nameZh": "连续攻击",
+      "abilityId": "skilllink"
+    },
+    "slush-rush": {
+      "nameZh": "拨雪",
+      "abilityId": "slushrush"
+    },
+    "sniper": {
+      "nameZh": "狙击手",
+      "abilityId": "sniper"
+    },
+    "snow-cloak": {
+      "nameZh": "雪隐",
+      "abilityId": "snowcloak"
+    },
+    "snow-warning": {
+      "nameZh": "降雪",
+      "abilityId": "snowwarning"
+    },
+    "stakeout": {
+      "nameZh": "蹲守",
+      "abilityId": "stakeout"
+    },
+    "stamina": {
+      "nameZh": "持久力",
+      "abilityId": "stamina"
+    },
+    "static": {
+      "nameZh": "静电",
+      "abilityId": "static"
+    },
+    "steadfast": {
+      "nameZh": "不屈之心",
+      "abilityId": "steadfast"
+    },
+    "stench": {
+      "nameZh": "恶臭",
+      "abilityId": "stench"
+    },
+    "sticky-hold": {
+      "nameZh": "黏着",
+      "abilityId": "stickyhold"
+    },
+    "strong-jaw": {
+      "nameZh": "强壮之颚",
+      "abilityId": "strongjaw"
+    },
+    "sturdy": {
+      "nameZh": "结实",
+      "abilityId": "sturdy"
+    },
+    "surge-surfer": {
+      "nameZh": "冲浪之尾",
+      "abilityId": "surgesurfer"
+    },
+    "swarm": {
+      "nameZh": "虫之预感",
+      "abilityId": "swarm"
+    },
+    "sweet-veil": {
+      "nameZh": "甜幕",
+      "abilityId": "sweetveil"
+    },
+    "swift-swim": {
+      "nameZh": "悠游自如",
+      "abilityId": "swiftswim"
+    },
+    "synchronize": {
+      "nameZh": "同步",
+      "abilityId": "synchronize"
+    },
+    "tangled-feet": {
+      "nameZh": "蹒跚",
+      "abilityId": "tangledfeet"
+    },
+    "tangling-hair": {
+      "nameZh": "卷发",
+      "abilityId": "tanglinghair"
+    },
+    "technician": {
+      "nameZh": "技术高手",
+      "abilityId": "technician"
+    },
+    "thick-fat": {
+      "nameZh": "厚脂肪",
+      "abilityId": "thickfat"
+    },
+    "tinted-lens": {
+      "nameZh": "有色眼镜",
+      "abilityId": "tintedlens"
+    },
+    "torrent": {
+      "nameZh": "激流",
+      "abilityId": "torrent"
+    },
+    "unnerve": {
+      "nameZh": "紧张感",
+      "abilityId": "unnerve"
+    },
+    "vital-spirit": {
+      "nameZh": "干劲",
+      "abilityId": "vitalspirit"
+    },
+    "water-absorb": {
+      "nameZh": "储水",
+      "abilityId": "waterabsorb"
+    },
+    "water-bubble": {
+      "nameZh": "水泡",
+      "abilityId": "waterbubble"
+    },
+    "drizzle": {
+      "nameZh": "降雨",
+      "abilityId": "drizzle"
+    },
+    "dry-skin": {
+      "nameZh": "干燥皮肤",
+      "abilityId": "dryskin"
+    },
+    "forecast": {
+      "nameZh": "阴晴不定",
+      "abilityId": "forecast"
+    },
+    "pressure": {
+      "nameZh": "压迫感",
+      "abilityId": "pressure"
+    },
+    "serene-grace": {
+      "nameZh": "天恩",
+      "abilityId": "serenegrace"
+    },
+    "solar-power": {
+      "nameZh": "太阳之力",
+      "abilityId": "solarpower"
+    }
+  },
+  "items": {
+    "poke-ball": {
+      "nameZh": "精灵球",
+      "itemId": "pokeball"
+    },
+    "great-ball": {
+      "nameZh": "超级球",
+      "itemId": "greatball"
+    },
+    "ultra-ball": {
+      "nameZh": "高级球",
+      "itemId": "ultraball"
+    },
+    "master-ball": {
+      "nameZh": "大师球",
+      "itemId": "masterball"
+    }
+  },
+  "alolaDex": {
+    "rowlet": 1,
+    "dartrix": 2,
+    "decidueye": 3,
+    "litten": 4,
+    "torracat": 5,
+    "incineroar": 6,
+    "popplio": 7,
+    "brionne": 8,
+    "primarina": 9,
+    "pikipek": 10,
+    "trumbeak": 11,
+    "toucannon": 12,
+    "yungoos": 13,
+    "gumshoos": 14,
+    "grubbin": 34,
+    "charjabug": 35,
+    "vikavolt": 36,
+    "crabrawler": 71,
+    "crabominable": 72,
+    "oricorio": 97,
+    "cutiefly": 98,
+    "ribombee": 99,
+    "rockruff": 126,
+    "lycanroc": 127,
+    "wishiwashi": 133,
+    "mareanie": 136,
+    "toxapex": 137,
+    "mudbray": 165,
+    "mudsdale": 166,
+    "dewpider": 174,
+    "araquanid": 175,
+    "fomantis": 176,
+    "lurantis": 177,
+    "morelull": 178,
+    "shiinotic": 179,
+    "salandit": 195,
+    "salazzle": 196,
+    "caterpie": 17,
+    "metapod": 18,
+    "butterfree": 19,
+    "rattata": 15,
+    "raticate": 16,
+    "pichu": 31,
+    "pikachu": 32,
+    "raichu": 33,
+    "zubat": 80,
+    "golbat": 81,
+    "spearow": 87,
+    "fearow": 88,
+    "magikarp": 111,
+    "gyarados": 112,
+    "eevee": 153,
+    "snorlax": 43,
+    "lapras": 353,
+    "smeargle": 70,
+    "diglett": 85,
+    "meowth": 52,
+    "psyduck": 107,
+    "abra": 49,
+    "machop": 117,
+    "geodude": 298,
+    "grimer": 57,
+    "gastly": 73,
+    "vulpix": 330,
+    "sandshrew": 328,
+    "marowak": 198,
+    "exeggutor": 356,
+    "muk": 58,
+    "persian": 53,
+    "golem": 300,
+    "dugtrio": 86,
+    "poliwag": 182,
+    "paras": 180,
+    "dunsparce": 63,
+    "castform": 220,
+    "ninetales": 331,
+    "wingull": 47
+  }
+}

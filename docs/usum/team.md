@@ -33,6 +33,19 @@
 - 文件边界：`java/importer/` 由 Importer 主写；World-Convert 若需要 Java 转换包，放 `java/importer/usum-core/src/main/java/.../convert/` 并在组内先约定目录，避免与 Importer 在同一文件上冲突。
 - Godot 侧 `project.godot` 的 main_scene 改动由 Lead 执行；`gdscript/tests/` 归 QA，但 G1-3 冒烟测试可先由 Client-World 写 `gdscript/tests/usum_world_smoke.gd`，QA 只读引用。
 
+## G3 分工（当前）
+
+契约：`docs/usum/battle/g3-contract.md`（Lead 定稿，三方共享）。阶段目标：1v1 野生 PvE 回合制战斗闭环（sidecar 规则引擎 → 服务端权威接入 → 客户端 UI），可重复确定性，端到端验收。
+
+| 任务 | Owner | 交付 | 写入范围（无重叠） | 依赖 |
+|---|---|---|---|---|
+| **G3-A Showdown sidecar** | Battle（sidecar） | Node stdio 规则引擎（ping/dex/start/action/stop/shutdown）、固定种子、事件归一化、捕获/逃跑、确定性；映射数据 species/moves/abilities/items（≥30 物种）；规则向量（克制/麻痹/睡眠/晴天/雨天 各 ≥3 例）；4 篇 battle 文档 | `javascript/showdown-sidecar/**`、`data/usum/mapping/**`、`docs/usum/battle/{sidecar-protocol,event-normalization,data-mapping,test-vectors}.md` | G3 契约 |
+| **G3-B 服务端战斗接入** | Server（server-battle） | 懒启动 sidecar 进程客户端、遇敌（`--encounter-steps` 等）、`battle.start/event/end/action`、`BATTLE_ACTIVE` 等错误码、球扣减、party/battle_sessions/battle_log 写回、断线重连 `resume:true`；ServerTestMain 扩展（mock + 真实 sidecar） | `java/server/**`、`docs/usum/qa/g3-server.md` | G3 契约 |
+| **G3-C 客户端战斗 UI + 网络信号** | Client-Net（client-battle） | `battle_started/battle_event/battle_ended` 信号、`send_battle_action`、session 交战状态/输入锁、`usum_battle_ui.gd`（血条/招式/球/逃跑/中文战报/加速）、mock 无头测试、`usum_battle_live.gd` | `gdscript/net/**`、`gdscript/battle/**`、`gdscript/tests/**`、`scenes/usum/**`、`docs/usum/qa/g3-client.md` | G3 契约 |
+| **G3-D 集成/验收/发布** | Lead | 三方联调（真实 sidecar + 服务端 + Godot live）、回归、`docs/usum/qa/g3-acceptance.md`、README/CHANGELOG v3.3.0/team、提交+打标+推送 | `docs/usum/qa/g3-acceptance.md`、`CHANGELOG.md`、`README.md`、`docs/usum/team.md` | A、B、C |
+
+并行策略：A/B/C 三方按同一份契约互不依赖文件，可立即并行；B 的测试先用 mock sidecar（按契约最小响应），A 交付后由 Lead 做真实 sidecar 联调；C 的 live 测试由 Lead 运行。
+
 ## 工作规则（全阶段）
 
 1. **文档先行**：接口、协议、缓存格式、地图 meta 先在 `docs/usum/` / `protocol/` 写清，再写实现；变更走 ADR 或协议变更记录。
@@ -62,9 +75,10 @@
 - 无 ROM/keys/官方素材进入仓库或构建产物。
 - 运行/性能/已知限制写进报告；未完成项有明确后续任务。
 
-## 本轮执行记录（G0 → G2）
+## 本轮执行记录（G0 → G3）
 
 - G0：Lead 完成（冻结/迁移/骨架/文档/协议/基线）。
 - G1：由 Lead 拆分并委派独立子代理（Importer、World-Convert、Client-World），结果由 Lead 集成、复测、提交；G1 结束做一次阶段推送（若仓库可用）。
 - G1 完成（2026-12-25，v3.1.0）：导入器 76/76（带 CCI）/74/74（无 ROM）；`area_3070` 转换 + `wc_verify` ok；Godot `usum_world_smoke` 54/54、`usum_transition_smoke` 54/54、`usum_cache_smoke` 17/17（真实缓存 + 60 s 行走）；验收证据见 `qa/g1-acceptance.md`。下一步 G2。
 - G2（2026-12-26，v3.2.0）：由 Lead 拆分委派：Server（`java/server/`，`build.ps1 -Clean -Test` 52/52）、Client-Net（`gdscript/net/`，mock 冒烟 120/120、真实服务端联调 20/20）、Android-AAR（`android/` + `gdscript/android/`，离线编译检查 10/10、桥自测 16/16；Gradle/AAR/APK/真机因环境阻塞）；Lead 新增 `usum_net_session.gd` + `NetSession` 节点、同图三人联机实测 15/15、断线重连实测 11/11（外部停服编排），G1 回归 54/54/17 全绿；验收证据见 `qa/g2-acceptance.md`（含 Android 遗留与解阻塞步骤）。下一步 G3。
+- G3（2026-12-26，v3.3.0）：Lead 先定稿 `battle/g3-contract.md`，再并行委派三方（写入范围互不重叠）：Battle（sidecar → `javascript/showdown-sidecar/`，`npm test` 69/69）、Server（`java/server/` 战斗接入，`build.ps1 -Clean -Test` 144/144，52 G2 + 92 G3 mock sidecar）、Client-Net（`gdscript/net/` + `gdscript/battle/` + `gdscript/tests/`，UI smoke 130/130、dryrun 34/34）。Lead 集成：真实服务端 + 真实 sidecar + Godot 端到端 `usum_battle_live` 34/0（两场战斗：击败 / 丢球失败→逃跑）；修 live 触发循环等待（0.8 s → 4.0 s，适配 sidecar 懒启动）与临时启动脚本 stderr 处理；G1/G2 回归（world 54/54、cache 17/17、net smoke 120/120）；写 `battle/{differences,test-vectors}.md` 相关、`qa/g3-acceptance.md`、`CHANGELOG v3.3.0`。下一步 G4 或 Android 构建链。

@@ -6,10 +6,14 @@ import java.util.regex.Pattern;
 
 /**
  * 协议 v1 消息校验与分发（服务端方向）。
- * 客户端可发送：auth.login / world.enter / player.move / world.map_change / chat.send / ping；
- * 其余类型（含服务端专用类型 world.snapshot、auth.ok 等）一律回 UNKNOWN_TYPE 且不断开连接。
+ * 客户端可发送：auth.login / world.enter / player.move / world.map_change / chat.send / battle.action / ping；
+ * 其余类型（含服务端专用类型 world.snapshot、auth.ok、battle.start/event/end 等）一律回 UNKNOWN_TYPE 且不断开连接。
  * 错误码（本实现）：BAD_JSON / BAD_ENVELOPE / UNKNOWN_TYPE / BAD_REQUEST / AUTH_FAILED /
- * NOT_AUTHENTICATED / NOT_IN_MAP / UNKNOWN_MAP / STALE_SEQ / MOVE_REJECTED / RATE_LIMITED / INTERNAL。
+ * NOT_AUTHENTICATED / NOT_IN_MAP / UNKNOWN_MAP / STALE_SEQ / MOVE_REJECTED / RATE_LIMITED / INTERNAL /
+ * BATTLE_NOT_FOUND / BATTLE_ACTION_INVALID / BATTLE_ACTIVE / SIDECAR_UNAVAILABLE。
+ *
+ * <p>G3 battle.action：只读取 battleId / action / moveId / itemId，payload 里其它字段（hp、damage 等数值）
+ * 一律忽略，永不转发给 sidecar；数值结果只以 sidecar 为准。
  */
 final class ProtocolHandler {
     private static final Pattern ID_PATTERN = Pattern.compile("^[cs]-[A-Za-z0-9_.-]+$");
@@ -79,6 +83,9 @@ final class ProtocolHandler {
                     break;
                 case "chat.send":
                     handleChat(refId, payload);
+                    break;
+                case "battle.action":
+                    handleBattleAction(refId, payload);
                     break;
                 default:
                     sendError("UNKNOWN_TYPE", "未知消息类型: " + truncate(type, MAX_TYPE_ECHO_CHARS), refId);
@@ -157,6 +164,10 @@ final class ProtocolHandler {
             sendError("NOT_AUTHENTICATED", "请先登录", refId);
             return;
         }
+        if (hub.battleActive(session)) {
+            sendError("BATTLE_ACTIVE", "战斗中不能移动，请先结束当前战斗", refId);
+            return;
+        }
         Long seq = asLong(payload.get("seq"));
         if (seq == null || seq.longValue() < 0L) {
             badRequest(refId, "seq 必须是非负整数");
@@ -184,12 +195,18 @@ final class ProtocolHandler {
             sendError("STALE_SEQ", "移动序号过期（seq 必须不小于上次接受值）", refId);
         } else if ("MOVE_REJECTED".equals(code)) {
             sendError("MOVE_REJECTED", "移动被拒绝（超速或越界）", refId);
+        } else if ("SIDECAR_UNAVAILABLE".equals(code)) {
+            sendError("SIDECAR_UNAVAILABLE", "战斗服务暂不可用（移动已生效，遭遇未能开始）", refId);
         }
     }
 
     private void handleMapChange(String refId, Map<String, Object> payload) {
         if (!session.authenticated) {
             sendError("NOT_AUTHENTICATED", "请先登录", refId);
+            return;
+        }
+        if (hub.battleActive(session)) {
+            sendError("BATTLE_ACTIVE", "战斗中不能切换地图，请先结束当前战斗", refId);
             return;
         }
         Object t = payload.get("toMapId");
@@ -231,6 +248,67 @@ final class ProtocolHandler {
         String code = hub.chat(session, text);
         if ("RATE_LIMITED".equals(code)) {
             sendError("RATE_LIMITED", "发送太快了，请稍后再试", refId);
+        }
+    }
+
+    /**
+     * battle.action：只接受 battleId / action / moveId / itemId；其它字段（hp、damage 等）一律不看、不转发。
+     * 业务错误（BATTLE_NOT_FOUND / BATTLE_ACTION_INVALID / RATE_LIMITED / SIDECAR_UNAVAILABLE）→ error 帧。
+     */
+    private void handleBattleAction(String refId, Map<String, Object> payload) {
+        if (!session.authenticated) {
+            sendError("NOT_AUTHENTICATED", "请先登录", refId);
+            return;
+        }
+        Object b = payload.get("battleId");
+        if (!(b instanceof String battleId) || !inRange(battleId, 1, ServerConfig.MAX_ID_CHARS)) {
+            badRequest(refId, "battleId 缺失或非法");
+            return;
+        }
+        Object a = payload.get("action");
+        if (!(a instanceof String action) || action.isEmpty() || action.length() > 16) {
+            badRequest(refId, "action 缺失或类型错误");
+            return;
+        }
+        String moveId = null;
+        Object m = payload.get("moveId");
+        if (m != null) {
+            if (!(m instanceof String s) || !inRange(s, 1, 32)) {
+                badRequest(refId, "moveId 非法");
+                return;
+            }
+            moveId = s;
+        }
+        String itemId = null;
+        Object it = payload.get("itemId");
+        if (it != null) {
+            if (!(it instanceof String s) || !inRange(s, 1, 32)) {
+                badRequest(refId, "itemId 非法");
+                return;
+            }
+            itemId = s;
+        }
+        // 注意：payload 里其它字段一律忽略（hp / damage / maxHp / opponentHp 等）
+        String code = hub.battleAction(session, battleId, action, moveId, itemId);
+        if (code == null) {
+            return;
+        }
+        switch (code) {
+            case "BATTLE_NOT_FOUND":
+                sendError("BATTLE_NOT_FOUND", "没有进行中的战斗，或 battleId 不匹配", refId);
+                break;
+            case "BATTLE_ACTION_INVALID":
+                sendError("BATTLE_ACTION_INVALID", "动作无效：招式不可用、球不足或动作不受支持", refId);
+                break;
+            case "RATE_LIMITED":
+                sendError("RATE_LIMITED", "操作太快了，请稍后再试", refId);
+                break;
+            case "SIDECAR_UNAVAILABLE":
+                sendError("SIDECAR_UNAVAILABLE", "战斗服务暂不可用，当前战斗已中止", refId);
+                break;
+            default:
+                sendError("INTERNAL", "服务器内部错误", refId);
+                break;
         }
     }
 

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "itemId": "pokeball",
+      "nameZh": "精灵球",
+      "kind": "ball",
+      "catchMultiplier": 1
+    },
+    {
+      "itemId": "greatball",
+      "nameZh": "超级球",
+      "kind": "ball",
+      "catchMultiplier": 1.5
+    },
+    {
+      "itemId": "ultraball",
+      "nameZh": "高级球",
+      "kind": "ball",
+      "catchMultiplier": 2
+    },
+    {
+      "itemId": "masterball",
+      "nameZh": "大师球",
+      "kind": "ball",
+      "catchMultiplier": null
+    }
+  ]
+}

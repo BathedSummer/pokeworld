@@ -17,6 +17,11 @@
 | [qa/g1-importer.md](qa/g1-importer.md) · [qa/g1-world-convert.md](qa/g1-world-convert.md) · [qa/g1-client-world.md](qa/g1-client-world.md) | G1 分项 QA 记录 |
 | [qa/g2-acceptance.md](qa/g2-acceptance.md) | G2 验收汇总（PC 联机闭环实测通过；Android 插件层完成、构建/真机遗留） |
 | [qa/g2-server.md](qa/g2-server.md) · [qa/g2-client-net.md](qa/g2-client-net.md) · [qa/g2-android.md](qa/g2-android.md) | G2 分项 QA 记录 |
+| [qa/g3-acceptance.md](qa/g3-acceptance.md) | G3 验收汇总（战斗端到端 / 规则向量 / 重连 / 已知限制） |
+| [qa/g3-server.md](qa/g3-server.md) · [qa/g3-client.md](qa/g3-client.md) | G3 分项 QA 记录 |
+| [battle/g3-contract.md](battle/g3-contract.md) | G3 内部契约（sidecar ↔ 服务端 ↔ 客户端：协议、事件、遇敌、存档、重连） |
+| [battle/sidecar-protocol.md](battle/sidecar-protocol.md) · [battle/event-normalization.md](battle/event-normalization.md) | G3 sidecar 协议与事件归一化 |
+| [battle/data-mapping.md](battle/data-mapping.md) · [battle/test-vectors.md](battle/test-vectors.md) · [battle/differences.md](battle/differences.md) | G3 数据映射、规则测试向量、USUM ↔ Showdown 差异 |
 | [decisions/ADR-004-language-directories.md](decisions/ADR-004-language-directories.md) | 代码按编程语言分目录 |
 | [evidence/usum-inventory.json](evidence/usum-inventory.json) | 2026-12-25 对本地 CCI 的实测清单（747 文件 / 333 GARC） |
 
