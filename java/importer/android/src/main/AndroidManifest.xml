@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  PokeWorld SAF CCI importer — Android library manifest.
+
+  - No permissions are declared: documents are chosen through the system
+    Storage Access Framework (ACTION_OPEN_DOCUMENT); no READ_EXTERNAL_STORAGE
+    or READ_MEDIA_* permission is requested.
+  - No components (activities/services/receivers/providers) are declared; the
+    picker is the system DocumentsUI activity.
+  - The single meta-data entry registers the plugin through the prebuilt-AAR
+    (v1-style, gdap) path used when no Gradle build is available. The Godot
+    editor's Android export plugin reads this entry from the AAR and copies it
+    into the exported manifest; the singleton name is the part after
+    "org.godotengine.plugin.v1." (PokeWorldSafImport).
+    Godot 4.2+ deprecates the v1/gdap path but still supports it; a v2 plugin
+    would instead need a Gradle/AGP build dependency on godot-lib.
+  - minSdk 26: the importer core uses java.nio.file (available from Android 8.0).
+    This raises the merged application minSdk to 26 when the plugin is included.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.pokeworld.importer">
+
+    <uses-sdk android:minSdkVersion="26" />
+
+    <application>
+        <meta-data
+            android:name="org.godotengine.plugin.v1.PokeWorldSafImport"
+            android:value="com.pokeworld.importer.PokeWorldSafImport" />
+    </application>
+
+</manifest>

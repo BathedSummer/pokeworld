@@ -1,0 +1,25 @@
+; PokeWorld Android SAF CCI importer — Godot Android plugin configuration.
+;
+; Prebuilt-AAR ("gdap v1") plugin, detected by the Godot editor from the
+; android/plugins directory. The AAR's AndroidManifest.xml carries the matching
+; meta-data org.godotengine.plugin.v1.PokeWorldSafImport, and the singleton is
+; exposed to GDScript as "PokeWorldSafImport" (Engine.has_singleton).
+;
+; Godot 4.2+ deprecates the v1/gdap path in favour of Gradle-built v2 plugins.
+; A v2 plugin instead lives as an Android library project built by Gradle with
+; an org.godotengine:godot dependency, and uses the
+; org.godotengine.plugin.v2.PokeWorldSafImport meta-data. This project has no
+; Gradle (services.gradle.org is unreachable on the build machine), so the
+; prebuilt AAR is the only buildable form here. If a future Godot version drops
+; v1 parsing, the same sources under java/importer/android/src/main/java are
+; the input for a v2 Gradle module. See docs/usum/android-saf.md.
+
+[config]
+name="PokeWorldSafImport"
+binary_type="local"
+binary="pokeworld-saf-import.aar"
+
+[dependencies]
+local=[]
+remote=[]
+custom_maven_repos=[]
