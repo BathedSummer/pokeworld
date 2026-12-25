@@ -63,7 +63,7 @@
 - `BattleController` 在 UI 建好后创建 `battle_stage_3d.gd`，挂到 `BattleUi.get_stage_host()`（右侧 40%）。
 - `battle.start` 到达时调用 `stage.start_battle(state)`：按 `state.self_side.speciesId` / `state.opponent_side.speciesId` 调用 `LocalAssets.load_model()`；模型按包围盒高度归一化（我方 1.15 m、敌方 0.95 m）并居中落地；无模型时保留胶囊占位和 Label3D 名称。
 - 每条通过状态机校验的 `battle.event` 都会发出 `event_queued` 记录；舞台按顺序播放：`move` 冲刺 + 叫声、`damage` 抖动 + 飘字、`heal` 绿色恢复、`status` 提示、`switch` 换模型、`faint` 倒地、`end` 结算倒地（`run`/`capture` 不倒地）。`battle.end` 后舞台保持显示，结果面板关闭/清空时调用 `clear_stage()`。
-- 玩家模型：`gdscript/usum/usum_player.gd` 在 `_ready()` 末尾用 `LocalAssets.load_model("trainer")` 替换胶囊外观（1.62 m 归一化、底部对齐），失败则保留原胶囊；碰撞和移动逻辑不变。
+- 玩家模型：`gdscript/usum/usum_player.gd` 的 `_try_attach_local_model()` 只调用 `LocalAssets.load_player_model()` 加载自定义 GLB（`POKEWORLD_PLAYER_MODEL` / `playerModel` / `user://usum/player-model.glb`，1.62 m 归一化、底部对齐）；不自动使用 USUM 主角/训练家模型，失败或未配置时保留胶囊；碰撞和移动逻辑不变。
 - 素材根、模型槽位和限制见 [`gdscript/assets/README.md`](../assets/README.md)。
 
 ## 测试（全部在无服务端 headless 下可跑；E2E 需本地服务端）

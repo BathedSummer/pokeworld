@@ -1,7 +1,7 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
 > 当前阶段：**G3.5 完成（v3.4.0）：本地官方素材接入 + 3D 战斗舞台 · 下一阶段 G4 待规划**
-> 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
+> 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0.1，2026-12-26）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
 Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen7 sidecar。
@@ -23,40 +23,38 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 ## 仓库结构（按编程语言分目录）
 
 > 自 2026-12-25 起，**新代码按编程语言分目录**：GDScript → `gdscript/`，Java → `java/`，Python → `python/`，JavaScript/Node → `javascript/`。Godot 工程根仍是仓库根（`project.godot` 在根目录）。详见 [ADR-004](docs/usum/decisions/ADR-004-language-directories.md)。
-> legacy 代码（`scripts/{common,stage2,world}`、旧 `tests/`、`tools/`）冻结原位保留，不参与新目录规则。
+> 2026-12-26：旧丰缘 legacy 的 Godot 代码、场景、素材、测试、工具与数据已删除；`project.godot` 的 `run/main_scene` 为 `res://scenes/usum/usum_test.tscn`。历史文档仅作记录，旧路径不再可运行。
 
 ```text
-D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 client/）
-  project.godot                     Godot 4.8 主工程（保留 addons/godot_ai 与 M1 主场景）
+D:\Code\pokeworld-new-new\             ← 仓库根 = Godot 工程根（不迁 client/）
+  project.godot                     Godot 4.8 主工程（main_scene = usum_test.tscn）
+  icon.svg                         项目图标
   addons/                           godot_ai（Godot 4.8 AI-MCP 插件，不改）
+  android/plugins/                  G2 Android SAF 插件（AAR + .gdap）
   gdscript/                         GDScript 代码
     usum/                           [G1] USUM 地图加载、缓存读取、世界元数据
     net/                            [G2] WebSocket 客户端、消息编解码
-    assets/                         [G3.5] 本地官方素材读取（不入库素材本体）
+    android/                        [G2] Android SAF 包装脚本
+    assets/                         [G3.5] 本地素材读取（不入库素材本体）
     battle/                         [G3/G3.5] 战斗状态机、UI、3D 舞台与事件队列
     ui/                             [G2/G3] 登录 / 导入 / 战斗 / HUD
-    tests/                          [G1] 合成向量、Godot 冒烟、集成测试
+    tests/                          [G1/G2/G3] 冒烟、集成与战斗测试
   java/                             Java 代码
     importer/                       [G1/G2] 多模块导入器（usum-core / cli / android）
-    server/                         [G2] 服务端（WebSocket + SQLite）
+    server/                         [G2/G3] 服务端（WebSocket + SQLite + 战斗编排）
   javascript/                       JavaScript / Node.js 代码
     showdown-sidecar/               [G3] Showdown Gen7 规则适配
   python/                           Python 代码
     usum/                           探针、格式研究、一次性转换 spike
   scenes/                           Godot 场景资源（数据，非代码）
-    usum/                           [G1] usum_test.tscn 及后续正式入口
+    usum/                           [G1] usum_test.tscn（当前主场景）
     ui/                             [G2/G3]
-    littleroot/, stage2/            legacy（冻结）
-  data/usum/                        [G1] 映射表、内容表（不含 ROM 原始素材）
+  data/usum/                        [G1/G3] 映射表、内容表（不含 ROM 原始素材）
   shaders/usum/                     [G1] USUM 专用着色器（GDShader）
   protocol/                         [G0] 协议 v1 JSON Schema、样例、变更规则
-  scripts/                          legacy GDScript（common/, stage2/, world/ 冻结）
-  tests/                            legacy 测试（冻结）
-  tools/                            legacy 工具（assets/, littleroot/, world/ 冻结）
   docs/
     usum/                           方案、ADR、环境、团队、QA 报告
-    legacy/                         legacy 文档索引
-  _legacy/                          旧文件隔离区
+    legacy/                         legacy 文档索引（历史记录）
 ```
 
 ## 快速开始
@@ -65,27 +63,19 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 **注意**：启动 Godot 一律通过本会话的 `godot_*` 工具（`godot_run_project` / `godot_run_headless`），不要从 shell 直接跑 `godot --headless`（会因用户目录写入被沙箱拦截而 signal 11 崩溃）。
 
 ```powershell
-# 编辑器打开（项目根 D:\Code\pokeworld）
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64.exe' --editor --path 'D:\Code\pokeworld'
+# 编辑器打开（项目根 D:\Code\pokeworld-new）
+& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64.exe' --editor --path 'D:\Code\pokeworld-new'
 
 # 编辑器/主场景直接运行（D3D12 / Mobile 渲染）
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --path 'D:\Code\pokeworld'
+& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --path 'D:\Code\pokeworld-new'
 
 # 无头冒烟：主场景 30 帧
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokeworld' --quit-after 30
+& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokeworld-new' --quit-after 30
 ```
 
-`godot_run_headless` 等价调用示例：`project_path = D:\Code\pokeworld`，`scene = tests/m1_smoke.tscn`。
+`godot_run_headless` 等价调用示例：`project_path = D:\Code\pokeworld-new`，`scene = res://scenes/usum/usum_test.tscn`，`quit_after = 30`。
 
-### legacy 回归测试（旧丰缘 M1，只用于回归）
-
-| 套件 | 入口 | 结果（G0 基线） |
-|---|---|---|
-| 通用世界工具 | `res://tests/world_tools_smoke.tscn`（14 项） | PASS 14/14 |
-| M1 基线 + 集成 | `res://tests/m1_smoke.tscn`（49 项） | 48/49，已知失败 1 项（见 QA 基线） |
-| 未白镇物理探索 | `res://tests/littleroot_smoke.tscn`（35 项） | PASS 35/35 |
-
-命令：`godot_run_headless(project_path="D:\\Code\\pokeworld", scene="tests/m1_smoke.tscn")`。
+当前主场景就是 `res://scenes/usum/usum_test.tscn`（WASD/方向键移动，Shift 冲刺，滚轮缩放，E 交互，B 遇敌战斗，T 聊天）。
 
 ### G1 入口
 
@@ -117,7 +107,8 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 ### G3.5 入口（本地素材，不入库）
 
 - 素材读取：`gdscript/assets/local_assets.gd`；约定与映射见 [`gdscript/assets/README.md`](gdscript/assets/README.md)
-- 3D 战斗舞台：`gdscript/battle/battle_stage_3d.gd`；玩家外观替换：`gdscript/usum/usum_player.gd`
+- 3D 战斗舞台：`gdscript/battle/battle_stage_3d.gd`
+- 玩家外观：只从 `POKEWORLD_PLAYER_MODEL` / `user://usum/local-assets.json` 的 `playerModel` / `user://usum/player-model.glb` 加载自定义 GLB；不自动使用 USUM 主角模型，缺省为胶囊占位（`gdscript/usum/usum_player.gd`）
 - 素材根默认 `D:/Pokemon.onl/usum-local`，可用环境变量 `POKEWORLD_LOCAL_ASSETS` 或 `user://usum/local-assets.json` 覆盖；缺素材时自动回退胶囊占位
 - 本地验证：`res://gdscript/tests/battle/test_local_assets.tscn`；QA 记录 [`docs/usum/qa/g3-local-assets.md`](docs/usum/qa/g3-local-assets.md)
 - 本机独立查看器（仓库外）：`D:\Pokemon.onl\usum-local\godot-viewer`；本地解析/转换产物均在 `D:\Pokemon.onl\usum-local`
@@ -125,7 +116,7 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 
 ## 文档索引
 
-- [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0 项目规划（唯一执行版）
+- [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0.1 项目规划（唯一执行版）
 - [docs/usum/README.md](docs/usum/README.md) — USUM 文档总索引
 - [docs/usum/environment.md](docs/usum/environment.md) — 本机环境基线（已确认 / 缺口）
 - [docs/usum/team.md](docs/usum/team.md) — 角色、所有权、G1 分工、工作规则
@@ -137,13 +128,16 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - [docs/usum/battle/sidecar-protocol.md](docs/usum/battle/sidecar-protocol.md) — 服务端 ↔ Showdown sidecar 协议与事件归一化约定
 - `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
 - [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）
-- legacy 文档：`docs/m1-*.md`、`docs/stage2-*.md`、`docs/world-tools.md`、`docs/littleroot-*.md`（索引见 [docs/legacy/README.md](docs/legacy/README.md)）
+- legacy 文档（历史记录，旧路径不可运行）：`docs/m1-*.md`、`docs/stage2-*.md`、`docs/world-tools.md`、`docs/littleroot-*.md`（索引见 [docs/legacy/README.md](docs/legacy/README.md)）
 - 证据：`docs/usum/evidence/`（inventory）、`docs/evidence/`（legacy QA 日志）、`docs/screenshots/`（legacy 截图）
 
-## 操作（legacy M1，保留）
+## 角色、素材与动画约束（2026-12-26 追加）
 
-WASD / 方向键移动，Shift 奔跑。主场景 `res://scenes/main.tscn` 加载未白镇。
-详见 `docs/m1-architecture.md`。
+- **角色形象**：角色外观可自定义；**不使用 USUM 主角形象**（不导入、不展示、不复刻官方主角外观）。
+- **素材来源**：精灵图像、音效、UI 名称与文本可以使用其他世代的贴图、语音或 mod 资源，**不要求全部来自 USUM**；地图/场景仍以本机 USUM CCI 导入为默认来源。其他来源同样禁止把 ROM、官方提取物或 mod 原始素材提交进仓库。
+- **动画限制**：人物、精灵等需要**骨骼动画**的表现（3D 绑定、蒙皮、骨骼、3D 角色动画）**全部暂时不做**；后期统一用 **2D 像素 + 8 方向动画**解决。当前 3D 静态模型仅用于本地验证/占位。
+
+完整条款见 [docs/project-plan-v3.md](docs/project-plan-v3.md) 第 2.4 节。
 
 ## 禁止提交（硬规则）
 
@@ -155,11 +149,9 @@ WASD / 方向键移动，Shift 奔跑。主场景 `res://scenes/main.tscn` 加�
 ## 协作约定
 
 - 角色与所有权：[docs/usum/team.md](docs/usum/team.md)（Lead / Client-World / Client-Net / Importer / World-Convert / Server / Battle / QA）
-- 工作规则：文档先行、先契约后并行、小步合并、不跨所有权改文件、实现者不自批、证据优先、不污染仓库、不删旧成果。
+- 工作规则：文档先行、先契约后并行、小步合并、不跨所有权改文件、实现者不自批、证据优先、不污染仓库、不删旧成果（经负责人确认的 legacy 归档除外，历史保留在 git）。
 - 共享文件（`project.godot`、`protocol/`、`docs/project-plan-v3.md`、依赖版本）由 Lead 合并。
 
 ## 旧工程说明
 
-旧丰缘单机原型（M1 未白镇 / Stage 2）已冻结为 git 分支 `legacy/hoenn-v2.1` 与 tag `legacy-hoenn-v2.1`，基线提交 `2fac968`。
-其文档与代码保持原位，不再演进；仅复用 `scripts/common/world/` 等已测模块。未白镇主场景 `main.tscn` 仍可运行，作为回归资产。
-旧工作区 `D:\Code\pokemworld`（无 git）保留作归档；本仓库位于 `D:\Code\pokeworld`。
+旧丰缘单机原型（M1 未白镇 / Stage 2）的 Godot 代码、场景、素材、测试、工具与数据已于 2026-12-26 从当前工程删除；只保留历史文档与 git 历史（分支 `legacy/hoenn-v2.1`、tag `legacy-hoenn-v2.1`、基线提交 `2fac968`）。旧路径在 README 与 `docs/` 中仅作历史记录，不能再从当前工程运行。旧工作区 `D:\Code\pokemworld`（无 git）保留作归档。

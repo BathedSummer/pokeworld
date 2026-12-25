@@ -41,12 +41,13 @@
 | solgaleo | 索尔迦雷欧 | `solgaleo` | 10351 / 10352 |
 | necrozma | 奈克洛兹玛 | `necrozma` | 10432 / 10433 |
 
-训练家模型来自 CM GARC `a/2/0/0`（槽位 2/4/6/8/10/12 → `trainer_2`…`trainer_12`），玩家默认使用 `trainer` → `trainer_2`。
+训练家模型来自 CM GARC `a/2/0/0`（槽位 2/4/6/8/10/12 → `trainer_2`…`trainer_12`），仅作为本地可选素材；**玩家默认不使用 USUM 主角/训练家模型**。玩家外观由 `LocalAssets.load_player_model()` 加载自定义 GLB：`POKEWORLD_PLAYER_MODEL` 环境变量 → `user://usum/local-assets.json` 的 `playerModel`（绝对路径或素材根下相对路径）→ `user://usum/player-model.glb`；没有配置时保留胶囊占位（见项目规划 2.4）。
 **注意**：USUM 的模型槽位包含形态/性别/特典占位，不能写成 `1 + 9 * 全国图鉴号`。
 
 ## 运行时行为
 
-- `LocalAssets.load_model("pikachu")` 使用 `GLTFDocument.append_from_file` + `generate_scene`；模型自带的变换/AABB 由调用方归一化（战斗舞台按高度缩放，玩家按 1.62 m 归一化落地）。
+- `LocalAssets.load_model("pikachu")` 使用 `GLTFDocument.append_from_file` + `generate_scene`；模型自带的变换/AABB 由调用方归一化（战斗舞台按高度缩放）。
+- 玩家外观只通过 `load_player_model()` 加载自定义模型，按 1.62 m 归一化落地；不得自动套用 USUM 主角模型。
 - 缺模型、GLB 解析失败或缺目录时返回 null；战斗舞台回退胶囊占位，玩家保留胶囊，不中断游戏或测试。
 - `LocalAssets.cry_path(key)` 优先 `cry_<key>.wav`，否则回退 `c_0000.wav`（没有叫声时返回空串）。
 - `LocalAssets.load_text("species_zh")` 读取 `text/<name>.json`；缺失或非法 JSON 返回 null。

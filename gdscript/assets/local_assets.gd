@@ -146,7 +146,40 @@ static func display_name(value: Variant) -> String:
 
 ## 加载本地 GLB；调用方负责 add_child 与释放。没有素材或加载失败返回 null。
 static func load_model(value: Variant) -> Node3D:
-	var path := model_path(value)
+	return _load_glb(model_path(value))
+
+
+## 自定义玩家外观 GLB：不使用 USUM 主角模型，缺省回到胶囊占位。
+## 查找顺序：POKEWORLD_PLAYER_MODEL 环境变量 → 配置 `playerModel` →
+## 素材根下的相对路径 → `user://usum/player-model.glb`。
+static func player_model_path() -> String:
+	var env_value := OS.get_environment("POKEWORLD_PLAYER_MODEL").strip_edges()
+	if env_value != "" and FileAccess.file_exists(env_value):
+		return env_value
+	var config_value := ""
+	if FileAccess.file_exists(CONFIG_PATH):
+		var parsed: Variant = JSON.parse_string(_read_text(CONFIG_PATH))
+		if typeof(parsed) == TYPE_DICTIONARY:
+			config_value = str((parsed as Dictionary).get("playerModel", "")).strip_edges()
+	if config_value != "":
+		if FileAccess.file_exists(config_value):
+			return config_value
+		var base := base_dir()
+		if base != "":
+			var joined := base + "/" + config_value.trim_prefix("/")
+			if FileAccess.file_exists(joined):
+				return joined
+	if FileAccess.file_exists("user://usum/player-model.glb"):
+		return "user://usum/player-model.glb"
+	return ""
+
+
+## 加载自定义玩家外观；没有配置或加载失败返回 null。
+static func load_player_model() -> Node3D:
+	return _load_glb(player_model_path())
+
+
+static func _load_glb(path: String) -> Node3D:
 	if path == "" or not FileAccess.file_exists(path):
 		return null
 	var document := GLTFDocument.new()

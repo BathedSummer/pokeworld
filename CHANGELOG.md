@@ -3,6 +3,14 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3 / G3.5）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## 未发布 — 移除丰缘 legacy、切换主场景、追加素材与动画约束（2026-12-26）
+
+- **删除 Godot 工程中的旧丰缘内容**：`scenes/main.tscn`、`scenes/player.tscn`、`scenes/littleroot/`、`scripts/`、`assets/littleroot/`、`tests/`、`tools/`、`shaders/stage2/`、`data/world/`、`_legacy/` 及残留 `godot/`；历史文档与 git 历史保留。
+- **主场景**：`project.godot` 的 `run/main_scene` 改为 `res://scenes/usum/usum_test.tscn`；旧 M1/Stage 2 回归入口随之移除。
+- **规划手册（V3.0.1）**：三份规划副本同步新增 2.4 节硬约束——角色形象可自定义且不使用 USUM 主角形象；精灵图像/音效/UI 名称可使用其他世代贴图或 mod，不强制全部来自 USUM；人物/精灵的骨骼动画全部暂不做，后期用 2D 像素 + 8 方向动画。同步更新 ADR-001/002/004 与 README。
+- **代码同步**：`usum_player.gd` 不再自动加载 USUM 训练家/主角模型；改由 `LocalAssets.load_player_model()` 读取 `POKEWORLD_PLAYER_MODEL`、`playerModel` 配置或 `user://usum/player-model.glb`，缺省保留胶囊占位。
+- **不涉及**：协议、服务端、sidecar、战斗逻辑、素材本体（仍全部在仓库外）。
+
 ## v3.4.0 — G3.5 / Phase 3.5：本地官方素材接入 + 3D 战斗舞台（2026-12-26）
 
 **主线**：把本地解析/转换的 USUM 官方模型、贴图、文本、音频接入正式 Godot 工程，战斗从纯 UI 升级为 3D 舞台 + 简化事件演出，并用本地训练家模型替换玩家胶囊外观。**所有 ROM/keys/提取素材均只留在仓库外**（默认 `D:/Pokemon.onl/usum-local`），缺素材时完整回退占位；协议、服务端、sidecar 不改。G3.5 提交到 `feature/g3-local-assets`。

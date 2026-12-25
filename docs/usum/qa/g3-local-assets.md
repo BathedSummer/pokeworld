@@ -80,7 +80,7 @@ PC 每个物种占 9 个槽，但槽号不能由全国图鉴号直接推导（�
   --cci 'D:\Pokemon.onl\精灵宝可梦：究极之日.cci'
 ```
 
-训练家：`a/2/0/0` 槽位 2/4/6/8/10/12 → `trainer_2` … `trainer_12`，玩家默认使用 `trainer` → `trainer_2`。
+训练家：`a/2/0/0` 槽位 2/4/6/8/10/12 → `trainer_2` … `trainer_12`，仅作为可选素材；**玩家不使用 USUM 主角/训练家模型**。玩家外观改由自定义 GLB（`POKEWORLD_PLAYER_MODEL` / `playerModel` / `user://usum/player-model.glb`）提供，缺省为胶囊。
 
 转换产物：`models/<dir>/scene.glb` + `textures/` + `meta.json` + `conversion-report.json`；均为静态 GLB，无骨骼/蒙皮。转换器的 `scale=0.125` 固定比例会让模型整体尺寸偏大（例如 Pikachu 原始 AABB 高约 17.9 m），因此客户端必须按包围盒高度归一化后再展示。
 
@@ -99,7 +99,7 @@ PC 每个物种占 9 个槽，但槽号不能由全国图鉴号直接推导（�
 ## 7. 正式工程接入（G3.5）
 
 - 新增 `gdscript/assets/local_assets.gd`（根目录解析、映射、GLB/文本/叫声读取、失败回退）与 `gdscript/battle/battle_stage_3d.gd`（SubViewport 3D 舞台、模型归一化、事件演出）。
-- `gdscript/battle/battle_ui.gd` 增加右侧 `StageHost`（左侧 60% 为原面板）；`battle_controller.gd` 创建舞台、传递 `battle.start` 与 `event_queued`；`usum_player.gd` 用训练家 GLB 替换玩家胶囊外观（失败保留胶囊）。
+- `gdscript/battle/battle_ui.gd` 增加右侧 `StageHost`（左侧 60% 为原面板）；`battle_controller.gd` 创建舞台、传递 `battle.start` 与 `event_queued`；`usum_player.gd` 只加载自定义玩家 GLB（不使用 USUM 主角/训练家模型，缺省保留胶囊）。
 - 代码不写入任何素材；没有素材时测试仍可运行。
 
 实际回归（本机素材存在时；无素材回退由单元测试覆盖）：
@@ -114,7 +114,7 @@ PC 每个物种占 9 个槽，但槽号不能由全国图鉴号直接推导（�
 
 视觉验证（`screenshots/g35-*.png`，本地忽略）：
 
-- `g35-world.png`：真实缓存地图 area_3070 + 训练家模型外观。
+- `g35-world.png`：真实缓存地图 area_3070 + 训练家模型外观（G3.5 旧行为截图；2026-12-26 起玩家外观改为自定义 GLB，缺省为胶囊，截图仅作历史记录）。
 - `g35-battle.png`：右侧 3D 舞台显示 Pikachu vs Rattata，双方 HP 条与日志在左侧。
 - `g35-battle-event.png`：伤害事件后 HP/飘字/日志同步。
 - `g35-battle-end.png`：敌方倒下，左侧结果面板不遮挡 3D 舞台。
@@ -124,6 +124,6 @@ PC 每个物种占 9 个槽，但槽号不能由全国图鉴号直接推导（�
 1. 转换器只处理静态网格，UV 变换与采样器未应用；没有骨骼/蒙皮动画。G3.5 使用简化位移/抖动/飘字作为战斗演出。
 2. `species_zh.json` 私用区字符未映射；界面目前仍以 Showdown id（如 `pikachu`）为主，3D 标签使用中文表。
 3. 音频只验证了 BGM/ME 与部分 CWAV；BCSAR 编号未映射到官方音效名。
-4. 模型映射仅覆盖 10 个已核对物种 + 训练家槽位；其余物种回退胶囊占位。
+4. 模型映射仅覆盖 10 个已核对物种 + 训练家槽位（训练家模型仅可选，不用于玩家）；其余物种回退胶囊占位。
 5. 真实 Android 设备/APK 导出、SAF 全链路仍未验证（环境没有真机/AVD 与 Godot Android 导出模板）。
 6. 这些本地素材只用于本机验证；提交前必须 `git status` 确认未混入 ROM、GLB、WAV、JSON 或截图。

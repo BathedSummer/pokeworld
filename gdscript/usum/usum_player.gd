@@ -97,10 +97,10 @@ func _ready() -> void:
 	_try_attach_local_model()
 
 
-## G3.5：本地素材存在时用训练家 GLB 替换胶囊显示；碰撞体与移动逻辑完全不变。
-## 没有本地素材时保留胶囊，保证无 ROM 的环境仍可运行和测试。
+## 自定义玩家外观：只加载用户提供的 GLB，不使用 USUM 主角/训练家模型；
+## 没有配置时保留胶囊，碰撞体与移动逻辑完全不变。
 func _try_attach_local_model() -> void:
-	var model := LocalAssets.load_model("trainer")
+	var model := LocalAssets.load_player_model()
 	if model == null:
 		return
 	var pivot := Node3D.new()
