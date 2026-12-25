@@ -1,1 +1,17 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKioNCiAqIFVTVU0gQ0NJIOWvvOWFpeWZqOeahOWfuuW8guW4uOOAguaJgOacieWksei0pei3r+W+hOmDveaKm+WHuuacrOexu++8iOaIluWFtuWtkOexu++8ie+8jA0KICogbWVzc2FnZSDkuLrpnaLlkJHnlKjmiLfnmoTlj6/or7vkuK3mlofkv6Hmga/jgIINCiAqLw0KcHVibGljIGNsYXNzIFVzdW1FeGNlcHRpb24gZXh0ZW5kcyBSdW50aW1lRXhjZXB0aW9uIHsNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSAxTDsNCg0KICAgIHB1YmxpYyBVc3VtRXhjZXB0aW9uKFN0cmluZyBtZXNzYWdlKSB7DQogICAgICAgIHN1cGVyKG1lc3NhZ2UpOw0KICAgIH0NCg0KICAgIHB1YmxpYyBVc3VtRXhjZXB0aW9uKFN0cmluZyBtZXNzYWdlLCBUaHJvd2FibGUgY2F1c2UpIHsNCiAgICAgICAgc3VwZXIobWVzc2FnZSwgY2F1c2UpOw0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+/**
+ * USUM CCI 导入器的基异常。所有失败路径都抛出本类（或其子类），
+ * message 为面向用户的可读中文信息。
+ */
+public class UsumException extends RuntimeException {
+    private static final long serialVersionUID = 1L;
+
+    public UsumException(String message) {
+        super(message);
+    }
+
+    public UsumException(String message, Throwable cause) {
+        super(message, cause);
+    }
+}

@@ -1,1 +1,369 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsNCmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbTsNCmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHM7DQppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb25zOw0KaW1wb3J0IGphdmEudXRpbC5IYXNoU2V0Ow0KaW1wb3J0IGphdmEudXRpbC5NYXA7DQppbXBvcnQgamF2YS51dGlsLlNldDsNCmltcG9ydCBqYXZhLnV0aWwuU29ydGVkTWFwOw0KaW1wb3J0IGphdmEudXRpbC5UcmVlTWFwOw0KDQovKioNCiAqIFJvbUZTIOino+aekO+8iFVTVU0gQ0NJIOWGheeahCBSb21GU++8ieOAgg0KICoNCiAqIDxwPue7k+aehO+8iOW3suWvueecn+WuniBVU1VNIOmqjOivge+8ie+8mg0KICogPHVsPg0KICogICA8bGk+MHgwMO+8miJJVkZDIiDlpLTvvJsrNCDniYjmnKwgMHgxMDAwMO+8mys4IG1hc3RlciBoYXNoIOWkp+Wwj++8mysweDFDLysweDM0LysweDRDIOWQhOWxgiBibG9jayBsb2cy77ybDQogKiAgICAgICArMHg0NCBMZXZlbCAzIOaVsOaNru+8iOmAu+i+ke+8ieWkp+WwjzwvbGk+DQogKiAgIDxsaT5MZXZlbCAzIOWktO+8iOeJqeeQhuWBj+enuyA9IGFsaWduVXAoMHg2MCArIG1hc3Rlckhhc2hTaXplLCAxICZsdDsmbHQ7IEwxYmxvY2tMb2cyKe+8jFVTVU0g5Li6IDB4MTAwMO+8ie+8mg0KICogICAgICAgKzB4MDAg5aS06ZW/77ybKzB4MDQg55uu5b2V5ZOI5biM6KGo5YGP56e7L+mVv+W6pu+8mysweDBDIOebruW9leWFg+aVsOaNruWBj+enuy/plb/luqbvvJsrMHgxNCDmlofku7blk4jluIzooajvvJsNCiAqICAgICAgICsweDFDIOaWh+S7tuWFg+aVsOaNruWBj+enuy/plb/luqbvvJsrMHgyNCDmlofku7bmlbDmja7lgY/np7s8L2xpPg0KICogICA8bGk+55uu5b2V5YWD5pWw5o2u5p2h55uu77yadTMyIHBhcmVudCwgbmV4dFNpYmxpbmcsIGZpcnN0Q2hpbGQsIGZpcnN0RmlsZSwgbmV4dEhhc2gsIG5hbWVMZW7vvJvpmo/lkI4gVVRGLTE2TEUg5ZCN5a2X77ybDQogKiAgICAgICDmlofku7blhYPmlbDmja7mnaHnm67vvJp1MzIgY29udGFpbmluZ0RpciwgbmV4dFNpYmxpbmcsIHU2NCBkYXRhT2Zmc2V0LCB1NjQgc2l6ZSwgdTMyIG5leHRIYXNoLCB1MzIgbmFtZUxlbu+8m1VURi0xNkxFIOWQjeWtlzwvbGk+DQogKiAgIDxsaT7moLnnm67lvZXlnKjnm67lvZXlhYPmlbDmja7lgY/np7sgMO+8jOWQjeWtl+mVv+W6piAw77ybbmV4dFNpYmxpbmcvZmlyc3RDaGlsZC9maXJzdEZpbGUg55qEIDB4RkZGRkZGRkYg6KGo56S656m6PC9saT4NCiAqICAgPGxpPuaWh+S7tuaVsOaNruWfuuWdgO+8iOe7neWvue+8iT0gcm9tZnNPZmZzZXQgKyBsZXZlbDNPZmZzZXQgKyBmaWxlRGF0YU9mZnNldDwvbGk+DQogKiA8L3VsPg0KICovDQpwdWJsaWMgZmluYWwgY2xhc3MgUm9tRnMgew0KICAgIC8qKiDpk77ooajnu5PmnZ8v5peg5a2Q6aG55ZOo5YW144CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBsb25nIE5PTkUgPSAweEZGRkZGRkZGTDsNCg0KICAgIC8qKiDkuIDkuKogUm9tRlMg5paH5Lu277yacGF0aCDkuLrnm7jlr7kgUm9tRlMg5qC555qEICIvIiDliIbpmpTot6/lvoTvvIxvZmZzZXQg55u45a+55paH5Lu25pWw5o2u5Z+65Z2A44CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBGaWxlRW50cnkgew0KICAgICAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBwYXRoOw0KICAgICAgICBwcml2YXRlIGZpbmFsIGxvbmcgb2Zmc2V0Ow0KICAgICAgICBwcml2YXRlIGZpbmFsIGxvbmcgc2l6ZTsNCg0KICAgICAgICBGaWxlRW50cnkoU3RyaW5nIHBhdGgsIGxvbmcgb2Zmc2V0LCBsb25nIHNpemUpIHsNCiAgICAgICAgICAgIHRoaXMucGF0aCA9IHBhdGg7DQogICAgICAgICAgICB0aGlzLm9mZnNldCA9IG9mZnNldDsNCiAgICAgICAgICAgIHRoaXMuc2l6ZSA9IHNpemU7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgU3RyaW5nIHBhdGgoKSB7DQogICAgICAgICAgICByZXR1cm4gcGF0aDsNCiAgICAgICAgfQ0KDQogICAgICAgIC8qKiDnm7jlr7kgUm9tRlMg5paH5Lu25pWw5o2u5Z+65Z2A55qE5YGP56e744CCICovDQogICAgICAgIHB1YmxpYyBsb25nIG9mZnNldCgpIHsNCiAgICAgICAgICAgIHJldHVybiBvZmZzZXQ7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgbG9uZyBzaXplKCkgew0KICAgICAgICAgICAgcmV0dXJuIHNpemU7DQogICAgICAgIH0NCg0KICAgICAgICBAT3ZlcnJpZGUNCiAgICAgICAgcHVibGljIFN0cmluZyB0b1N0cmluZygpIHsNCiAgICAgICAgICAgIHJldHVybiBwYXRoICsgIiAoIiArIHNpemUgKyAiIOWtl+iKgiBAKyIgKyBvZmZzZXQgKyAiKSI7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZpbmFsIEJ5dGVTb3VyY2Ugc3JjOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyByb21mc09mZnNldDsNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgcm9tZnNTaXplOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBsZXZlbDNPZmZzZXQ7DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIGRhdGFPZmZzZXQ7DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIGZpbGVEYXRhQmFzZTsNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgZmlsZURhdGFTaXplOw0KICAgIHByaXZhdGUgZmluYWwgU29ydGVkTWFwPFN0cmluZywgRmlsZUVudHJ5PiBmaWxlczsNCg0KICAgIHByaXZhdGUgUm9tRnMoQnl0ZVNvdXJjZSBzcmMsIGxvbmcgcm9tZnNPZmZzZXQsIGxvbmcgcm9tZnNTaXplLCBsb25nIGxldmVsM09mZnNldCwgbG9uZyBkYXRhT2Zmc2V0LA0KICAgICAgICAgICAgICAgICAgbG9uZyBmaWxlRGF0YUJhc2UsIGxvbmcgZmlsZURhdGFTaXplLCBTb3J0ZWRNYXA8U3RyaW5nLCBGaWxlRW50cnk+IGZpbGVzKSB7DQogICAgICAgIHRoaXMuc3JjID0gc3JjOw0KICAgICAgICB0aGlzLnJvbWZzT2Zmc2V0ID0gcm9tZnNPZmZzZXQ7DQogICAgICAgIHRoaXMucm9tZnNTaXplID0gcm9tZnNTaXplOw0KICAgICAgICB0aGlzLmxldmVsM09mZnNldCA9IGxldmVsM09mZnNldDsNCiAgICAgICAgdGhpcy5kYXRhT2Zmc2V0ID0gZGF0YU9mZnNldDsNCiAgICAgICAgdGhpcy5maWxlRGF0YUJhc2UgPSBmaWxlRGF0YUJhc2U7DQogICAgICAgIHRoaXMuZmlsZURhdGFTaXplID0gZmlsZURhdGFTaXplOw0KICAgICAgICB0aGlzLmZpbGVzID0gZmlsZXM7DQogICAgfQ0KDQogICAgLyoqIOino+aekOS9jeS6jiByb21mc09mZnNldO+8iOe7neWvueWBj+enu++8ieOAgeWkp+WwjyByb21mc1NpemUg55qEIFJvbUZTIOWMuuWfn+OAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgUm9tRnMgcGFyc2UoQnl0ZVNvdXJjZSBzcmMsIGxvbmcgcm9tZnNPZmZzZXQsIGxvbmcgcm9tZnNTaXplKSB7DQogICAgICAgIGlmIChyb21mc09mZnNldCA8IDAgfHwgcm9tZnNTaXplIDwgMHgxMDAgfHwgcm9tZnNPZmZzZXQgPiBzcmMuc2l6ZSgpIHx8IHJvbWZzU2l6ZSA+IHNyYy5zaXplKCkgLSByb21mc09mZnNldCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMg6IyD5Zu05peg5pWI77ya5YGP56e7IDB4IiArIExvbmcudG9IZXhTdHJpbmcoTWF0aC5tYXgoMCwgcm9tZnNPZmZzZXQpKQ0KICAgICAgICAgICAgICAgICAgICArICLvvIzlpKflsI8gIiArIHJvbWZzU2l6ZSArICLvvIzplZzlg4/lpKflsI8gIiArIHNyYy5zaXplKCkgKyAiIOWtl+iKgiIpOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBpdmZjID0gc3JjLnJlYWRGdWxseShyb21mc09mZnNldCwgMHg2MCk7DQogICAgICAgIGlmICghKGl2ZmNbMF0gPT0gJ0knICYmIGl2ZmNbMV0gPT0gJ1YnICYmIGl2ZmNbMl0gPT0gJ0YnICYmIGl2ZmNbM10gPT0gJ0MnKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigi5LiN5pivIFJvbUZT77ya5YGP56e7IDB4IiArIExvbmcudG9IZXhTdHJpbmcocm9tZnNPZmZzZXQpICsgIiDlpITprZTmlbDkuLogXCIiDQogICAgICAgICAgICAgICAgICAgICsgQnl0ZXMuYXNjaWkoaXZmYywgMCwgNCkgKyAiXCLvvIzmnJ/mnJsgXCJJVkZDXCIiKTsNCiAgICAgICAgfQ0KICAgICAgICBsb25nIHZlcnNpb24gPSBCeXRlcy51MzJsZShpdmZjLCA0KTsNCiAgICAgICAgaWYgKHZlcnNpb24gIT0gMHgxMDAwMEwpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIuS4jeaUr+aMgeeahCBSb21GUyBJVkZDIOeJiOacrO+8mjB4IiArIExvbmcudG9IZXhTdHJpbmcodmVyc2lvbikgKyAi77yI5pyf5pybIDB4MTAwMDDvvIkiKTsNCiAgICAgICAgfQ0KICAgICAgICBsb25nIG1hc3Rlckhhc2hTaXplID0gQnl0ZXMudTMybGUoaXZmYywgOCk7DQogICAgICAgIGludCBsMUJsb2NrTG9nMiA9IChpbnQpIEJ5dGVzLnUzMmxlKGl2ZmMsIDB4MUMpOw0KICAgICAgICBpbnQgbDNCbG9ja0xvZzIgPSAoaW50KSBCeXRlcy51MzJsZShpdmZjLCAweDRDKTsNCiAgICAgICAgbG9uZyBsZXZlbDNTaXplID0gQnl0ZXMudTY0bGUoaXZmYywgMHg0NCk7DQogICAgICAgIGludCBibG9ja0xvZzIgPSAobDFCbG9ja0xvZzIgPj0gOSAmJiBsMUJsb2NrTG9nMiA8PSAyMCkgPyBsMUJsb2NrTG9nMiA6IDEyOw0KICAgICAgICBsb25nIGxldmVsM09mZnNldCA9IEJ5dGVzLmFsaWduVXAoMHg2MCArIG1hc3Rlckhhc2hTaXplLCAxTCA8PCBibG9ja0xvZzIpOw0KICAgICAgICBpZiAobGV2ZWwzU2l6ZSA8IDB4MjggfHwgbGV2ZWwzT2Zmc2V0ID4gcm9tZnNTaXplIHx8IGxldmVsM1NpemUgPiByb21mc1NpemUgLSBsZXZlbDNPZmZzZXQpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOeahCBMZXZlbCAzIOWMuuWfn+i2heWHuiBSb21GUyDojIPlm7TvvJpMZXZlbDMg5YGP56e7IDB4IiArIExvbmcudG9IZXhTdHJpbmcobGV2ZWwzT2Zmc2V0KQ0KICAgICAgICAgICAgICAgICAgICArICLvvIxMZXZlbDMg5aSn5bCPIDB4IiArIExvbmcudG9IZXhTdHJpbmcobGV2ZWwzU2l6ZSkgKyAi77yMUm9tRlMg5aSn5bCPIDB4IiArIExvbmcudG9IZXhTdHJpbmcocm9tZnNTaXplKQ0KICAgICAgICAgICAgICAgICAgICArICLvvIhibG9ja0xvZzI9IiArIGwzQmxvY2tMb2cyICsgIu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBsMyA9IHNyYy5yZWFkRnVsbHkocm9tZnNPZmZzZXQgKyBsZXZlbDNPZmZzZXQsIDB4MjgpOw0KICAgICAgICBsb25nIGhlYWRlckxlbiA9IEJ5dGVzLnUzMmxlKGwzLCAwKTsNCiAgICAgICAgaWYgKGhlYWRlckxlbiA8IDB4MjgpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIExldmVsIDMg5aS06ZW/5bqm5peg5pWI77yaIiArIGhlYWRlckxlbiArICLvvIjoh7PlsJEgMHgyOO+8iSIpOw0KICAgICAgICB9DQogICAgICAgIGxvbmcgZGlyTWV0YU9mZiA9IEJ5dGVzLnUzMmxlKGwzLCAweDBDKTsNCiAgICAgICAgbG9uZyBkaXJNZXRhTGVuID0gQnl0ZXMudTMybGUobDMsIDB4MTApOw0KICAgICAgICBsb25nIGZpbGVNZXRhT2ZmID0gQnl0ZXMudTMybGUobDMsIDB4MUMpOw0KICAgICAgICBsb25nIGZpbGVNZXRhTGVuID0gQnl0ZXMudTMybGUobDMsIDB4MjApOw0KICAgICAgICBsb25nIGZpbGVEYXRhT2ZmID0gQnl0ZXMudTMybGUobDMsIDB4MjQpOw0KICAgICAgICByZXF1aXJlUmFuZ2UoZGlyTWV0YU9mZiwgZGlyTWV0YUxlbiwgbGV2ZWwzU2l6ZSwgIlJvbUZTIOebruW9leWFg+aVsOaNruihqCIpOw0KICAgICAgICByZXF1aXJlUmFuZ2UoZmlsZU1ldGFPZmYsIGZpbGVNZXRhTGVuLCBsZXZlbDNTaXplLCAiUm9tRlMg5paH5Lu25YWD5pWw5o2u6KGoIik7DQogICAgICAgIGlmIChmaWxlRGF0YU9mZiA+IGxldmVsM1NpemUpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOaWh+S7tuaVsOaNruWBj+enu+i2heWHuiBMZXZlbCAz77yaMHgiICsgTG9uZy50b0hleFN0cmluZyhmaWxlRGF0YU9mZikNCiAgICAgICAgICAgICAgICAgICAgKyAiID4gMHgiICsgTG9uZy50b0hleFN0cmluZyhsZXZlbDNTaXplKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGRpck1ldGFMZW4gPiBJbnRlZ2VyLk1BWF9WQUxVRSAtIDggfHwgZmlsZU1ldGFMZW4gPiBJbnRlZ2VyLk1BWF9WQUxVRSAtIDgpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOWFg+aVsOaNruihqOi/h+Wkp++8muebruW9lSAiICsgZGlyTWV0YUxlbiArICIg5a2X6IqC77yM5paH5Lu2ICIgKyBmaWxlTWV0YUxlbiArICIg5a2X6IqCIik7DQogICAgICAgIH0NCiAgICAgICAgYnl0ZVtdIGRpck1ldGEgPSBzcmMucmVhZEZ1bGx5KHJvbWZzT2Zmc2V0ICsgbGV2ZWwzT2Zmc2V0ICsgZGlyTWV0YU9mZiwgKGludCkgZGlyTWV0YUxlbik7DQogICAgICAgIGJ5dGVbXSBmaWxlTWV0YSA9IHNyYy5yZWFkRnVsbHkocm9tZnNPZmZzZXQgKyBsZXZlbDNPZmZzZXQgKyBmaWxlTWV0YU9mZiwgKGludCkgZmlsZU1ldGFMZW4pOw0KICAgICAgICBpZiAoZGlyTWV0YS5sZW5ndGggPCAweDE4KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJSb21GUyDnm67lvZXlhYPmlbDmja7ooajov4fnn63vvJroh7PlsJHpnIDopoHmoLnnm67lvZXmnaHnm67vvIgweDE4IOWtl+iKgu+8ie+8jOWunumZhSAiICsgZGlyTWV0YS5sZW5ndGggKyAiIOWtl+iKgiIpOw0KICAgICAgICB9DQoNCiAgICAgICAgV2Fsa2VyIHdhbGtlciA9IG5ldyBXYWxrZXIoZGlyTWV0YSwgZmlsZU1ldGEsIGxldmVsM1NpemUsIGZpbGVEYXRhT2ZmKTsNCiAgICAgICAgd2Fsa2VyLndhbGsoMCwgIiIsIDApOw0KDQogICAgICAgIGxvbmcgZGF0YU9mZnNldCA9IGxldmVsM09mZnNldCArIGZpbGVEYXRhT2ZmOw0KICAgICAgICBsb25nIGZpbGVEYXRhQmFzZSA9IHJvbWZzT2Zmc2V0ICsgZGF0YU9mZnNldDsNCiAgICAgICAgbG9uZyBmaWxlRGF0YVNpemUgPSBsZXZlbDNTaXplIC0gZmlsZURhdGFPZmY7DQogICAgICAgIHJldHVybiBuZXcgUm9tRnMoc3JjLCByb21mc09mZnNldCwgcm9tZnNTaXplLCBsZXZlbDNPZmZzZXQsIGRhdGFPZmZzZXQsIGZpbGVEYXRhQmFzZSwgZmlsZURhdGFTaXplLA0KICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnVubW9kaWZpYWJsZVNvcnRlZE1hcCh3YWxrZXIuZmlsZXMpKTsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIHJlcXVpcmVSYW5nZShsb25nIG9mZiwgbG9uZyBsZW4sIGxvbmcgbGltaXQsIFN0cmluZyB3aGF0KSB7DQogICAgICAgIGlmIChvZmYgPCAwIHx8IGxlbiA8IDAgfHwgb2ZmID4gbGltaXQgfHwgbGVuID4gbGltaXQgLSBvZmYpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24od2hhdCArICIg6LaF5Ye6IExldmVsIDMg5Yy65Z+f77ya5YGP56e7IDB4IiArIExvbmcudG9IZXhTdHJpbmcob2ZmKQ0KICAgICAgICAgICAgICAgICAgICArICLvvIzplb/luqYgMHgiICsgTG9uZy50b0hleFN0cmluZyhsZW4pICsgIu+8jOS4iumZkCAweCIgKyBMb25nLnRvSGV4U3RyaW5nKGxpbWl0KSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgcmVhZE5hbWUoYnl0ZVtdIHRhYmxlLCBsb25nIG5hbWVPZmYsIGxvbmcgbmFtZUxlbiwgU3RyaW5nIHdoYXQsIGxvbmcgZW50cnlPZmZzZXQpIHsNCiAgICAgICAgaWYgKG5hbWVMZW4gPCAwIHx8IG5hbWVMZW4gPiAweDEwMDApIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTICIgKyB3aGF0ICsgIuWQjemVv+W6puaXoOaViO+8miIgKyBuYW1lTGVuICsgIu+8iOadoeebruWBj+enuyAiICsgZW50cnlPZmZzZXQgKyAi77yJIik7DQogICAgICAgIH0NCiAgICAgICAgaWYgKChuYW1lTGVuICYgMSkgIT0gMCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMgIiArIHdoYXQgKyAi5ZCN55qEIFVURi0xNiDlrZfoioLplb/luqbkuI3mmK/lgbbmlbDvvJoiICsgbmFtZUxlbiArICLvvIjmnaHnm67lgY/np7sgIiArIGVudHJ5T2Zmc2V0ICsgIu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIGlmIChuYW1lT2ZmIDwgMCB8fCBuYW1lT2ZmID4gdGFibGUubGVuZ3RoIHx8IG5hbWVMZW4gPiB0YWJsZS5sZW5ndGggLSBuYW1lT2ZmKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJSb21GUyAiICsgd2hhdCArICLlkI3otoXlh7rlhYPmlbDmja7ooajvvJrlgY/np7sgIiArIG5hbWVPZmYgKyAiIOmVv+W6piAiICsgbmFtZUxlbg0KICAgICAgICAgICAgICAgICAgICArICLvvIjmnaHnm67lgY/np7sgIiArIGVudHJ5T2Zmc2V0ICsgIu+8jOihqOmVvyAiICsgdGFibGUubGVuZ3RoICsgIu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIFN0cmluZyBzID0gbmV3IFN0cmluZyh0YWJsZSwgKGludCkgbmFtZU9mZiwgKGludCkgbmFtZUxlbiwgU3RhbmRhcmRDaGFyc2V0cy5VVEZfMTZMRSk7DQogICAgICAgIGlmIChzLmluZGV4T2YoJ1wwJykgPj0gMCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMgIiArIHdoYXQgKyAi5ZCN5YyF5ZCrIE5VTCDlrZfnrKbvvIjmnaHnm67lgY/np7sgIiArIGVudHJ5T2Zmc2V0ICsgIu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIGlmIChzLmluZGV4T2YoJy8nKSA+PSAwIHx8IHMuaW5kZXhPZignXFwnKSA+PSAwKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJSb21GUyAiICsgd2hhdCArICLlkI3ljIXlkKvot6/lvoTliIbpmpTnrKbvvJpcIiIgKyBzICsgIlwi77yI5p2h55uu5YGP56e7ICIgKyBlbnRyeU9mZnNldCArICLvvIkiKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gczsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBjbGFzcyBXYWxrZXIgew0KICAgICAgICBwcml2YXRlIGZpbmFsIGJ5dGVbXSBkaXJNZXRhOw0KICAgICAgICBwcml2YXRlIGZpbmFsIGJ5dGVbXSBmaWxlTWV0YTsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBsb25nIGxldmVsM1NpemU7DQogICAgICAgIHByaXZhdGUgZmluYWwgbG9uZyBmaWxlRGF0YU9mZjsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBTb3J0ZWRNYXA8U3RyaW5nLCBGaWxlRW50cnk+IGZpbGVzID0gbmV3IFRyZWVNYXA8PigpOw0KICAgICAgICBwcml2YXRlIGZpbmFsIFNldDxMb25nPiBkaXJWaXNpdGVkID0gbmV3IEhhc2hTZXQ8PigpOw0KICAgICAgICBwcml2YXRlIGZpbmFsIFNldDxMb25nPiBmaWxlVmlzaXRlZCA9IG5ldyBIYXNoU2V0PD4oKTsNCg0KICAgICAgICBXYWxrZXIoYnl0ZVtdIGRpck1ldGEsIGJ5dGVbXSBmaWxlTWV0YSwgbG9uZyBsZXZlbDNTaXplLCBsb25nIGZpbGVEYXRhT2ZmKSB7DQogICAgICAgICAgICB0aGlzLmRpck1ldGEgPSBkaXJNZXRhOw0KICAgICAgICAgICAgdGhpcy5maWxlTWV0YSA9IGZpbGVNZXRhOw0KICAgICAgICAgICAgdGhpcy5sZXZlbDNTaXplID0gbGV2ZWwzU2l6ZTsNCiAgICAgICAgICAgIHRoaXMuZmlsZURhdGFPZmYgPSBmaWxlRGF0YU9mZjsNCiAgICAgICAgfQ0KDQogICAgICAgIHZvaWQgd2Fsayhsb25nIGRpck9mZnNldCwgU3RyaW5nIHByZWZpeCwgaW50IGRlcHRoKSB7DQogICAgICAgICAgICBpZiAoZGVwdGggPiA2NCkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOebruW9leWxgue6p+i/h+a3se+8iD42NO+8ie+8jOeWkeS8vOebruW9leagkeWtmOWcqOeOr++8muebruW9leWBj+enuyAiICsgZGlyT2Zmc2V0KTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmICghZGlyVmlzaXRlZC5hZGQoZGlyT2Zmc2V0KSkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOebruW9leagkeWtmOWcqOeOr+aIlumHjeWkjeW8leeUqO+8muebruW9leWBj+enuyAiICsgZGlyT2Zmc2V0KTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChkaXJPZmZzZXQgPCAwIHx8IGRpck9mZnNldCA+IGRpck1ldGEubGVuZ3RoIC0gMHgxOCkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOebruW9leadoeebruWBj+enu+i2iueVjO+8miIgKyBkaXJPZmZzZXQgKyAi77yI55uu5b2V5YWD5pWw5o2u6KGoICIgKyBkaXJNZXRhLmxlbmd0aCArICIg5a2X6IqC77yJIik7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpbnQgcCA9IChpbnQpIGRpck9mZnNldDsNCiAgICAgICAgICAgIGxvbmcgZmlyc3RDaGlsZCA9IEJ5dGVzLnUzMmxlKGRpck1ldGEsIHAgKyA4KTsNCiAgICAgICAgICAgIGxvbmcgZmlyc3RGaWxlID0gQnl0ZXMudTMybGUoZGlyTWV0YSwgcCArIDB4MEMpOw0KICAgICAgICAgICAgbG9uZyBuYW1lTGVuID0gQnl0ZXMudTMybGUoZGlyTWV0YSwgcCArIDB4MTQpOw0KICAgICAgICAgICAgU3RyaW5nIG93biA9IHJlYWROYW1lKGRpck1ldGEsIGRpck9mZnNldCArIDB4MTgsIG5hbWVMZW4sICLnm67lvZUiLCBkaXJPZmZzZXQpOw0KICAgICAgICAgICAgU3RyaW5nIHBhdGg7DQogICAgICAgICAgICBpZiAoZGlyT2Zmc2V0ID09IDApIHsNCiAgICAgICAgICAgICAgICBwYXRoID0gcHJlZml4Ow0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBpZiAob3duLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJSb21GUyDpnZ7moLnnm67lvZXlkI3kuLrnqbrvvIjnm67lvZXlgY/np7sgIiArIGRpck9mZnNldCArICLvvIkiKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgcGF0aCA9IHByZWZpeC5pc0VtcHR5KCkgPyBvd24gOiBwcmVmaXggKyAiLyIgKyBvd247DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIGxvbmcgZiA9IGZpcnN0RmlsZTsNCiAgICAgICAgICAgIHdoaWxlIChmICE9IE5PTkUpIHsNCiAgICAgICAgICAgICAgICBpZiAoZiA8IDAgfHwgZiA+IGZpbGVNZXRhLmxlbmd0aCAtIDB4MjApIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMg5paH5Lu25p2h55uu5YGP56e76LaK55WM77yaIiArIGYgKyAi77yI5paH5Lu25YWD5pWw5o2u6KGoICIgKyBmaWxlTWV0YS5sZW5ndGggKyAiIOWtl+iKgu+8iSIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpZiAoIWZpbGVWaXNpdGVkLmFkZChmKSkgew0KICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJSb21GUyDmlofku7bpk77ooajlrZjlnKjnjq/miJbph43lpI3lvJXnlKjvvJrmlofku7bmnaHnm67lgY/np7sgIiArIGYpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpbnQgZnAgPSAoaW50KSBmOw0KICAgICAgICAgICAgICAgIGxvbmcgbmV4dCA9IEJ5dGVzLnUzMmxlKGZpbGVNZXRhLCBmcCArIDQpOw0KICAgICAgICAgICAgICAgIGxvbmcgZGF0YU9mZiA9IEJ5dGVzLnU2NGxlKGZpbGVNZXRhLCBmcCArIDgpOw0KICAgICAgICAgICAgICAgIGxvbmcgc2l6ZSA9IEJ5dGVzLnU2NGxlKGZpbGVNZXRhLCBmcCArIDB4MTApOw0KICAgICAgICAgICAgICAgIGxvbmcgZmxlbiA9IEJ5dGVzLnUzMmxlKGZpbGVNZXRhLCBmcCArIDB4MUMpOw0KICAgICAgICAgICAgICAgIFN0cmluZyBmbiA9IHJlYWROYW1lKGZpbGVNZXRhLCBmICsgMHgyMCwgZmxlbiwgIuaWh+S7tiIsIGYpOw0KICAgICAgICAgICAgICAgIGlmIChmbi5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMg5paH5Lu25ZCN5Li656m677yI5paH5Lu25p2h55uu5YGP56e7ICIgKyBmICsgIu+8iSIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBTdHJpbmcgZnVsbCA9IHBhdGguaXNFbXB0eSgpID8gZm4gOiBwYXRoICsgIi8iICsgZm47DQogICAgICAgICAgICAgICAgbG9uZyBhdmFpbCA9IGxldmVsM1NpemUgLSBmaWxlRGF0YU9mZjsNCiAgICAgICAgICAgICAgICBpZiAoZGF0YU9mZiA8IDAgfHwgc2l6ZSA8IDAgfHwgZGF0YU9mZiA+IGF2YWlsIHx8IHNpemUgPiBhdmFpbCAtIGRhdGFPZmYpIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMg5paH5Lu25pWw5o2u6LaF5Ye6IExldmVsIDMg5pWw5o2u5Yy677yaIiArIGZ1bGwgKyAi77yI5YGP56e7ICIgKyBkYXRhT2ZmDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKyAi77yM5aSn5bCPICIgKyBzaXplICsgIu+8jOaVsOaNruWMuiAiICsgYXZhaWwgKyAiIOWtl+iKgu+8iSIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBGaWxlRW50cnkgcHJldiA9IGZpbGVzLnB1dChmdWxsLCBuZXcgRmlsZUVudHJ5KGZ1bGwsIGRhdGFPZmYsIHNpemUpKTsNCiAgICAgICAgICAgICAgICBpZiAocHJldiAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOi3r+W+hOmHjeWkje+8mlwiIiArIGZ1bGwgKyAiXCLvvIjmlofku7bmnaHnm67lgY/np7sgIiArIGYgKyAi77yJIik7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGYgPSBuZXh0Ow0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBsb25nIGMgPSBmaXJzdENoaWxkOw0KICAgICAgICAgICAgd2hpbGUgKGMgIT0gTk9ORSkgew0KICAgICAgICAgICAgICAgIGlmIChjIDwgMCB8fCBjID4gZGlyTWV0YS5sZW5ndGggLSAweDE4KSB7DQogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIlJvbUZTIOebruW9leadoeebruWBj+enu+i2iueVjO+8miIgKyBjICsgIu+8iOebruW9leWFg+aVsOaNruihqCAiICsgZGlyTWV0YS5sZW5ndGggKyAiIOWtl+iKgu+8iSIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBsb25nIGNOZXh0ID0gQnl0ZXMudTMybGUoZGlyTWV0YSwgKGludCkgYyArIDQpOw0KICAgICAgICAgICAgICAgIHdhbGsoYywgcGF0aCwgZGVwdGggKyAxKTsNCiAgICAgICAgICAgICAgICBjID0gY05leHQ7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDlsIbnlKjmiLfnu5nnmoTot6/lvoTop4TojIPljJbkuLogUm9tRlMg55u45a+56Lev5b6E77ya5Y+N5pac5p2g6L2sIC/jgIHljrvmjonlvIDlpLTnu5PlsL7nmoQgL+OAgeWQiOW5tui/nue7reeahCAv44CCDQogICAgICog5L6L77yaIlxhLy8wXDgvNi8iIOKGkiAiYS8wLzgvNiLvvJsiLyIg5oiWICIiIOKGkiAiIu+8iOague+8ieOAgg0KICAgICAqLw0KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIG5vcm1hbGl6ZVBhdGgoU3RyaW5nIHBhdGgpIHsNCiAgICAgICAgaWYgKHBhdGggPT0gbnVsbCkgew0KICAgICAgICAgICAgcmV0dXJuICIiOw0KICAgICAgICB9DQogICAgICAgIFN0cmluZyBwID0gcGF0aC5yZXBsYWNlKCdcXCcsICcvJyk7DQogICAgICAgIFN0cmluZ0J1aWxkZXIgc2IgPSBuZXcgU3RyaW5nQnVpbGRlcihwLmxlbmd0aCgpKTsNCiAgICAgICAgaW50IHN0YXJ0ID0gMDsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPD0gcC5sZW5ndGgoKTsgaSsrKSB7DQogICAgICAgICAgICBpZiAoaSA9PSBwLmxlbmd0aCgpIHx8IHAuY2hhckF0KGkpID09ICcvJykgew0KICAgICAgICAgICAgICAgIGlmIChpID4gc3RhcnQpIHsNCiAgICAgICAgICAgICAgICAgICAgaWYgKHNiLmxlbmd0aCgpID4gMCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgc2IuYXBwZW5kKCcvJyk7DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgc2IuYXBwZW5kKHAsIHN0YXJ0LCBpKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgc3RhcnQgPSBpICsgMTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKTsNCiAgICB9DQoNCiAgICAvKiog5YWo6YOo5paH5Lu277yI5oyJ6Lev5b6E6Ieq54S25o6S5bqP77yM6Lev5b6E5b2i5aaCICJhLzAvOC82Iu+8m+agueebruW9leaWh+S7tuayoeacieWJjee8gO+8ieOAgiAqLw0KICAgIHB1YmxpYyBTb3J0ZWRNYXA8U3RyaW5nLCBGaWxlRW50cnk+IGZpbGVzKCkgew0KICAgICAgICByZXR1cm4gZmlsZXM7DQogICAgfQ0KDQogICAgcHVibGljIGludCBmaWxlQ291bnQoKSB7DQogICAgICAgIHJldHVybiBmaWxlcy5zaXplKCk7DQogICAgfQ0KDQogICAgLyoqIOaMiei3r+W+hOafpeaJvu+8m+S4jeWtmOWcqOi/lOWbniBudWxs44CCICovDQogICAgcHVibGljIEZpbGVFbnRyeSBmaWxlKFN0cmluZyBwYXRoKSB7DQogICAgICAgIHJldHVybiBmaWxlcy5nZXQobm9ybWFsaXplUGF0aChwYXRoKSk7DQogICAgfQ0KDQogICAgLyoqIOaMiei3r+W+hOafpeaJvu+8m+S4jeWtmOWcqOaKmyB7QGxpbmsgRW50cnlOb3RGb3VuZEV4Y2VwdGlvbn3jgIIgKi8NCiAgICBwdWJsaWMgRmlsZUVudHJ5IHJlcXVpcmVGaWxlKFN0cmluZyBwYXRoKSB7DQogICAgICAgIFN0cmluZyBwID0gbm9ybWFsaXplUGF0aChwYXRoKTsNCiAgICAgICAgRmlsZUVudHJ5IGUgPSBmaWxlcy5nZXQocCk7DQogICAgICAgIGlmIChlID09IG51bGwpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBFbnRyeU5vdEZvdW5kRXhjZXB0aW9uKCJSb21GUyDkuK3kuI3lrZjlnKjot6/lvoTvvJpcIiIgKyBwYXRoICsgIlwi77yI5YWxICIgKyBmaWxlcy5zaXplKCkgKyAiIOS4quaWh+S7tu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBlOw0KICAgIH0NCg0KICAgIC8qKiDor7vlj5bmlofku7blhoXlrrnvvIjmnIkgaW50IOS4iumZkO+8mui2heWkp+aWh+S7tuivt+eUqCBjb3B5VG/vvInjgIIgKi8NCiAgICBwdWJsaWMgYnl0ZVtdIHJlYWQoRmlsZUVudHJ5IGUpIHsNCiAgICAgICAgaWYgKGUuc2l6ZSA+IEludGVnZXIuTUFYX1ZBTFVFIC0gOCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIuaWh+S7tui/h+Wkp++8iCIgKyBlLnNpemUgKyAiIOWtl+iKgu+8ie+8jOS4jeiDveaVtOS9k+ivu+WFpeWGheWtmO+8miIgKyBlLnBhdGggKyAi77yb6K+35L2/55SoIGNvcHlUbyDmtYHlvI/lhpnlh7oiKTsNCiAgICAgICAgfQ0KICAgICAgICBieXRlW10gZGF0YSA9IG5ldyBieXRlWyhpbnQpIGUuc2l6ZV07DQogICAgICAgIGlmIChlLnNpemUgPiAwKSB7DQogICAgICAgICAgICBzcmMucmVhZEZ1bGx5KGZpbGVEYXRhQmFzZSArIGUub2Zmc2V0LCBkYXRhLCAwLCAoaW50KSBlLnNpemUpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBkYXRhOw0KICAgIH0NCg0KICAgIC8qKiDmtYHlvI/lhpnlh7rmlofku7blhoXlrrnvvIgxIE1pQiDnvJPlhrLvvInjgIIgKi8NCiAgICBwdWJsaWMgdm9pZCBjb3B5VG8oRmlsZUVudHJ5IGUsIE91dHB1dFN0cmVhbSBvdXQpIHRocm93cyBJT0V4Y2VwdGlvbiB7DQogICAgICAgIGxvbmcgcmVtYWluaW5nID0gZS5zaXplOw0KICAgICAgICBsb25nIHBvcyA9IGZpbGVEYXRhQmFzZSArIGUub2Zmc2V0Ow0KICAgICAgICBieXRlW10gYnVmID0gbmV3IGJ5dGVbMSA8PCAyMF07DQogICAgICAgIHdoaWxlIChyZW1haW5pbmcgPiAwKSB7DQogICAgICAgICAgICBpbnQgbiA9IChpbnQpIE1hdGgubWluKGJ1Zi5sZW5ndGgsIHJlbWFpbmluZyk7DQogICAgICAgICAgICBzcmMucmVhZEZ1bGx5KHBvcywgYnVmLCAwLCBuKTsNCiAgICAgICAgICAgIG91dC53cml0ZShidWYsIDAsIG4pOw0KICAgICAgICAgICAgcG9zICs9IG47DQogICAgICAgICAgICByZW1haW5pbmcgLT0gbjsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIHJvbWZzT2Zmc2V0KCkgew0KICAgICAgICByZXR1cm4gcm9tZnNPZmZzZXQ7DQogICAgfQ0KDQogICAgcHVibGljIGxvbmcgcm9tZnNTaXplKCkgew0KICAgICAgICByZXR1cm4gcm9tZnNTaXplOw0KICAgIH0NCg0KICAgIC8qKiBMZXZlbCAzIOWktOWcqCBSb21GUyDlhoXnmoTniannkIblgY/np7vvvIhVU1VNID0gMHgxMDAw77yJ44CCICovDQogICAgcHVibGljIGxvbmcgbGV2ZWwzT2Zmc2V0KCkgew0KICAgICAgICByZXR1cm4gbGV2ZWwzT2Zmc2V0Ow0KICAgIH0NCg0KICAgIC8qKiDmlofku7bmlbDmja7ln7rlnYDnm7jlr7kgUm9tRlMg6LW354K555qE5YGP56e777yIVVNVTSA9IDB4RDQyMO+8ieOAgiAqLw0KICAgIHB1YmxpYyBsb25nIGRhdGFPZmZzZXQoKSB7DQogICAgICAgIHJldHVybiBkYXRhT2Zmc2V0Ow0KICAgIH0NCg0KICAgIC8qKiDmlofku7bmlbDmja7ln7rlnYDnmoTnu53lr7nlgY/np7vvvIhVU1VNID0gMHg2NEU0MjDvvInjgIIgKi8NCiAgICBwdWJsaWMgbG9uZyBmaWxlRGF0YUJhc2UoKSB7DQogICAgICAgIHJldHVybiBmaWxlRGF0YUJhc2U7DQogICAgfQ0KDQogICAgcHVibGljIGxvbmcgZmlsZURhdGFTaXplKCkgew0KICAgICAgICByZXR1cm4gZmlsZURhdGFTaXplOw0KICAgIH0NCg0KICAgIC8qKiDkvpvlhoXpg6jor4rmlq3vvJrmupDlrZfoioLmupDjgIIgKi8NCiAgICBCeXRlU291cmNlIHNvdXJjZSgpIHsNCiAgICAgICAgcmV0dXJuIHNyYzsNCiAgICB9DQoNCiAgICBAT3ZlcnJpZGUNCiAgICBwdWJsaWMgU3RyaW5nIHRvU3RyaW5nKCkgew0KICAgICAgICByZXR1cm4gIlJvbUZzKG9mZnNldD0weCIgKyBMb25nLnRvSGV4U3RyaW5nKHJvbWZzT2Zmc2V0KSArICIsIHNpemU9IiArIHJvbWZzU2l6ZQ0KICAgICAgICAgICAgICAgICsgIiwgZmlsZXM9IiArIGZpbGVzLnNpemUoKSArICIsIGRhdGFPZmZzZXQ9MHgiICsgTG9uZy50b0hleFN0cmluZyhkYXRhT2Zmc2V0KSArICIpIjsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+import java.io.IOException;
+import java.io.OutputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+import java.util.SortedMap;
+import java.util.TreeMap;
+
+/**
+ * RomFS 解析（USUM CCI 内的 RomFS）。
+ *
+ * <p>结构（已对真实 USUM 验证）：
+ * <ul>
+ *   <li>0x00："IVFC" 头；+4 版本 0x10000；+8 master hash 大小；+0x1C/+0x34/+0x4C 各层 block log2；
+ *       +0x44 Level 3 数据（逻辑）大小</li>
+ *   <li>Level 3 头（物理偏移 = alignUp(0x60 + masterHashSize, 1 &lt;&lt; L1blockLog2)，USUM 为 0x1000）：
+ *       +0x00 头长；+0x04 目录哈希表偏移/长度；+0x0C 目录元数据偏移/长度；+0x14 文件哈希表；
+ *       +0x1C 文件元数据偏移/长度；+0x24 文件数据偏移</li>
+ *   <li>目录元数据条目：u32 parent, nextSibling, firstChild, firstFile, nextHash, nameLen；随后 UTF-16LE 名字；
+ *       文件元数据条目：u32 containingDir, nextSibling, u64 dataOffset, u64 size, u32 nextHash, u32 nameLen；UTF-16LE 名字</li>
+ *   <li>根目录在目录元数据偏移 0，名字长度 0；nextSibling/firstChild/firstFile 的 0xFFFFFFFF 表示空</li>
+ *   <li>文件数据基址（绝对）= romfsOffset + level3Offset + fileDataOffset</li>
+ * </ul>
+ */
+public final class RomFs {
+    /** 链表结束/无子项哨兵。 */
+    public static final long NONE = 0xFFFFFFFFL;
+
+    /** 一个 RomFS 文件：path 为相对 RomFS 根的 "/" 分隔路径，offset 相对文件数据基址。 */
+    public static final class FileEntry {
+        private final String path;
+        private final long offset;
+        private final long size;
+
+        FileEntry(String path, long offset, long size) {
+            this.path = path;
+            this.offset = offset;
+            this.size = size;
+        }
+
+        public String path() {
+            return path;
+        }
+
+        /** 相对 RomFS 文件数据基址的偏移。 */
+        public long offset() {
+            return offset;
+        }
+
+        public long size() {
+            return size;
+        }
+
+        @Override
+        public String toString() {
+            return path + " (" + size + " 字节 @+" + offset + ")";
+        }
+    }
+
+    private final ByteSource src;
+    private final long romfsOffset;
+    private final long romfsSize;
+    private final long level3Offset;
+    private final long dataOffset;
+    private final long fileDataBase;
+    private final long fileDataSize;
+    private final SortedMap<String, FileEntry> files;
+
+    private RomFs(ByteSource src, long romfsOffset, long romfsSize, long level3Offset, long dataOffset,
+                  long fileDataBase, long fileDataSize, SortedMap<String, FileEntry> files) {
+        this.src = src;
+        this.romfsOffset = romfsOffset;
+        this.romfsSize = romfsSize;
+        this.level3Offset = level3Offset;
+        this.dataOffset = dataOffset;
+        this.fileDataBase = fileDataBase;
+        this.fileDataSize = fileDataSize;
+        this.files = files;
+    }
+
+    /** 解析位于 romfsOffset（绝对偏移）、大小 romfsSize 的 RomFS 区域。 */
+    public static RomFs parse(ByteSource src, long romfsOffset, long romfsSize) {
+        if (romfsOffset < 0 || romfsSize < 0x100 || romfsOffset > src.size() || romfsSize > src.size() - romfsOffset) {
+            throw new FormatException("RomFS 范围无效：偏移 0x" + Long.toHexString(Math.max(0, romfsOffset))
+                    + "，大小 " + romfsSize + "，镜像大小 " + src.size() + " 字节");
+        }
+        byte[] ivfc = src.readFully(romfsOffset, 0x60);
+        if (!(ivfc[0] == 'I' && ivfc[1] == 'V' && ivfc[2] == 'F' && ivfc[3] == 'C')) {
+            throw new FormatException("不是 RomFS：偏移 0x" + Long.toHexString(romfsOffset) + " 处魔数为 \""
+                    + Bytes.ascii(ivfc, 0, 4) + "\"，期望 \"IVFC\"");
+        }
+        long version = Bytes.u32le(ivfc, 4);
+        if (version != 0x10000L) {
+            throw new FormatException("不支持的 RomFS IVFC 版本：0x" + Long.toHexString(version) + "（期望 0x10000）");
+        }
+        long masterHashSize = Bytes.u32le(ivfc, 8);
+        int l1BlockLog2 = (int) Bytes.u32le(ivfc, 0x1C);
+        int l3BlockLog2 = (int) Bytes.u32le(ivfc, 0x4C);
+        long level3Size = Bytes.u64le(ivfc, 0x44);
+        int blockLog2 = (l1BlockLog2 >= 9 && l1BlockLog2 <= 20) ? l1BlockLog2 : 12;
+        long level3Offset = Bytes.alignUp(0x60 + masterHashSize, 1L << blockLog2);
+        if (level3Size < 0x28 || level3Offset > romfsSize || level3Size > romfsSize - level3Offset) {
+            throw new FormatException("RomFS 的 Level 3 区域超出 RomFS 范围：Level3 偏移 0x" + Long.toHexString(level3Offset)
+                    + "，Level3 大小 0x" + Long.toHexString(level3Size) + "，RomFS 大小 0x" + Long.toHexString(romfsSize)
+                    + "（blockLog2=" + l3BlockLog2 + "）");
+        }
+        byte[] l3 = src.readFully(romfsOffset + level3Offset, 0x28);
+        long headerLen = Bytes.u32le(l3, 0);
+        if (headerLen < 0x28) {
+            throw new FormatException("RomFS Level 3 头长度无效：" + headerLen + "（至少 0x28）");
+        }
+        long dirMetaOff = Bytes.u32le(l3, 0x0C);
+        long dirMetaLen = Bytes.u32le(l3, 0x10);
+        long fileMetaOff = Bytes.u32le(l3, 0x1C);
+        long fileMetaLen = Bytes.u32le(l3, 0x20);
+        long fileDataOff = Bytes.u32le(l3, 0x24);
+        requireRange(dirMetaOff, dirMetaLen, level3Size, "RomFS 目录元数据表");
+        requireRange(fileMetaOff, fileMetaLen, level3Size, "RomFS 文件元数据表");
+        if (fileDataOff > level3Size) {
+            throw new FormatException("RomFS 文件数据偏移超出 Level 3：0x" + Long.toHexString(fileDataOff)
+                    + " > 0x" + Long.toHexString(level3Size));
+        }
+        if (dirMetaLen > Integer.MAX_VALUE - 8 || fileMetaLen > Integer.MAX_VALUE - 8) {
+            throw new FormatException("RomFS 元数据表过大：目录 " + dirMetaLen + " 字节，文件 " + fileMetaLen + " 字节");
+        }
+        byte[] dirMeta = src.readFully(romfsOffset + level3Offset + dirMetaOff, (int) dirMetaLen);
+        byte[] fileMeta = src.readFully(romfsOffset + level3Offset + fileMetaOff, (int) fileMetaLen);
+        if (dirMeta.length < 0x18) {
+            throw new FormatException("RomFS 目录元数据表过短：至少需要根目录条目（0x18 字节），实际 " + dirMeta.length + " 字节");
+        }
+
+        Walker walker = new Walker(dirMeta, fileMeta, level3Size, fileDataOff);
+        walker.walk(0, "", 0);
+
+        long dataOffset = level3Offset + fileDataOff;
+        long fileDataBase = romfsOffset + dataOffset;
+        long fileDataSize = level3Size - fileDataOff;
+        return new RomFs(src, romfsOffset, romfsSize, level3Offset, dataOffset, fileDataBase, fileDataSize,
+                Collections.unmodifiableSortedMap(walker.files));
+    }
+
+    private static void requireRange(long off, long len, long limit, String what) {
+        if (off < 0 || len < 0 || off > limit || len > limit - off) {
+            throw new FormatException(what + " 超出 Level 3 区域：偏移 0x" + Long.toHexString(off)
+                    + "，长度 0x" + Long.toHexString(len) + "，上限 0x" + Long.toHexString(limit));
+        }
+    }
+
+    private static String readName(byte[] table, long nameOff, long nameLen, String what, long entryOffset) {
+        if (nameLen < 0 || nameLen > 0x1000) {
+            throw new FormatException("RomFS " + what + "名长度无效：" + nameLen + "（条目偏移 " + entryOffset + "）");
+        }
+        if ((nameLen & 1) != 0) {
+            throw new FormatException("RomFS " + what + "名的 UTF-16 字节长度不是偶数：" + nameLen + "（条目偏移 " + entryOffset + "）");
+        }
+        if (nameOff < 0 || nameOff > table.length || nameLen > table.length - nameOff) {
+            throw new FormatException("RomFS " + what + "名超出元数据表：偏移 " + nameOff + " 长度 " + nameLen
+                    + "（条目偏移 " + entryOffset + "，表长 " + table.length + "）");
+        }
+        String s = new String(table, (int) nameOff, (int) nameLen, StandardCharsets.UTF_16LE);
+        if (s.indexOf('\0') >= 0) {
+            throw new FormatException("RomFS " + what + "名包含 NUL 字符（条目偏移 " + entryOffset + "）");
+        }
+        if (s.indexOf('/') >= 0 || s.indexOf('\\') >= 0) {
+            throw new FormatException("RomFS " + what + "名包含路径分隔符：\"" + s + "\"（条目偏移 " + entryOffset + "）");
+        }
+        return s;
+    }
+
+    private static final class Walker {
+        private final byte[] dirMeta;
+        private final byte[] fileMeta;
+        private final long level3Size;
+        private final long fileDataOff;
+        private final SortedMap<String, FileEntry> files = new TreeMap<>();
+        private final Set<Long> dirVisited = new HashSet<>();
+        private final Set<Long> fileVisited = new HashSet<>();
+
+        Walker(byte[] dirMeta, byte[] fileMeta, long level3Size, long fileDataOff) {
+            this.dirMeta = dirMeta;
+            this.fileMeta = fileMeta;
+            this.level3Size = level3Size;
+            this.fileDataOff = fileDataOff;
+        }
+
+        void walk(long dirOffset, String prefix, int depth) {
+            if (depth > 64) {
+                throw new FormatException("RomFS 目录层级过深（>64），疑似目录树存在环：目录偏移 " + dirOffset);
+            }
+            if (!dirVisited.add(dirOffset)) {
+                throw new FormatException("RomFS 目录树存在环或重复引用：目录偏移 " + dirOffset);
+            }
+            if (dirOffset < 0 || dirOffset > dirMeta.length - 0x18) {
+                throw new FormatException("RomFS 目录条目偏移越界：" + dirOffset + "（目录元数据表 " + dirMeta.length + " 字节）");
+            }
+            int p = (int) dirOffset;
+            long firstChild = Bytes.u32le(dirMeta, p + 8);
+            long firstFile = Bytes.u32le(dirMeta, p + 0x0C);
+            long nameLen = Bytes.u32le(dirMeta, p + 0x14);
+            String own = readName(dirMeta, dirOffset + 0x18, nameLen, "目录", dirOffset);
+            String path;
+            if (dirOffset == 0) {
+                path = prefix;
+            } else {
+                if (own.isEmpty()) {
+                    throw new FormatException("RomFS 非根目录名为空（目录偏移 " + dirOffset + "）");
+                }
+                path = prefix.isEmpty() ? own : prefix + "/" + own;
+            }
+
+            long f = firstFile;
+            while (f != NONE) {
+                if (f < 0 || f > fileMeta.length - 0x20) {
+                    throw new FormatException("RomFS 文件条目偏移越界：" + f + "（文件元数据表 " + fileMeta.length + " 字节）");
+                }
+                if (!fileVisited.add(f)) {
+                    throw new FormatException("RomFS 文件链表存在环或重复引用：文件条目偏移 " + f);
+                }
+                int fp = (int) f;
+                long next = Bytes.u32le(fileMeta, fp + 4);
+                long dataOff = Bytes.u64le(fileMeta, fp + 8);
+                long size = Bytes.u64le(fileMeta, fp + 0x10);
+                long flen = Bytes.u32le(fileMeta, fp + 0x1C);
+                String fn = readName(fileMeta, f + 0x20, flen, "文件", f);
+                if (fn.isEmpty()) {
+                    throw new FormatException("RomFS 文件名为空（文件条目偏移 " + f + "）");
+                }
+                String full = path.isEmpty() ? fn : path + "/" + fn;
+                long avail = level3Size - fileDataOff;
+                if (dataOff < 0 || size < 0 || dataOff > avail || size > avail - dataOff) {
+                    throw new FormatException("RomFS 文件数据超出 Level 3 数据区：" + full + "（偏移 " + dataOff
+                            + "，大小 " + size + "，数据区 " + avail + " 字节）");
+                }
+                FileEntry prev = files.put(full, new FileEntry(full, dataOff, size));
+                if (prev != null) {
+                    throw new FormatException("RomFS 路径重复：\"" + full + "\"（文件条目偏移 " + f + "）");
+                }
+                f = next;
+            }
+
+            long c = firstChild;
+            while (c != NONE) {
+                if (c < 0 || c > dirMeta.length - 0x18) {
+                    throw new FormatException("RomFS 目录条目偏移越界：" + c + "（目录元数据表 " + dirMeta.length + " 字节）");
+                }
+                long cNext = Bytes.u32le(dirMeta, (int) c + 4);
+                walk(c, path, depth + 1);
+                c = cNext;
+            }
+        }
+    }
+
+    /**
+     * 将用户给的路径规范化为 RomFS 相对路径：反斜杠转 /、去掉开头结尾的 /、合并连续的 /。
+     * 例："\a//0\8/6/" → "a/0/8/6"；"/" 或 "" → ""（根）。
+     */
+    public static String normalizePath(String path) {
+        if (path == null) {
+            return "";
+        }
+        String p = path.replace('\\', '/');
+        StringBuilder sb = new StringBuilder(p.length());
+        int start = 0;
+        for (int i = 0; i <= p.length(); i++) {
+            if (i == p.length() || p.charAt(i) == '/') {
+                if (i > start) {
+                    if (sb.length() > 0) {
+                        sb.append('/');
+                    }
+                    sb.append(p, start, i);
+                }
+                start = i + 1;
+            }
+        }
+        return sb.toString();
+    }
+
+    /** 全部文件（按路径自然排序，路径形如 "a/0/8/6"；根目录文件没有前缀）。 */
+    public SortedMap<String, FileEntry> files() {
+        return files;
+    }
+
+    public int fileCount() {
+        return files.size();
+    }
+
+    /** 按路径查找；不存在返回 null。 */
+    public FileEntry file(String path) {
+        return files.get(normalizePath(path));
+    }
+
+    /** 按路径查找；不存在抛 {@link EntryNotFoundException}。 */
+    public FileEntry requireFile(String path) {
+        String p = normalizePath(path);
+        FileEntry e = files.get(p);
+        if (e == null) {
+            throw new EntryNotFoundException("RomFS 中不存在路径：\"" + path + "\"（共 " + files.size() + " 个文件）");
+        }
+        return e;
+    }
+
+    /** 读取文件内容（有 int 上限：超大文件请用 copyTo）。 */
+    public byte[] read(FileEntry e) {
+        if (e.size > Integer.MAX_VALUE - 8) {
+            throw new UsumException("文件过大（" + e.size + " 字节），不能整体读入内存：" + e.path + "；请使用 copyTo 流式写出");
+        }
+        byte[] data = new byte[(int) e.size];
+        if (e.size > 0) {
+            src.readFully(fileDataBase + e.offset, data, 0, (int) e.size);
+        }
+        return data;
+    }
+
+    /** 流式写出文件内容（1 MiB 缓冲）。 */
+    public void copyTo(FileEntry e, OutputStream out) throws IOException {
+        long remaining = e.size;
+        long pos = fileDataBase + e.offset;
+        byte[] buf = new byte[1 << 20];
+        while (remaining > 0) {
+            int n = (int) Math.min(buf.length, remaining);
+            src.readFully(pos, buf, 0, n);
+            out.write(buf, 0, n);
+            pos += n;
+            remaining -= n;
+        }
+    }
+
+    public long romfsOffset() {
+        return romfsOffset;
+    }
+
+    public long romfsSize() {
+        return romfsSize;
+    }
+
+    /** Level 3 头在 RomFS 内的物理偏移（USUM = 0x1000）。 */
+    public long level3Offset() {
+        return level3Offset;
+    }
+
+    /** 文件数据基址相对 RomFS 起点的偏移（USUM = 0xD420）。 */
+    public long dataOffset() {
+        return dataOffset;
+    }
+
+    /** 文件数据基址的绝对偏移（USUM = 0x64E420）。 */
+    public long fileDataBase() {
+        return fileDataBase;
+    }
+
+    public long fileDataSize() {
+        return fileDataSize;
+    }
+
+    /** 供内部诊断：源字节源。 */
+    ByteSource source() {
+        return src;
+    }
+
+    @Override
+    public String toString() {
+        return "RomFs(offset=0x" + Long.toHexString(romfsOffset) + ", size=" + romfsSize
+                + ", files=" + files.size() + ", dataOffset=0x" + Long.toHexString(dataOffset) + ")";
+    }
+}

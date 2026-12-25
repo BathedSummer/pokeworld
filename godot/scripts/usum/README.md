@@ -1,1 +1,18 @@
-IyBzY3JpcHRzL3VzdW0g4oCUIFVTVU0g5Zyw5Zu+5Yqg6L29IC8g57yT5a2Y6K+75Y+WIC8g5LiW55WM5a6i5oi356uv77yIRzHvvIxDbGllbnQtV29ybGQg5Li75YaZ77yJDQoNCuW9kuWxnu+8mkNsaWVudC1Xb3JsZOOAgkcxIOS6pOS7mO+8mg0KDQotIGB1c3VtX3Rlc3QuZ2Rg77yI5oiW5Zy65pmv5qC56ISa5pys77yJ77yaYHJlczovL3NjZW5lcy91c3VtL3VzdW1fdGVzdC50c2NuYCDnmoQgMi41RCDkuJbnlYzlhaXlj6PjgIINCi0g55u45py677ya6YCP6KeG55u45py677yM5Zu65a6a5L+v6KeG77yIeWF3IDQ1wrAgLyBwaXRjaCA0MMKwIC8gRk9WIDMwwrDvvInvvIzmlK/mjIHnvKnmlL7vvIhGT1YgMjTigJM0MMKwIOaIlui3neemu+e8qeaUvu+8jEcxIOWbuuWumumAieS4gOenjeW5tuWGmea1i+ivle+8ie+8jOS4jeiHqueUseaXi+i9rO+8m+W5s+a7kei3n+maj+eOqeWutuOAgg0KLSDnjqnlrrbvvJrog7blm4rljaDkvY3vvIjljYrlvoQv6auY5bqm5bi46YeP5YaZ5YWl6ISa5pys5LiO5rWL6K+V77yJ77yMV0FTRC/mlrnlkJHplK4gKyDmiYvmn4Tlt6bmkYfmnYbvvIznm7jmnLrnm7jlr7nmlrnlkJHvvIzlhavmlrnlkJHlvZLkuIDljJbvvJvkuI3lgZrot7Pot4Mv5pSA54isL+a4uOazs+OAgg0KLSDooYzotbDvvJrln7rkuo4gR29kb3Qg54mp55CG77yIQ2hhcmFjdGVyQm9keTNE77yJ5LiO56Kw5pKe77yb5Z2h5bqmL+WPsOmYtumZkOWItuOAgeawtOWfn+mYu+aMoe+8iOadpeiHqiB3YWxrYWJsZSAvIGNvbGxpc2lvbiDmlbDmja7miJbljaDkvY3liKTlrprvvInjgIINCi0g6YGu5oyh77ya55u45py64oaS546p5a625bCE57q/L+eQg+S9k+ajgOa1i++8m+WRveS4remBruaMoeeJqeaXtuS4tOaXtumAj+aYjuaIliBjdXRhd2F577yM56Kw5pKe5L2T5L+d5oyB5ZCv55So44CCDQotIOe8k+WtmOivu+WPlu+8muS7jiBgdXNlcjovL3VzdW0vbWFwcy88bWFwSWQ+L2Ag6K+75Y+WIGBzY2VuZS5nbHRmfHNjZW5lLmdsYmDvvIhgR0xURkRvY3VtZW50YCAvIGBQYWNrZWRTY2VuZWAg5Yqg6L2977yJ44CBYG1ldGEuanNvbmDjgIFgY29sbGlzaW9uLmpzb25g44CBYHdhbGthYmxlLmpzb25g77yb5pSv5oyB57y655yB5Y2g5L2N5Zyw5Zu+5Lul5L6/5pegIENDSSDnjq/looPot5HmtYvor5XjgIINCi0g5Y+M5Zu+6aKE5Yqg6L2977ya6KeBIEcxLTTvvIjlhoXpg6jkuI3liIflnLrmma/vvJvpgrvlm77lkI7lj7DpooTliqDovb0gKyAwLjXigJMxcyDmt6HlhaUv6ZWc5aS05o6o56e777yM5LiN6buR5bGP77yJ44CCDQoNCue6puWumu+8mg0KDQotIOWcsOWbvuaYvuekuuWQjeS4jeehrOe8luegge+8jOWPliBgbWV0YS5qc29uYCDnmoQgYGRpc3BsYXlOYW1lYOOAgg0KLSDkuI3mlLkgYHNjcmlwdHMvY29tbW9uL2DjgIFgc2NyaXB0cy9zdGFnZTIvYOOAgWBzY3JpcHRzL3dvcmxkL2DvvIhsZWdhY3kg5Ya757uT77yJ77yb5Y+v6ZiF6K+75Lul55CG6Kej5pen5qih5Z2X77yM5L2G5paw5LiW55WM5Luj56CB6Ieq5YyF5ZCr44CCDQotIOa1i+ivle+8mmB0ZXN0cy91c3VtL3VzdW1fd29ybGRfc21va2UuZ2R8dHNjbmDvvIjnlLEgQ2xpZW50LVdvcmxkIOi1t+iNie+8jFFBIOWkjeeUqO+8ieOAgg0KLSDlkK/liqjlv4XpobvotbAgYGdvZG90XypgIOW3peWFt++8jOS4jeebtOaOpeeUqCBzaGVsbCDot5EgZ29kb3TjgIINCg==
+# scripts/usum — USUM 地图加载 / 缓存读取 / 世界客户端（G1，Client-World 主写）
+
+归属：Client-World。G1 交付：
+
+- `usum_test.gd`（或场景根脚本）：`res://scenes/usum/usum_test.tscn` 的 2.5D 世界入口。
+- 相机：透视相机，固定俯视（yaw 45° / pitch 40° / FOV 30°），支持缩放（FOV 24–40° 或距离缩放，G1 固定选一种并写测试），不自由旋转；平滑跟随玩家。
+- 玩家：胶囊占位（半径/高度常量写入脚本与测试），WASD/方向键 + 手柄左摇杆，相机相对方向，八方向归一化；不做跳跃/攀爬/游泳。
+- 行走：基于 Godot 物理（CharacterBody3D）与碰撞；坡度/台阶限制、水域阻挡（来自 walkable / collision 数据或占位判定）。
+- 遮挡：相机→玩家射线/球体检测；命中遮挡物时临时透明或 cutaway，碰撞体保持启用。
+- 缓存读取：从 `user://usum/maps/<mapId>/` 读取 `scene.gltf|scene.glb`（`GLTFDocument` / `PackedScene` 加载）、`meta.json`、`collision.json`、`walkable.json`；支持缺省占位地图以便无 CCI 环境跑测试。
+- 双图预加载：见 G1-4（内部不切场景；邻图后台预加载 + 0.5–1s 淡入/镜头推移，不黑屏）。
+
+约定：
+
+- 地图显示名不硬编码，取 `meta.json` 的 `displayName`。
+- 不改 `scripts/common/`、`scripts/stage2/`、`scripts/world/`（legacy 冻结）；可阅读以理解旧模块，但新世界代码自包含。
+- 测试：`tests/usum/usum_world_smoke.gd|tscn`（由 Client-World 起草，QA 复用）。
+- 启动必须走 `godot_*` 工具，不直接用 shell 跑 godot。

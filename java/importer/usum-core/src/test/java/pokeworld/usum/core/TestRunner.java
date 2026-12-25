@@ -1,1 +1,118 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsNCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOw0KaW1wb3J0IGphdmEudXRpbC5MaXN0Ow0KDQovKiog5p6B566A6Ieq56CU5pat6KiAIHJ1bm5lcu+8iOS4jeS+nei1liBKVW5pdO+8ieOAguavj+S4qiB0ZXN0IOaNleiOtyBUaHJvd2FibGUg6K6w5Li6IEZBSUwg5bm257un57ut44CCICovDQpwdWJsaWMgZmluYWwgY2xhc3MgVGVzdFJ1bm5lciB7DQoNCiAgICBARnVuY3Rpb25hbEludGVyZmFjZQ0KICAgIHB1YmxpYyBpbnRlcmZhY2UgQm9keSB7DQogICAgICAgIHZvaWQgcnVuKCkgdGhyb3dzIEV4Y2VwdGlvbjsNCiAgICB9DQoNCiAgICBwcml2YXRlIGludCBwYXNzZWQ7DQogICAgcHJpdmF0ZSBpbnQgZmFpbGVkOw0KICAgIHByaXZhdGUgZmluYWwgTGlzdDxTdHJpbmc+IGZhaWx1cmVzID0gbmV3IEFycmF5TGlzdDw+KCk7DQoNCiAgICBwdWJsaWMgdm9pZCB0ZXN0KFN0cmluZyBuYW1lLCBCb2R5IGJvZHkpIHsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGJvZHkucnVuKCk7DQogICAgICAgICAgICBwYXNzZWQrKzsNCiAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiICBQQVNTICAiICsgbmFtZSk7DQogICAgICAgIH0gY2F0Y2ggKFRocm93YWJsZSB0KSB7DQogICAgICAgICAgICBmYWlsZWQrKzsNCiAgICAgICAgICAgIFN0cmluZyBtc2cgPSB0LmdldENsYXNzKCkuZ2V0U2ltcGxlTmFtZSgpICsgIjogIiArIHQuZ2V0TWVzc2FnZSgpOw0KICAgICAgICAgICAgZmFpbHVyZXMuYWRkKG5hbWUgKyAiIOKAlCAiICsgbXNnKTsNCiAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiICBGQUlMICAiICsgbmFtZSArICIg4oCUICIgKyBtc2cpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIGludCBwYXNzZWQoKSB7DQogICAgICAgIHJldHVybiBwYXNzZWQ7DQogICAgfQ0KDQogICAgcHVibGljIGludCBmYWlsZWQoKSB7DQogICAgICAgIHJldHVybiBmYWlsZWQ7DQogICAgfQ0KDQogICAgcHVibGljIExpc3Q8U3RyaW5nPiBmYWlsdXJlcygpIHsNCiAgICAgICAgcmV0dXJuIGZhaWx1cmVzOw0KICAgIH0NCg0KICAgIHB1YmxpYyB2b2lkIHByaW50U3VtbWFyeSgpIHsNCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCk7DQogICAgICAgIGlmICghZmFpbHVyZXMuaXNFbXB0eSgpKSB7DQogICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIuWksei0peivpuaDhToiKTsNCiAgICAgICAgICAgIGZvciAoU3RyaW5nIGYgOiBmYWlsdXJlcykgew0KICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiICAtICIgKyBmKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIua1i+ivleaxh+aAuzog6YCa6L+HICIgKyBwYXNzZWQgKyAi77yM5aSx6LSlICIgKyBmYWlsZWQpOw0KICAgIH0NCg0KICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBhc3NlcnRpb25zDQoNCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgYXNzZXJ0VHJ1ZShib29sZWFuIGNvbmQsIFN0cmluZyBtc2cpIHsNCiAgICAgICAgaWYgKCFjb25kKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgQXNzZXJ0aW9uRXJyb3IobXNnKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBhc3NlcnRGYWxzZShib29sZWFuIGNvbmQsIFN0cmluZyBtc2cpIHsNCiAgICAgICAgaWYgKGNvbmQpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBBc3NlcnRpb25FcnJvcihtc2cpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyB2b2lkIGFzc2VydEVxdWFscyhsb25nIGV4cGVjdGVkLCBsb25nIGFjdHVhbCwgU3RyaW5nIG1zZykgew0KICAgICAgICBpZiAoZXhwZWN0ZWQgIT0gYWN0dWFsKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgQXNzZXJ0aW9uRXJyb3IobXNnICsgIu+8muacn+acmyAiICsgZXhwZWN0ZWQgKyAi77yM5a6e6ZmFICIgKyBhY3R1YWwpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyB2b2lkIGFzc2VydEVxdWFscyhTdHJpbmcgZXhwZWN0ZWQsIFN0cmluZyBhY3R1YWwsIFN0cmluZyBtc2cpIHsNCiAgICAgICAgaWYgKGV4cGVjdGVkID09IG51bGwgPyBhY3R1YWwgIT0gbnVsbCA6ICFleHBlY3RlZC5lcXVhbHMoYWN0dWFsKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEFzc2VydGlvbkVycm9yKG1zZyArICLvvJrmnJ/mnJsgXCIiICsgZXhwZWN0ZWQgKyAiXCLvvIzlrp7pmYUgXCIiICsgYWN0dWFsICsgIlwiIik7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKiog5byV55SoL+WMheijheexu+Wei+ebuOetie+8iEludGVnZXLjgIFMb25n44CBRG91Ymxl44CBTGlzdOOAgU1hcOOAgW51bGwg562J77yJ44CCICovDQogICAgcHVibGljIHN0YXRpYyB2b2lkIGFzc2VydEVxdWFscyhPYmplY3QgZXhwZWN0ZWQsIE9iamVjdCBhY3R1YWwsIFN0cmluZyBtc2cpIHsNCiAgICAgICAgaWYgKGV4cGVjdGVkID09IG51bGwgPyBhY3R1YWwgIT0gbnVsbCA6ICFleHBlY3RlZC5lcXVhbHMoYWN0dWFsKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEFzc2VydGlvbkVycm9yKG1zZyArICLvvJrmnJ/mnJsgIiArIGV4cGVjdGVkICsgIu+8jOWunumZhSAiICsgYWN0dWFsKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyBzdGF0aWMgdm9pZCBhc3NlcnRBcnJheUVxdWFscyhieXRlW10gZXhwZWN0ZWQsIGJ5dGVbXSBhY3R1YWwsIFN0cmluZyBtc2cpIHsNCiAgICAgICAgaWYgKCFBcnJheXMuZXF1YWxzKGV4cGVjdGVkLCBhY3R1YWwpKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgQXNzZXJ0aW9uRXJyb3IobXNnICsgIu+8muaVsOe7hOS4jeetie+8iOacn+acm+mVv+W6piAiICsgZXhwZWN0ZWQubGVuZ3RoICsgIu+8jOWunumZhemVv+W6piAiICsgYWN0dWFsLmxlbmd0aA0KICAgICAgICAgICAgICAgICAgICArICLvvIzmnJ/mnJvliY0gMTYg5a2X6IqCICIgKyBoZXhQcmVmaXgoZXhwZWN0ZWQpICsgIu+8jOWunumZheWJjSAxNiDlrZfoioIgIiArIGhleFByZWZpeChhY3R1YWwpICsgIu+8iSIpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyA8VCBleHRlbmRzIFRocm93YWJsZT4gVCBhc3NlcnRUaHJvd3MoQ2xhc3M8VD4gdHlwZSwgQm9keSBib2R5LCBTdHJpbmcgd2hhdCkgew0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgYm9keS5ydW4oKTsNCiAgICAgICAgfSBjYXRjaCAoVGhyb3dhYmxlIHQpIHsNCiAgICAgICAgICAgIGlmICh0eXBlLmlzSW5zdGFuY2UodCkpIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gdHlwZS5jYXN0KHQpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdGhyb3cgbmV3IEFzc2VydGlvbkVycm9yKHdoYXQgKyAi77ya5pyf5pyb5oqb5Ye6ICIgKyB0eXBlLmdldFNpbXBsZU5hbWUoKSArICLvvIzlrp7pmYXmipvlh7ogIg0KICAgICAgICAgICAgICAgICAgICArIHQuZ2V0Q2xhc3MoKS5nZXRTaW1wbGVOYW1lKCkgKyAiOiAiICsgdC5nZXRNZXNzYWdlKCkpOw0KICAgICAgICB9DQogICAgICAgIHRocm93IG5ldyBBc3NlcnRpb25FcnJvcih3aGF0ICsgIu+8muacn+acm+aKm+WHuiAiICsgdHlwZS5nZXRTaW1wbGVOYW1lKCkgKyAi77yM5L2G5pyq5oqb5Ye6Iik7DQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyB2b2lkIGFzc2VydENvbnRhaW5zKFN0cmluZyBoYXlzdGFjaywgU3RyaW5nIG5lZWRsZSwgU3RyaW5nIG1zZykgew0KICAgICAgICBpZiAoaGF5c3RhY2sgPT0gbnVsbCB8fCAhaGF5c3RhY2suY29udGFpbnMobmVlZGxlKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEFzc2VydGlvbkVycm9yKG1zZyArICLvvJrmlofmnKzkuK3mnKrmib7liLAgXCIiICsgbmVlZGxlICsgIlwi77yb5a6e6ZmF77yaIiArIGhheXN0YWNrKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyBoZXhQcmVmaXgoYnl0ZVtdIGIpIHsNCiAgICAgICAgaW50IG4gPSBNYXRoLm1pbigxNiwgYi5sZW5ndGgpOw0KICAgICAgICByZXR1cm4gQnl0ZXMuaGV4KGIsIDAsIG4pOw0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+/** 极简自研断言 runner（不依赖 JUnit）。每个 test 捕获 Throwable 记为 FAIL 并继续。 */
+public final class TestRunner {
+
+    @FunctionalInterface
+    public interface Body {
+        void run() throws Exception;
+    }
+
+    private int passed;
+    private int failed;
+    private final List<String> failures = new ArrayList<>();
+
+    public void test(String name, Body body) {
+        try {
+            body.run();
+            passed++;
+            System.out.println("  PASS  " + name);
+        } catch (Throwable t) {
+            failed++;
+            String msg = t.getClass().getSimpleName() + ": " + t.getMessage();
+            failures.add(name + " — " + msg);
+            System.out.println("  FAIL  " + name + " — " + msg);
+        }
+    }
+
+    public int passed() {
+        return passed;
+    }
+
+    public int failed() {
+        return failed;
+    }
+
+    public List<String> failures() {
+        return failures;
+    }
+
+    public void printSummary() {
+        System.out.println();
+        if (!failures.isEmpty()) {
+            System.out.println("失败详情:");
+            for (String f : failures) {
+                System.out.println("  - " + f);
+            }
+        }
+        System.out.println("测试汇总: 通过 " + passed + "，失败 " + failed);
+    }
+
+    // ------------------------------------------------------------ assertions
+
+    public static void assertTrue(boolean cond, String msg) {
+        if (!cond) {
+            throw new AssertionError(msg);
+        }
+    }
+
+    public static void assertFalse(boolean cond, String msg) {
+        if (cond) {
+            throw new AssertionError(msg);
+        }
+    }
+
+    public static void assertEquals(long expected, long actual, String msg) {
+        if (expected != actual) {
+            throw new AssertionError(msg + "：期望 " + expected + "，实际 " + actual);
+        }
+    }
+
+    public static void assertEquals(String expected, String actual, String msg) {
+        if (expected == null ? actual != null : !expected.equals(actual)) {
+            throw new AssertionError(msg + "：期望 \"" + expected + "\"，实际 \"" + actual + "\"");
+        }
+    }
+
+    /** 引用/包装类型相等（Integer、Long、Double、List、Map、null 等）。 */
+    public static void assertEquals(Object expected, Object actual, String msg) {
+        if (expected == null ? actual != null : !expected.equals(actual)) {
+            throw new AssertionError(msg + "：期望 " + expected + "，实际 " + actual);
+        }
+    }
+
+    public static void assertArrayEquals(byte[] expected, byte[] actual, String msg) {
+        if (!Arrays.equals(expected, actual)) {
+            throw new AssertionError(msg + "：数组不等（期望长度 " + expected.length + "，实际长度 " + actual.length
+                    + "，期望前 16 字节 " + hexPrefix(expected) + "，实际前 16 字节 " + hexPrefix(actual) + "）");
+        }
+    }
+
+    public static <T extends Throwable> T assertThrows(Class<T> type, Body body, String what) {
+        try {
+            body.run();
+        } catch (Throwable t) {
+            if (type.isInstance(t)) {
+                return type.cast(t);
+            }
+            throw new AssertionError(what + "：期望抛出 " + type.getSimpleName() + "，实际抛出 "
+                    + t.getClass().getSimpleName() + ": " + t.getMessage());
+        }
+        throw new AssertionError(what + "：期望抛出 " + type.getSimpleName() + "，但未抛出");
+    }
+
+    public static void assertContains(String haystack, String needle, String msg) {
+        if (haystack == null || !haystack.contains(needle)) {
+            throw new AssertionError(msg + "：文本中未找到 \"" + needle + "\"；实际：" + haystack);
+        }
+    }
+
+    private static String hexPrefix(byte[] b) {
+        int n = Math.min(16, b.length);
+        return Bytes.hex(b, 0, n);
+    }
+}

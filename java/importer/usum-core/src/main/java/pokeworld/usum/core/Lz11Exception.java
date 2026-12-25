@@ -1,1 +1,14 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKiogTFoxMSDljovnvKnmtYHpnZ7ms5XjgIHooqvmiKrmlq3miJblm57muq/kvY3np7votornlYzjgIIgKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBMejExRXhjZXB0aW9uIGV4dGVuZHMgVXN1bUV4Y2VwdGlvbiB7DQogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gMUw7DQoNCiAgICBwdWJsaWMgTHoxMUV4Y2VwdGlvbihTdHJpbmcgbWVzc2FnZSkgew0KICAgICAgICBzdXBlcihtZXNzYWdlKTsNCiAgICB9DQoNCiAgICBwdWJsaWMgTHoxMUV4Y2VwdGlvbihTdHJpbmcgbWVzc2FnZSwgVGhyb3dhYmxlIGNhdXNlKSB7DQogICAgICAgIHN1cGVyKG1lc3NhZ2UsIGNhdXNlKTsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+/** LZ11 压缩流非法、被截断或回溯位移越界。 */
+public final class Lz11Exception extends UsumException {
+    private static final long serialVersionUID = 1L;
+
+    public Lz11Exception(String message) {
+        super(message);
+    }
+
+    public Lz11Exception(String message, Throwable cause) {
+        super(message, cause);
+    }
+}

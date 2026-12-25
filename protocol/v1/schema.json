@@ -1,1 +1,446 @@
-ew0KICAiJHNjaGVtYSI6ICJodHRwczovL2pzb24tc2NoZW1hLm9yZy9kcmFmdC8yMDIwLTEyL3NjaGVtYSIsDQogICIkaWQiOiAiaHR0cHM6Ly9wb2tld29ybGQubG9jYWwvcHJvdG9jb2wvdjEvc2NoZW1hLmpzb24iLA0KICAidGl0bGUiOiAiUG9rZW1vbldvcmxkIHByb3RvY29sIHYxIiwNCiAgImRlc2NyaXB0aW9uIjogIlVuaWZpZWQgSlNPTiBlbnZlbG9wZSBhbmQgdGhlIDE2IG1lc3NhZ2UgdHlwZXMgb2YgdGhlIGZpcnN0LXZlcnNpb24gcHJvdG9jb2wuIEFkZGl0aXZlIGNoYW5nZXMgc3RheSBpbiB2MTsgYnJlYWtpbmcgY2hhbmdlcyByZXF1aXJlIHYyLiIsDQogICIkcmVmIjogIiMvJGRlZnMvbWVzc2FnZXMiLA0KICAiJGRlZnMiOiB7DQogICAgImlkIjogew0KICAgICAgInR5cGUiOiAic3RyaW5nIiwNCiAgICAgICJtaW5MZW5ndGgiOiAxLA0KICAgICAgIm1heExlbmd0aCI6IDY0LA0KICAgICAgInBhdHRlcm4iOiAiXltjc10tW0EtWmEtejAtOV8uLV0rJCINCiAgICB9LA0KICAgICJ2ZWMzIjogew0KICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICJyZXF1aXJlZCI6IFsieCIsICJ5IiwgInoiXSwNCiAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAieCI6IHsgInR5cGUiOiAibnVtYmVyIiB9LA0KICAgICAgICAieSI6IHsgInR5cGUiOiAibnVtYmVyIiB9LA0KICAgICAgICAieiI6IHsgInR5cGUiOiAibnVtYmVyIiB9DQogICAgICB9LA0KICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgIH0sDQogICAgInNwYXduIjogew0KICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICJyZXF1aXJlZCI6IFsieCIsICJ5IiwgInoiLCAieWF3Il0sDQogICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgIngiOiB7ICJ0eXBlIjogIm51bWJlciIgfSwNCiAgICAgICAgInkiOiB7ICJ0eXBlIjogIm51bWJlciIgfSwNCiAgICAgICAgInoiOiB7ICJ0eXBlIjogIm51bWJlciIgfSwNCiAgICAgICAgInlhdyI6IHsgInR5cGUiOiAibnVtYmVyIiB9DQogICAgICB9LA0KICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgIH0sDQogICAgImNoYXJhY3RlclN1bW1hcnkiOiB7DQogICAgICAidHlwZSI6ICJvYmplY3QiLA0KICAgICAgInJlcXVpcmVkIjogWyJpZCIsICJuYW1lIiwgIm1hcElkIl0sDQogICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgImlkIjogeyAidHlwZSI6ICJpbnRlZ2VyIiwgIm1pbmltdW0iOiAxIH0sDQogICAgICAgICJuYW1lIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDI0IH0sDQogICAgICAgICJtYXBJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiA2NCB9DQogICAgICB9LA0KICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgIH0sDQogICAgInBsYXllclN0YXRlIjogew0KICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICJyZXF1aXJlZCI6IFsiY2hhcmFjdGVySWQiLCAibmFtZSIsICJwb3MiLCAieWF3Il0sDQogICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgImNoYXJhY3RlcklkIjogeyAidHlwZSI6ICJpbnRlZ2VyIiwgIm1pbmltdW0iOiAxIH0sDQogICAgICAgICJuYW1lIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDI0IH0sDQogICAgICAgICJwb3MiOiB7ICIkcmVmIjogIiMvJGRlZnMvdmVjMyIgfSwNCiAgICAgICAgInlhdyI6IHsgInR5cGUiOiAibnVtYmVyIiB9DQogICAgICB9LA0KICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgIH0sDQogICAgImJhdHRsZVNpZGUiOiB7DQogICAgICAidHlwZSI6ICJvYmplY3QiLA0KICAgICAgInJlcXVpcmVkIjogWyJzcGVjaWVzSWQiLCAibGV2ZWwiLCAiaHAiLCAibWF4SHAiXSwNCiAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAic3BlY2llc0lkIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDMyIH0sDQogICAgICAgICJsZXZlbCI6IHsgInR5cGUiOiAiaW50ZWdlciIsICJtaW5pbXVtIjogMSwgIm1heGltdW0iOiAxMDAgfSwNCiAgICAgICAgImhwIjogeyAidHlwZSI6ICJpbnRlZ2VyIiwgIm1pbmltdW0iOiAwIH0sDQogICAgICAgICJtYXhIcCI6IHsgInR5cGUiOiAiaW50ZWdlciIsICJtaW5pbXVtIjogMSB9DQogICAgICB9LA0KICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgIH0sDQogICAgImVudmVsb3BlIjogew0KICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICJyZXF1aXJlZCI6IFsidiIsICJpZCIsICJ0eXBlIiwgInBheWxvYWQiXSwNCiAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAidiI6IHsgImNvbnN0IjogMSB9LA0KICAgICAgICAiaWQiOiB7ICIkcmVmIjogIiMvJGRlZnMvaWQiIH0sDQogICAgICAgICJ0eXBlIjogeyAidHlwZSI6ICJzdHJpbmciIH0sDQogICAgICAgICJwYXlsb2FkIjogeyAidHlwZSI6ICJvYmplY3QiIH0NCiAgICAgIH0sDQogICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiBmYWxzZQ0KICAgIH0sDQogICAgImF1dGgubG9naW4iOiB7DQogICAgICAiYWxsT2YiOiBbDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9lbnZlbG9wZSIgfSwNCiAgICAgICAgew0KICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgInR5cGUiOiB7ICJjb25zdCI6ICJhdXRoLmxvZ2luIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsidXNlcm5hbWUiLCAicGFzc3dvcmQiXSwNCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAgICAgInVzZXJuYW1lIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDMyIH0sDQogICAgICAgICAgICAgICAgInBhc3N3b3JkIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDEyOCB9DQogICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9LA0KICAgICJhdXRoLm9rIjogew0KICAgICAgImFsbE9mIjogWw0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvZW52ZWxvcGUiIH0sDQogICAgICAgIHsNCiAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICJ0eXBlIjogeyAiY29uc3QiOiAiYXV0aC5vayIgfSwNCiAgICAgICAgICAgICJwYXlsb2FkIjogew0KICAgICAgICAgICAgICAidHlwZSI6ICJvYmplY3QiLA0KICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbInRva2VuIiwgImNoYXJhY3RlciJdLA0KICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICAgICAidG9rZW4iOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiA4LCAibWF4TGVuZ3RoIjogNTEyIH0sDQogICAgICAgICAgICAgICAgImNoYXJhY3RlciI6IHsgIiRyZWYiOiAiIy8kZGVmcy9jaGFyYWN0ZXJTdW1tYXJ5IiB9LA0KICAgICAgICAgICAgICAgICJleHBpcmVzQXQiOiB7ICJ0eXBlIjogInN0cmluZyIsICJmb3JtYXQiOiAiZGF0ZS10aW1lIiB9DQogICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9LA0KICAgICJ3b3JsZC5lbnRlciI6IHsNCiAgICAgICJhbGxPZiI6IFsNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2VudmVsb3BlIiB9LA0KICAgICAgICB7DQogICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAidHlwZSI6IHsgImNvbnN0IjogIndvcmxkLmVudGVyIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsibWFwSWQiXSwNCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAgICAgIm1hcElkIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDY0IH0sDQogICAgICAgICAgICAgICAgImVudHJhbmNlSWQiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxLCAibWF4TGVuZ3RoIjogNjQgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAid29ybGQuc25hcHNob3QiOiB7DQogICAgICAiYWxsT2YiOiBbDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9lbnZlbG9wZSIgfSwNCiAgICAgICAgew0KICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgInR5cGUiOiB7ICJjb25zdCI6ICJ3b3JsZC5zbmFwc2hvdCIgfSwNCiAgICAgICAgICAgICJwYXlsb2FkIjogew0KICAgICAgICAgICAgICAidHlwZSI6ICJvYmplY3QiLA0KICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbIm1hcElkIiwgInNlbGYiLCAicGxheWVycyIsICJzZXJ2ZXJUaW1lIl0sDQogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgICAgICJtYXBJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiA2NCB9LA0KICAgICAgICAgICAgICAgICJzZWxmIjogeyAiJHJlZiI6ICIjLyRkZWZzL3BsYXllclN0YXRlIiB9LA0KICAgICAgICAgICAgICAgICJwbGF5ZXJzIjogew0KICAgICAgICAgICAgICAgICAgInR5cGUiOiAiYXJyYXkiLA0KICAgICAgICAgICAgICAgICAgIml0ZW1zIjogeyAiJHJlZiI6ICIjLyRkZWZzL3BsYXllclN0YXRlIiB9LA0KICAgICAgICAgICAgICAgICAgIm1heEl0ZW1zIjogMjU2DQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAic2VydmVyVGltZSI6IHsgInR5cGUiOiAiaW50ZWdlciIsICJtaW5pbXVtIjogMCB9DQogICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9LA0KICAgICJwbGF5ZXIubW92ZS5jMnMiOiB7DQogICAgICAiYWxsT2YiOiBbDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9lbnZlbG9wZSIgfSwNCiAgICAgICAgew0KICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgInR5cGUiOiB7ICJjb25zdCI6ICJwbGF5ZXIubW92ZSIgfSwNCiAgICAgICAgICAgICJwYXlsb2FkIjogew0KICAgICAgICAgICAgICAidHlwZSI6ICJvYmplY3QiLA0KICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbInNlcSIsICJwb3MiLCAieWF3Il0sDQogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgICAgICJzZXEiOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDAgfSwNCiAgICAgICAgICAgICAgICAicG9zIjogeyAiJHJlZiI6ICIjLyRkZWZzL3ZlYzMiIH0sDQogICAgICAgICAgICAgICAgInlhdyI6IHsgInR5cGUiOiAibnVtYmVyIiB9DQogICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9LA0KICAgICJwbGF5ZXIubW92ZS5zMmMiOiB7DQogICAgICAiYWxsT2YiOiBbDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9lbnZlbG9wZSIgfSwNCiAgICAgICAgew0KICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgInR5cGUiOiB7ICJjb25zdCI6ICJwbGF5ZXIubW92ZSIgfSwNCiAgICAgICAgICAgICJwYXlsb2FkIjogew0KICAgICAgICAgICAgICAidHlwZSI6ICJvYmplY3QiLA0KICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbImNoYXJhY3RlcklkIiwgInBvcyIsICJ5YXciLCAic2VydmVyVGltZSJdLA0KICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICAgICAiY2hhcmFjdGVySWQiOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDEgfSwNCiAgICAgICAgICAgICAgICAibmFtZSI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiAyNCB9LA0KICAgICAgICAgICAgICAgICJwb3MiOiB7ICIkcmVmIjogIiMvJGRlZnMvdmVjMyIgfSwNCiAgICAgICAgICAgICAgICAieWF3IjogeyAidHlwZSI6ICJudW1iZXIiIH0sDQogICAgICAgICAgICAgICAgInNlcnZlclRpbWUiOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDAgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAid29ybGQubWFwX2NoYW5nZSI6IHsNCiAgICAgICJhbGxPZiI6IFsNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2VudmVsb3BlIiB9LA0KICAgICAgICB7DQogICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAidHlwZSI6IHsgImNvbnN0IjogIndvcmxkLm1hcF9jaGFuZ2UiIH0sDQogICAgICAgICAgICAicGF5bG9hZCI6IHsNCiAgICAgICAgICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICAgICAgICAgInJlcXVpcmVkIjogWyJ0b01hcElkIiwgImVudHJhbmNlSWQiXSwNCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAgICAgInRvTWFwSWQiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxLCAibWF4TGVuZ3RoIjogNjQgfSwNCiAgICAgICAgICAgICAgICAiZW50cmFuY2VJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiA2NCB9DQogICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9LA0KICAgICJ3b3JsZC5tYXBfY2hhbmdlZCI6IHsNCiAgICAgICJhbGxPZiI6IFsNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2VudmVsb3BlIiB9LA0KICAgICAgICB7DQogICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAidHlwZSI6IHsgImNvbnN0IjogIndvcmxkLm1hcF9jaGFuZ2VkIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsibWFwSWQiLCAiZW50cmFuY2VJZCIsICJzcGF3biJdLA0KICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICAgICAibWFwSWQiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxLCAibWF4TGVuZ3RoIjogNjQgfSwNCiAgICAgICAgICAgICAgICAiZW50cmFuY2VJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiA2NCB9LA0KICAgICAgICAgICAgICAgICJzcGF3biI6IHsgIiRyZWYiOiAiIy8kZGVmcy9zcGF3biIgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAiY2hhdC5zZW5kIjogew0KICAgICAgImFsbE9mIjogWw0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvZW52ZWxvcGUiIH0sDQogICAgICAgIHsNCiAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICJ0eXBlIjogeyAiY29uc3QiOiAiY2hhdC5zZW5kIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsidGV4dCJdLA0KICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICAgICAidGV4dCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiAyMDAgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAiY2hhdC5tZXNzYWdlIjogew0KICAgICAgImFsbE9mIjogWw0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvZW52ZWxvcGUiIH0sDQogICAgICAgIHsNCiAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICJ0eXBlIjogeyAiY29uc3QiOiAiY2hhdC5tZXNzYWdlIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsiY2hhbm5lbCIsICJmcm9tIiwgInRleHQiLCAic2VydmVyVGltZSJdLA0KICAgICAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICAgICAiY2hhbm5lbCI6IHsgImNvbnN0IjogIm1hcCIgfSwNCiAgICAgICAgICAgICAgICAiZnJvbSI6IHsNCiAgICAgICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICAgICAicmVxdWlyZWQiOiBbImNoYXJhY3RlcklkIiwgIm5hbWUiXSwNCiAgICAgICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgICAgICAgICAiY2hhcmFjdGVySWQiOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDEgfSwNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxLCAibWF4TGVuZ3RoIjogMjQgfQ0KICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICJ0ZXh0IjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDIwMCB9LA0KICAgICAgICAgICAgICAgICJzZXJ2ZXJUaW1lIjogeyAidHlwZSI6ICJpbnRlZ2VyIiwgIm1pbmltdW0iOiAwIH0NCiAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgXQ0KICAgIH0sDQogICAgImJhdHRsZS5hY3Rpb24iOiB7DQogICAgICAiYWxsT2YiOiBbDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9lbnZlbG9wZSIgfSwNCiAgICAgICAgew0KICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgInR5cGUiOiB7ICJjb25zdCI6ICJiYXR0bGUuYWN0aW9uIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsiYmF0dGxlSWQiLCAiYWN0aW9uIl0sDQogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgICAgICJiYXR0bGVJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiA2NCB9LA0KICAgICAgICAgICAgICAgICJhY3Rpb24iOiB7ICJlbnVtIjogWyJtb3ZlIiwgInN3aXRjaCIsICJpdGVtIiwgInJ1biJdIH0sDQogICAgICAgICAgICAgICAgIm1vdmVJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiAzMiB9LA0KICAgICAgICAgICAgICAgICJ0YXJnZXQiOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDAgfSwNCiAgICAgICAgICAgICAgICAic2xvdCI6IHsgInR5cGUiOiAiaW50ZWdlciIsICJtaW5pbXVtIjogMCB9LA0KICAgICAgICAgICAgICAgICJpdGVtSWQiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxLCAibWF4TGVuZ3RoIjogMzIgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAiYmF0dGxlLnN0YXJ0Ijogew0KICAgICAgImFsbE9mIjogWw0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvZW52ZWxvcGUiIH0sDQogICAgICAgIHsNCiAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICJ0eXBlIjogeyAiY29uc3QiOiAiYmF0dGxlLnN0YXJ0IiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsiYmF0dGxlSWQiLCAia2luZCIsICJzZWxmIiwgIm9wcG9uZW50IiwgInR1cm4iXSwNCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAgICAgImJhdHRsZUlkIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDY0IH0sDQogICAgICAgICAgICAgICAgImtpbmQiOiB7ICJjb25zdCI6ICJ3aWxkIiB9LA0KICAgICAgICAgICAgICAgICJzZWxmIjogeyAiJHJlZiI6ICIjLyRkZWZzL2JhdHRsZVNpZGUiIH0sDQogICAgICAgICAgICAgICAgIm9wcG9uZW50IjogeyAiJHJlZiI6ICIjLyRkZWZzL2JhdHRsZVNpZGUiIH0sDQogICAgICAgICAgICAgICAgInR1cm4iOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDEgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAiYmF0dGxlLmV2ZW50Ijogew0KICAgICAgImFsbE9mIjogWw0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvZW52ZWxvcGUiIH0sDQogICAgICAgIHsNCiAgICAgICAgICAicHJvcGVydGllcyI6IHsNCiAgICAgICAgICAgICJ0eXBlIjogeyAiY29uc3QiOiAiYmF0dGxlLmV2ZW50IiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsiYmF0dGxlSWQiLCAic2VxIiwgImV2ZW50Il0sDQogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgICAgICJiYXR0bGVJZCI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1pbkxlbmd0aCI6IDEsICJtYXhMZW5ndGgiOiA2NCB9LA0KICAgICAgICAgICAgICAgICJzZXEiOiB7ICJ0eXBlIjogImludGVnZXIiLCAibWluaW11bSI6IDAgfSwNCiAgICAgICAgICAgICAgICAiZXZlbnQiOiB7ICJ0eXBlIjogIm9iamVjdCIsICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAiYmF0dGxlLmVuZCI6IHsNCiAgICAgICJhbGxPZiI6IFsNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2VudmVsb3BlIiB9LA0KICAgICAgICB7DQogICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAidHlwZSI6IHsgImNvbnN0IjogImJhdHRsZS5lbmQiIH0sDQogICAgICAgICAgICAicGF5bG9hZCI6IHsNCiAgICAgICAgICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICAgICAgICAgInJlcXVpcmVkIjogWyJiYXR0bGVJZCIsICJyZXN1bHQiLCAic3RhdGUiXSwNCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAgICAgImJhdHRsZUlkIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDY0IH0sDQogICAgICAgICAgICAgICAgInJlc3VsdCI6IHsgImVudW0iOiBbIndpbiIsICJsb3NlIiwgInJ1biIsICJjYXB0dXJlIl0gfSwNCiAgICAgICAgICAgICAgICAic3RhdGUiOiB7ICJ0eXBlIjogIm9iamVjdCIsICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUgfQ0KICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAiYWRkaXRpb25hbFByb3BlcnRpZXMiOiB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICBdDQogICAgfSwNCiAgICAicGluZyI6IHsNCiAgICAgICJhbGxPZiI6IFsNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2VudmVsb3BlIiB9LA0KICAgICAgICB7DQogICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAidHlwZSI6IHsgImNvbnN0IjogInBpbmciIH0sDQogICAgICAgICAgICAicGF5bG9hZCI6IHsNCiAgICAgICAgICAgICAgInR5cGUiOiAib2JqZWN0IiwNCiAgICAgICAgICAgICAgInByb3BlcnRpZXMiOiB7ICJub25jZSI6IHsgInR5cGUiOiAic3RyaW5nIiwgIm1heExlbmd0aCI6IDY0IH0gfSwNCiAgICAgICAgICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgXQ0KICAgIH0sDQogICAgInBvbmciOiB7DQogICAgICAiYWxsT2YiOiBbDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9lbnZlbG9wZSIgfSwNCiAgICAgICAgew0KICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgInR5cGUiOiB7ICJjb25zdCI6ICJwb25nIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogeyAibm9uY2UiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtYXhMZW5ndGgiOiA2NCB9IH0sDQogICAgICAgICAgICAgICJhZGRpdGlvbmFsUHJvcGVydGllcyI6IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgIF0NCiAgICB9LA0KICAgICJlcnJvciI6IHsNCiAgICAgICJhbGxPZiI6IFsNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2VudmVsb3BlIiB9LA0KICAgICAgICB7DQogICAgICAgICAgInByb3BlcnRpZXMiOiB7DQogICAgICAgICAgICAidHlwZSI6IHsgImNvbnN0IjogImVycm9yIiB9LA0KICAgICAgICAgICAgInBheWxvYWQiOiB7DQogICAgICAgICAgICAgICJ0eXBlIjogIm9iamVjdCIsDQogICAgICAgICAgICAgICJyZXF1aXJlZCI6IFsiY29kZSIsICJtZXNzYWdlIl0sDQogICAgICAgICAgICAgICJwcm9wZXJ0aWVzIjogew0KICAgICAgICAgICAgICAgICJjb2RlIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDY0IH0sDQogICAgICAgICAgICAgICAgIm1lc3NhZ2UiOiB7ICJ0eXBlIjogInN0cmluZyIsICJtaW5MZW5ndGgiOiAxLCAibWF4TGVuZ3RoIjogNTEyIH0sDQogICAgICAgICAgICAgICAgInJlZklkIjogeyAidHlwZSI6ICJzdHJpbmciLCAibWluTGVuZ3RoIjogMSwgIm1heExlbmd0aCI6IDY0IH0NCiAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgImFkZGl0aW9uYWxQcm9wZXJ0aWVzIjogdHJ1ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgXQ0KICAgIH0sDQogICAgIm1lc3NhZ2VzIjogew0KICAgICAgIm9uZU9mIjogWw0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvYXV0aC5sb2dpbiIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2F1dGgub2siIH0sDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy93b3JsZC5lbnRlciIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL3dvcmxkLnNuYXBzaG90IiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvcGxheWVyLm1vdmUuYzJzIiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvcGxheWVyLm1vdmUuczJjIiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvd29ybGQubWFwX2NoYW5nZSIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL3dvcmxkLm1hcF9jaGFuZ2VkIiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvY2hhdC5zZW5kIiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvY2hhdC5tZXNzYWdlIiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvYmF0dGxlLmFjdGlvbiIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2JhdHRsZS5zdGFydCIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2JhdHRsZS5ldmVudCIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2JhdHRsZS5lbmQiIH0sDQogICAgICAgIHsgIiRyZWYiOiAiIy8kZGVmcy9waW5nIiB9LA0KICAgICAgICB7ICIkcmVmIjogIiMvJGRlZnMvcG9uZyIgfSwNCiAgICAgICAgeyAiJHJlZiI6ICIjLyRkZWZzL2Vycm9yIiB9DQogICAgICBdDQogICAgfQ0KICB9DQp9DQo=
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pokeworld.local/protocol/v1/schema.json",
+  "title": "PokemonWorld protocol v1",
+  "description": "Unified JSON envelope and the 16 message types of the first-version protocol. Additive changes stay in v1; breaking changes require v2.",
+  "$ref": "#/$defs/messages",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[cs]-[A-Za-z0-9_.-]+$"
+    },
+    "vec3": {
+      "type": "object",
+      "required": ["x", "y", "z"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" }
+      },
+      "additionalProperties": true
+    },
+    "spawn": {
+      "type": "object",
+      "required": ["x", "y", "z", "yaw"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" },
+        "yaw": { "type": "number" }
+      },
+      "additionalProperties": true
+    },
+    "characterSummary": {
+      "type": "object",
+      "required": ["id", "name", "mapId"],
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "mapId": { "type": "string", "minLength": 1, "maxLength": 64 }
+      },
+      "additionalProperties": true
+    },
+    "playerState": {
+      "type": "object",
+      "required": ["characterId", "name", "pos", "yaw"],
+      "properties": {
+        "characterId": { "type": "integer", "minimum": 1 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "pos": { "$ref": "#/$defs/vec3" },
+        "yaw": { "type": "number" }
+      },
+      "additionalProperties": true
+    },
+    "battleSide": {
+      "type": "object",
+      "required": ["speciesId", "level", "hp", "maxHp"],
+      "properties": {
+        "speciesId": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "level": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "hp": { "type": "integer", "minimum": 0 },
+        "maxHp": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": true
+    },
+    "envelope": {
+      "type": "object",
+      "required": ["v", "id", "type", "payload"],
+      "properties": {
+        "v": { "const": 1 },
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "type": "string" },
+        "payload": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "auth.login": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "auth.login" },
+            "payload": {
+              "type": "object",
+              "required": ["username", "password"],
+              "properties": {
+                "username": { "type": "string", "minLength": 1, "maxLength": 32 },
+                "password": { "type": "string", "minLength": 1, "maxLength": 128 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "auth.ok": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "auth.ok" },
+            "payload": {
+              "type": "object",
+              "required": ["token", "character"],
+              "properties": {
+                "token": { "type": "string", "minLength": 8, "maxLength": 512 },
+                "character": { "$ref": "#/$defs/characterSummary" },
+                "expiresAt": { "type": "string", "format": "date-time" }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.enter": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.enter" },
+            "payload": {
+              "type": "object",
+              "required": ["mapId"],
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "entranceId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.snapshot": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.snapshot" },
+            "payload": {
+              "type": "object",
+              "required": ["mapId", "self", "players", "serverTime"],
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "self": { "$ref": "#/$defs/playerState" },
+                "players": {
+                  "type": "array",
+                  "items": { "$ref": "#/$defs/playerState" },
+                  "maxItems": 256
+                },
+                "serverTime": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "player.move.c2s": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "player.move" },
+            "payload": {
+              "type": "object",
+              "required": ["seq", "pos", "yaw"],
+              "properties": {
+                "seq": { "type": "integer", "minimum": 0 },
+                "pos": { "$ref": "#/$defs/vec3" },
+                "yaw": { "type": "number" }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "player.move.s2c": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "player.move" },
+            "payload": {
+              "type": "object",
+              "required": ["characterId", "pos", "yaw", "serverTime"],
+              "properties": {
+                "characterId": { "type": "integer", "minimum": 1 },
+                "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+                "pos": { "$ref": "#/$defs/vec3" },
+                "yaw": { "type": "number" },
+                "serverTime": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.map_change": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.map_change" },
+            "payload": {
+              "type": "object",
+              "required": ["toMapId", "entranceId"],
+              "properties": {
+                "toMapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "entranceId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.map_changed": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.map_changed" },
+            "payload": {
+              "type": "object",
+              "required": ["mapId", "entranceId", "spawn"],
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "entranceId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "spawn": { "$ref": "#/$defs/spawn" }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "chat.send": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "chat.send" },
+            "payload": {
+              "type": "object",
+              "required": ["text"],
+              "properties": {
+                "text": { "type": "string", "minLength": 1, "maxLength": 200 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "chat.message": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "chat.message" },
+            "payload": {
+              "type": "object",
+              "required": ["channel", "from", "text", "serverTime"],
+              "properties": {
+                "channel": { "const": "map" },
+                "from": {
+                  "type": "object",
+                  "required": ["characterId", "name"],
+                  "properties": {
+                    "characterId": { "type": "integer", "minimum": 1 },
+                    "name": { "type": "string", "minLength": 1, "maxLength": 24 }
+                  },
+                  "additionalProperties": true
+                },
+                "text": { "type": "string", "minLength": 1, "maxLength": 200 },
+                "serverTime": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.action": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.action" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "action"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "action": { "enum": ["move", "switch", "item", "run"] },
+                "moveId": { "type": "string", "minLength": 1, "maxLength": 32 },
+                "target": { "type": "integer", "minimum": 0 },
+                "slot": { "type": "integer", "minimum": 0 },
+                "itemId": { "type": "string", "minLength": 1, "maxLength": 32 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.start": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.start" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "kind", "self", "opponent", "turn"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "kind": { "const": "wild" },
+                "self": { "$ref": "#/$defs/battleSide" },
+                "opponent": { "$ref": "#/$defs/battleSide" },
+                "turn": { "type": "integer", "minimum": 1 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.event": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.event" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "seq", "event"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "seq": { "type": "integer", "minimum": 0 },
+                "event": { "type": "object", "additionalProperties": true }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.end": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.end" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "result", "state"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "result": { "enum": ["win", "lose", "run", "capture"] },
+                "state": { "type": "object", "additionalProperties": true }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "ping": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "ping" },
+            "payload": {
+              "type": "object",
+              "properties": { "nonce": { "type": "string", "maxLength": 64 } },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "pong": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "pong" },
+            "payload": {
+              "type": "object",
+              "properties": { "nonce": { "type": "string", "maxLength": 64 } },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "error": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "error" },
+            "payload": {
+              "type": "object",
+              "required": ["code", "message"],
+              "properties": {
+                "code": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "message": { "type": "string", "minLength": 1, "maxLength": 512 },
+                "refId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "messages": {
+      "oneOf": [
+        { "$ref": "#/$defs/auth.login" },
+        { "$ref": "#/$defs/auth.ok" },
+        { "$ref": "#/$defs/world.enter" },
+        { "$ref": "#/$defs/world.snapshot" },
+        { "$ref": "#/$defs/player.move.c2s" },
+        { "$ref": "#/$defs/player.move.s2c" },
+        { "$ref": "#/$defs/world.map_change" },
+        { "$ref": "#/$defs/world.map_changed" },
+        { "$ref": "#/$defs/chat.send" },
+        { "$ref": "#/$defs/chat.message" },
+        { "$ref": "#/$defs/battle.action" },
+        { "$ref": "#/$defs/battle.start" },
+        { "$ref": "#/$defs/battle.event" },
+        { "$ref": "#/$defs/battle.end" },
+        { "$ref": "#/$defs/ping" },
+        { "$ref": "#/$defs/pong" },
+        { "$ref": "#/$defs/error" }
+      ]
+    }
+  }
+}

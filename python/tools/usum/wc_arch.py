@@ -1,1 +1,80 @@
-IiIiUXVpY2sgYXJjaGl2ZSBzdXJ2ZXk6IEdBUkMgZW50cnkgY291bnQgKyBkZWNvbXByZXNzZWQtaGVhZCBtYWdpYyBoaXN0b2dyYW0gKHByZWZpeCBMWjExIG9ubHkpLiIiIg0KaW1wb3J0IHN5cw0KaW1wb3J0IHN0cnVjdA0KaW1wb3J0IGNvbGxlY3Rpb25zDQoNCnN5cy5wYXRoLmluc2VydCgwLCAidG9vbHMvdXN1bSIpDQppbXBvcnQgd2NfZ2FyYw0KDQoNCmRlZiBsejExX3ByZWZpeChjb21wOiBieXRlcywgbmVlZDogaW50ID0gMjU2KSAtPiBieXRlczoNCiAgICAiIiJEZWNvbXByZXNzIG9ubHkgdGhlIGZpcnN0IGBuZWVkYCBieXRlcyAoZm9yIG1hZ2ljIHNuaWZmaW5nKS4iIiINCiAgICBpZiBub3QgY29tcCBvciBjb21wWzBdICE9IDB4MTE6DQogICAgICAgIHJldHVybiBjb21wWzpuZWVkXQ0KICAgIHNpemUgPSBjb21wWzFdIHwgKGNvbXBbMl0gPDwgOCkgfCAoY29tcFszXSA8PCAxNikNCiAgICB0YXJnZXQgPSBtaW4oc2l6ZSwgbmVlZCkNCiAgICBvdXQgPSBieXRlYXJyYXkoKQ0KICAgIHAgPSA0DQogICAgd2hpbGUgbGVuKG91dCkgPCB0YXJnZXQgYW5kIHAgPCBsZW4oY29tcCk6DQogICAgICAgIGZsYWdzID0gY29tcFtwXQ0KICAgICAgICBwICs9IDENCiAgICAgICAgZm9yIGkgaW4gcmFuZ2UoOCk6DQogICAgICAgICAgICBpZiBsZW4ob3V0KSA+PSB0YXJnZXQ6DQogICAgICAgICAgICAgICAgYnJlYWsNCiAgICAgICAgICAgIGlmIChmbGFncyAmICgweDgwID4+IGkpKSA9PSAwOg0KICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoY29tcFtwXSkNCiAgICAgICAgICAgICAgICBwICs9IDENCiAgICAgICAgICAgICAgICBjb250aW51ZQ0KICAgICAgICAgICAgYiA9IGNvbXBbcF0NCiAgICAgICAgICAgIGhpID0gYiA+PiA0DQogICAgICAgICAgICBpZiBoaSA9PSAwOg0KICAgICAgICAgICAgICAgIGxlbmd0aCA9ICgoYiA8PCA0KSB8IChjb21wW3AgKyAxXSA+PiA0KSkgKyAweDExDQogICAgICAgICAgICAgICAgZGlzcCA9ICgoKGNvbXBbcCArIDFdICYgMHgwRikgPDwgOCkgfCBjb21wW3AgKyAyXSkgKyAxDQogICAgICAgICAgICAgICAgcCArPSAzDQogICAgICAgICAgICBlbGlmIGhpID09IDE6DQogICAgICAgICAgICAgICAgbGVuZ3RoID0gKCgoYiAmIDB4MEYpIDw8IDEyKSB8IChjb21wW3AgKyAxXSA8PCA0KSB8IChjb21wW3AgKyAyXSA+PiA0KSkgKyAweDExMQ0KICAgICAgICAgICAgICAgIGRpc3AgPSAoKChjb21wW3AgKyAyXSAmIDB4MEYpIDw8IDgpIHwgY29tcFtwICsgM10pICsgMQ0KICAgICAgICAgICAgICAgIHAgKz0gNA0KICAgICAgICAgICAgZWxzZToNCiAgICAgICAgICAgICAgICBsZW5ndGggPSBoaSArIDENCiAgICAgICAgICAgICAgICBkaXNwID0gKCgoYiAmIDB4MEYpIDw8IDgpIHwgY29tcFtwICsgMV0pICsgMQ0KICAgICAgICAgICAgICAgIHAgKz0gMg0KICAgICAgICAgICAgaWYgZGlzcCA8PSAwIG9yIGRpc3AgPiBsZW4ob3V0KToNCiAgICAgICAgICAgICAgICBicmVhaw0KICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UobWluKGxlbmd0aCwgdGFyZ2V0IC0gbGVuKG91dCkpKToNCiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKG91dFstZGlzcF0pDQogICAgcmV0dXJuIGJ5dGVzKG91dCkNCg0KDQpkZWYgaGVhZF9vZihjb21wOiBieXRlcywgbmVlZDogaW50ID0gMjU2KSAtPiBieXRlczoNCiAgICBpZiBjb21wWzoxXSA9PSBiIlx4MTEiOg0KICAgICAgICByZXR1cm4gbHoxMV9wcmVmaXgoY29tcCwgbmVlZCkNCiAgICByZXR1cm4gY29tcFs6bmVlZF0NCg0KDQpkZWYgc3VydmV5KHBhdGg6IHN0cik6DQogICAgY2NpID0gd2NfZ2FyYy5DY2koKQ0KICAgIGJsb2IgPSBjY2kucmVhZChwYXRoKQ0KICAgIGcgPSB3Y19nYXJjLnBhcnNlX2dhcmMoYmxvYikNCiAgICBoZWFkcyA9IGNvbGxlY3Rpb25zLkNvdW50ZXIoKQ0KICAgIG5vbmVtcHR5ID0gMA0KICAgIGZpcnN0ID0gW10NCiAgICBmb3IgZSBpbiBnWyJlbnRyaWVzIl06DQogICAgICAgIGlmIG5vdCBlWyJsZW5ndGgiXToNCiAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgIG5vbmVtcHR5ICs9IDENCiAgICAgICAgc3RhcnQgPSBnWyJkYXRhX29mZnNldCJdICsgZVsic3RhcnQiXQ0KICAgICAgICBjb21wID0gZ1sicmF3Il1bc3RhcnQ6c3RhcnQgKyBlWyJsZW5ndGgiXV0NCiAgICAgICAgaCA9IGhlYWRfb2YoY29tcCwgMjU2KQ0KICAgICAgICBoZWFkc1toWzo0XS5oZXgoKV0gKz0gMQ0KICAgICAgICBpZiBsZW4oZmlyc3QpIDwgMzoNCiAgICAgICAgICAgIGZpcnN0LmFwcGVuZCgoZVsic2xvdCJdLCBoWzozMl0uaGV4KCkpKQ0KICAgIHByaW50KGYie3BhdGh9OiBjb3VudD17Z1snY291bnQnXX0gbm9uZW1wdHk9e25vbmVtcHR5fSBoZWFkcz17ZGljdChoZWFkcy5tb3N0X2NvbW1vbigxMCkpfSBmaXJzdD17Zmlyc3R9IikNCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIGZvciBwIGluIHN5cy5hcmd2WzE6XToNCiAgICAgICAgdHJ5Og0KICAgICAgICAgICAgc3VydmV5KHApDQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXg6DQogICAgICAgICAgICBwcmludChwLCAiRVJSIiwgZXgpDQo=
+"""Quick archive survey: GARC entry count + decompressed-head magic histogram (prefix LZ11 only)."""
+import sys
+import struct
+import collections
+
+sys.path.insert(0, "tools/usum")
+import wc_garc
+
+
+def lz11_prefix(comp: bytes, need: int = 256) -> bytes:
+    """Decompress only the first `need` bytes (for magic sniffing)."""
+    if not comp or comp[0] != 0x11:
+        return comp[:need]
+    size = comp[1] | (comp[2] << 8) | (comp[3] << 16)
+    target = min(size, need)
+    out = bytearray()
+    p = 4
+    while len(out) < target and p < len(comp):
+        flags = comp[p]
+        p += 1
+        for i in range(8):
+            if len(out) >= target:
+                break
+            if (flags & (0x80 >> i)) == 0:
+                out.append(comp[p])
+                p += 1
+                continue
+            b = comp[p]
+            hi = b >> 4
+            if hi == 0:
+                length = ((b << 4) | (comp[p + 1] >> 4)) + 0x11
+                disp = (((comp[p + 1] & 0x0F) << 8) | comp[p + 2]) + 1
+                p += 3
+            elif hi == 1:
+                length = (((b & 0x0F) << 12) | (comp[p + 1] << 4) | (comp[p + 2] >> 4)) + 0x111
+                disp = (((comp[p + 2] & 0x0F) << 8) | comp[p + 3]) + 1
+                p += 4
+            else:
+                length = hi + 1
+                disp = (((b & 0x0F) << 8) | comp[p + 1]) + 1
+                p += 2
+            if disp <= 0 or disp > len(out):
+                break
+            for _ in range(min(length, target - len(out))):
+                out.append(out[-disp])
+    return bytes(out)
+
+
+def head_of(comp: bytes, need: int = 256) -> bytes:
+    if comp[:1] == b"\x11":
+        return lz11_prefix(comp, need)
+    return comp[:need]
+
+
+def survey(path: str):
+    cci = wc_garc.Cci()
+    blob = cci.read(path)
+    g = wc_garc.parse_garc(blob)
+    heads = collections.Counter()
+    nonempty = 0
+    first = []
+    for e in g["entries"]:
+        if not e["length"]:
+            continue
+        nonempty += 1
+        start = g["data_offset"] + e["start"]
+        comp = g["raw"][start:start + e["length"]]
+        h = head_of(comp, 256)
+        heads[h[:4].hex()] += 1
+        if len(first) < 3:
+            first.append((e["slot"], h[:32].hex()))
+    print(f"{path}: count={g['count']} nonempty={nonempty} heads={dict(heads.most_common(10))} first={first}")
+
+
+if __name__ == "__main__":
+    for p in sys.argv[1:]:
+        try:
+            survey(p)
+        except Exception as ex:
+            print(p, "ERR", ex)

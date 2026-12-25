@@ -1,1 +1,491 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsNCmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbnM7DQppbXBvcnQgamF2YS51dGlsLkxpc3Q7DQoNCi8qKg0KICogR0FSQ++8iENSQUcg5a655Zmo77yMdjbvvInop6PmnpDvvJrlj6ror7vlj5booajljLrvvIjlpLTjgIFPVEFG44CBQlRBRu+8ie+8jOS4jeaKiuaVtOS4quWuueWZqOivu+WFpeWGheWtmOOAgg0KICoNCiAqIDxwPuW4g+WxgO+8iOW3suWvueecn+WuniBVU1VNIGEvMC84LzYg562JIEdBUkMg6aqM6K+B77yJ77yaDQogKiA8cHJlPg0KICogICArMHgwMCAiQ1JBRyLvvJsrMHgwNCB1MzJMRSDlpLTplb/vvJsrMHgwOCB1MTZMRSDlrZfoioLluo/moIforrAoMHhGRUZGKe+8mysweDBBIHUxNkJFIOeJiOacrCg277yM56OB55uY5a2X6IqCIDAwIDA2Ke+8mw0KICogICArMHgwQyB1MzIgPSA077ybKzB4MTAgdTMyIOaVsOaNruauteWBj+enu++8mysweDE0IHUzMiDmlofku7blpKflsI/vvJsuLi4NCiAqICAgaGVhZGVyU2l6ZSDlpITvvJoNCiAqICAgICAiT1RBRiIgdTMyIOmVv+W6piB1MTYg5p2h55uu5pWwIHUxNiAweEZGRkbvvIzpmo/lkI7mnaHnm67mlbAgw5cgdTMyIOWBj+enu++8iOebuOWvuSBCVEFGIOWdl+eahOadoeebruS9jee9ru+8iQ0KICogICAgICJCVEFGIiB1MzIg6ZW/5bqmIHUzMiDmnaHnm67mlbDvvIzpmo/lkI7mnaHnm67mlbDmja7vvJsNCiAqICAgICDmnaHnm64gaSDnmoTkvY3nva4gPSBCVEFGICsgT1RBRltpXSArIDB4MEPvvJvlhoXlrrkgPSB1MzIgbWFza++8iGJpdCBrID0g56ysIGsg5Liq5a2Q5paH5Lu25a2Y5Zyo77yJ77yMDQogKiAgICAgICDpmo/lkI7mr4/kuKrnva7kvY0gYml077yadTMyIHN0YXJ0LCB1MzIgZW5kLCB1MzIgbGVuZ3RoSGludO+8iHN0YXJ0L2VuZCDnm7jlr7nmlbDmja7mrrXotbfngrnvvIkNCiAqICAgICDvvIjlrp7mtYvnnJ/lrp4gR0FSQyDlnKggQlRBRiDlkI7ov5jmnInkuIDkuKogMTIg5a2X6IqC55qEICJCTUlGIiDmrrXvvIxkYXRhT2Zmc2V0IOaMh+WQkeaVsOaNruaute+8iQ0KICogPC9wcmU+DQogKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBHYXJjIHsNCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBIRUFERVJfTUlOX1NJWkUgPSAweDI0Ow0KICAgIC8qKiBVU1VNIOS9v+eUqOeahCBHQVJDIOeJiOacrO+8iENSQUcgdjbvvInjgIIgKi8NCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBTVVBQT1JURURfVkVSU0lPTiA9IDY7DQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFYX1RBQkxFX0JZVEVTID0gNjQgKiAxMDI0ICogMTAyNDsNCg0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEtJTkRfRU1QVFkgPSAwOw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEtJTkRfUkFXID0gMTsNCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIGludCBLSU5EX0xaMTEgPSAyOw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IEtJTkRfT1RIRVIgPSAzOw0KDQogICAgLyoqIOS4gOS4quWtkOaWh+S7tu+8iEdBUkMg5p2h55uu5YaF5oyJIGJpdCDluo/lj7fnvJblj7fvvInjgIJzdGFydC9lbmQg55u45a+5IEdBUkMg5pWw5o2u5q616LW354K544CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBTdWJGaWxlIHsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBpbnQgaW5kZXg7DQogICAgICAgIHByaXZhdGUgZmluYWwgbG9uZyBzdGFydDsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBsb25nIGVuZDsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBsb25nIGxlbmd0aEhpbnQ7DQoNCiAgICAgICAgU3ViRmlsZShpbnQgaW5kZXgsIGxvbmcgc3RhcnQsIGxvbmcgZW5kLCBsb25nIGxlbmd0aEhpbnQpIHsNCiAgICAgICAgICAgIHRoaXMuaW5kZXggPSBpbmRleDsNCiAgICAgICAgICAgIHRoaXMuc3RhcnQgPSBzdGFydDsNCiAgICAgICAgICAgIHRoaXMuZW5kID0gZW5kOw0KICAgICAgICAgICAgdGhpcy5sZW5ndGhIaW50ID0gbGVuZ3RoSGludDsNCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyBpbnQgaW5kZXgoKSB7DQogICAgICAgICAgICByZXR1cm4gaW5kZXg7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgbG9uZyBzdGFydCgpIHsNCiAgICAgICAgICAgIHJldHVybiBzdGFydDsNCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyBsb25nIGVuZCgpIHsNCiAgICAgICAgICAgIHJldHVybiBlbmQ7DQogICAgICAgIH0NCg0KICAgICAgICAvKiog5Y6f5aeL77yI5Y+v6IO95Y6L57yp77yJ5pWw5o2u5a2X6IqC5pWwID0gZW5kIC0gc3RhcnTjgIIgKi8NCiAgICAgICAgcHVibGljIGxvbmcgcmF3U2l6ZSgpIHsNCiAgICAgICAgICAgIHJldHVybiBlbmQgLSBzdGFydDsNCiAgICAgICAgfQ0KDQogICAgICAgIC8qKiBCVEFGIOS4reiusOW9leeahOesrOS4ieS4qiB1MzLvvIjlrp7mtYvmjqXov5HljovnvKnmtYHplb/luqbvvIzop6PnoIHkuI3kvp3otZblroPvvInjgIIgKi8NCiAgICAgICAgcHVibGljIGxvbmcgbGVuZ3RoSGludCgpIHsNCiAgICAgICAgICAgIHJldHVybiBsZW5ndGhIaW50Ow0KICAgICAgICB9DQoNCiAgICAgICAgcHVibGljIGJvb2xlYW4gaXNFbXB0eSgpIHsNCiAgICAgICAgICAgIHJldHVybiBlbmQgPD0gc3RhcnQ7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKiog5LiA5Liq6YC76L6R5p2h55uu77yM5Y+v5ZCrIDAuLjMyIOS4quWtkOaWh+S7tuOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgRW50cnkgew0KICAgICAgICBwcml2YXRlIGZpbmFsIGludCBpbmRleDsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBpbnQgbWFzazsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBMaXN0PFN1YkZpbGU+IHN1YkZpbGVzOw0KDQogICAgICAgIEVudHJ5KGludCBpbmRleCwgaW50IG1hc2ssIExpc3Q8U3ViRmlsZT4gc3ViRmlsZXMpIHsNCiAgICAgICAgICAgIHRoaXMuaW5kZXggPSBpbmRleDsNCiAgICAgICAgICAgIHRoaXMubWFzayA9IG1hc2s7DQogICAgICAgICAgICB0aGlzLnN1YkZpbGVzID0gQ29sbGVjdGlvbnMudW5tb2RpZmlhYmxlTGlzdChzdWJGaWxlcyk7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgaW50IGluZGV4KCkgew0KICAgICAgICAgICAgcmV0dXJuIGluZGV4Ow0KICAgICAgICB9DQoNCiAgICAgICAgcHVibGljIGludCBtYXNrKCkgew0KICAgICAgICAgICAgcmV0dXJuIG1hc2s7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgTGlzdDxTdWJGaWxlPiBzdWJGaWxlcygpIHsNCiAgICAgICAgICAgIHJldHVybiBzdWJGaWxlczsNCiAgICAgICAgfQ0KDQogICAgICAgIC8qKg0KICAgICAgICAgKiBtYXNrIOacque9ruS9jeS7u+S9leWtkOaWh+S7tu+8iOetieS7t+S6jiBtYXNrID09IDDvvInml7bkuLrnqbrjgIINCiAgICAgICAgICog5rOo5oSP77ya5LiOIGV2aWRlbmNlL+aOoumSiOWPo+W+hOS4gOiHtOKAlOKAlG1hc2sg572u5L2N5L2G5a2Q5paH5Lu25Yy66Ze05Li6IDAg6ZW/5bqm55qE5p2h55uu5LuN6KeG5Li64oCc6Z2e56m65p2h55uu4oCd44CCDQogICAgICAgICAqLw0KICAgICAgICBwdWJsaWMgYm9vbGVhbiBpc0VtcHR5KCkgew0KICAgICAgICAgICAgcmV0dXJuIHN1YkZpbGVzLmlzRW1wdHkoKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8qKiDmmK/lkKboh7PlsJHmnInkuIDkuKrlrZDmlofku7bluKblrp7pmYXmlbDmja7vvIhlbmQgJmd0OyBzdGFydO+8ieOAgiAqLw0KICAgICAgICBwdWJsaWMgYm9vbGVhbiBoYXNQYXlsb2FkKCkgew0KICAgICAgICAgICAgZm9yIChTdWJGaWxlIHMgOiBzdWJGaWxlcykgew0KICAgICAgICAgICAgICAgIGlmICghcy5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgICAgICB9DQoNCiAgICAgICAgcHVibGljIGludCBub25FbXB0eVN1YkZpbGVzKCkgew0KICAgICAgICAgICAgaW50IG4gPSAwOw0KICAgICAgICAgICAgZm9yIChTdWJGaWxlIHMgOiBzdWJGaWxlcykgew0KICAgICAgICAgICAgICAgIGlmICghcy5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgbisrOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHJldHVybiBuOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqIOino+WHuuS4gOS4quWtkOaWh+S7tuWQjueahOe7k+aenO+8mmRhdGEg5Li66Kej5Y6LL+WOn+Wni+Wtl+iKgu+8jGx6MTEg6KGo56S65piv5ZCm57uP6L+HIExaMTEg6Kej5Y6L44CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBFeHRyYWN0aW9uIHsNCiAgICAgICAgcHVibGljIGZpbmFsIGJ5dGVbXSBkYXRhOw0KICAgICAgICBwdWJsaWMgZmluYWwgYm9vbGVhbiBsejExOw0KICAgICAgICBwdWJsaWMgZmluYWwgbG9uZyByYXdTaXplOw0KDQogICAgICAgIEV4dHJhY3Rpb24oYnl0ZVtdIGRhdGEsIGJvb2xlYW4gbHoxMSwgbG9uZyByYXdTaXplKSB7DQogICAgICAgICAgICB0aGlzLmRhdGEgPSBkYXRhOw0KICAgICAgICAgICAgdGhpcy5sejExID0gbHoxMTsNCiAgICAgICAgICAgIHRoaXMucmF3U2l6ZSA9IHJhd1NpemU7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZpbmFsIEJ5dGVTb3VyY2Ugc3JjOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBiYXNlOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBjb250YWluZXJTaXplOw0KICAgIHByaXZhdGUgZmluYWwgaW50IGhlYWRlclNpemU7DQogICAgcHJpdmF0ZSBmaW5hbCBpbnQgYnl0ZU9yZGVyOw0KICAgIHByaXZhdGUgZmluYWwgaW50IHZlcnNpb247DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIGRhdGFPZmZzZXQ7DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIGRlY2xhcmVkRmlsZVNpemU7DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIGRhdGFTaXplOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBvdGFmTGVuZ3RoOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBidGFmTGVuZ3RoOw0KICAgIHByaXZhdGUgZmluYWwgTGlzdDxFbnRyeT4gZW50cmllczsNCg0KICAgIHByaXZhdGUgR2FyYyhCeXRlU291cmNlIHNyYywgbG9uZyBiYXNlLCBsb25nIGNvbnRhaW5lclNpemUsIGludCBoZWFkZXJTaXplLCBpbnQgYnl0ZU9yZGVyLCBpbnQgdmVyc2lvbiwNCiAgICAgICAgICAgICAgICAgbG9uZyBkYXRhT2Zmc2V0LCBsb25nIGRlY2xhcmVkRmlsZVNpemUsIGxvbmcgZGF0YVNpemUsIGxvbmcgb3RhZkxlbmd0aCwgbG9uZyBidGFmTGVuZ3RoLA0KICAgICAgICAgICAgICAgICBMaXN0PEVudHJ5PiBlbnRyaWVzKSB7DQogICAgICAgIHRoaXMuc3JjID0gc3JjOw0KICAgICAgICB0aGlzLmJhc2UgPSBiYXNlOw0KICAgICAgICB0aGlzLmNvbnRhaW5lclNpemUgPSBjb250YWluZXJTaXplOw0KICAgICAgICB0aGlzLmhlYWRlclNpemUgPSBoZWFkZXJTaXplOw0KICAgICAgICB0aGlzLmJ5dGVPcmRlciA9IGJ5dGVPcmRlcjsNCiAgICAgICAgdGhpcy52ZXJzaW9uID0gdmVyc2lvbjsNCiAgICAgICAgdGhpcy5kYXRhT2Zmc2V0ID0gZGF0YU9mZnNldDsNCiAgICAgICAgdGhpcy5kZWNsYXJlZEZpbGVTaXplID0gZGVjbGFyZWRGaWxlU2l6ZTsNCiAgICAgICAgdGhpcy5kYXRhU2l6ZSA9IGRhdGFTaXplOw0KICAgICAgICB0aGlzLm90YWZMZW5ndGggPSBvdGFmTGVuZ3RoOw0KICAgICAgICB0aGlzLmJ0YWZMZW5ndGggPSBidGFmTGVuZ3RoOw0KICAgICAgICB0aGlzLmVudHJpZXMgPSBDb2xsZWN0aW9ucy51bm1vZGlmaWFibGVMaXN0KGVudHJpZXMpOw0KICAgIH0NCg0KICAgIC8qKiDmo4Dmn6UgZmlsZSDlvIDlpLTnmoQgNCDlrZfoioLmmK/lkKbkuLogIkNSQUci77yI5LiN5oqb5byC5bi477yb5paH5Lu26L+H5bCP5oiW6K+75aSx6LSl6L+U5ZueIGZhbHNl77yJ44CCICovDQogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGxvb2tzTGlrZUdhcmMoQnl0ZVNvdXJjZSBzcmMsIGxvbmcgYmFzZSwgbG9uZyBzaXplKSB7DQogICAgICAgIGlmIChzcmMgPT0gbnVsbCB8fCBzaXplIDwgSEVBREVSX01JTl9TSVpFIHx8IGJhc2UgPCAwIHx8IGJhc2UgPiBzcmMuc2l6ZSgpIC0gSEVBREVSX01JTl9TSVpFKSB7DQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgICAgIH0NCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGJ5dGVbXSBtID0gc3JjLnJlYWRGdWxseShiYXNlLCA0KTsNCiAgICAgICAgICAgIHJldHVybiBtWzBdID09ICdDJyAmJiBtWzFdID09ICdSJyAmJiBtWzJdID09ICdBJyAmJiBtWzNdID09ICdHJzsNCiAgICAgICAgfSBjYXRjaCAoVXN1bUV4Y2VwdGlvbiBlKSB7DQogICAgICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDku4XmjqLmtYsgYmFzZSDlpITmmK/lkKblrZjlnKggQ1JBRyDlpLTvvIjkuI3opoHmsYLosIPnlKjmlrnmj5DkvpvlrrnlmajlpKflsI/vvInvvJrkvpsgMCDlrZfoioIgUm9tRlMg5paH5Lu255qEDQogICAgICog4oCcR0FSQyDliKvlkI3igJ3mjqLmtYvkvb/nlKjvvIjnnJ/lrp4gVVNVTSDmnIkgNjUg5LiqIDAg5a2X6IqC5p2h55uu5LiO6ZqP5ZCOIEdBUkMg5YWx55So5YGP56e777yJ44CCDQogICAgICovDQogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGxvb2tzTGlrZUdhcmNBdChCeXRlU291cmNlIHNyYywgbG9uZyBiYXNlKSB7DQogICAgICAgIHJldHVybiBsb29rc0xpa2VHYXJjKHNyYywgYmFzZSwgSEVBREVSX01JTl9TSVpFKTsNCiAgICB9DQoNCiAgICAvKiog6Kej5p6Q5L2N5LqOIGJhc2XvvIjnu53lr7nlgY/np7vvvInjgIHlpKflsI8gY29udGFpbmVyU2l6ZSDnmoQgR0FSQ+OAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgR2FyYyBvcGVuKEJ5dGVTb3VyY2Ugc3JjLCBsb25nIGJhc2UsIGxvbmcgY29udGFpbmVyU2l6ZSkgew0KICAgICAgICBpZiAoYmFzZSA8IDAgfHwgY29udGFpbmVyU2l6ZSA8IEhFQURFUl9NSU5fU0laRSB8fCBiYXNlID4gc3JjLnNpemUoKSB8fCBjb250YWluZXJTaXplID4gc3JjLnNpemUoKSAtIGJhc2UpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIkdBUkMg6IyD5Zu05peg5pWI77ya5YGP56e7ICIgKyBiYXNlICsgIu+8jOWkp+WwjyAiICsgY29udGFpbmVyU2l6ZQ0KICAgICAgICAgICAgICAgICAgICArICLvvIzmiYDlnKjmlofku7blpKflsI8gIiArIHNyYy5zaXplKCkgKyAiIOWtl+iKgiIpOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBoID0gc3JjLnJlYWRGdWxseShiYXNlLCBIRUFERVJfTUlOX1NJWkUpOw0KICAgICAgICBpZiAoIShoWzBdID09ICdDJyAmJiBoWzFdID09ICdSJyAmJiBoWzJdID09ICdBJyAmJiBoWzNdID09ICdHJykpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIuS4jeaYryBHQVJD77ya6a2U5pWw5Li6IFwiIiArIEJ5dGVzLmFzY2lpKGgsIDAsIDQpICsgIlwi77yM5pyf5pybIFwiQ1JBR1wiIik7DQogICAgICAgIH0NCiAgICAgICAgbG9uZyBoZWFkZXJTaXplTCA9IEJ5dGVzLnUzMmxlKGgsIDQpOw0KICAgICAgICBpZiAoaGVhZGVyU2l6ZUwgPCBIRUFERVJfTUlOX1NJWkUgfHwgaGVhZGVyU2l6ZUwgPiBjb250YWluZXJTaXplIHx8IGhlYWRlclNpemVMID4gTUFYX1RBQkxFX0JZVEVTKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJHQVJDIOWktOmVv+W6puaXoOaViO+8miIgKyBoZWFkZXJTaXplTCArICLvvIjlrrnlmaggIiArIGNvbnRhaW5lclNpemUgKyAiIOWtl+iKgu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIGludCBoZWFkZXJTaXplID0gKGludCkgaGVhZGVyU2l6ZUw7DQogICAgICAgIGludCBieXRlT3JkZXIgPSBCeXRlcy51MTZsZShoLCA4KTsNCiAgICAgICAgLy8g54mI5pys5Y+35ZyoIDB4MEEg5aSE5oyJ5aSn56uvIDE2IOS9jeWtmOWCqO+8iOWunua1i+ecn+WuniBHQVJDIOS4uiAiMDAgMDYi77yJDQogICAgICAgIGludCB2ZXJzaW9uID0gKChoWzB4MEFdICYgMHhGRikgPDwgOCkgfCAoaFsweDBCXSAmIDB4RkYpOw0KICAgICAgICBpZiAoYnl0ZU9yZGVyICE9IDB4RkVGRikgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDlrZfoioLluo/moIforrDlvILluLjvvJoweCIgKyBJbnRlZ2VyLnRvSGV4U3RyaW5nKGJ5dGVPcmRlcikgKyAi77yI5pyf5pybIDB4RkVGRu+8jOejgeebmOWtl+iKgiBGRiBGRe+8iSIpOw0KICAgICAgICB9DQogICAgICAgIGlmICh2ZXJzaW9uICE9IFNVUFBPUlRFRF9WRVJTSU9OKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCLkuI3mlK/mjIHnmoQgR0FSQyDniYjmnKzvvJoiICsgdmVyc2lvbiArICLvvIjmnKzlr7zlhaXlmajku4XmlK/mjIEgdjYgLyBDUkFH77yJIik7DQogICAgICAgIH0NCiAgICAgICAgbG9uZyBkYXRhT2Zmc2V0ID0gQnl0ZXMudTMybGUoaCwgMHgxMCk7DQogICAgICAgIGxvbmcgZGVjbGFyZWRGaWxlU2l6ZSA9IEJ5dGVzLnUzMmxlKGgsIDB4MTQpOw0KICAgICAgICBpZiAoZGF0YU9mZnNldCA8IGhlYWRlclNpemVMIHx8IGRhdGFPZmZzZXQgPiBjb250YWluZXJTaXplKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJHQVJDIOaVsOaNruauteWBj+enu+aXoOaViO+8miIgKyBkYXRhT2Zmc2V0ICsgIu+8iOWktOmVvyAiICsgaGVhZGVyU2l6ZUwNCiAgICAgICAgICAgICAgICAgICAgKyAi77yM5a655ZmoICIgKyBjb250YWluZXJTaXplICsgIiDlrZfoioLvvIkiKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIE9UQUYNCiAgICAgICAgYnl0ZVtdIG90YWYgPSBzcmMucmVhZEZ1bGx5KGJhc2UgKyBoZWFkZXJTaXplTCwgMHgwQyk7DQogICAgICAgIGlmICghKG90YWZbMF0gPT0gJ08nICYmIG90YWZbMV0gPT0gJ1QnICYmIG90YWZbMl0gPT0gJ0EnICYmIG90YWZbM10gPT0gJ0YnKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDnvLrlsJEgT1RBRiDmrrXvvJrlgY/np7sgMHgiICsgTG9uZy50b0hleFN0cmluZyhoZWFkZXJTaXplTCkNCiAgICAgICAgICAgICAgICAgICAgKyAiIOWkhOS4uiBcIiIgKyBCeXRlcy5hc2NpaShvdGFmLCAwLCA0KSArICJcIiIpOw0KICAgICAgICB9DQogICAgICAgIGxvbmcgb3RhZkxlbmd0aCA9IEJ5dGVzLnUzMmxlKG90YWYsIDQpOw0KICAgICAgICBpbnQgY291bnQgPSBCeXRlcy51MTZsZShvdGFmLCA4KTsNCiAgICAgICAgaWYgKG90YWZMZW5ndGggPCAweDBDIHx8IG90YWZMZW5ndGggPiBNQVhfVEFCTEVfQllURVMgfHwgaGVhZGVyU2l6ZUwgKyBvdGFmTGVuZ3RoID4gY29udGFpbmVyU2l6ZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyBPVEFGIOautemVv+W6puaXoOaViO+8miIgKyBvdGFmTGVuZ3RoKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoY291bnQgPT0gMCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyBPVEFGIOadoeebruaVsOS4uiAwIik7DQogICAgICAgIH0NCiAgICAgICAgaWYgKG90YWZMZW5ndGggPCAweDBDICsgNEwgKiBjb3VudCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyBPVEFGIOautei/h+Wwj++8miIgKyBvdGFmTGVuZ3RoICsgIiDlrZfoioLkuI3otrPku6XlrrnnurMgIiArIGNvdW50ICsgIiDkuKrlgY/np7vvvIjpnIDopoEgIg0KICAgICAgICAgICAgICAgICAgICArICgweDBDICsgNEwgKiBjb3VudCkgKyAi77yJIik7DQogICAgICAgIH0NCg0KICAgICAgICAvLyBCVEFGDQogICAgICAgIGxvbmcgYnRhZlJlbCA9IGhlYWRlclNpemVMICsgb3RhZkxlbmd0aDsNCiAgICAgICAgaWYgKGJ0YWZSZWwgKyAweDBDID4gY29udGFpbmVyU2l6ZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDnvLrlsJEgQlRBRiDmrrXvvJpCVEFGIOWBj+enuyAweCIgKyBMb25nLnRvSGV4U3RyaW5nKGJ0YWZSZWwpICsgIiDotoXlh7rlrrnlmagiKTsNCiAgICAgICAgfQ0KICAgICAgICBieXRlW10gYnRhZkhkciA9IHNyYy5yZWFkRnVsbHkoYmFzZSArIGJ0YWZSZWwsIDB4MEMpOw0KICAgICAgICBpZiAoIShidGFmSGRyWzBdID09ICdCJyAmJiBidGFmSGRyWzFdID09ICdUJyAmJiBidGFmSGRyWzJdID09ICdBJyAmJiBidGFmSGRyWzNdID09ICdGJykpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIkdBUkMg57y65bCRIEJUQUYg5q6177ya5YGP56e7IDB4IiArIExvbmcudG9IZXhTdHJpbmcoYnRhZlJlbCkNCiAgICAgICAgICAgICAgICAgICAgKyAiIOWkhOS4uiBcIiIgKyBCeXRlcy5hc2NpaShidGFmSGRyLCAwLCA0KSArICJcIiIpOw0KICAgICAgICB9DQogICAgICAgIGxvbmcgYnRhZkxlbmd0aCA9IEJ5dGVzLnUzMmxlKGJ0YWZIZHIsIDQpOw0KICAgICAgICBpZiAoYnRhZkxlbmd0aCA8IDB4MEMgfHwgYnRhZkxlbmd0aCA+IE1BWF9UQUJMRV9CWVRFUyB8fCBidGFmUmVsICsgYnRhZkxlbmd0aCA+IGNvbnRhaW5lclNpemUpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIkdBUkMgQlRBRiDmrrXplb/luqbml6DmlYjvvJoiICsgYnRhZkxlbmd0aCk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGJ0YWZSZWwgKyBidGFmTGVuZ3RoID4gZGF0YU9mZnNldCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDooajljLrkuI7mlbDmja7mrrXph43lj6DvvJpCVEFGIOacq+WwviAweCIgKyBMb25nLnRvSGV4U3RyaW5nKGJ0YWZSZWwgKyBidGFmTGVuZ3RoKQ0KICAgICAgICAgICAgICAgICAgICArICIgPiBkYXRhT2Zmc2V0IDB4IiArIExvbmcudG9IZXhTdHJpbmcoZGF0YU9mZnNldCkpOw0KICAgICAgICB9DQoNCiAgICAgICAgLy8g5pWw5o2u5q615LiK6ZmQ77yIZmlsZVNpemUg5a2X5q615Y+v6IO95Li6IDAg5oiW5aSn5LqO5a655Zmo77yb5Y+W6L6D5bCP6ICF77yJDQogICAgICAgIGxvbmcgZGF0YVNpemUgPSBjb250YWluZXJTaXplIC0gZGF0YU9mZnNldDsNCiAgICAgICAgaWYgKGRlY2xhcmVkRmlsZVNpemUgIT0gMCkgew0KICAgICAgICAgICAgaWYgKGRlY2xhcmVkRmlsZVNpemUgPCBkYXRhT2Zmc2V0KSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDmlofku7blpKflsI/lrZfmrrXml6DmlYjvvJoiICsgZGVjbGFyZWRGaWxlU2l6ZSArICIg5bCP5LqO5pWw5o2u5q615YGP56e7ICIgKyBkYXRhT2Zmc2V0KTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChkZWNsYXJlZEZpbGVTaXplIDw9IGNvbnRhaW5lclNpemUpIHsNCiAgICAgICAgICAgICAgICBkYXRhU2l6ZSA9IE1hdGgubWluKGRhdGFTaXplLCBkZWNsYXJlZEZpbGVTaXplIC0gZGF0YU9mZnNldCk7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICBieXRlW10gcmVscyA9IHNyYy5yZWFkRnVsbHkoYmFzZSArIGhlYWRlclNpemVMICsgMHgwQywgY291bnQgKiA0KTsNCiAgICAgICAgYnl0ZVtdIGJ0YWYgPSBzcmMucmVhZEZ1bGx5KGJhc2UgKyBidGFmUmVsLCAoaW50KSBidGFmTGVuZ3RoKTsNCg0KICAgICAgICBMaXN0PEVudHJ5PiBlbnRyaWVzID0gbmV3IEFycmF5TGlzdDw+KGNvdW50KTsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7DQogICAgICAgICAgICBsb25nIHJlbCA9IEJ5dGVzLnUzMmxlKHJlbHMsIGkgKiA0KTsNCiAgICAgICAgICAgIGxvbmcgcG9zID0gcmVsICsgMHgwQzsNCiAgICAgICAgICAgIGlmIChwb3MgPCAwIHx8IHBvcyArIDQgPiBidGFmTGVuZ3RoKSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDmnaHnm64gIiArIGkgKyAiIOeahCBCVEFGIOWBj+enu+i2iueVjO+8mk9UQUZbIiArIGkgKyAiXT0iICsgcmVsDQogICAgICAgICAgICAgICAgICAgICAgICArICLvvIhCVEFGIOmVv+W6piAiICsgYnRhZkxlbmd0aCArICLvvIkiKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGludCBtYXNrID0gKGludCkgQnl0ZXMudTMybGUoYnRhZiwgKGludCkgcG9zKTsNCiAgICAgICAgICAgIGludCBiaXRzID0gSW50ZWdlci5iaXRDb3VudChtYXNrKTsNCiAgICAgICAgICAgIGlmIChwb3MgKyA0ICsgMTJMICogYml0cyA+IGJ0YWZMZW5ndGgpIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJHQVJDIOadoeebriAiICsgaSArICIg55qE5a2Q5paH5Lu26KGo6LaK55WM77ya6ZyA6KaBICIgKyAocG9zICsgNCArIDEyTCAqIGJpdHMpDQogICAgICAgICAgICAgICAgICAgICAgICArICIg5a2X6IqC77yMQlRBRiDplb/luqYgIiArIGJ0YWZMZW5ndGgpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgTGlzdDxTdWJGaWxlPiBzdWJzID0gbmV3IEFycmF5TGlzdDw+KGJpdHMpOw0KICAgICAgICAgICAgaW50IHAgPSAoaW50KSBwb3MgKyA0Ow0KICAgICAgICAgICAgaW50IHN1YkluZGV4ID0gMDsNCiAgICAgICAgICAgIGZvciAoaW50IGIgPSAwOyBiIDwgMzI7IGIrKykgew0KICAgICAgICAgICAgICAgIGlmICgobWFzayAmICgxIDw8IGIpKSA9PSAwKSB7DQogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBsb25nIHN0YXJ0ID0gQnl0ZXMudTMybGUoYnRhZiwgcCk7DQogICAgICAgICAgICAgICAgbG9uZyBlbmQgPSBCeXRlcy51MzJsZShidGFmLCBwICsgNCk7DQogICAgICAgICAgICAgICAgbG9uZyBsZW5IaW50ID0gQnl0ZXMudTMybGUoYnRhZiwgcCArIDgpOw0KICAgICAgICAgICAgICAgIHAgKz0gMTI7DQogICAgICAgICAgICAgICAgaWYgKGVuZCA8IHN0YXJ0KSB7DQogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIkdBUkMg5p2h55uuICIgKyBpICsgIiDlrZDmlofku7YgIiArIHN1YkluZGV4ICsgIiDojIPlm7Tml6DmlYjvvJpzdGFydD0iICsgc3RhcnQNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICArICIgZW5kPSIgKyBlbmQpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpZiAoZW5kID4gZGF0YVNpemUpIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiR0FSQyDmnaHnm64gIiArIGkgKyAiIOWtkOaWh+S7tiAiICsgc3ViSW5kZXggKyAiIOi2heWHuuaVsOaNruaute+8mmVuZD0iICsgZW5kDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKyAi77yM5pWw5o2u5q615aSn5bCPICIgKyBkYXRhU2l6ZSk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIC8vIOiLpSBtYXNrIOS4reWHuueOsOS4juWtkOaWh+S7tuW6j+WPt+S4jeS4gOiHtOeahOS9je+8jOaMieS9jeS9jeasoemAkuWinue8luWPt+abtOebtOingu+8muatpOWkhCBzdWJJbmRleCDkvp0gYml0IOmhuuW6j+mAkuWing0KICAgICAgICAgICAgICAgIHN1YnMuYWRkKG5ldyBTdWJGaWxlKHN1YkluZGV4LCBzdGFydCwgZW5kLCBsZW5IaW50KSk7DQogICAgICAgICAgICAgICAgc3ViSW5kZXgrKzsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGVudHJpZXMuYWRkKG5ldyBFbnRyeShpLCBtYXNrLCBzdWJzKSk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG5ldyBHYXJjKHNyYywgYmFzZSwgY29udGFpbmVyU2l6ZSwgaGVhZGVyU2l6ZSwgYnl0ZU9yZGVyLCB2ZXJzaW9uLCBkYXRhT2Zmc2V0LCBkZWNsYXJlZEZpbGVTaXplLA0KICAgICAgICAgICAgICAgIGRhdGFTaXplLCBvdGFmTGVuZ3RoLCBidGFmTGVuZ3RoLCBlbnRyaWVzKTsNCiAgICB9DQoNCiAgICBwdWJsaWMgaW50IGVudHJ5Q291bnQoKSB7DQogICAgICAgIHJldHVybiBlbnRyaWVzLnNpemUoKTsNCiAgICB9DQoNCiAgICBwdWJsaWMgTGlzdDxFbnRyeT4gZW50cmllcygpIHsNCiAgICAgICAgcmV0dXJuIGVudHJpZXM7DQogICAgfQ0KDQogICAgcHVibGljIEVudHJ5IGVudHJ5KGludCBpbmRleCkgew0KICAgICAgICBpZiAoaW5kZXggPCAwIHx8IGluZGV4ID49IGVudHJpZXMuc2l6ZSgpKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRW50cnlOb3RGb3VuZEV4Y2VwdGlvbigiR0FSQyDmnaHnm67ntKLlvJXotornlYzvvJoiICsgaW5kZXggKyAi77yI5YWxICIgKyBlbnRyaWVzLnNpemUoKSArICIg5Liq5p2h55uu77yJIik7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGVudHJpZXMuZ2V0KGluZGV4KTsNCiAgICB9DQoNCiAgICAvKiogbWFzayDpnZ7pm7bvvIjoh7PlsJHlo7DmmI7kuobkuIDkuKrlrZDmlofku7bvvInnmoTmnaHnm67mlbDvvJrkuI4gZXZpZGVuY2Uv5o6i6ZKI4oCcbm9uZW1wdHnigJ3lj6PlvoTkuIDoh7TjgIIgKi8NCiAgICBwdWJsaWMgaW50IG5vbkVtcHR5RW50cnlDb3VudCgpIHsNCiAgICAgICAgaW50IG4gPSAwOw0KICAgICAgICBmb3IgKEVudHJ5IGUgOiBlbnRyaWVzKSB7DQogICAgICAgICAgICBpZiAoIWUuaXNFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgbisrOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBuOw0KICAgIH0NCg0KICAgIC8qKiDoh7PlsJHmnInkuIDkuKrlrZDmlofku7bluKbmlbDmja7vvIhlbmQgJmd0OyBzdGFydO+8ieeahOadoeebruaVsO+8m+WFtuS9meS4uiAwIOmVv+W6puWNoOS9jeadoeebruOAgiAqLw0KICAgIHB1YmxpYyBpbnQgZGF0YUVudHJ5Q291bnQoKSB7DQogICAgICAgIGludCBuID0gMDsNCiAgICAgICAgZm9yIChFbnRyeSBlIDogZW50cmllcykgew0KICAgICAgICAgICAgaWYgKGUuaGFzUGF5bG9hZCgpKSB7DQogICAgICAgICAgICAgICAgbisrOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBuOw0KICAgIH0NCg0KICAgIC8qKiDlkKsgMiDkuKrlj4rku6XkuIrpnZ7nqbrlrZDmlofku7bnmoTmnaHnm67mlbDjgIIgKi8NCiAgICBwdWJsaWMgaW50IG11bHRpU3ViRmlsZUVudHJ5Q291bnQoKSB7DQogICAgICAgIGludCBuID0gMDsNCiAgICAgICAgZm9yIChFbnRyeSBlIDogZW50cmllcykgew0KICAgICAgICAgICAgaWYgKGUubm9uRW1wdHlTdWJGaWxlcygpID4gMSkgew0KICAgICAgICAgICAgICAgIG4rKzsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gbjsNCiAgICB9DQoNCiAgICAvKiog5omA5pyJ5p2h55uu55qE5Y6f5aeL5a2X6IqC5oC75pWw77yIZW5kLXN0YXJ0IOaxguWSjO+8ieOAgiAqLw0KICAgIHB1YmxpYyBsb25nIHRvdGFsUmF3Qnl0ZXMoKSB7DQogICAgICAgIGxvbmcgbiA9IDA7DQogICAgICAgIGZvciAoRW50cnkgZSA6IGVudHJpZXMpIHsNCiAgICAgICAgICAgIGZvciAoU3ViRmlsZSBzIDogZS5zdWJGaWxlcygpKSB7DQogICAgICAgICAgICAgICAgbiArPSBzLnJhd1NpemUoKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gbjsNCiAgICB9DQoNCiAgICBwdWJsaWMgU3ViRmlsZSBzdWJGaWxlKGludCBlbnRyeUluZGV4LCBpbnQgc3ViSW5kZXgpIHsNCiAgICAgICAgRW50cnkgZSA9IGVudHJ5KGVudHJ5SW5kZXgpOw0KICAgICAgICBMaXN0PFN1YkZpbGU+IHN1YnMgPSBlLnN1YkZpbGVzKCk7DQogICAgICAgIGlmIChzdWJJbmRleCA8IDAgfHwgc3ViSW5kZXggPj0gc3Vicy5zaXplKCkpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBFbnRyeU5vdEZvdW5kRXhjZXB0aW9uKCJHQVJDIOadoeebriAiICsgZW50cnlJbmRleCArICIg5rKh5pyJ5a2Q5paH5Lu257Si5byVICIgKyBzdWJJbmRleA0KICAgICAgICAgICAgICAgICAgICArICLvvIjor6XmnaHnm67mnIkgIiArIHN1YnMuc2l6ZSgpICsgIiDkuKrlrZDmlofku7bvvIkiKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gc3Vicy5nZXQoc3ViSW5kZXgpOw0KICAgIH0NCg0KICAgIC8qKiDor7vlj5blrZDmlofku7bnmoTljp/lp4vvvIjmnKrop6PljovvvInlrZfoioLjgIIgKi8NCiAgICBwdWJsaWMgYnl0ZVtdIHJlYWRSYXcoaW50IGVudHJ5SW5kZXgsIGludCBzdWJJbmRleCkgew0KICAgICAgICBTdWJGaWxlIHMgPSBzdWJGaWxlKGVudHJ5SW5kZXgsIHN1YkluZGV4KTsNCiAgICAgICAgbG9uZyBuID0gcy5yYXdTaXplKCk7DQogICAgICAgIGlmIChuID4gSW50ZWdlci5NQVhfVkFMVUUgLSA4KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgVXN1bUV4Y2VwdGlvbigi5a2Q5paH5Lu26L+H5aSn77yIIiArIG4gKyAiIOWtl+iKgu+8ie+8jOS4jeiDveaVtOS9k+ivu+WFpeWGheWtmO+8muadoeebriAiICsgZW50cnlJbmRleCArICIg5a2Q5paH5Lu2ICIgKyBzdWJJbmRleCk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKG4gPT0gMCkgew0KICAgICAgICAgICAgcmV0dXJuIG5ldyBieXRlWzBdOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBzcmMucmVhZEZ1bGx5KGJhc2UgKyBkYXRhT2Zmc2V0ICsgcy5zdGFydCwgKGludCkgbik7DQogICAgfQ0KDQogICAgLyoqIOivu+WPluWtkOaWh+S7tu+8m+iLpeS7pSAweDExIOW8gOWktOWImeaMiSBMWjExIOino+WOi++8jOWQpuWImeWOn+agt+i/lOWbnuOAgiAqLw0KICAgIHB1YmxpYyBFeHRyYWN0aW9uIGV4dHJhY3QoaW50IGVudHJ5SW5kZXgsIGludCBzdWJJbmRleCkgew0KICAgICAgICBTdWJGaWxlIHMgPSBzdWJGaWxlKGVudHJ5SW5kZXgsIHN1YkluZGV4KTsNCiAgICAgICAgYnl0ZVtdIHJhdyA9IHJlYWRSYXcoZW50cnlJbmRleCwgc3ViSW5kZXgpOw0KICAgICAgICBpZiAoTHoxMS5sb29rc0NvbXByZXNzZWQocmF3LCAwKSkgew0KICAgICAgICAgICAgYnl0ZVtdIGRhdGEgPSBMejExLmRlY29tcHJlc3MocmF3KTsNCiAgICAgICAgICAgIHJldHVybiBuZXcgRXh0cmFjdGlvbihkYXRhLCB0cnVlLCBzLnJhd1NpemUoKSk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG5ldyBFeHRyYWN0aW9uKHJhdywgZmFsc2UsIHMucmF3U2l6ZSgpKTsNCiAgICB9DQoNCiAgICAvKiog5a2Q5paH5Lu25pWw5o2u57G75Yir77yaRU1QVFkgLyBSQVcgLyBMWjExIC8gT1RIRVLvvIhMWjEwIOetie+8ieOAgiAqLw0KICAgIHB1YmxpYyBpbnQga2luZChpbnQgZW50cnlJbmRleCwgaW50IHN1YkluZGV4KSB7DQogICAgICAgIFN1YkZpbGUgcyA9IHN1YkZpbGUoZW50cnlJbmRleCwgc3ViSW5kZXgpOw0KICAgICAgICBpZiAocy5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgIHJldHVybiBLSU5EX0VNUFRZOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBoZWFkID0gc3JjLnJlYWRGdWxseShiYXNlICsgZGF0YU9mZnNldCArIHMuc3RhcnQsIChpbnQpIE1hdGgubWluKDQsIHMucmF3U2l6ZSgpKSk7DQogICAgICAgIGlmIChoZWFkLmxlbmd0aCA+PSA0ICYmIChoZWFkWzBdICYgMHhGRikgPT0gTHoxMS5NQUdJQykgew0KICAgICAgICAgICAgcmV0dXJuIEtJTkRfTFoxMTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoaGVhZC5sZW5ndGggPj0gMSAmJiAoaGVhZFswXSAmIDB4RkYpID09IDB4MTApIHsNCiAgICAgICAgICAgIHJldHVybiBLSU5EX09USEVSOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBLSU5EX1JBVzsNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDlrZDmlofku7bop6PljovlkI7lpKflsI/nmoTmj5DnpLrvvIjkuI3lrozmlbTop6PnoIHvvInvvJpMWjExIOi/lOWbniAyNCDkvY3lo7DmmI7plb/luqbvvJtSQVcg6L+U5Zue5Y6f5aeL5aSn5bCP77ybDQogICAgICogRU1QVFkg6L+U5ZueIDDvvJtPVEhFUiDov5Tlm54gLTHjgIINCiAgICAgKi8NCiAgICBwdWJsaWMgbG9uZyBkZWNvbXByZXNzZWRTaXplSGludChpbnQgZW50cnlJbmRleCwgaW50IHN1YkluZGV4KSB7DQogICAgICAgIFN1YkZpbGUgcyA9IHN1YkZpbGUoZW50cnlJbmRleCwgc3ViSW5kZXgpOw0KICAgICAgICBpZiAocy5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICB9DQogICAgICAgIGludCBrID0ga2luZChlbnRyeUluZGV4LCBzdWJJbmRleCk7DQogICAgICAgIGlmIChrID09IEtJTkRfTFoxMSkgew0KICAgICAgICAgICAgcmV0dXJuIEx6MTEuZGVjbGFyZWRTaXplKHJlYWRSYXcoZW50cnlJbmRleCwgc3ViSW5kZXgpLCAwKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoayA9PSBLSU5EX1JBVykgew0KICAgICAgICAgICAgcmV0dXJuIHMucmF3U2l6ZSgpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiAtMTsNCiAgICB9DQoNCiAgICBwdWJsaWMgaW50IGhlYWRlclNpemUoKSB7DQogICAgICAgIHJldHVybiBoZWFkZXJTaXplOw0KICAgIH0NCg0KICAgIC8qKiDlpLTpg6ggMHgwOCDlpIQgdTE2IOWtl+iKguW6j+agh+iusO+8jOW6lOS4uiAweEZFRkbvvIjno4Hnm5jkuIrlrZjkuLogRkYgRkXvvIzmjInlsI/nq6/or7vlj5bljbMgMHhGRUZG77yJ44CCICovDQogICAgcHVibGljIGludCBieXRlT3JkZXIoKSB7DQogICAgICAgIHJldHVybiBieXRlT3JkZXI7DQogICAgfQ0KDQogICAgcHVibGljIGludCB2ZXJzaW9uKCkgew0KICAgICAgICByZXR1cm4gdmVyc2lvbjsNCiAgICB9DQoNCiAgICBwdWJsaWMgbG9uZyBkYXRhT2Zmc2V0KCkgew0KICAgICAgICByZXR1cm4gZGF0YU9mZnNldDsNCiAgICB9DQoNCiAgICBwdWJsaWMgbG9uZyBkZWNsYXJlZEZpbGVTaXplKCkgew0KICAgICAgICByZXR1cm4gZGVjbGFyZWRGaWxlU2l6ZTsNCiAgICB9DQoNCiAgICBwdWJsaWMgbG9uZyBkYXRhU2l6ZSgpIHsNCiAgICAgICAgcmV0dXJuIGRhdGFTaXplOw0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIG90YWZMZW5ndGgoKSB7DQogICAgICAgIHJldHVybiBvdGFmTGVuZ3RoOw0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIGJ0YWZMZW5ndGgoKSB7DQogICAgICAgIHJldHVybiBidGFmTGVuZ3RoOw0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIGJhc2UoKSB7DQogICAgICAgIHJldHVybiBiYXNlOw0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIGNvbnRhaW5lclNpemUoKSB7DQogICAgICAgIHJldHVybiBjb250YWluZXJTaXplOw0KICAgIH0NCg0KICAgIEBPdmVycmlkZQ0KICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7DQogICAgICAgIHJldHVybiAiR2FyYyh2IiArIHZlcnNpb24gKyAiLCBlbnRyaWVzPSIgKyBlbnRyaWVzLnNpemUoKSArICIsIG5vbkVtcHR5PSIgKyBub25FbXB0eUVudHJ5Q291bnQoKQ0KICAgICAgICAgICAgICAgICsgIiwgZGF0YU9mZnNldD0iICsgZGF0YU9mZnNldCArICIsIHNpemU9IiArIGNvbnRhaW5lclNpemUgKyAiKSI7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/**
+ * GARC（CRAG 容器，v6）解析：只读取表区（头、OTAF、BTAF），不把整个容器读入内存。
+ *
+ * <p>布局（已对真实 USUM a/0/8/6 等 GARC 验证）：
+ * <pre>
+ *   +0x00 "CRAG"；+0x04 u32LE 头长；+0x08 u16LE 字节序标记(0xFEFF)；+0x0A u16BE 版本(6，磁盘字节 00 06)；
+ *   +0x0C u32 = 4；+0x10 u32 数据段偏移；+0x14 u32 文件大小；...
+ *   headerSize 处：
+ *     "OTAF" u32 长度 u16 条目数 u16 0xFFFF，随后条目数 × u32 偏移（相对 BTAF 块的条目位置）
+ *     "BTAF" u32 长度 u32 条目数，随后条目数据；
+ *     条目 i 的位置 = BTAF + OTAF[i] + 0x0C；内容 = u32 mask（bit k = 第 k 个子文件存在），
+ *       随后每个置位 bit：u32 start, u32 end, u32 lengthHint（start/end 相对数据段起点）
+ *     （实测真实 GARC 在 BTAF 后还有一个 12 字节的 "BMIF" 段，dataOffset 指向数据段）
+ * </pre>
+ */
+public final class Garc {
+    public static final int HEADER_MIN_SIZE = 0x24;
+    /** USUM 使用的 GARC 版本（CRAG v6）。 */
+    public static final int SUPPORTED_VERSION = 6;
+    public static final int MAX_TABLE_BYTES = 64 * 1024 * 1024;
+
+    public static final int KIND_EMPTY = 0;
+    public static final int KIND_RAW = 1;
+    public static final int KIND_LZ11 = 2;
+    public static final int KIND_OTHER = 3;
+
+    /** 一个子文件（GARC 条目内按 bit 序号编号）。start/end 相对 GARC 数据段起点。 */
+    public static final class SubFile {
+        private final int index;
+        private final long start;
+        private final long end;
+        private final long lengthHint;
+
+        SubFile(int index, long start, long end, long lengthHint) {
+            this.index = index;
+            this.start = start;
+            this.end = end;
+            this.lengthHint = lengthHint;
+        }
+
+        public int index() {
+            return index;
+        }
+
+        public long start() {
+            return start;
+        }
+
+        public long end() {
+            return end;
+        }
+
+        /** 原始（可能压缩）数据字节数 = end - start。 */
+        public long rawSize() {
+            return end - start;
+        }
+
+        /** BTAF 中记录的第三个 u32（实测接近压缩流长度，解码不依赖它）。 */
+        public long lengthHint() {
+            return lengthHint;
+        }
+
+        public boolean isEmpty() {
+            return end <= start;
+        }
+    }
+
+    /** 一个逻辑条目，可含 0..32 个子文件。 */
+    public static final class Entry {
+        private final int index;
+        private final int mask;
+        private final List<SubFile> subFiles;
+
+        Entry(int index, int mask, List<SubFile> subFiles) {
+            this.index = index;
+            this.mask = mask;
+            this.subFiles = Collections.unmodifiableList(subFiles);
+        }
+
+        public int index() {
+            return index;
+        }
+
+        public int mask() {
+            return mask;
+        }
+
+        public List<SubFile> subFiles() {
+            return subFiles;
+        }
+
+        /**
+         * mask 未置位任何子文件（等价于 mask == 0）时为空。
+         * 注意：与 evidence/探针口径一致——mask 置位但子文件区间为 0 长度的条目仍视为“非空条目”。
+         */
+        public boolean isEmpty() {
+            return subFiles.isEmpty();
+        }
+
+        /** 是否至少有一个子文件带实际数据（end &gt; start）。 */
+        public boolean hasPayload() {
+            for (SubFile s : subFiles) {
+                if (!s.isEmpty()) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        public int nonEmptySubFiles() {
+            int n = 0;
+            for (SubFile s : subFiles) {
+                if (!s.isEmpty()) {
+                    n++;
+                }
+            }
+            return n;
+        }
+    }
+
+    /** 解出一个子文件后的结果：data 为解压/原始字节，lz11 表示是否经过 LZ11 解压。 */
+    public static final class Extraction {
+        public final byte[] data;
+        public final boolean lz11;
+        public final long rawSize;
+
+        Extraction(byte[] data, boolean lz11, long rawSize) {
+            this.data = data;
+            this.lz11 = lz11;
+            this.rawSize = rawSize;
+        }
+    }
+
+    private final ByteSource src;
+    private final long base;
+    private final long containerSize;
+    private final int headerSize;
+    private final int byteOrder;
+    private final int version;
+    private final long dataOffset;
+    private final long declaredFileSize;
+    private final long dataSize;
+    private final long otafLength;
+    private final long btafLength;
+    private final List<Entry> entries;
+
+    private Garc(ByteSource src, long base, long containerSize, int headerSize, int byteOrder, int version,
+                 long dataOffset, long declaredFileSize, long dataSize, long otafLength, long btafLength,
+                 List<Entry> entries) {
+        this.src = src;
+        this.base = base;
+        this.containerSize = containerSize;
+        this.headerSize = headerSize;
+        this.byteOrder = byteOrder;
+        this.version = version;
+        this.dataOffset = dataOffset;
+        this.declaredFileSize = declaredFileSize;
+        this.dataSize = dataSize;
+        this.otafLength = otafLength;
+        this.btafLength = btafLength;
+        this.entries = Collections.unmodifiableList(entries);
+    }
+
+    /** 检查 file 开头的 4 字节是否为 "CRAG"（不抛异常；文件过小或读失败返回 false）。 */
+    public static boolean looksLikeGarc(ByteSource src, long base, long size) {
+        if (src == null || size < HEADER_MIN_SIZE || base < 0 || base > src.size() - HEADER_MIN_SIZE) {
+            return false;
+        }
+        try {
+            byte[] m = src.readFully(base, 4);
+            return m[0] == 'C' && m[1] == 'R' && m[2] == 'A' && m[3] == 'G';
+        } catch (UsumException e) {
+            return false;
+        }
+    }
+
+    /**
+     * 仅探测 base 处是否存在 CRAG 头（不要求调用方提供容器大小）：供 0 字节 RomFS 文件的
+     * “GARC 别名”探测使用（真实 USUM 有 65 个 0 字节条目与随后 GARC 共用偏移）。
+     */
+    public static boolean looksLikeGarcAt(ByteSource src, long base) {
+        return looksLikeGarc(src, base, HEADER_MIN_SIZE);
+    }
+
+    /** 解析位于 base（绝对偏移）、大小 containerSize 的 GARC。 */
+    public static Garc open(ByteSource src, long base, long containerSize) {
+        if (base < 0 || containerSize < HEADER_MIN_SIZE || base > src.size() || containerSize > src.size() - base) {
+            throw new FormatException("GARC 范围无效：偏移 " + base + "，大小 " + containerSize
+                    + "，所在文件大小 " + src.size() + " 字节");
+        }
+        byte[] h = src.readFully(base, HEADER_MIN_SIZE);
+        if (!(h[0] == 'C' && h[1] == 'R' && h[2] == 'A' && h[3] == 'G')) {
+            throw new FormatException("不是 GARC：魔数为 \"" + Bytes.ascii(h, 0, 4) + "\"，期望 \"CRAG\"");
+        }
+        long headerSizeL = Bytes.u32le(h, 4);
+        if (headerSizeL < HEADER_MIN_SIZE || headerSizeL > containerSize || headerSizeL > MAX_TABLE_BYTES) {
+            throw new FormatException("GARC 头长度无效：" + headerSizeL + "（容器 " + containerSize + " 字节）");
+        }
+        int headerSize = (int) headerSizeL;
+        int byteOrder = Bytes.u16le(h, 8);
+        // 版本号在 0x0A 处按大端 16 位存储（实测真实 GARC 为 "00 06"）
+        int version = ((h[0x0A] & 0xFF) << 8) | (h[0x0B] & 0xFF);
+        if (byteOrder != 0xFEFF) {
+            throw new FormatException("GARC 字节序标记异常：0x" + Integer.toHexString(byteOrder) + "（期望 0xFEFF，磁盘字节 FF FE）");
+        }
+        if (version != SUPPORTED_VERSION) {
+            throw new FormatException("不支持的 GARC 版本：" + version + "（本导入器仅支持 v6 / CRAG）");
+        }
+        long dataOffset = Bytes.u32le(h, 0x10);
+        long declaredFileSize = Bytes.u32le(h, 0x14);
+        if (dataOffset < headerSizeL || dataOffset > containerSize) {
+            throw new FormatException("GARC 数据段偏移无效：" + dataOffset + "（头长 " + headerSizeL
+                    + "，容器 " + containerSize + " 字节）");
+        }
+
+        // OTAF
+        byte[] otaf = src.readFully(base + headerSizeL, 0x0C);
+        if (!(otaf[0] == 'O' && otaf[1] == 'T' && otaf[2] == 'A' && otaf[3] == 'F')) {
+            throw new FormatException("GARC 缺少 OTAF 段：偏移 0x" + Long.toHexString(headerSizeL)
+                    + " 处为 \"" + Bytes.ascii(otaf, 0, 4) + "\"");
+        }
+        long otafLength = Bytes.u32le(otaf, 4);
+        int count = Bytes.u16le(otaf, 8);
+        if (otafLength < 0x0C || otafLength > MAX_TABLE_BYTES || headerSizeL + otafLength > containerSize) {
+            throw new FormatException("GARC OTAF 段长度无效：" + otafLength);
+        }
+        if (count == 0) {
+            throw new FormatException("GARC OTAF 条目数为 0");
+        }
+        if (otafLength < 0x0C + 4L * count) {
+            throw new FormatException("GARC OTAF 段过小：" + otafLength + " 字节不足以容纳 " + count + " 个偏移（需要 "
+                    + (0x0C + 4L * count) + "）");
+        }
+
+        // BTAF
+        long btafRel = headerSizeL + otafLength;
+        if (btafRel + 0x0C > containerSize) {
+            throw new FormatException("GARC 缺少 BTAF 段：BTAF 偏移 0x" + Long.toHexString(btafRel) + " 超出容器");
+        }
+        byte[] btafHdr = src.readFully(base + btafRel, 0x0C);
+        if (!(btafHdr[0] == 'B' && btafHdr[1] == 'T' && btafHdr[2] == 'A' && btafHdr[3] == 'F')) {
+            throw new FormatException("GARC 缺少 BTAF 段：偏移 0x" + Long.toHexString(btafRel)
+                    + " 处为 \"" + Bytes.ascii(btafHdr, 0, 4) + "\"");
+        }
+        long btafLength = Bytes.u32le(btafHdr, 4);
+        if (btafLength < 0x0C || btafLength > MAX_TABLE_BYTES || btafRel + btafLength > containerSize) {
+            throw new FormatException("GARC BTAF 段长度无效：" + btafLength);
+        }
+        if (btafRel + btafLength > dataOffset) {
+            throw new FormatException("GARC 表区与数据段重叠：BTAF 末尾 0x" + Long.toHexString(btafRel + btafLength)
+                    + " > dataOffset 0x" + Long.toHexString(dataOffset));
+        }
+
+        // 数据段上限（fileSize 字段可能为 0 或大于容器；取较小者）
+        long dataSize = containerSize - dataOffset;
+        if (declaredFileSize != 0) {
+            if (declaredFileSize < dataOffset) {
+                throw new FormatException("GARC 文件大小字段无效：" + declaredFileSize + " 小于数据段偏移 " + dataOffset);
+            }
+            if (declaredFileSize <= containerSize) {
+                dataSize = Math.min(dataSize, declaredFileSize - dataOffset);
+            }
+        }
+
+        byte[] rels = src.readFully(base + headerSizeL + 0x0C, count * 4);
+        byte[] btaf = src.readFully(base + btafRel, (int) btafLength);
+
+        List<Entry> entries = new ArrayList<>(count);
+        for (int i = 0; i < count; i++) {
+            long rel = Bytes.u32le(rels, i * 4);
+            long pos = rel + 0x0C;
+            if (pos < 0 || pos + 4 > btafLength) {
+                throw new FormatException("GARC 条目 " + i + " 的 BTAF 偏移越界：OTAF[" + i + "]=" + rel
+                        + "（BTAF 长度 " + btafLength + "）");
+            }
+            int mask = (int) Bytes.u32le(btaf, (int) pos);
+            int bits = Integer.bitCount(mask);
+            if (pos + 4 + 12L * bits > btafLength) {
+                throw new FormatException("GARC 条目 " + i + " 的子文件表越界：需要 " + (pos + 4 + 12L * bits)
+                        + " 字节，BTAF 长度 " + btafLength);
+            }
+            List<SubFile> subs = new ArrayList<>(bits);
+            int p = (int) pos + 4;
+            int subIndex = 0;
+            for (int b = 0; b < 32; b++) {
+                if ((mask & (1 << b)) == 0) {
+                    continue;
+                }
+                long start = Bytes.u32le(btaf, p);
+                long end = Bytes.u32le(btaf, p + 4);
+                long lenHint = Bytes.u32le(btaf, p + 8);
+                p += 12;
+                if (end < start) {
+                    throw new FormatException("GARC 条目 " + i + " 子文件 " + subIndex + " 范围无效：start=" + start
+                            + " end=" + end);
+                }
+                if (end > dataSize) {
+                    throw new FormatException("GARC 条目 " + i + " 子文件 " + subIndex + " 超出数据段：end=" + end
+                            + "，数据段大小 " + dataSize);
+                }
+                // 若 mask 中出现与子文件序号不一致的位，按位位次递增编号更直观：此处 subIndex 依 bit 顺序递增
+                subs.add(new SubFile(subIndex, start, end, lenHint));
+                subIndex++;
+            }
+            entries.add(new Entry(i, mask, subs));
+        }
+        return new Garc(src, base, containerSize, headerSize, byteOrder, version, dataOffset, declaredFileSize,
+                dataSize, otafLength, btafLength, entries);
+    }
+
+    public int entryCount() {
+        return entries.size();
+    }
+
+    public List<Entry> entries() {
+        return entries;
+    }
+
+    public Entry entry(int index) {
+        if (index < 0 || index >= entries.size()) {
+            throw new EntryNotFoundException("GARC 条目索引越界：" + index + "（共 " + entries.size() + " 个条目）");
+        }
+        return entries.get(index);
+    }
+
+    /** mask 非零（至少声明了一个子文件）的条目数：与 evidence/探针“nonempty”口径一致。 */
+    public int nonEmptyEntryCount() {
+        int n = 0;
+        for (Entry e : entries) {
+            if (!e.isEmpty()) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** 至少有一个子文件带数据（end &gt; start）的条目数；其余为 0 长度占位条目。 */
+    public int dataEntryCount() {
+        int n = 0;
+        for (Entry e : entries) {
+            if (e.hasPayload()) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** 含 2 个及以上非空子文件的条目数。 */
+    public int multiSubFileEntryCount() {
+        int n = 0;
+        for (Entry e : entries) {
+            if (e.nonEmptySubFiles() > 1) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** 所有条目的原始字节总数（end-start 求和）。 */
+    public long totalRawBytes() {
+        long n = 0;
+        for (Entry e : entries) {
+            for (SubFile s : e.subFiles()) {
+                n += s.rawSize();
+            }
+        }
+        return n;
+    }
+
+    public SubFile subFile(int entryIndex, int subIndex) {
+        Entry e = entry(entryIndex);
+        List<SubFile> subs = e.subFiles();
+        if (subIndex < 0 || subIndex >= subs.size()) {
+            throw new EntryNotFoundException("GARC 条目 " + entryIndex + " 没有子文件索引 " + subIndex
+                    + "（该条目有 " + subs.size() + " 个子文件）");
+        }
+        return subs.get(subIndex);
+    }
+
+    /** 读取子文件的原始（未解压）字节。 */
+    public byte[] readRaw(int entryIndex, int subIndex) {
+        SubFile s = subFile(entryIndex, subIndex);
+        long n = s.rawSize();
+        if (n > Integer.MAX_VALUE - 8) {
+            throw new UsumException("子文件过大（" + n + " 字节），不能整体读入内存：条目 " + entryIndex + " 子文件 " + subIndex);
+        }
+        if (n == 0) {
+            return new byte[0];
+        }
+        return src.readFully(base + dataOffset + s.start, (int) n);
+    }
+
+    /** 读取子文件；若以 0x11 开头则按 LZ11 解压，否则原样返回。 */
+    public Extraction extract(int entryIndex, int subIndex) {
+        SubFile s = subFile(entryIndex, subIndex);
+        byte[] raw = readRaw(entryIndex, subIndex);
+        if (Lz11.looksCompressed(raw, 0)) {
+            byte[] data = Lz11.decompress(raw);
+            return new Extraction(data, true, s.rawSize());
+        }
+        return new Extraction(raw, false, s.rawSize());
+    }
+
+    /** 子文件数据类别：EMPTY / RAW / LZ11 / OTHER（LZ10 等）。 */
+    public int kind(int entryIndex, int subIndex) {
+        SubFile s = subFile(entryIndex, subIndex);
+        if (s.isEmpty()) {
+            return KIND_EMPTY;
+        }
+        byte[] head = src.readFully(base + dataOffset + s.start, (int) Math.min(4, s.rawSize()));
+        if (head.length >= 4 && (head[0] & 0xFF) == Lz11.MAGIC) {
+            return KIND_LZ11;
+        }
+        if (head.length >= 1 && (head[0] & 0xFF) == 0x10) {
+            return KIND_OTHER;
+        }
+        return KIND_RAW;
+    }
+
+    /**
+     * 子文件解压后大小的提示（不完整解码）：LZ11 返回 24 位声明长度；RAW 返回原始大小；
+     * EMPTY 返回 0；OTHER 返回 -1。
+     */
+    public long decompressedSizeHint(int entryIndex, int subIndex) {
+        SubFile s = subFile(entryIndex, subIndex);
+        if (s.isEmpty()) {
+            return 0;
+        }
+        int k = kind(entryIndex, subIndex);
+        if (k == KIND_LZ11) {
+            return Lz11.declaredSize(readRaw(entryIndex, subIndex), 0);
+        }
+        if (k == KIND_RAW) {
+            return s.rawSize();
+        }
+        return -1;
+    }
+
+    public int headerSize() {
+        return headerSize;
+    }
+
+    /** 头部 0x08 处 u16 字节序标记，应为 0xFEFF（磁盘上存为 FF FE，按小端读取即 0xFEFF）。 */
+    public int byteOrder() {
+        return byteOrder;
+    }
+
+    public int version() {
+        return version;
+    }
+
+    public long dataOffset() {
+        return dataOffset;
+    }
+
+    public long declaredFileSize() {
+        return declaredFileSize;
+    }
+
+    public long dataSize() {
+        return dataSize;
+    }
+
+    public long otafLength() {
+        return otafLength;
+    }
+
+    public long btafLength() {
+        return btafLength;
+    }
+
+    public long base() {
+        return base;
+    }
+
+    public long containerSize() {
+        return containerSize;
+    }
+
+    @Override
+    public String toString() {
+        return "Garc(v" + version + ", entries=" + entries.size() + ", nonEmpty=" + nonEmptyEntryCount()
+                + ", dataOffset=" + dataOffset + ", size=" + containerSize + ")";
+    }
+}

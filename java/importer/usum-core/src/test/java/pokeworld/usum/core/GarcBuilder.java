@@ -1,1 +1,125 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsNCmltcG9ydCBqYXZhLnV0aWwuTGlzdDsNCg0KLyoqIOWQiOaIkCBHQVJD77yIQ1JBRyB2Nu+8ieaehOW7uuWZqO+8iOWNlea1i+eUqO+8ie+8mkNSQUcg5aS0ICsgT1RBRiArIEJUQUYgKyBCTUlGICsg5pWw5o2u5q6144CCICovDQpmaW5hbCBjbGFzcyBHYXJjQnVpbGRlciB7DQogICAgcHJpdmF0ZSBHYXJjQnVpbGRlcigpIHsNCiAgICB9DQoNCiAgICBzdGF0aWMgZmluYWwgY2xhc3MgRW50cnlTcGVjIHsNCiAgICAgICAgZmluYWwgTGlzdDxieXRlW10+IHN1YnMgPSBuZXcgQXJyYXlMaXN0PD4oKTsNCg0KICAgICAgICBFbnRyeVNwZWMgc3ViKGJ5dGVbXSBkYXRhKSB7DQogICAgICAgICAgICBzdWJzLmFkZChkYXRhKTsNCiAgICAgICAgICAgIHJldHVybiB0aGlzOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgc3RhdGljIEVudHJ5U3BlYyBlbnRyeShieXRlW10uLi4gc3Vicykgew0KICAgICAgICBFbnRyeVNwZWMgZSA9IG5ldyBFbnRyeVNwZWMoKTsNCiAgICAgICAgZm9yIChieXRlW10gcyA6IHN1YnMpIHsNCiAgICAgICAgICAgIGUuc3ViKHMpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBlOw0KICAgIH0NCg0KICAgIHN0YXRpYyBieXRlW10gYnVpbGQoRW50cnlTcGVjLi4uIGVudHJpZXMpIHsNCiAgICAgICAgcmV0dXJuIGJ1aWxkKDYsIGVudHJpZXMpOw0KICAgIH0NCg0KICAgIHN0YXRpYyBieXRlW10gYnVpbGQoaW50IHZlcnNpb24sIEVudHJ5U3BlYy4uLiBlbnRyaWVzKSB7DQogICAgICAgIGludCBjb3VudCA9IGVudHJpZXMubGVuZ3RoOw0KICAgICAgICBpbnRbXSBtYXNrID0gbmV3IGludFtjb3VudF07DQogICAgICAgIGludFtdIHJlbCA9IG5ldyBpbnRbY291bnRdOw0KICAgICAgICBpbnQgYnRhZkRhdGFTaXplID0gMDsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7DQogICAgICAgICAgICBpbnQgbiA9IGVudHJpZXNbaV0uc3Vicy5zaXplKCk7DQogICAgICAgICAgICBpZiAobiA+IDMyKSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigi5a2Q5paH5Lu25pWw6LaF6L+HIDMy77yaIiArIG4pOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbWFza1tpXSA9IG4gPT0gMCA/IDAgOiAobiA9PSAzMiA/IC0xIDogKDEgPDwgbikgLSAxKTsNCiAgICAgICAgICAgIHJlbFtpXSA9IGJ0YWZEYXRhU2l6ZTsNCiAgICAgICAgICAgIGJ0YWZEYXRhU2l6ZSArPSA0ICsgMTIgKiBuOw0KICAgICAgICB9DQogICAgICAgIGludCBoZWFkZXJTaXplID0gMHgyNDsNCiAgICAgICAgaW50IG90YWZMZW4gPSAweDBDICsgNCAqIGNvdW50Ow0KICAgICAgICBpbnQgYnRhZkxlbiA9IDB4MEMgKyBidGFmRGF0YVNpemU7DQogICAgICAgIGludCBibWlmTGVuID0gMHgwQzsNCiAgICAgICAgaW50IGRhdGFPZmZzZXQgPSBoZWFkZXJTaXplICsgb3RhZkxlbiArIGJ0YWZMZW4gKyBibWlmTGVuOw0KDQogICAgICAgIC8vIOaVsOaNruauteW4g+WxgO+8iDE2IOWtl+iKguWvuem9kO+8iQ0KICAgICAgICBsb25nW11bXSByYW5nZXMgPSBuZXcgbG9uZ1tjb3VudF1bXTsNCiAgICAgICAgbG9uZyBwb3MgPSAwOw0KICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGNvdW50OyBpKyspIHsNCiAgICAgICAgICAgIEVudHJ5U3BlYyBlID0gZW50cmllc1tpXTsNCiAgICAgICAgICAgIHJhbmdlc1tpXSA9IG5ldyBsb25nW2Uuc3Vicy5zaXplKCkgKiAyXTsNCiAgICAgICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDwgZS5zdWJzLnNpemUoKTsgaysrKSB7DQogICAgICAgICAgICAgICAgbG9uZyBzdGFydCA9IHBvczsNCiAgICAgICAgICAgICAgICBsb25nIGVuZCA9IHBvcyArIGUuc3Vicy5nZXQoaykubGVuZ3RoOw0KICAgICAgICAgICAgICAgIHJhbmdlc1tpXVtrICogMl0gPSBzdGFydDsNCiAgICAgICAgICAgICAgICByYW5nZXNbaV1bayAqIDIgKyAxXSA9IGVuZDsNCiAgICAgICAgICAgICAgICBwb3MgPSBCeXRlcy5hbGlnblVwKGVuZCwgMTYpOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGludCBkYXRhTGVuID0gKGludCkgcG9zOw0KICAgICAgICBpbnQgZmlsZVNpemUgPSBkYXRhT2Zmc2V0ICsgZGF0YUxlbjsNCiAgICAgICAgYnl0ZVtdIG91dCA9IG5ldyBieXRlW2ZpbGVTaXplXTsNCg0KICAgICAgICAvLyBDUkFHIOWktA0KICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KFRlc3RTdXBwb3J0LmFzY2lpKCJDUkFHIiksIDAsIG91dCwgMCwgNCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgMHgwNCwgaGVhZGVyU2l6ZSk7DQogICAgICAgIEJ5dGVzLnB1dFUxNmxlKG91dCwgMHgwOCwgMHhGRUZGKTsNCiAgICAgICAgb3V0WzB4MEFdID0gKGJ5dGUpICh2ZXJzaW9uID4+PiA4KTsgLy8g54mI5pys5Y+35oyJ5aSn56uvIDE2IOS9jeWtmOWCqO+8iOecn+WuniBHQVJD77yaMDAgMDbvvIkNCiAgICAgICAgb3V0WzB4MEJdID0gKGJ5dGUpIHZlcnNpb247DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgMHgwQywgNCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgMHgxMCwgZGF0YU9mZnNldCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgMHgxNCwgZmlsZVNpemUpOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShvdXQsIDB4MTgsIDB4OThhODBMKTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUob3V0LCAweDFDLCAweDk4YTcxTCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgMHgyMCwgMHg4MEwpOw0KDQogICAgICAgIC8vIE9UQUYNCiAgICAgICAgaW50IG90YWZQb3MgPSBoZWFkZXJTaXplOw0KICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KFRlc3RTdXBwb3J0LmFzY2lpKCJPVEFGIiksIDAsIG91dCwgb3RhZlBvcywgNCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgb3RhZlBvcyArIDQsIG90YWZMZW4pOw0KICAgICAgICBCeXRlcy5wdXRVMTZsZShvdXQsIG90YWZQb3MgKyA4LCBjb3VudCk7DQogICAgICAgIEJ5dGVzLnB1dFUxNmxlKG91dCwgb3RhZlBvcyArIDEwLCAweEZGRkYpOw0KICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGNvdW50OyBpKyspIHsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgb3RhZlBvcyArIDB4MEMgKyBpICogNCwgcmVsW2ldKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIEJUQUYNCiAgICAgICAgaW50IGJ0YWZQb3MgPSBvdGFmUG9zICsgb3RhZkxlbjsNCiAgICAgICAgU3lzdGVtLmFycmF5Y29weShUZXN0U3VwcG9ydC5hc2NpaSgiQlRBRiIpLCAwLCBvdXQsIGJ0YWZQb3MsIDQpOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShvdXQsIGJ0YWZQb3MgKyA0LCBidGFmTGVuKTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUob3V0LCBidGFmUG9zICsgOCwgY291bnQpOw0KICAgICAgICBpbnQgZXAgPSBidGFmUG9zICsgMHgwQzsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7DQogICAgICAgICAgICBCeXRlcy5wdXRVMzJsZShvdXQsIGVwLCBtYXNrW2ldKTsNCiAgICAgICAgICAgIGVwICs9IDQ7DQogICAgICAgICAgICBmb3IgKGludCBrID0gMDsgayA8IGVudHJpZXNbaV0uc3Vicy5zaXplKCk7IGsrKykgew0KICAgICAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgZXAsIHJhbmdlc1tpXVtrICogMl0pOw0KICAgICAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgZXAgKyA0LCByYW5nZXNbaV1bayAqIDIgKyAxXSk7DQogICAgICAgICAgICAgICAgQnl0ZXMucHV0VTMybGUob3V0LCBlcCArIDgsIGVudHJpZXNbaV0uc3Vicy5nZXQoaykubGVuZ3RoKTsNCiAgICAgICAgICAgICAgICBlcCArPSAxMjsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIC8vIEJNSUbvvIjljaDkvY0gMTIg5a2X6IqC77yM6Kej5p6Q5Zmo5LiN6K+777yJDQogICAgICAgIGludCBibWlmUG9zID0gYnRhZlBvcyArIGJ0YWZMZW47DQogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoVGVzdFN1cHBvcnQuYXNjaWkoIkJNSUYiKSwgMCwgb3V0LCBibWlmUG9zLCA0KTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUob3V0LCBibWlmUG9zICsgNCwgYm1pZkxlbik7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKG91dCwgYm1pZlBvcyArIDgsIDB4MDQ5ZTJjODBMKTsNCg0KICAgICAgICAvLyDmlbDmja4NCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBjb3VudDsgaSsrKSB7DQogICAgICAgICAgICBmb3IgKGludCBrID0gMDsgayA8IGVudHJpZXNbaV0uc3Vicy5zaXplKCk7IGsrKykgew0KICAgICAgICAgICAgICAgIGJ5dGVbXSBkYXRhID0gZW50cmllc1tpXS5zdWJzLmdldChrKTsNCiAgICAgICAgICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KGRhdGEsIDAsIG91dCwgZGF0YU9mZnNldCArIChpbnQpIHJhbmdlc1tpXVtrICogMl0sIGRhdGEubGVuZ3RoKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gb3V0Ow0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+import java.util.ArrayList;
+import java.util.List;
+
+/** 合成 GARC（CRAG v6）构建器（单测用）：CRAG 头 + OTAF + BTAF + BMIF + 数据段。 */
+final class GarcBuilder {
+    private GarcBuilder() {
+    }
+
+    static final class EntrySpec {
+        final List<byte[]> subs = new ArrayList<>();
+
+        EntrySpec sub(byte[] data) {
+            subs.add(data);
+            return this;
+        }
+    }
+
+    static EntrySpec entry(byte[]... subs) {
+        EntrySpec e = new EntrySpec();
+        for (byte[] s : subs) {
+            e.sub(s);
+        }
+        return e;
+    }
+
+    static byte[] build(EntrySpec... entries) {
+        return build(6, entries);
+    }
+
+    static byte[] build(int version, EntrySpec... entries) {
+        int count = entries.length;
+        int[] mask = new int[count];
+        int[] rel = new int[count];
+        int btafDataSize = 0;
+        for (int i = 0; i < count; i++) {
+            int n = entries[i].subs.size();
+            if (n > 32) {
+                throw new IllegalArgumentException("子文件数超过 32：" + n);
+            }
+            mask[i] = n == 0 ? 0 : (n == 32 ? -1 : (1 << n) - 1);
+            rel[i] = btafDataSize;
+            btafDataSize += 4 + 12 * n;
+        }
+        int headerSize = 0x24;
+        int otafLen = 0x0C + 4 * count;
+        int btafLen = 0x0C + btafDataSize;
+        int bmifLen = 0x0C;
+        int dataOffset = headerSize + otafLen + btafLen + bmifLen;
+
+        // 数据段布局（16 字节对齐）
+        long[][] ranges = new long[count][];
+        long pos = 0;
+        for (int i = 0; i < count; i++) {
+            EntrySpec e = entries[i];
+            ranges[i] = new long[e.subs.size() * 2];
+            for (int k = 0; k < e.subs.size(); k++) {
+                long start = pos;
+                long end = pos + e.subs.get(k).length;
+                ranges[i][k * 2] = start;
+                ranges[i][k * 2 + 1] = end;
+                pos = Bytes.alignUp(end, 16);
+            }
+        }
+        int dataLen = (int) pos;
+        int fileSize = dataOffset + dataLen;
+        byte[] out = new byte[fileSize];
+
+        // CRAG 头
+        System.arraycopy(TestSupport.ascii("CRAG"), 0, out, 0, 4);
+        Bytes.putU32le(out, 0x04, headerSize);
+        Bytes.putU16le(out, 0x08, 0xFEFF);
+        out[0x0A] = (byte) (version >>> 8); // 版本号按大端 16 位存储（真实 GARC：00 06）
+        out[0x0B] = (byte) version;
+        Bytes.putU32le(out, 0x0C, 4);
+        Bytes.putU32le(out, 0x10, dataOffset);
+        Bytes.putU32le(out, 0x14, fileSize);
+        Bytes.putU32le(out, 0x18, 0x98a80L);
+        Bytes.putU32le(out, 0x1C, 0x98a71L);
+        Bytes.putU32le(out, 0x20, 0x80L);
+
+        // OTAF
+        int otafPos = headerSize;
+        System.arraycopy(TestSupport.ascii("OTAF"), 0, out, otafPos, 4);
+        Bytes.putU32le(out, otafPos + 4, otafLen);
+        Bytes.putU16le(out, otafPos + 8, count);
+        Bytes.putU16le(out, otafPos + 10, 0xFFFF);
+        for (int i = 0; i < count; i++) {
+            Bytes.putU32le(out, otafPos + 0x0C + i * 4, rel[i]);
+        }
+
+        // BTAF
+        int btafPos = otafPos + otafLen;
+        System.arraycopy(TestSupport.ascii("BTAF"), 0, out, btafPos, 4);
+        Bytes.putU32le(out, btafPos + 4, btafLen);
+        Bytes.putU32le(out, btafPos + 8, count);
+        int ep = btafPos + 0x0C;
+        for (int i = 0; i < count; i++) {
+            Bytes.putU32le(out, ep, mask[i]);
+            ep += 4;
+            for (int k = 0; k < entries[i].subs.size(); k++) {
+                Bytes.putU32le(out, ep, ranges[i][k * 2]);
+                Bytes.putU32le(out, ep + 4, ranges[i][k * 2 + 1]);
+                Bytes.putU32le(out, ep + 8, entries[i].subs.get(k).length);
+                ep += 12;
+            }
+        }
+
+        // BMIF（占位 12 字节，解析器不读）
+        int bmifPos = btafPos + btafLen;
+        System.arraycopy(TestSupport.ascii("BMIF"), 0, out, bmifPos, 4);
+        Bytes.putU32le(out, bmifPos + 4, bmifLen);
+        Bytes.putU32le(out, bmifPos + 8, 0x049e2c80L);
+
+        // 数据
+        for (int i = 0; i < count; i++) {
+            for (int k = 0; k < entries[i].subs.size(); k++) {
+                byte[] data = entries[i].subs.get(k);
+                System.arraycopy(data, 0, out, dataOffset + (int) ranges[i][k * 2], data.length);
+            }
+        }
+        return out;
+    }
+}

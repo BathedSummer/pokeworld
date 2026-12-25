@@ -1,1 +1,173 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS51dGlsLkFycmF5RGVxdWU7DQppbXBvcnQgamF2YS51dGlsLkRlcXVlOw0KDQovKiog5p6B566AIEpTT04g6L6T5Ye65Zmo77yIMiDnqbrmoLznvKnov5vjgIFVVEYtOCDljp/mlofkuI3ovazkuYnpnZ4gQVNDSUnvvInjgIIgKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBKc29uIHsNCiAgICBwcml2YXRlIEpzb24oKSB7DQogICAgfQ0KDQogICAgLyoqIOi9rOS5iSBKU09OIOWtl+espuS4su+8iOWQq+WPjOW8leWPt++8ieOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHF1b3RlKFN0cmluZyBzKSB7DQogICAgICAgIFN0cmluZ0J1aWxkZXIgYiA9IG5ldyBTdHJpbmdCdWlsZGVyKHMubGVuZ3RoKCkgKyAyKTsNCiAgICAgICAgYi5hcHBlbmQoJyInKTsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBzLmxlbmd0aCgpOyBpKyspIHsNCiAgICAgICAgICAgIGNoYXIgYyA9IHMuY2hhckF0KGkpOw0KICAgICAgICAgICAgc3dpdGNoIChjKSB7DQogICAgICAgICAgICAgICAgY2FzZSAnIic6DQogICAgICAgICAgICAgICAgICAgIGIuYXBwZW5kKCJcXFwiIik7DQogICAgICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgICAgIGNhc2UgJ1xcJzoNCiAgICAgICAgICAgICAgICAgICAgYi5hcHBlbmQoIlxcXFwiKTsNCiAgICAgICAgICAgICAgICAgICAgYnJlYWs7DQogICAgICAgICAgICAgICAgY2FzZSAnXG4nOg0KICAgICAgICAgICAgICAgICAgICBiLmFwcGVuZCgiXFxuIik7DQogICAgICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgICAgIGNhc2UgJ1xyJzoNCiAgICAgICAgICAgICAgICAgICAgYi5hcHBlbmQoIlxcciIpOw0KICAgICAgICAgICAgICAgICAgICBicmVhazsNCiAgICAgICAgICAgICAgICBjYXNlICdcdCc6DQogICAgICAgICAgICAgICAgICAgIGIuYXBwZW5kKCJcXHQiKTsNCiAgICAgICAgICAgICAgICAgICAgYnJlYWs7DQogICAgICAgICAgICAgICAgY2FzZSAnXGInOg0KICAgICAgICAgICAgICAgICAgICBiLmFwcGVuZCgiXFxiIik7DQogICAgICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgICAgIGNhc2UgJ1xmJzoNCiAgICAgICAgICAgICAgICAgICAgYi5hcHBlbmQoIlxcZiIpOw0KICAgICAgICAgICAgICAgICAgICBicmVhazsNCiAgICAgICAgICAgICAgICBkZWZhdWx0Og0KICAgICAgICAgICAgICAgICAgICBpZiAoYyA8IDB4MjApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGIuYXBwZW5kKFN0cmluZy5mb3JtYXQoIlxcdSUwNHgiLCAoaW50KSBjKSk7DQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICBiLmFwcGVuZChjKTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGIuYXBwZW5kKCciJyk7DQogICAgICAgIHJldHVybiBiLnRvU3RyaW5nKCk7DQogICAgfQ0KDQogICAgLyoqIOa1geW8j+WGmSBKU09OIOeahOaehOW7uuWZqOOAgueUqOazle+8mmJlZ2luT2JqZWN0KCkubmFtZSgiYSIpLnZhbHVlKDEpLmVuZE9iamVjdCgp44CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBXcml0ZXIgew0KICAgICAgICBwcml2YXRlIGZpbmFsIFN0cmluZ0J1aWxkZXIgb3V0ID0gbmV3IFN0cmluZ0J1aWxkZXIoKTsNCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBEZXF1ZTxCb29sZWFuPiBmaXJzdFN0YWNrID0gbmV3IEFycmF5RGVxdWU8PigpOw0KICAgICAgICBwcml2YXRlIGludCBkZXB0aCA9IDA7DQogICAgICAgIHByaXZhdGUgYm9vbGVhbiBhZnRlck5hbWUgPSBmYWxzZTsNCg0KICAgICAgICBwcml2YXRlIFdyaXRlciBiZWZvcmVWYWx1ZSgpIHsNCiAgICAgICAgICAgIGlmIChhZnRlck5hbWUpIHsNCiAgICAgICAgICAgICAgICBhZnRlck5hbWUgPSBmYWxzZTsNCiAgICAgICAgICAgICAgICByZXR1cm4gdGhpczsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmICghZmlyc3RTdGFjay5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICBib29sZWFuIGZpcnN0ID0gZmlyc3RTdGFjay5wb3AoKTsNCiAgICAgICAgICAgICAgICBpZiAoIWZpcnN0KSB7DQogICAgICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoJywnKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgZmlyc3RTdGFjay5wdXNoKGZhbHNlKTsNCiAgICAgICAgICAgICAgICBuZXdsaW5lKCk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAoZmlyc3RTdGFjay5pc0VtcHR5KCkgJiYgZGVwdGggPT0gMCAmJiBvdXQubGVuZ3RoKCkgPT0gMCkgew0KICAgICAgICAgICAgICAgIC8vIOagueWAvOWJjeS4jeWKoOaNouihjO+8iG5ld2xpbmUg5bey5Zyo5LiK6Z2i5aSE55CG77yb56m65qCI5pe2IG5ld2xpbmUg5LiN57yp6L+b77yJDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gdGhpczsNCiAgICAgICAgfQ0KDQogICAgICAgIHByaXZhdGUgdm9pZCBuZXdsaW5lKCkgew0KICAgICAgICAgICAgb3V0LmFwcGVuZCgnXG4nKTsNCiAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgZGVwdGg7IGkrKykgew0KICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoIiAgIik7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgV3JpdGVyIGJlZ2luT2JqZWN0KCkgew0KICAgICAgICAgICAgYmVmb3JlVmFsdWUoKTsNCiAgICAgICAgICAgIG91dC5hcHBlbmQoJ3snKTsNCiAgICAgICAgICAgIGZpcnN0U3RhY2sucHVzaCh0cnVlKTsNCiAgICAgICAgICAgIGRlcHRoKys7DQogICAgICAgICAgICByZXR1cm4gdGhpczsNCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyBXcml0ZXIgZW5kT2JqZWN0KCkgew0KICAgICAgICAgICAgZGVwdGgtLTsNCiAgICAgICAgICAgIGJvb2xlYW4gZW1wdHkgPSBmaXJzdFN0YWNrLnBvcCgpOw0KICAgICAgICAgICAgaWYgKCFlbXB0eSkgew0KICAgICAgICAgICAgICAgIG5ld2xpbmUoKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIG91dC5hcHBlbmQoJ30nKTsNCiAgICAgICAgICAgIHJldHVybiB0aGlzOw0KICAgICAgICB9DQoNCiAgICAgICAgcHVibGljIFdyaXRlciBiZWdpbkFycmF5KCkgew0KICAgICAgICAgICAgYmVmb3JlVmFsdWUoKTsNCiAgICAgICAgICAgIG91dC5hcHBlbmQoJ1snKTsNCiAgICAgICAgICAgIGZpcnN0U3RhY2sucHVzaCh0cnVlKTsNCiAgICAgICAgICAgIGRlcHRoKys7DQogICAgICAgICAgICByZXR1cm4gdGhpczsNCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyBXcml0ZXIgZW5kQXJyYXkoKSB7DQogICAgICAgICAgICBkZXB0aC0tOw0KICAgICAgICAgICAgYm9vbGVhbiBlbXB0eSA9IGZpcnN0U3RhY2sucG9wKCk7DQogICAgICAgICAgICBpZiAoIWVtcHR5KSB7DQogICAgICAgICAgICAgICAgbmV3bGluZSgpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgb3V0LmFwcGVuZCgnXScpOw0KICAgICAgICAgICAgcmV0dXJuIHRoaXM7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgV3JpdGVyIG5hbWUoU3RyaW5nIG5hbWUpIHsNCiAgICAgICAgICAgIGJlZm9yZVZhbHVlKCk7DQogICAgICAgICAgICBvdXQuYXBwZW5kKHF1b3RlKG5hbWUpKS5hcHBlbmQoIjogIik7DQogICAgICAgICAgICBhZnRlck5hbWUgPSB0cnVlOw0KICAgICAgICAgICAgcmV0dXJuIHRoaXM7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgV3JpdGVyIHZhbHVlKFN0cmluZyB2KSB7DQogICAgICAgICAgICBiZWZvcmVWYWx1ZSgpOw0KICAgICAgICAgICAgaWYgKHYgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoIm51bGwiKTsNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgb3V0LmFwcGVuZChxdW90ZSh2KSk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gdGhpczsNCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyBXcml0ZXIgdmFsdWUobG9uZyB2KSB7DQogICAgICAgICAgICBiZWZvcmVWYWx1ZSgpOw0KICAgICAgICAgICAgb3V0LmFwcGVuZCh2KTsNCiAgICAgICAgICAgIHJldHVybiB0aGlzOw0KICAgICAgICB9DQoNCiAgICAgICAgcHVibGljIFdyaXRlciB2YWx1ZShib29sZWFuIHYpIHsNCiAgICAgICAgICAgIGJlZm9yZVZhbHVlKCk7DQogICAgICAgICAgICBvdXQuYXBwZW5kKHYpOw0KICAgICAgICAgICAgcmV0dXJuIHRoaXM7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgV3JpdGVyIHZhbHVlKE51bWJlciB2KSB7DQogICAgICAgICAgICBiZWZvcmVWYWx1ZSgpOw0KICAgICAgICAgICAgaWYgKHYgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoIm51bGwiKTsNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgb3V0LmFwcGVuZCh2KTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHJldHVybiB0aGlzOw0KICAgICAgICB9DQoNCiAgICAgICAgcHVibGljIFdyaXRlciBudWxsVmFsdWUoKSB7DQogICAgICAgICAgICBiZWZvcmVWYWx1ZSgpOw0KICAgICAgICAgICAgb3V0LmFwcGVuZCgibnVsbCIpOw0KICAgICAgICAgICAgcmV0dXJuIHRoaXM7DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgU3RyaW5nIGZpbmlzaCgpIHsNCiAgICAgICAgICAgIHJldHVybiBvdXQudG9TdHJpbmcoKSArICJcbiI7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwdWJsaWMgc3RhdGljIFdyaXRlciB3cml0ZXIoKSB7DQogICAgICAgIHJldHVybiBuZXcgV3JpdGVyKCk7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+import java.util.ArrayDeque;
+import java.util.Deque;
+
+/** 极简 JSON 输出器（2 空格缩进、UTF-8 原文不转义非 ASCII）。 */
+public final class Json {
+    private Json() {
+    }
+
+    /** 转义 JSON 字符串（含双引号）。 */
+    public static String quote(String s) {
+        StringBuilder b = new StringBuilder(s.length() + 2);
+        b.append('"');
+        for (int i = 0; i < s.length(); i++) {
+            char c = s.charAt(i);
+            switch (c) {
+                case '"':
+                    b.append("\\\"");
+                    break;
+                case '\\':
+                    b.append("\\\\");
+                    break;
+                case '\n':
+                    b.append("\\n");
+                    break;
+                case '\r':
+                    b.append("\\r");
+                    break;
+                case '\t':
+                    b.append("\\t");
+                    break;
+                case '\b':
+                    b.append("\\b");
+                    break;
+                case '\f':
+                    b.append("\\f");
+                    break;
+                default:
+                    if (c < 0x20) {
+                        b.append(String.format("\\u%04x", (int) c));
+                    } else {
+                        b.append(c);
+                    }
+            }
+        }
+        b.append('"');
+        return b.toString();
+    }
+
+    /** 流式写 JSON 的构建器。用法：beginObject().name("a").value(1).endObject()。 */
+    public static final class Writer {
+        private final StringBuilder out = new StringBuilder();
+        private final Deque<Boolean> firstStack = new ArrayDeque<>();
+        private int depth = 0;
+        private boolean afterName = false;
+
+        private Writer beforeValue() {
+            if (afterName) {
+                afterName = false;
+                return this;
+            }
+            if (!firstStack.isEmpty()) {
+                boolean first = firstStack.pop();
+                if (!first) {
+                    out.append(',');
+                }
+                firstStack.push(false);
+                newline();
+            }
+            if (firstStack.isEmpty() && depth == 0 && out.length() == 0) {
+                // 根值前不加换行（newline 已在上面处理；空栈时 newline 不缩进）
+            }
+            return this;
+        }
+
+        private void newline() {
+            out.append('\n');
+            for (int i = 0; i < depth; i++) {
+                out.append("  ");
+            }
+        }
+
+        public Writer beginObject() {
+            beforeValue();
+            out.append('{');
+            firstStack.push(true);
+            depth++;
+            return this;
+        }
+
+        public Writer endObject() {
+            depth--;
+            boolean empty = firstStack.pop();
+            if (!empty) {
+                newline();
+            }
+            out.append('}');
+            return this;
+        }
+
+        public Writer beginArray() {
+            beforeValue();
+            out.append('[');
+            firstStack.push(true);
+            depth++;
+            return this;
+        }
+
+        public Writer endArray() {
+            depth--;
+            boolean empty = firstStack.pop();
+            if (!empty) {
+                newline();
+            }
+            out.append(']');
+            return this;
+        }
+
+        public Writer name(String name) {
+            beforeValue();
+            out.append(quote(name)).append(": ");
+            afterName = true;
+            return this;
+        }
+
+        public Writer value(String v) {
+            beforeValue();
+            if (v == null) {
+                out.append("null");
+            } else {
+                out.append(quote(v));
+            }
+            return this;
+        }
+
+        public Writer value(long v) {
+            beforeValue();
+            out.append(v);
+            return this;
+        }
+
+        public Writer value(boolean v) {
+            beforeValue();
+            out.append(v);
+            return this;
+        }
+
+        public Writer value(Number v) {
+            beforeValue();
+            if (v == null) {
+                out.append("null");
+            } else {
+                out.append(v);
+            }
+            return this;
+        }
+
+        public Writer nullValue() {
+            beforeValue();
+            out.append("null");
+            return this;
+        }
+
+        public String finish() {
+            return out.toString() + "\n";
+        }
+    }
+
+    public static Writer writer() {
+        return new Writer();
+    }
+}

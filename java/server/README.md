@@ -1,1 +1,15 @@
-IyBzZXJ2ZXIg4oCUIEphdmEg5pyN5Yqh56uv77yIRzLvvIxTZXJ2ZXIg5Li75YaZ77yJDQoNCkcxIOS4jeWunueOsO+8iOS/neeVmemqqOaetuS4juacrCBSRUFETUXvvInjgIJHMiDnm67moIfvvIjop4TliJIgwqc5LjTjgIHCpzQuM+OAgcKnNC4077yJ77yaDQoNCi0gV2ViU29ja2V0IOacjeWKoeerr++8iOmmlueJiOWxgOWfn+e9kSBgd3M6Ly9g77yM56uv5Y+j6buY6K6k5b6F5a6a77yM5YaZ5YWl5ZCv5Yqo5Y+C5pWw77yJ77yb5paH5pysIEpTT04g5L+h5bCB5oyJIGBwcm90b2NvbC92MS9zY2hlbWEuanNvbmDjgIINCi0g55m75b2VL+inkuiJsu+8mmBhdXRoLmxvZ2luYCDihpIgYGF1dGgub2tg77yIdG9rZW7vvInvvJvlr4bnoIHlk4jluIzvvIzkuI3lrZjmmI7mlofvvJvmnKzlnLDpppbniYjkuZ/nlKjlk4jluIzjgIINCi0g5LiW55WM77yaYHdvcmxkLmVudGVyYCAvIGB3b3JsZC5zbmFwc2hvdGDjgIFgd29ybGQubWFwX2NoYW5nZWAgLyBgd29ybGQubWFwX2NoYW5nZWRg77yI5pyN5Yqh56uv5p2D5aiB5qCh6aqM5ZCO57uZ5Ye655Sf54K577yJ44CCDQotIOWQjOatpe+8mmBwbGF5ZXIubW92ZWAg5LiK5oqlIOKGkiDpgJ/luqYv6L6555WM5qCh6aqMIOKGkiDlub/mkq3nu5nlkIzlm77lhbbku5bnjqnlrrbvvIjkuI3lgZrpgJDluKfniannkIbku7/nnJ/vvInjgIINCi0g6IGK5aSp77yaYGNoYXQuc2VuZGAg4oaSIGBjaGF0Lm1lc3NhZ2Vg77yI5Zyw5Zu+6aKR6YGT77yJ77yM5pyN5Yqh56uv5oyJ5Lya6K+d6ZmQ6YCf77yI6ZiI5YC85YaZ5YWl5pysIFJFQURNRe+8ieOAgg0KLSDlrZjmoaPvvJpTUUxpdGUg6KGoIGBhY2NvdW50c2AgLyBgY2hhcmFjdGVyc2AgLyBgcGxheWVyX3N0YXRlYCAvIGBwYXJ0eWAgLyBgaW52ZW50b3J5YCAvIGBmbGFnc2AgLyBgYmF0dGxlX3Nlc3Npb25zYO+8iOivreS5ieingSBBRFItMDAz77yJ44CCDQotIOmUmeivr++8mmBlcnJvcmAg5raI5oGv5bimIGBjb2RlYCAvIGBtZXNzYWdlYCAvIGByZWZJZGDvvJvmnKrnn6UgYHR5cGVgIOS4jeaWreW8gOOAgg0KLSDmlq3nur/ph43ov57vvJrlrqLmiLfnq6/mj5DnpLrjgIzmnI3liqHlmajkuI3lj6/nlKgv6YeN6L+e5Lit44CN77yb6YeN6L+e5ZCO5oGi5aSN5L2N572uL+WtmOaho+OAgg0KDQrnuqbmnZ/vvJrkuI3kv53lrZjjgIHkuI3mjqXmlLbjgIHkuI3ovazlj5EgUk9NIOS4juWumOaWuee0oOadkO+8m+WuouaIt+err+S4jeS/neWtmOadg+WogeWtmOaho+OAgg0K5p6E5bu677yaSmF2YSAxNyDmupDnoIHnuqfvvJtHMiDlvIDlp4vml7blhrPlrpogR3JhZGxl77yI5Y+v55So5ZCO77yJ5oiW5rK/55SoIGBqYXZhY2Ag6ISa5pys77yI6KeBIGBkb2NzL3VzdW0vZW52aXJvbm1lbnQubWRg77yJ44CC5L6d6LWW77yI5aaCIFdlYlNvY2tldCDlupPjgIFTUUxpdGUgSkRCQ++8ieS7jiBNYXZlbiBDZW50cmFsIOiOt+WPlu+8iOWPr+i+vu+8ieOAgg0K
+# server — Java 服务端（G2，Server 主写）
+
+G1 不实现（保留骨架与本 README）。G2 目标（规划 §9.4、§4.3、§4.4）：
+
+- WebSocket 服务端（首版局域网 `ws://`，端口默认待定，写入启动参数）；文本 JSON 信封按 `protocol/v1/schema.json`。
+- 登录/角色：`auth.login` → `auth.ok`（token）；密码哈希，不存明文；本地首版也用哈希。
+- 世界：`world.enter` / `world.snapshot`、`world.map_change` / `world.map_changed`（服务端权威校验后给出生点）。
+- 同步：`player.move` 上报 → 速度/边界校验 → 广播给同图其他玩家（不做逐帧物理仿真）。
+- 聊天：`chat.send` → `chat.message`（地图频道），服务端按会话限速（阈值写入本 README）。
+- 存档：SQLite 表 `accounts` / `characters` / `player_state` / `party` / `inventory` / `flags` / `battle_sessions`（语义见 ADR-003）。
+- 错误：`error` 消息带 `code` / `message` / `refId`；未知 `type` 不断开。
+- 断线重连：客户端提示「服务器不可用/重连中」；重连后恢复位置/存档。
+
+约束：不保存、不接收、不转发 ROM 与官方素材；客户端不保存权威存档。
+构建：Java 17 源码级；G2 开始时决定 Gradle（可用后）或沿用 `javac` 脚本（见 `docs/usum/environment.md`）。依赖（如 WebSocket 库、SQLite JDBC）从 Maven Central 获取（可达）。

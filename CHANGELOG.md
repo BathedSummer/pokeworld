@@ -1,1 +1,42 @@
-IyDmm7TmlrDorrDlvZXvvIjlpKfniYjmnKzkv67mlLnor7TmmI7vvIkNCg0KPiDop4TliJnvvJrmr4/kuKrlpKfpmLbmrrXvvIhHMCAvIEcxIC8gRzIgLyBHM++8iee7k+adn+aXtuaJjeaOqOmAgeS4gOasoei/nOeoi+S7k+W6k++8jOW5tuWcqOatpOaWh+S7tui/veWKoOivpemYtuauteeahCoq5aSn54mI5pys5L+u5pS56K+05piOKirjgIINCj4g5Lik5Liq5aSn54mI5pys5LmL6Ze05pS55Yqo6LaF6L+HIDEwMDAg6KGM5pe277yM6Zi25q615Luj56CB5YWI5o+Q5Lqk5YiwIGByZWxlYXNlYCDnmoTlrZDliIbmlK8gYGZlYXR1cmUvPOmYtuautT5g77yM6aqM5pS25ZCO5ZCI5bm26L+bIGByZWxlYXNlYOOAgg0KPiDpmLbmrrXlhoXlj6rlgZrmnKzlnLDmj5DkuqTvvJvkuI3mjqjpgIHjgIINCg0KIyMgdjMuMS4wIOKAlCBHMSAvIFBoYXNlIDHvvJpQQyDljZXlnLDlm74gMi41RCDljp/lnovvvIgyMDI2LTEyLTI177yJDQoNCioq55uu5qCHKirvvJror7sgVVNVTSBDQ0kg4oaSIOi9rOWHuuS4gOW8oOmYv+e9l+aLieWcsOWbviDihpIg5ZyoIEdvZG90IDIuNUQg6YeM6LWw6LW35p2l44CCDQoNCiMjIyDku5PlupPnu5PmnoTvvIjmjInnvJbnqIvor63oqIDliIbnm67lvZXvvIkNCi0g5LuT5bqT6YeN57uE5Li65oyJ6K+t6KiA5YiG55uu5b2V77yaYGdvZG90L2DvvIhHRFNjcmlwdCBHb2RvdCDlt6XnqIvvvInjgIFgamF2YS9pbXBvcnRlci9g44CBYGphdmEvc2VydmVyL2DjgIFgcHl0aG9uL3Rvb2xzL3VzdW0vYOOAgWBqYXZhc2NyaXB0L3Nob3dkb3duLXNpZGVjYXIvYOOAgWBwcm90b2NvbC9g44CBYGRvY3MvYOOAgg0KLSBHb2RvdCDlt6XnqIvmoLnnp7vliLAgYGdvZG90L2DvvIxgcHJvamVjdC5nb2RvdGAg55qEIGBydW4vbWFpbl9zY2VuZWAg5pS55Li6IGByZXM6Ly9zY2VuZXMvdXN1bS91c3VtX3Rlc3QudHNjbmDvvIznp7vpmaTml6fku5PlupPnmoQgTUNQIOe8lui+keWZqOaPkuS7tiBhdXRvbG9hZO+8m+i+k+WFpeaYoOWwhO+8iFdBU0Qv5pa55ZCR6ZSuL1NoaWZ077yJ5L+d55WZ44CCDQotIGAuZ2l0aWdub3JlYCDnu7TmjIEgUk9NIC8ga2V5cyAvIOaPkOWPlueJqSAvIOaehOW7uuS6p+eJqeemgeaPkOS6pOinhOWImeOAgg0KDQojIyMg5paw5aKe77yaSmF2YSDlr7zlhaXlmajvvIhgamF2YS9pbXBvcnRlci9g77yJDQotIGBwb2tld29ybGQudXN1bS5jb3JlYO+8mk5DU0TjgIFOQ0NI44CBUm9tRlPjgIFHQVJD77yIQ1JBRy9PVEFGL0JUQUbvvInjgIFMWjEx44CBYFVzdW1DY2lg44CBYEludmVudG9yeWDjgIFgTWFuaWZlc3Rg44CBSlNPTiDor7vlhpnjgIINCi0gYHBva2V3b3JsZC51c3VtLmNsaS5NYWluYO+8mmBpbnZlbnRvcnkgfCBleHRyYWN0IHwgY2FjaGUgfCBjYWNoZS1pbmZvIHwgaGVscCB8IHZlcnNpb25g44CCDQotIOaXoCBHcmFkbGUg5p6E5bu677yaYGJ1aWxkLnBzMWDvvIhKQlIgSkRLIDI1IGAtLXJlbGVhc2UgMTdg77yM6Zu256ys5LiJ5pa55L6d6LWW77yJ77yM5Lu75YqhIGBidWlsZC90ZXN0L2ludmVudG9yeS9leHRyYWN0L2NhY2hlL2NhY2hlLWluZm8vY2xlYW5g44CCDQotIOiHqueglOaWreiogCBydW5uZXIgKyDlkIjmiJDlrZfoioLljZXmtYvvvIhMWjExIC8gTkNTRCAvIE5DQ0ggLyBSb21GUyAvIEdBUkMgLyDplJnor6/ot6/lvoQgLyDlkIjmiJAgQ0NJIOerr+WIsOerr++8iSsg55yf5a6eIENDSSDpm4bmiJDmtYvor5XvvIhgUE9LRVdPUkxEX1VTVU1fQ0NJYO+8ieOAgg0KLSDlrp7mtYvvvJrml6AgUk9NIDc0IOmAmui/hyAvIDAg5aSx6LSl77yb5bimIENDSSA3NiDpgJrov4cgLyAwIOWksei0peOAguecn+WunuebmO+8mjc0NyDmlofku7YgLyAzMzMgR0FSQyAvIGBDVFItUC1BMkFBYCAvIGAwMDA0MDAwMDAwMUI1MDAwYO+8m2BhLzAvOC82YCAxNTAwIOadoeebruOAgTg1MiDluKbmlbDmja7vvIxlbnRyeSAxIHN1YiAwIExaMTEgMzU4NCDihpIgMTQyMDgg5a2X6IqC44CCDQoNCiMjIyDmlrDlop7vvJrkuJbnlYzovazmjaIgc3Bpa2XvvIhgcHl0aG9uL3Rvb2xzL3VzdW0vYO+8iQ0KLSDnuq/moIflh4blupPohJrmnKwgYHdjXyoucHlg77yaR0FSQyDor7vlj5bjgIFCRy9QQy9DTSDmqKHlnovop6PmnpDjgIHnurnnkIbntKLlvJXjgIFHTEIg5a+85Ye644CB5qCh6aqM5LiO5o6i6ZKI77yIYHVzdW1fcHJvYmUucHlg77yJ44CCDQotIOWunua1i+agt+S+i++8mmBhLzAvOC8yYCDmnaHnm64gMzA3MCDihpIgYHNjZW5lLmdsYmAgMzE2MjAg5a2X6IqCIC8gNDEyIOS4ieinkuW9oiAvIOWHuueUn+eCuSAoMjEwMCwgLTIwLCAyMTMwLjczKe+8m2BhLzAvOC82WzY3Ml1g77ybUEMgYGEvMC85LzRbMV1gIOKGlCB0ZXhbMl3vvJtDTSBgYS8yLzAvMFsyXWDjgIINCi0g6L6T5Ye65YiwIGB1c2VyOi8vdXN1bS9tYXBzLzxtYXBfaWQ+L2DvvJpgc2NlbmUuZ2xiYOOAgee6ueeQhuOAgWBtZXRhLmpzb25g44CBYGNvbGxpc2lvbmAgLyBgd2Fsa2FibGUuanNvbmDvvIjlvZPliY3kuLogQUFCQiAvIOWNoOS9je+8ieOAgg0KLSDlt7Lnn6XpmZDliLbvvJrml6Dokpnnmq7jgIHmnZDotKjpopzoibLkuI4gVVYg5Y+Y5o2i5pyq5a6M5pW06L+Y5Y6f77yM56Kw5pKeL+WPr+ihjOi1sOWwmuacquaOpeWFpeecn+Wunue9keagvOOAgg0KDQojIyMg5paw5aKe77yaR29kb3QgMi41RCDlrqLmiLfnq6/vvIhgZ29kb3QvYO+8iQ0KLSBgc2NyaXB0cy91c3VtL2DvvJpgdXN1bV93b3JsZGDvvIjov57mjqXngrnjgIHlnLDlm77liIfmjaLjgIHpooTliqDovb3vvInjgIFgdXN1bV9tYXBfbG9hZGVyYO+8iOivuyBgc2NlbmUuZ2xiYCArIG1ldGHvvIzlm57pgIDljaDkvY3lm77vvInjgIFgdXN1bV9wbGFjZWhvbGRlcl9tYXBzYOOAgWB1c3VtX2NhbWVyYWDvvIjlm7rlrprkv6/op4YgeWF3IDQ1wrAgLyBwaXRjaCA0MMKwIC8gRk9WIDMwwrDvvInjgIFgdXN1bV9wbGF5ZXJg77yI6IO25ZuK5L2T44CB6LWwIDQgLyDot5EgNuOAgeWdoeW6piA0NsKw44CB5Y+w6Zi2IDAuM++8ieOAgWB1c3VtX3RyYW5zaXRpb25g77yIMC43MnMg5reh5YWl5reh5Ye6ICsgRk9WIOi9u+aOqO+8ieOAgWB1c3VtX29jY2x1c2lvbmDjgIINCi0gYHNjZW5lcy91c3VtL3VzdW1fdGVzdC50c2NuYCDlhaXlj6PlnLrmma/vvJtgdGVzdHMvdXN1bS9gIOS4pOWll+aXoOWktOWGkueDn++8iGB1c3VtX3dvcmxkX3Ntb2tlYOOAgWB1c3VtX3RyYW5zaXRpb25fc21va2Vg77yJ5Z2HIDU0LzU0IOmAmui/h+OAgg0KLSDnnJ/lrp4gYHNjZW5lLmdsYmAg5bCa5pyq5o6l5YWl6Ieq5Yqo57yT5a2Y5pig5bCE77yM5L2/55So5Y2g5L2N5Zyw5Zu+6aqM6K+B6ZWc5aS0L+enu+WKqC/ovazlnLrpk77ot6/jgIINCg0KIyMjIOaWh+ahow0KLSDmlrDlop4gRzEgUUHvvJpgZG9jcy91c3VtL3FhL2cxLWltcG9ydGVyLm1kYOOAgWBnMS13b3JsZC1jb252ZXJ0Lm1kYOOAgWBnMS1jbGllbnQtd29ybGQubWRg44CCDQotIOaUtuW9lemhueebruinhOWIkiBWMy4w77yIYGRvY3MvcHJvamVjdC1wbGFuL2DvvInvvJvkv53nlZkgQURSLTAwMS8wMDIvMDAz44CB546v5aKD5Z+657q/44CB5Zui6Zif5YiG5bel5LiOIEcwIOWfuue6v+OAgg0KLSDmoLkgYFJFQURNRS5tZGAg6YeN5YaZ77ya6K+t6KiA5YiG55uu5b2V57uT5p6E44CB5YiG5pSvL+WPkeW4g+inhOWImeOAgUcxIOi3keazleS4juaWh+aho+e0ouW8leOAgg0KDQojIyMg5bey55+l57y65Y+jIC8g5LiL5LiA5q2l77yIRzLvvIkNCi0g55yf5a6e572R5Zu+77yIQkcvQkNIIOKGkiBnbFRG77yJ5LiO57yT5a2Y5YaZ5YWl56uv5Yiw56uv5o6l57q/44CB56Kw5pKeL+WPr+ihjOi1sOecn+WunuaVsOaNruOAgg0KLSBBbmRyb2lkIOaehOW7uumTvuS4jiBTQUbjgIFKYXZhIOacjeWKoeerr++8iFdlYlNvY2tldCArIFNRTGl0Ze+8ieOAgeWNj+iuriB2MSDogZTmnLrmnIDlsI/pl63njq/jgIINCi0g5bel5YW36ZO+546v5aKD77ya5pegIEdyYWRsZeOAgUpESyDku4UgSkJSIDI177yI5LulIGAtLXJlbGVhc2UgMTdgIOmUgeWumu+8ieOAgU5vZGUgMjbjgIHml6AgQW5kcm9pZCDlr7zlh7rmqKHmnb8v55yf5py644CCDQo=
+# 更新记录（大版本修改说明）
+
+> 规则：每个大阶段（G0 / G1 / G2 / G3）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
+> 两个大版本之间改动超过 1000 行时，阶段代码先提交到 `release` 的子分支 `feature/<阶段>`，验收后合并进 `release`。
+> 阶段内只做本地提交；不推送。
+
+## v3.1.0 — G1 / Phase 1：PC 单地图 2.5D 原型（2026-12-25）
+
+**目标**：读 USUM CCI → 转出一张阿罗拉地图 → 在 Godot 2.5D 里走起来。
+
+### 仓库结构（按编程语言分目录）
+- 仓库重组为按语言分目录：`godot/`（GDScript Godot 工程）、`java/importer/`、`java/server/`、`python/tools/usum/`、`javascript/showdown-sidecar/`、`protocol/`、`docs/`。
+- Godot 工程根移到 `godot/`，`project.godot` 的 `run/main_scene` 改为 `res://scenes/usum/usum_test.tscn`，移除旧仓库的 MCP 编辑器插件 autoload；输入映射（WASD/方向键/Shift）保留。
+- `.gitignore` 维持 ROM / keys / 提取物 / 构建产物禁提交规则。
+
+### 新增：Java 导入器（`java/importer/`）
+- `pokeworld.usum.core`：NCSD、NCCH、RomFS、GARC（CRAG/OTAF/BTAF）、LZ11、`UsumCci`、`Inventory`、`Manifest`、JSON 读写。
+- `pokeworld.usum.cli.Main`：`inventory | extract | cache | cache-info | help | version`。
+- 无 Gradle 构建：`build.ps1`（JBR JDK 25 `--release 17`，零第三方依赖），任务 `build/test/inventory/extract/cache/cache-info/clean`。
+- 自研断言 runner + 合成字节单测（LZ11 / NCSD / NCCH / RomFS / GARC / 错误路径 / 合成 CCI 端到端）+ 真实 CCI 集成测试（`POKEWORLD_USUM_CCI`）。
+- 实测：无 ROM 74 通过 / 0 失败；带 CCI 76 通过 / 0 失败。真实盘：747 文件 / 333 GARC / `CTR-P-A2AA` / `00040000001B5000`；`a/0/8/6` 1500 条目、852 带数据，entry 1 sub 0 LZ11 3584 → 14208 字节。
+
+### 新增：世界转换 spike（`python/tools/usum/`）
+- 纯标准库脚本 `wc_*.py`：GARC 读取、BG/PC/CM 模型解析、纹理索引、GLB 导出、校验与探针（`usum_probe.py`）。
+- 实测样例：`a/0/8/2` 条目 3070 → `scene.glb` 31620 字节 / 412 三角形 / 出生点 (2100, -20, 2130.73)；`a/0/8/6[672]`；PC `a/0/9/4[1]` ↔ tex[2]；CM `a/2/0/0[2]`。
+- 输出到 `user://usum/maps/<map_id>/`：`scene.glb`、纹理、`meta.json`、`collision` / `walkable.json`（当前为 AABB / 占位）。
+- 已知限制：无蒙皮、材质颜色与 UV 变换未完整还原，碰撞/可行走尚未接入真实网格。
+
+### 新增：Godot 2.5D 客户端（`godot/`）
+- `scripts/usum/`：`usum_world`（连接点、地图切换、预加载）、`usum_map_loader`（读 `scene.glb` + meta，回退占位图）、`usum_placeholder_maps`、`usum_camera`（固定俯视 yaw 45° / pitch 40° / FOV 30°）、`usum_player`（胶囊体、走 4 / 跑 6、坡度 46°、台阶 0.3）、`usum_transition`（0.72s 淡入淡出 + FOV 轻推）、`usum_occlusion`。
+- `scenes/usum/usum_test.tscn` 入口场景；`tests/usum/` 两套无头冒烟（`usum_world_smoke`、`usum_transition_smoke`）均 54/54 通过。
+- 真实 `scene.glb` 尚未接入自动缓存映射，使用占位地图验证镜头/移动/转场链路。
+
+### 文档
+- 新增 G1 QA：`docs/usum/qa/g1-importer.md`、`g1-world-convert.md`、`g1-client-world.md`。
+- 收录项目规划 V3.0（`docs/project-plan/`）；保留 ADR-001/002/003、环境基线、团队分工与 G0 基线。
+- 根 `README.md` 重写：语言分目录结构、分支/发布规则、G1 跑法与文档索引。
+
+### 已知缺口 / 下一步（G2）
+- 真实网图（BG/BCH → glTF）与缓存写入端到端接线、碰撞/可行走真实数据。
+- Android 构建链与 SAF、Java 服务端（WebSocket + SQLite）、协议 v1 联机最小闭环。
+- 工具链环境：无 Gradle、JDK 仅 JBR 25（以 `--release 17` 锁定）、Node 26、无 Android 导出模板/真机。

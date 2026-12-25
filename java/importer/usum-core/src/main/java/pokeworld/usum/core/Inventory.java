@@ -1,1 +1,267 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsNCmltcG9ydCBqYXZhLnV0aWwuTGlzdDsNCmltcG9ydCBqYXZhLnV0aWwuTWFwOw0KaW1wb3J0IGphdmEudXRpbC5UcmVlTWFwOw0KDQovKiog5a+5IENDSSDnmoTlj6ror7vnm5jngrnvvJrmlofku7bmlbDjgIFHQVJDIOaVsOOAgeS6p+WTgeeggeOAgVRpdGxlIElE44CB6aG25bGC55uu5b2V57uf6K6h562J44CCICovDQpwdWJsaWMgZmluYWwgY2xhc3MgSW52ZW50b3J5IHsNCg0KICAgIC8qKiDpobblsYLnm67lvZXnu5/orqHjgIJuYW1lIOS4uuebruW9leWQje+8m+agueebruW9leaWh+S7tuiusOS4uiAiKHJvb3QpIuOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgVG9wRGlyIHsNCiAgICAgICAgcHVibGljIGZpbmFsIFN0cmluZyBuYW1lOw0KICAgICAgICBwdWJsaWMgZmluYWwgbG9uZyBmaWxlczsNCiAgICAgICAgcHVibGljIGZpbmFsIGxvbmcgYnl0ZXM7DQoNCiAgICAgICAgVG9wRGlyKFN0cmluZyBuYW1lLCBsb25nIGZpbGVzLCBsb25nIGJ5dGVzKSB7DQogICAgICAgICAgICB0aGlzLm5hbWUgPSBuYW1lOw0KICAgICAgICAgICAgdGhpcy5maWxlcyA9IGZpbGVzOw0KICAgICAgICAgICAgdGhpcy5ieXRlcyA9IGJ5dGVzOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqIOWNleS4qiBHQVJDIOeahOaRmOimgeOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgY2xhc3MgR2FyY0luZm8gew0KICAgICAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHBhdGg7DQogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgZW50cmllczsNCiAgICAgICAgLyoqIG1hc2sg6Z2e6Zu255qE5p2h55uu5pWw77yIZXZpZGVuY2Uv5o6i6ZKI5Y+j5b6E77yJ44CCICovDQogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgbm9uRW1wdHk7DQogICAgICAgIC8qKiDoh7PlsJHmnInkuIDkuKrluKbmlbDmja7lrZDmlofku7bvvIhlbmQgJmd0OyBzdGFydO+8ieeahOadoeebruaVsOOAgiAqLw0KICAgICAgICBwdWJsaWMgZmluYWwgaW50IGRhdGFFbnRyaWVzOw0KICAgICAgICBwdWJsaWMgZmluYWwgaW50IG11bHRpU3ViRW50cmllczsNCiAgICAgICAgcHVibGljIGZpbmFsIGludCB2ZXJzaW9uOw0KICAgICAgICBwdWJsaWMgZmluYWwgbG9uZyBkYXRhT2Zmc2V0Ow0KICAgICAgICBwdWJsaWMgZmluYWwgbG9uZyBmaWxlU2l6ZTsNCiAgICAgICAgcHVibGljIGZpbmFsIGxvbmcgcmF3Qnl0ZXM7DQoNCiAgICAgICAgR2FyY0luZm8oU3RyaW5nIHBhdGgsIGludCBlbnRyaWVzLCBpbnQgbm9uRW1wdHksIGludCBkYXRhRW50cmllcywgaW50IG11bHRpU3ViRW50cmllcywgaW50IHZlcnNpb24sDQogICAgICAgICAgICAgICAgIGxvbmcgZGF0YU9mZnNldCwgbG9uZyBmaWxlU2l6ZSwgbG9uZyByYXdCeXRlcykgew0KICAgICAgICAgICAgdGhpcy5wYXRoID0gcGF0aDsNCiAgICAgICAgICAgIHRoaXMuZW50cmllcyA9IGVudHJpZXM7DQogICAgICAgICAgICB0aGlzLm5vbkVtcHR5ID0gbm9uRW1wdHk7DQogICAgICAgICAgICB0aGlzLmRhdGFFbnRyaWVzID0gZGF0YUVudHJpZXM7DQogICAgICAgICAgICB0aGlzLm11bHRpU3ViRW50cmllcyA9IG11bHRpU3ViRW50cmllczsNCiAgICAgICAgICAgIHRoaXMudmVyc2lvbiA9IHZlcnNpb247DQogICAgICAgICAgICB0aGlzLmRhdGFPZmZzZXQgPSBkYXRhT2Zmc2V0Ow0KICAgICAgICAgICAgdGhpcy5maWxlU2l6ZSA9IGZpbGVTaXplOw0KICAgICAgICAgICAgdGhpcy5yYXdCeXRlcyA9IHJhd0J5dGVzOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIGZpbmFsIFN0cmluZyBjY2lQYXRoOw0KICAgIHB1YmxpYyBmaW5hbCBsb25nIGNjaVNpemU7DQogICAgcHVibGljIGZpbmFsIGxvbmcgbmNjaE9mZnNldDsNCiAgICBwdWJsaWMgZmluYWwgbG9uZyBuY2NoUGFydGl0aW9uU2l6ZTsNCiAgICBwdWJsaWMgZmluYWwgU3RyaW5nIHByb2R1Y3RDb2RlOw0KICAgIHB1YmxpYyBmaW5hbCBTdHJpbmcgdGl0bGVJZDsNCiAgICBwdWJsaWMgZmluYWwgU3RyaW5nIG5jY2hGbGFnczsNCiAgICBwdWJsaWMgZmluYWwgYm9vbGVhbiBub0NyeXB0bzsNCiAgICBwdWJsaWMgZmluYWwgaW50IGNyeXB0b01ldGhvZDsNCiAgICBwdWJsaWMgZmluYWwgbG9uZyByb21mc09mZnNldDsNCiAgICBwdWJsaWMgZmluYWwgbG9uZyByb21mc1NpemU7DQogICAgcHVibGljIGZpbmFsIGxvbmcgcm9tZnNMZXZlbDNPZmZzZXQ7DQogICAgcHVibGljIGZpbmFsIGxvbmcgcm9tZnNEYXRhT2Zmc2V0Ow0KICAgIHB1YmxpYyBmaW5hbCBsb25nIHJvbWZzRGF0YUJhc2U7DQogICAgcHVibGljIGZpbmFsIGludCBmaWxlQ291bnQ7DQogICAgcHVibGljIGZpbmFsIGxvbmcgZmlsZUJ5dGVzOw0KICAgIHB1YmxpYyBmaW5hbCBpbnQgZ2FyY0NvdW50Ow0KICAgIHB1YmxpYyBmaW5hbCBsb25nIGdhcmNFbnRyeVRvdGFsOw0KICAgIHB1YmxpYyBmaW5hbCBsb25nIGdhcmNOb25FbXB0eVRvdGFsOw0KICAgIC8qKiDoh7PlsJHmnInkuIDkuKrluKbmlbDmja7lrZDmlofku7bnmoTmnaHnm67mgLvmlbDjgIIgKi8NCiAgICBwdWJsaWMgZmluYWwgbG9uZyBnYXJjRGF0YUVudHJ5VG90YWw7DQogICAgcHVibGljIGZpbmFsIGxvbmcgZ2FyY011bHRpU3ViVG90YWw7DQogICAgcHVibGljIGZpbmFsIExpc3Q8VG9wRGlyPiB0b3BEaXJzOw0KICAgIHB1YmxpYyBmaW5hbCBMaXN0PFJvbUZzLkZpbGVFbnRyeT4gZmlsZXM7DQogICAgLyoqIOWPr+aMieWuueWZqOino+aekOeahCBHQVJD77yIUm9tRlMg5aOw5piO5aSn5bCPIOKJpSAweDI0IOS4lOS7pSBDUkFHIOW8gOWktO+8ieOAgiAqLw0KICAgIHB1YmxpYyBmaW5hbCBMaXN0PEdhcmNJbmZvPiBnYXJjczsNCiAgICAvKiogMCDlrZfoioLkvYbkuI7pmo/lkI4gR0FSQyDlhbHnlKjlgY/np7vnmoTigJxHQVJDIOWIq+WQjeKAnei3r+W+hO+8iOiuoeWFpSBnYXJjQ291bnTvvIzkuI3orqHlhaUgZ2FyY3Mv5p2h55uu57uf6K6h77yJ44CCICovDQogICAgcHVibGljIGZpbmFsIExpc3Q8U3RyaW5nPiBnYXJjQWxpYXNQYXRoczsNCg0KICAgIHByaXZhdGUgSW52ZW50b3J5KFVzdW1DY2kgY2NpLCBMaXN0PFRvcERpcj4gdG9wRGlycywgTGlzdDxSb21Gcy5GaWxlRW50cnk+IGZpbGVzLCBMaXN0PEdhcmNJbmZvPiBnYXJjcywNCiAgICAgICAgICAgICAgICAgICAgICBMaXN0PFN0cmluZz4gZ2FyY0FsaWFzUGF0aHMsDQogICAgICAgICAgICAgICAgICAgICAgaW50IGdhcmNDb3VudCwgbG9uZyBnYXJjRW50cnlUb3RhbCwgbG9uZyBnYXJjTm9uRW1wdHlUb3RhbCwgbG9uZyBnYXJjRGF0YUVudHJ5VG90YWwsDQogICAgICAgICAgICAgICAgICAgICAgbG9uZyBnYXJjTXVsdGlTdWJUb3RhbCkgew0KICAgICAgICBSb21GcyByb21mcyA9IGNjaS5yb21mcygpOw0KICAgICAgICBOY2NoIG5jY2ggPSBjY2kubmNjaCgpOw0KICAgICAgICB0aGlzLmNjaVBhdGggPSBjY2kucGF0aCgpLnRvU3RyaW5nKCk7DQogICAgICAgIHRoaXMuY2NpU2l6ZSA9IGNjaS5zaXplKCk7DQogICAgICAgIHRoaXMubmNjaE9mZnNldCA9IGNjaS5uY3NkKCkubmNjaE9mZnNldCgpOw0KICAgICAgICB0aGlzLm5jY2hQYXJ0aXRpb25TaXplID0gY2NpLm5jc2QoKS5uY2NoU2l6ZSgpOw0KICAgICAgICB0aGlzLnByb2R1Y3RDb2RlID0gbmNjaC5wcm9kdWN0Q29kZSgpOw0KICAgICAgICB0aGlzLnRpdGxlSWQgPSBuY2NoLnRpdGxlSWQoKTsNCiAgICAgICAgdGhpcy5uY2NoRmxhZ3MgPSBuY2NoLmZsYWdzSGV4KCk7DQogICAgICAgIHRoaXMubm9DcnlwdG8gPSBuY2NoLm5vQ3J5cHRvKCk7DQogICAgICAgIHRoaXMuY3J5cHRvTWV0aG9kID0gbmNjaC5jcnlwdG9NZXRob2QoKTsNCiAgICAgICAgdGhpcy5yb21mc09mZnNldCA9IHJvbWZzLnJvbWZzT2Zmc2V0KCk7DQogICAgICAgIHRoaXMucm9tZnNTaXplID0gcm9tZnMucm9tZnNTaXplKCk7DQogICAgICAgIHRoaXMucm9tZnNMZXZlbDNPZmZzZXQgPSByb21mcy5sZXZlbDNPZmZzZXQoKTsNCiAgICAgICAgdGhpcy5yb21mc0RhdGFPZmZzZXQgPSByb21mcy5kYXRhT2Zmc2V0KCk7DQogICAgICAgIHRoaXMucm9tZnNEYXRhQmFzZSA9IHJvbWZzLmZpbGVEYXRhQmFzZSgpOw0KICAgICAgICB0aGlzLmZpbGVDb3VudCA9IGZpbGVzLnNpemUoKTsNCiAgICAgICAgbG9uZyBmYiA9IDA7DQogICAgICAgIGZvciAoUm9tRnMuRmlsZUVudHJ5IGZlIDogZmlsZXMpIHsNCiAgICAgICAgICAgIGZiICs9IGZlLnNpemUoKTsNCiAgICAgICAgfQ0KICAgICAgICB0aGlzLmZpbGVCeXRlcyA9IGZiOw0KICAgICAgICB0aGlzLnRvcERpcnMgPSB0b3BEaXJzOw0KICAgICAgICB0aGlzLmZpbGVzID0gZmlsZXM7DQogICAgICAgIHRoaXMuZ2FyY3MgPSBnYXJjczsNCiAgICAgICAgdGhpcy5nYXJjQWxpYXNQYXRocyA9IGdhcmNBbGlhc1BhdGhzOw0KICAgICAgICB0aGlzLmdhcmNDb3VudCA9IGdhcmNDb3VudDsNCiAgICAgICAgdGhpcy5nYXJjRW50cnlUb3RhbCA9IGdhcmNFbnRyeVRvdGFsOw0KICAgICAgICB0aGlzLmdhcmNOb25FbXB0eVRvdGFsID0gZ2FyY05vbkVtcHR5VG90YWw7DQogICAgICAgIHRoaXMuZ2FyY0RhdGFFbnRyeVRvdGFsID0gZ2FyY0RhdGFFbnRyeVRvdGFsOw0KICAgICAgICB0aGlzLmdhcmNNdWx0aVN1YlRvdGFsID0gZ2FyY011bHRpU3ViVG90YWw7DQogICAgfQ0KDQogICAgLyoqIOmBjeWOhiBDQ0kg55qE5YWo6YOoIFJvbUZTIOaWh+S7tuW5tue7n+iuoeOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgSW52ZW50b3J5IGNvbXB1dGUoVXN1bUNjaSBjY2kpIHsNCiAgICAgICAgUm9tRnMgcm9tZnMgPSBjY2kucm9tZnMoKTsNCiAgICAgICAgTGlzdDxSb21Gcy5GaWxlRW50cnk+IGZpbGVzID0gbmV3IEFycmF5TGlzdDw+KHJvbWZzLmZpbGVzKCkudmFsdWVzKCkpOw0KICAgICAgICBUcmVlTWFwPFN0cmluZywgbG9uZ1tdPiB0b3BBY2MgPSBuZXcgVHJlZU1hcDw+KCk7DQogICAgICAgIExpc3Q8R2FyY0luZm8+IGdhcmNzID0gbmV3IEFycmF5TGlzdDw+KCk7DQogICAgICAgIExpc3Q8U3RyaW5nPiBnYXJjQWxpYXNQYXRocyA9IG5ldyBBcnJheUxpc3Q8PigpOw0KICAgICAgICBpbnQgZ2FyY0NvdW50ID0gMDsNCiAgICAgICAgbG9uZyBnYXJjRW50cnlUb3RhbCA9IDA7DQogICAgICAgIGxvbmcgZ2FyY05vbkVtcHR5VG90YWwgPSAwOw0KICAgICAgICBsb25nIGdhcmNEYXRhRW50cnlUb3RhbCA9IDA7DQogICAgICAgIGxvbmcgZ2FyY011bHRpU3ViVG90YWwgPSAwOw0KICAgICAgICBmb3IgKFJvbUZzLkZpbGVFbnRyeSBmZSA6IGZpbGVzKSB7DQogICAgICAgICAgICBTdHJpbmcgcCA9IGZlLnBhdGgoKTsNCiAgICAgICAgICAgIGludCBzbGFzaCA9IHAuaW5kZXhPZignLycpOw0KICAgICAgICAgICAgU3RyaW5nIGtleSA9IHNsYXNoIDwgMCA/ICIiIDogcC5zdWJzdHJpbmcoMCwgc2xhc2gpOw0KICAgICAgICAgICAgbG9uZ1tdIGFjYyA9IHRvcEFjYy5nZXQoa2V5KTsNCiAgICAgICAgICAgIGlmIChhY2MgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIGFjYyA9IG5ldyBsb25nWzJdOw0KICAgICAgICAgICAgICAgIHRvcEFjYy5wdXQoa2V5LCBhY2MpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgYWNjWzBdKys7DQogICAgICAgICAgICBhY2NbMV0gKz0gZmUuc2l6ZSgpOw0KICAgICAgICAgICAgaWYgKGNjaS5pc0dhcmMoZmUpKSB7DQogICAgICAgICAgICAgICAgR2FyYyBnID0gY2NpLm9wZW5HYXJjKGZlKTsNCiAgICAgICAgICAgICAgICBnYXJjcy5hZGQobmV3IEdhcmNJbmZvKHAsIGcuZW50cnlDb3VudCgpLCBnLm5vbkVtcHR5RW50cnlDb3VudCgpLCBnLmRhdGFFbnRyeUNvdW50KCksDQogICAgICAgICAgICAgICAgICAgICAgICBnLm11bHRpU3ViRmlsZUVudHJ5Q291bnQoKSwgZy52ZXJzaW9uKCksIGcuZGF0YU9mZnNldCgpLCBmZS5zaXplKCksIGcudG90YWxSYXdCeXRlcygpKSk7DQogICAgICAgICAgICAgICAgZ2FyY0NvdW50Kys7DQogICAgICAgICAgICAgICAgZ2FyY0VudHJ5VG90YWwgKz0gZy5lbnRyeUNvdW50KCk7DQogICAgICAgICAgICAgICAgZ2FyY05vbkVtcHR5VG90YWwgKz0gZy5ub25FbXB0eUVudHJ5Q291bnQoKTsNCiAgICAgICAgICAgICAgICBnYXJjRGF0YUVudHJ5VG90YWwgKz0gZy5kYXRhRW50cnlDb3VudCgpOw0KICAgICAgICAgICAgICAgIGdhcmNNdWx0aVN1YlRvdGFsICs9IGcubXVsdGlTdWJGaWxlRW50cnlDb3VudCgpOw0KICAgICAgICAgICAgfSBlbHNlIGlmIChjY2kuaXNaZXJvU2l6ZUdhcmNBbGlhcyhmZSkpIHsNCiAgICAgICAgICAgICAgICAvLyAwIOWtl+iKguOAgeWBj+enu+WkhOWNtOaYryBDUkFHIOWktOeahOadoeebru+8muS4jumaj+WQjiBHQVJDIOWFseeUqOWBj+enu+eahOWIq+WQje+8jOaMiSBldmlkZW5jZS/mjqLpkojlj6PlvoTorqHlhaUgR0FSQyDmlbANCiAgICAgICAgICAgICAgICBnYXJjQWxpYXNQYXRocy5hZGQocCk7DQogICAgICAgICAgICAgICAgZ2FyY0NvdW50Kys7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgTGlzdDxUb3BEaXI+IHRvcERpcnMgPSBuZXcgQXJyYXlMaXN0PD4oKTsNCiAgICAgICAgZm9yIChNYXAuRW50cnk8U3RyaW5nLCBsb25nW10+IGUgOiB0b3BBY2MuZW50cnlTZXQoKSkgew0KICAgICAgICAgICAgaWYgKCFlLmdldEtleSgpLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgIHRvcERpcnMuYWRkKG5ldyBUb3BEaXIoZS5nZXRLZXkoKSwgZS5nZXRWYWx1ZSgpWzBdLCBlLmdldFZhbHVlKClbMV0pKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBsb25nW10gcm9vdCA9IHRvcEFjYy5nZXQoIiIpOw0KICAgICAgICBpZiAocm9vdCAhPSBudWxsKSB7DQogICAgICAgICAgICB0b3BEaXJzLmFkZChuZXcgVG9wRGlyKCIocm9vdCkiLCByb290WzBdLCByb290WzFdKSk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG5ldyBJbnZlbnRvcnkoY2NpLCB0b3BEaXJzLCBmaWxlcywgZ2FyY3MsIGdhcmNBbGlhc1BhdGhzLCBnYXJjQ291bnQsIGdhcmNFbnRyeVRvdGFsLCBnYXJjTm9uRW1wdHlUb3RhbCwNCiAgICAgICAgICAgICAgICBnYXJjRGF0YUVudHJ5VG90YWwsIGdhcmNNdWx0aVN1YlRvdGFsKTsNCiAgICB9DQoNCiAgICAvKiog5Lq657G75Y+v6K+755uY54K55pGY6KaB77yI5Lit5paH77yJ44CCICovDQogICAgcHVibGljIFN0cmluZyB0b1N1bW1hcnlUZXh0KCkgew0KICAgICAgICBTdHJpbmdCdWlsZGVyIGIgPSBuZXcgU3RyaW5nQnVpbGRlcigpOw0KICAgICAgICBiLmFwcGVuZCgiQ0NJOiAiKS5hcHBlbmQoY2NpUGF0aCkuYXBwZW5kKCdcbicpOw0KICAgICAgICBiLmFwcGVuZCgi6ZWc5YOP5aSn5bCPOiAiKS5hcHBlbmQoY2NpU2l6ZSkuYXBwZW5kKCIg5a2X6IqCXG4iKTsNCiAgICAgICAgYi5hcHBlbmQoIk5DQ0gg5YGP56e7OiAiKS5hcHBlbmQobmNjaE9mZnNldCkuYXBwZW5kKCIgKDB4IikuYXBwZW5kKExvbmcudG9IZXhTdHJpbmcobmNjaE9mZnNldCkpDQogICAgICAgICAgICAgICAgLmFwcGVuZCgiKe+8jOWIhuWMuuWkp+WwjyAiKS5hcHBlbmQobmNjaFBhcnRpdGlvblNpemUpLmFwcGVuZCgiIOWtl+iKglxuIik7DQogICAgICAgIGIuYXBwZW5kKCLkuqflk4HnoIE6ICIpLmFwcGVuZChwcm9kdWN0Q29kZSkuYXBwZW5kKCdcbicpOw0KICAgICAgICBiLmFwcGVuZCgiVGl0bGUgSUQ6ICIpLmFwcGVuZCh0aXRsZUlkKS5hcHBlbmQoJ1xuJyk7DQogICAgICAgIGIuYXBwZW5kKCJOQ0NIIGZsYWdzOiAiKS5hcHBlbmQobmNjaEZsYWdzKS5hcHBlbmQoIu+8iE5vQ3J5cHRvPSIpLmFwcGVuZChub0NyeXB0bykNCiAgICAgICAgICAgICAgICAuYXBwZW5kKCLvvIxjcnlwdG9NZXRob2Q9IikuYXBwZW5kKGNyeXB0b01ldGhvZCkuYXBwZW5kKCLvvIlcbiIpOw0KICAgICAgICBiLmFwcGVuZCgiUm9tRlMg5YGP56e7OiAiKS5hcHBlbmQocm9tZnNPZmZzZXQpLmFwcGVuZCgiICgweCIpLmFwcGVuZChMb25nLnRvSGV4U3RyaW5nKHJvbWZzT2Zmc2V0KSkNCiAgICAgICAgICAgICAgICAuYXBwZW5kKCIp77yM5aSn5bCPICIpLmFwcGVuZChyb21mc1NpemUpLmFwcGVuZCgiIOWtl+iKglxuIik7DQogICAgICAgIGIuYXBwZW5kKCJSb21GUyBMZXZlbDMg5YGP56e7OiAweCIpLmFwcGVuZChMb25nLnRvSGV4U3RyaW5nKHJvbWZzTGV2ZWwzT2Zmc2V0KSkNCiAgICAgICAgICAgICAgICAuYXBwZW5kKCLvvIzmlbDmja7lgY/np7sgMHgiKS5hcHBlbmQoTG9uZy50b0hleFN0cmluZyhyb21mc0RhdGFPZmZzZXQpKQ0KICAgICAgICAgICAgICAgIC5hcHBlbmQoIu+8jOaVsOaNruWfuuWdgCAiKS5hcHBlbmQocm9tZnNEYXRhQmFzZSkuYXBwZW5kKCIgKDB4IikuYXBwZW5kKExvbmcudG9IZXhTdHJpbmcocm9tZnNEYXRhQmFzZSkpDQogICAgICAgICAgICAgICAgLmFwcGVuZCgiKVxuIik7DQogICAgICAgIGIuYXBwZW5kKCLmlofku7Y6ICIpLmFwcGVuZChmaWxlQ291bnQpLmFwcGVuZCgi77yM5oC75a2X6IqCOiAiKS5hcHBlbmQoZmlsZUJ5dGVzKS5hcHBlbmQoJ1xuJyk7DQogICAgICAgIGIuYXBwZW5kKCJHQVJDOiAiKS5hcHBlbmQoZ2FyY0NvdW50KS5hcHBlbmQoIu+8iOWPr+ino+aekCAiKS5hcHBlbmQoZ2FyY3Muc2l6ZSgpKS5hcHBlbmQoIu+8jDAg5a2X6IqC5Yir5ZCNICIpDQogICAgICAgICAgICAgICAgLmFwcGVuZChnYXJjQWxpYXNQYXRocy5zaXplKCkpLmFwcGVuZCgi77yb5p2h55uu5ZCI6K6hICIpLmFwcGVuZChnYXJjRW50cnlUb3RhbCkNCiAgICAgICAgICAgICAgICAuYXBwZW5kKCLvvIxtYXNrIOmdnuepuiAiKS5hcHBlbmQoZ2FyY05vbkVtcHR5VG90YWwpDQogICAgICAgICAgICAgICAgLmFwcGVuZCgi77yM5pyJ5pWw5o2uICIpLmFwcGVuZChnYXJjRGF0YUVudHJ5VG90YWwpDQogICAgICAgICAgICAgICAgLmFwcGVuZCgi77yM5ZCr5aSa5Liq5a2Q5paH5Lu255qE5p2h55uuICIpLmFwcGVuZChnYXJjTXVsdGlTdWJUb3RhbCkuYXBwZW5kKCLvvIlcbiIpOw0KICAgICAgICBiLmFwcGVuZCgi6aG25bGC55uu5b2VOlxuIik7DQogICAgICAgIGZvciAoVG9wRGlyIGQgOiB0b3BEaXJzKSB7DQogICAgICAgICAgICBiLmFwcGVuZChTdHJpbmcuZm9ybWF0KCIgICUtMTBzICU1ZCDmlofku7YgICUxNGQg5a2X6IqCJW4iLCBkLm5hbWUsIGQuZmlsZXMsIGQuYnl0ZXMpKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gYi50b1N0cmluZygpOw0KICAgIH0NCg0KICAgIC8qKiDlrozmlbTnm5jngrkgSlNPTu+8iOWtl+auteS4uiBzbmFrZV9jYXNl77yM5L6/5LqO6ISa5pys5raI6LS577yJ44CCICovDQogICAgcHVibGljIFN0cmluZyB0b0pzb24oKSB7DQogICAgICAgIEpzb24uV3JpdGVyIHcgPSBKc29uLndyaXRlcigpOw0KICAgICAgICB3LmJlZ2luT2JqZWN0KCk7DQogICAgICAgIHcubmFtZSgidG9vbCIpLnZhbHVlKCJ1c3VtLWltcG9ydGVyIik7DQogICAgICAgIHcubmFtZSgiaW1wb3J0ZXJfdmVyc2lvbiIpLnZhbHVlKFVzdW1DY2kuSU1QT1JURVJfVkVSU0lPTik7DQogICAgICAgIHcubmFtZSgiY2NpIikudmFsdWUoY2NpUGF0aCk7DQogICAgICAgIHcubmFtZSgic2l6ZSIpLnZhbHVlKGNjaVNpemUpOw0KICAgICAgICB3Lm5hbWUoIm5jY2hfb2Zmc2V0IikudmFsdWUobmNjaE9mZnNldCk7DQogICAgICAgIHcubmFtZSgicGFydGl0aW9uX3NpemUiKS52YWx1ZShuY2NoUGFydGl0aW9uU2l6ZSk7DQogICAgICAgIHcubmFtZSgicHJvZHVjdF9jb2RlIikudmFsdWUocHJvZHVjdENvZGUpOw0KICAgICAgICB3Lm5hbWUoInRpdGxlX2lkIikudmFsdWUodGl0bGVJZCk7DQogICAgICAgIHcubmFtZSgibmNjaF9mbGFncyIpLnZhbHVlKG5jY2hGbGFncyk7DQogICAgICAgIHcubmFtZSgibm9jcnlwdG8iKS52YWx1ZShub0NyeXB0byk7DQogICAgICAgIHcubmFtZSgiY3J5cHRvX21ldGhvZCIpLnZhbHVlKGNyeXB0b01ldGhvZCk7DQogICAgICAgIHcubmFtZSgicm9tZnNfb2Zmc2V0IikudmFsdWUocm9tZnNPZmZzZXQpOw0KICAgICAgICB3Lm5hbWUoInJvbWZzX3NpemUiKS52YWx1ZShyb21mc1NpemUpOw0KICAgICAgICB3Lm5hbWUoInJvbWZzX2xldmVsM19vZmZzZXQiKS52YWx1ZShyb21mc0xldmVsM09mZnNldCk7DQogICAgICAgIHcubmFtZSgicm9tZnNfZGF0YV9vZmZzZXQiKS52YWx1ZShyb21mc0RhdGFPZmZzZXQpOw0KICAgICAgICB3Lm5hbWUoInJvbWZzX2RhdGFfYmFzZSIpLnZhbHVlKHJvbWZzRGF0YUJhc2UpOw0KICAgICAgICB3Lm5hbWUoImZpbGVfY291bnQiKS52YWx1ZShmaWxlQ291bnQpOw0KICAgICAgICB3Lm5hbWUoImZpbGVfYnl0ZXMiKS52YWx1ZShmaWxlQnl0ZXMpOw0KICAgICAgICB3Lm5hbWUoImdhcmNfY291bnQiKS52YWx1ZShnYXJjQ291bnQpOw0KICAgICAgICB3Lm5hbWUoImdhcmNfcGFyc2VkX2NvdW50IikudmFsdWUoZ2FyY3Muc2l6ZSgpKTsNCiAgICAgICAgdy5uYW1lKCJnYXJjX3plcm9fc2l6ZV9hbGlhc19jb3VudCIpLnZhbHVlKGdhcmNBbGlhc1BhdGhzLnNpemUoKSk7DQogICAgICAgIHcubmFtZSgiZ2FyY19lbnRyeV90b3RhbCIpLnZhbHVlKGdhcmNFbnRyeVRvdGFsKTsNCiAgICAgICAgdy5uYW1lKCJnYXJjX25vbmVtcHR5X3RvdGFsIikudmFsdWUoZ2FyY05vbkVtcHR5VG90YWwpOw0KICAgICAgICB3Lm5hbWUoImdhcmNfZGF0YV9lbnRyeV90b3RhbCIpLnZhbHVlKGdhcmNEYXRhRW50cnlUb3RhbCk7DQogICAgICAgIHcubmFtZSgiZ2FyY19tdWx0aV9zdWJfZW50cmllcyIpLnZhbHVlKGdhcmNNdWx0aVN1YlRvdGFsKTsNCg0KICAgICAgICB3Lm5hbWUoInRvcF9kaXJzIikuYmVnaW5BcnJheSgpOw0KICAgICAgICBmb3IgKFRvcERpciBkIDogdG9wRGlycykgew0KICAgICAgICAgICAgdy5iZWdpbk9iamVjdCgpLm5hbWUoIm5hbWUiKS52YWx1ZShkLm5hbWUpLm5hbWUoImZpbGVzIikudmFsdWUoZC5maWxlcykubmFtZSgiYnl0ZXMiKS52YWx1ZShkLmJ5dGVzKS5lbmRPYmplY3QoKTsNCiAgICAgICAgfQ0KICAgICAgICB3LmVuZEFycmF5KCk7DQoNCiAgICAgICAgdy5uYW1lKCJmaWxlcyIpLmJlZ2luQXJyYXkoKTsNCiAgICAgICAgZm9yIChSb21Gcy5GaWxlRW50cnkgZmUgOiBmaWxlcykgew0KICAgICAgICAgICAgdy5iZWdpbk9iamVjdCgpLm5hbWUoInBhdGgiKS52YWx1ZShmZS5wYXRoKCkpLm5hbWUoInNpemUiKS52YWx1ZShmZS5zaXplKCkpLm5hbWUoIm9mZnNldCIpLnZhbHVlKGZlLm9mZnNldCgpKS5lbmRPYmplY3QoKTsNCiAgICAgICAgfQ0KICAgICAgICB3LmVuZEFycmF5KCk7DQoNCiAgICAgICAgdy5uYW1lKCJnYXJjcyIpLmJlZ2luQXJyYXkoKTsNCiAgICAgICAgZm9yIChHYXJjSW5mbyBnIDogZ2FyY3MpIHsNCiAgICAgICAgICAgIHcuYmVnaW5PYmplY3QoKQ0KICAgICAgICAgICAgICAgICAgICAubmFtZSgicGF0aCIpLnZhbHVlKGcucGF0aCkNCiAgICAgICAgICAgICAgICAgICAgLm5hbWUoInZlcnNpb24iKS52YWx1ZShnLnZlcnNpb24pDQogICAgICAgICAgICAgICAgICAgIC5uYW1lKCJlbnRyaWVzIikudmFsdWUoZy5lbnRyaWVzKQ0KICAgICAgICAgICAgICAgICAgICAubmFtZSgibm9uZW1wdHkiKS52YWx1ZShnLm5vbkVtcHR5KQ0KICAgICAgICAgICAgICAgICAgICAubmFtZSgiZGF0YV9lbnRyaWVzIikudmFsdWUoZy5kYXRhRW50cmllcykNCiAgICAgICAgICAgICAgICAgICAgLm5hbWUoIm11bHRpX3N1Yl9lbnRyaWVzIikudmFsdWUoZy5tdWx0aVN1YkVudHJpZXMpDQogICAgICAgICAgICAgICAgICAgIC5uYW1lKCJkYXRhX29mZnNldCIpLnZhbHVlKGcuZGF0YU9mZnNldCkNCiAgICAgICAgICAgICAgICAgICAgLm5hbWUoImZpbGVfc2l6ZSIpLnZhbHVlKGcuZmlsZVNpemUpDQogICAgICAgICAgICAgICAgICAgIC5uYW1lKCJyYXdfYnl0ZXMiKS52YWx1ZShnLnJhd0J5dGVzKQ0KICAgICAgICAgICAgICAgICAgICAuZW5kT2JqZWN0KCk7DQogICAgICAgIH0NCiAgICAgICAgdy5lbmRBcnJheSgpOw0KDQogICAgICAgIHcubmFtZSgiZ2FyY19hbGlhc19wYXRocyIpLmJlZ2luQXJyYXkoKTsNCiAgICAgICAgZm9yIChTdHJpbmcgcCA6IGdhcmNBbGlhc1BhdGhzKSB7DQogICAgICAgICAgICB3LnZhbHVlKHApOw0KICAgICAgICB9DQogICAgICAgIHcuZW5kQXJyYXkoKTsNCg0KICAgICAgICB3LmVuZE9iamVjdCgpOw0KICAgICAgICByZXR1cm4gdy5maW5pc2goKTsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
+
+/** 对 CCI 的只读盘点：文件数、GARC 数、产品码、Title ID、顶层目录统计等。 */
+public final class Inventory {
+
+    /** 顶层目录统计。name 为目录名；根目录文件记为 "(root)"。 */
+    public static final class TopDir {
+        public final String name;
+        public final long files;
+        public final long bytes;
+
+        TopDir(String name, long files, long bytes) {
+            this.name = name;
+            this.files = files;
+            this.bytes = bytes;
+        }
+    }
+
+    /** 单个 GARC 的摘要。 */
+    public static final class GarcInfo {
+        public final String path;
+        public final int entries;
+        /** mask 非零的条目数（evidence/探针口径）。 */
+        public final int nonEmpty;
+        /** 至少有一个带数据子文件（end &gt; start）的条目数。 */
+        public final int dataEntries;
+        public final int multiSubEntries;
+        public final int version;
+        public final long dataOffset;
+        public final long fileSize;
+        public final long rawBytes;
+
+        GarcInfo(String path, int entries, int nonEmpty, int dataEntries, int multiSubEntries, int version,
+                 long dataOffset, long fileSize, long rawBytes) {
+            this.path = path;
+            this.entries = entries;
+            this.nonEmpty = nonEmpty;
+            this.dataEntries = dataEntries;
+            this.multiSubEntries = multiSubEntries;
+            this.version = version;
+            this.dataOffset = dataOffset;
+            this.fileSize = fileSize;
+            this.rawBytes = rawBytes;
+        }
+    }
+
+    public final String cciPath;
+    public final long cciSize;
+    public final long ncchOffset;
+    public final long ncchPartitionSize;
+    public final String productCode;
+    public final String titleId;
+    public final String ncchFlags;
+    public final boolean noCrypto;
+    public final int cryptoMethod;
+    public final long romfsOffset;
+    public final long romfsSize;
+    public final long romfsLevel3Offset;
+    public final long romfsDataOffset;
+    public final long romfsDataBase;
+    public final int fileCount;
+    public final long fileBytes;
+    public final int garcCount;
+    public final long garcEntryTotal;
+    public final long garcNonEmptyTotal;
+    /** 至少有一个带数据子文件的条目总数。 */
+    public final long garcDataEntryTotal;
+    public final long garcMultiSubTotal;
+    public final List<TopDir> topDirs;
+    public final List<RomFs.FileEntry> files;
+    /** 可按容器解析的 GARC（RomFS 声明大小 ≥ 0x24 且以 CRAG 开头）。 */
+    public final List<GarcInfo> garcs;
+    /** 0 字节但与随后 GARC 共用偏移的“GARC 别名”路径（计入 garcCount，不计入 garcs/条目统计）。 */
+    public final List<String> garcAliasPaths;
+
+    private Inventory(UsumCci cci, List<TopDir> topDirs, List<RomFs.FileEntry> files, List<GarcInfo> garcs,
+                      List<String> garcAliasPaths,
+                      int garcCount, long garcEntryTotal, long garcNonEmptyTotal, long garcDataEntryTotal,
+                      long garcMultiSubTotal) {
+        RomFs romfs = cci.romfs();
+        Ncch ncch = cci.ncch();
+        this.cciPath = cci.path().toString();
+        this.cciSize = cci.size();
+        this.ncchOffset = cci.ncsd().ncchOffset();
+        this.ncchPartitionSize = cci.ncsd().ncchSize();
+        this.productCode = ncch.productCode();
+        this.titleId = ncch.titleId();
+        this.ncchFlags = ncch.flagsHex();
+        this.noCrypto = ncch.noCrypto();
+        this.cryptoMethod = ncch.cryptoMethod();
+        this.romfsOffset = romfs.romfsOffset();
+        this.romfsSize = romfs.romfsSize();
+        this.romfsLevel3Offset = romfs.level3Offset();
+        this.romfsDataOffset = romfs.dataOffset();
+        this.romfsDataBase = romfs.fileDataBase();
+        this.fileCount = files.size();
+        long fb = 0;
+        for (RomFs.FileEntry fe : files) {
+            fb += fe.size();
+        }
+        this.fileBytes = fb;
+        this.topDirs = topDirs;
+        this.files = files;
+        this.garcs = garcs;
+        this.garcAliasPaths = garcAliasPaths;
+        this.garcCount = garcCount;
+        this.garcEntryTotal = garcEntryTotal;
+        this.garcNonEmptyTotal = garcNonEmptyTotal;
+        this.garcDataEntryTotal = garcDataEntryTotal;
+        this.garcMultiSubTotal = garcMultiSubTotal;
+    }
+
+    /** 遍历 CCI 的全部 RomFS 文件并统计。 */
+    public static Inventory compute(UsumCci cci) {
+        RomFs romfs = cci.romfs();
+        List<RomFs.FileEntry> files = new ArrayList<>(romfs.files().values());
+        TreeMap<String, long[]> topAcc = new TreeMap<>();
+        List<GarcInfo> garcs = new ArrayList<>();
+        List<String> garcAliasPaths = new ArrayList<>();
+        int garcCount = 0;
+        long garcEntryTotal = 0;
+        long garcNonEmptyTotal = 0;
+        long garcDataEntryTotal = 0;
+        long garcMultiSubTotal = 0;
+        for (RomFs.FileEntry fe : files) {
+            String p = fe.path();
+            int slash = p.indexOf('/');
+            String key = slash < 0 ? "" : p.substring(0, slash);
+            long[] acc = topAcc.get(key);
+            if (acc == null) {
+                acc = new long[2];
+                topAcc.put(key, acc);
+            }
+            acc[0]++;
+            acc[1] += fe.size();
+            if (cci.isGarc(fe)) {
+                Garc g = cci.openGarc(fe);
+                garcs.add(new GarcInfo(p, g.entryCount(), g.nonEmptyEntryCount(), g.dataEntryCount(),
+                        g.multiSubFileEntryCount(), g.version(), g.dataOffset(), fe.size(), g.totalRawBytes()));
+                garcCount++;
+                garcEntryTotal += g.entryCount();
+                garcNonEmptyTotal += g.nonEmptyEntryCount();
+                garcDataEntryTotal += g.dataEntryCount();
+                garcMultiSubTotal += g.multiSubFileEntryCount();
+            } else if (cci.isZeroSizeGarcAlias(fe)) {
+                // 0 字节、偏移处却是 CRAG 头的条目：与随后 GARC 共用偏移的别名，按 evidence/探针口径计入 GARC 数
+                garcAliasPaths.add(p);
+                garcCount++;
+            }
+        }
+        List<TopDir> topDirs = new ArrayList<>();
+        for (Map.Entry<String, long[]> e : topAcc.entrySet()) {
+            if (!e.getKey().isEmpty()) {
+                topDirs.add(new TopDir(e.getKey(), e.getValue()[0], e.getValue()[1]));
+            }
+        }
+        long[] root = topAcc.get("");
+        if (root != null) {
+            topDirs.add(new TopDir("(root)", root[0], root[1]));
+        }
+        return new Inventory(cci, topDirs, files, garcs, garcAliasPaths, garcCount, garcEntryTotal, garcNonEmptyTotal,
+                garcDataEntryTotal, garcMultiSubTotal);
+    }
+
+    /** 人类可读盘点摘要（中文）。 */
+    public String toSummaryText() {
+        StringBuilder b = new StringBuilder();
+        b.append("CCI: ").append(cciPath).append('\n');
+        b.append("镜像大小: ").append(cciSize).append(" 字节\n");
+        b.append("NCCH 偏移: ").append(ncchOffset).append(" (0x").append(Long.toHexString(ncchOffset))
+                .append(")，分区大小 ").append(ncchPartitionSize).append(" 字节\n");
+        b.append("产品码: ").append(productCode).append('\n');
+        b.append("Title ID: ").append(titleId).append('\n');
+        b.append("NCCH flags: ").append(ncchFlags).append("（NoCrypto=").append(noCrypto)
+                .append("，cryptoMethod=").append(cryptoMethod).append("）\n");
+        b.append("RomFS 偏移: ").append(romfsOffset).append(" (0x").append(Long.toHexString(romfsOffset))
+                .append(")，大小 ").append(romfsSize).append(" 字节\n");
+        b.append("RomFS Level3 偏移: 0x").append(Long.toHexString(romfsLevel3Offset))
+                .append("，数据偏移 0x").append(Long.toHexString(romfsDataOffset))
+                .append("，数据基址 ").append(romfsDataBase).append(" (0x").append(Long.toHexString(romfsDataBase))
+                .append(")\n");
+        b.append("文件: ").append(fileCount).append("，总字节: ").append(fileBytes).append('\n');
+        b.append("GARC: ").append(garcCount).append("（可解析 ").append(garcs.size()).append("，0 字节别名 ")
+                .append(garcAliasPaths.size()).append("；条目合计 ").append(garcEntryTotal)
+                .append("，mask 非空 ").append(garcNonEmptyTotal)
+                .append("，有数据 ").append(garcDataEntryTotal)
+                .append("，含多个子文件的条目 ").append(garcMultiSubTotal).append("）\n");
+        b.append("顶层目录:\n");
+        for (TopDir d : topDirs) {
+            b.append(String.format("  %-10s %5d 文件  %14d 字节%n", d.name, d.files, d.bytes));
+        }
+        return b.toString();
+    }
+
+    /** 完整盘点 JSON（字段为 snake_case，便于脚本消费）。 */
+    public String toJson() {
+        Json.Writer w = Json.writer();
+        w.beginObject();
+        w.name("tool").value("usum-importer");
+        w.name("importer_version").value(UsumCci.IMPORTER_VERSION);
+        w.name("cci").value(cciPath);
+        w.name("size").value(cciSize);
+        w.name("ncch_offset").value(ncchOffset);
+        w.name("partition_size").value(ncchPartitionSize);
+        w.name("product_code").value(productCode);
+        w.name("title_id").value(titleId);
+        w.name("ncch_flags").value(ncchFlags);
+        w.name("nocrypto").value(noCrypto);
+        w.name("crypto_method").value(cryptoMethod);
+        w.name("romfs_offset").value(romfsOffset);
+        w.name("romfs_size").value(romfsSize);
+        w.name("romfs_level3_offset").value(romfsLevel3Offset);
+        w.name("romfs_data_offset").value(romfsDataOffset);
+        w.name("romfs_data_base").value(romfsDataBase);
+        w.name("file_count").value(fileCount);
+        w.name("file_bytes").value(fileBytes);
+        w.name("garc_count").value(garcCount);
+        w.name("garc_parsed_count").value(garcs.size());
+        w.name("garc_zero_size_alias_count").value(garcAliasPaths.size());
+        w.name("garc_entry_total").value(garcEntryTotal);
+        w.name("garc_nonempty_total").value(garcNonEmptyTotal);
+        w.name("garc_data_entry_total").value(garcDataEntryTotal);
+        w.name("garc_multi_sub_entries").value(garcMultiSubTotal);
+
+        w.name("top_dirs").beginArray();
+        for (TopDir d : topDirs) {
+            w.beginObject().name("name").value(d.name).name("files").value(d.files).name("bytes").value(d.bytes).endObject();
+        }
+        w.endArray();
+
+        w.name("files").beginArray();
+        for (RomFs.FileEntry fe : files) {
+            w.beginObject().name("path").value(fe.path()).name("size").value(fe.size()).name("offset").value(fe.offset()).endObject();
+        }
+        w.endArray();
+
+        w.name("garcs").beginArray();
+        for (GarcInfo g : garcs) {
+            w.beginObject()
+                    .name("path").value(g.path)
+                    .name("version").value(g.version)
+                    .name("entries").value(g.entries)
+                    .name("nonempty").value(g.nonEmpty)
+                    .name("data_entries").value(g.dataEntries)
+                    .name("multi_sub_entries").value(g.multiSubEntries)
+                    .name("data_offset").value(g.dataOffset)
+                    .name("file_size").value(g.fileSize)
+                    .name("raw_bytes").value(g.rawBytes)
+                    .endObject();
+        }
+        w.endArray();
+
+        w.name("garc_alias_paths").beginArray();
+        for (String p : garcAliasPaths) {
+            w.value(p);
+        }
+        w.endArray();
+
+        w.endObject();
+        return w.finish();
+    }
+}

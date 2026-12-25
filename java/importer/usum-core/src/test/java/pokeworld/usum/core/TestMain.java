@@ -1,1 +1,32 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5pby5GaWxlRGVzY3JpcHRvcjsNCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW07DQppbXBvcnQgamF2YS5pby5QcmludFN0cmVhbTsNCmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHM7DQoNCi8qKiDljZXmtYvlhaXlj6PvvJrkuI3kvp3otZYgSlVuaXTjgILorr7nva4gUE9LRVdPUkxEX1VTVU1fQ0NJIOaXtui/veWKoOecn+WuniBDQ0kg6ZuG5oiQ5rWL6K+V44CC6YCA5Ye656CBIDA95YWo6YCa6L+H77yMMT3mnInlpLHotKXjgIIgKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBUZXN0TWFpbiB7DQogICAgcHJpdmF0ZSBUZXN0TWFpbigpIHsNCiAgICB9DQoNCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgbWFpbihTdHJpbmdbXSBhcmdzKSB7DQogICAgICAgIC8vIOWbuuWumuS7pSBVVEYtOCDlhpnlh7rvvIzpgb/lhY0gV2luZG93cyDmjqfliLblj7Dku6PnoIHpobXlr7zoh7TkuK3mlofnlKjkvovlkI3kubHnoIHvvIhidWlsZC5wczEg5LulIFVURi04IOino+egge+8ieOAgg0KICAgICAgICBTeXN0ZW0uc2V0T3V0KG5ldyBQcmludFN0cmVhbShuZXcgRmlsZU91dHB1dFN0cmVhbShGaWxlRGVzY3JpcHRvci5vdXQpLCB0cnVlLCBTdGFuZGFyZENoYXJzZXRzLlVURl84KSk7DQogICAgICAgIFRlc3RSdW5uZXIgciA9IG5ldyBUZXN0UnVubmVyKCk7DQogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiPT0gUG9rZVdvcmxkIFVTVU0g5a+85YWl5Zmo5qC45b+DIOWNleWFg+a1i+ivle+8iOWQiOaIkOWtl+iKgu+8iSA9PSIpOw0KICAgICAgICBMejExVGVzdC5ydW4ocik7DQogICAgICAgIE5jc2ROY2NoVGVzdC5ydW4ocik7DQogICAgICAgIFJvbUZzVGVzdC5ydW4ocik7DQogICAgICAgIEdhcmNUZXN0LnJ1bihyKTsNCiAgICAgICAgRXJyb3JzVGVzdC5ydW4ocik7DQogICAgICAgIFN5bnRoZXRpY0NjaVRlc3QucnVuKHIpOw0KICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oKTsNCiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCI9PSDnnJ/lrp4gQ0NJIOmbhuaIkOa1i+ivle+8iFBPS0VXT1JMRF9VU1VNX0NDSe+8iSA9PSIpOw0KICAgICAgICBDY2lJbnRlZ3JhdGlvblRlc3QucnVuKHIpOw0KICAgICAgICByLnByaW50U3VtbWFyeSgpOw0KICAgICAgICBpZiAoci5mYWlsZWQoKSA+IDApIHsNCiAgICAgICAgICAgIFN5c3RlbS5leGl0KDEpOw0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+import java.io.FileDescriptor;
+import java.io.FileOutputStream;
+import java.io.PrintStream;
+import java.nio.charset.StandardCharsets;
+
+/** 单测入口：不依赖 JUnit。设置 POKEWORLD_USUM_CCI 时追加真实 CCI 集成测试。退出码 0=全通过，1=有失败。 */
+public final class TestMain {
+    private TestMain() {
+    }
+
+    public static void main(String[] args) {
+        // 固定以 UTF-8 写出，避免 Windows 控制台代码页导致中文用例名乱码（build.ps1 以 UTF-8 解码）。
+        System.setOut(new PrintStream(new FileOutputStream(FileDescriptor.out), true, StandardCharsets.UTF_8));
+        TestRunner r = new TestRunner();
+        System.out.println("== PokeWorld USUM 导入器核心 单元测试（合成字节） ==");
+        Lz11Test.run(r);
+        NcsdNcchTest.run(r);
+        RomFsTest.run(r);
+        GarcTest.run(r);
+        ErrorsTest.run(r);
+        SyntheticCciTest.run(r);
+        System.out.println();
+        System.out.println("== 真实 CCI 集成测试（POKEWORLD_USUM_CCI） ==");
+        CciIntegrationTest.run(r);
+        r.printSummary();
+        if (r.failed() > 0) {
+            System.exit(1);
+        }
+    }
+}

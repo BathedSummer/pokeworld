@@ -1,1 +1,34 @@
-IyBBRFItMDAyIOS7k+W6k+ebruW9leW4g+WxgOS4jiBHb2RvdCDlt6XnqIvnlZnmoLkNCg0KLSDnirbmgIHvvJrlt7LmjqXlj5fvvIhBY2NlcHRlZO+8iQ0KLSDml6XmnJ/vvJoyMDI2LTEyLTI1DQotIOWGs+etluiAhe+8mkxlYWQgLyDmnrbmnoTvvIjkvp3mja7op4TliJIgVjMuMCDCpzcuNOOAgcKnMTItNu+8iQ0KDQojIyDog4zmma8NCg0KLSBHb2RvdCDlt6XnqIvlvZPliY3kvY3kuo7ku5PlupPmoLnvvIhgcHJvamVjdC5nb2RvdGAgKyBgc2NlbmVzL2AgKyBgc2NyaXB0cy9gICsgYGFkZG9ucy9nb2RvdF9haWDvvInvvIzml6fohJrmnKzkuI7lnLrmma/lpKfph4/kvb/nlKggYHJlczovL2Ag5qC56Lev5b6E44CCDQotIOabvuWHuueOsOS4gOS4quS4juW3peeoi+mHjeWkjeeahCBHb2RvdCDohJrmiYvmnrYgYEQ6XENvZGVccG9rZXdvcmxkXHBva2V3b3JsZC1nb2RvdGDvvIjnlLEgR29kb3Qg6aG555uu566h55CG5Zmo5Zyo5LuT5bqT5YaF5Yib5bu677yM5YaF5a655LuFIGBwcm9qZWN0LmdvZG90YCArIGBhZGRvbnMvZ29kb3RfYWlg77yM5LiO5Li75bel56iLIGBhZGRvbnNgIOmAkOaWh+S7tuS4gOiHtO+8ieOAguWFtue8lui+keWZqOS8muivneS7jeWcqOi/kOihjOOAgg0KLSDpnIDopoHnoa7lrprku5PlupPmoLnjgIFHb2RvdCDlt6XnqIvmoLnkuI4gbGVnYWN5IOebruW9leeahOWFs+ezu+OAgg0KDQojIyDlhrPnrZYNCg0KMS4gKirku5PlupPmoLkgPSBgRDpcQ29kZVxwb2tld29ybGRgID0gR29kb3Qg5bel56iL5qC5KirjgIJgcHJvamVjdC5nb2RvdGAg5L+d55WZ5Zyo5qC555uu5b2V77yM5LiN6L+B5YiwIGBjbGllbnQvYO+8iFBoYXNlIDIg56iz5a6a5ZCO5YaN6K+E5Lyw77yJ44CCDQoyLiAqKuaWsOS7o+eggei3r+W+hCoq77yIVjMuMCDpqqjmnrbvvIzlkITluKYgUkVBRE1F77yJ77yaDQogICBgc2NyaXB0cy97dXN1bSxuZXQsYmF0dGxlLHVpfWDjgIFgc2NlbmVzL3t1c3VtLHVpfWDjgIFgZGF0YS91c3VtYOOAgWBzaGFkZXJzL3VzdW1g44CBYGltcG9ydGVyLWphdmEvYOOAgWBzZXJ2ZXIvYOOAgWBzaG93ZG93bi1zaWRlY2FyL2DjgIFgcHJvdG9jb2wvYOOAgWB0ZXN0cy91c3VtL2DjgIFgZG9jcy91c3VtL2DjgIFgZG9jcy9sZWdhY3kvYOOAgg0KMy4gKipsZWdhY3kg5pen5Luj56CB5Ya757uT5LiN5YqoKirvvJpgc2NyaXB0cy97Y29tbW9uLHN0YWdlMix3b3JsZH1g44CBYHNjZW5lcy97bGl0dGxlcm9vdCxzdGFnZTJ9YOOAgeaXpyBgdGVzdHMvYCDmlofku7bjgIHml6cgYGRvY3MvKi5tZGAg5Y6f5L2N5L+d55WZ77yI5LiN56C05Z2P5Y6G5Y+y6ZO+5o6l77yJ77ybYGRvY3MvbGVnYWN5L1JFQURNRS5tZGAg5Li657Si5byV44CCDQo0LiAqKmBpbXBvcnRlci1qYXZhL2DjgIFgc2VydmVyL2Ag5ZCE6Ieq54us56uLIEdyYWRsZSB3cmFwcGVyKirvvIzkupLkuI3lhbHkuqvmnoTlu7rvvIzpgb/lhY0gQW5kcm9pZCDkuI7lkI7nq68gSkRLL+aPkuS7tueJiOacrOWGsueqgeOAgg0KNS4gKipgYWRkb25zL2dvZG90X2FpYCDkv53nlZnkuI3liqgqKu+8iEdvZG90IDQuOCBBSS1NQ1Ag5o+S5Lu277yM54mI5pysIDQuNi4y77yM5LiO6ISa5omL5p625Lit54mI5pys6YCQ5paH5Lu25LiA6Ie077yJ44CCDQo2LiAqKumHjeWkjeiEmuaJi+aetiBgcG9rZXdvcmxkLWdvZG90L2AqKu+8muS4jeWGjeS9v+eUqO+8jOW3suS4tOaXtuWGmeWFpSBgLmdpdC9pbmZvL2V4Y2x1ZGVg77yI5LiN5o+Q5Lqk77yJ44CC5b6F57yW6L6R5Zmo5Lya6K+d5YWz6Zet5ZCO5Yig6Zmk77yM6YG/5YWN5bWM5aWX5bel56iL5bmy5omwIEdvZG90IOaJq+aPj+OAguS4u+W3peeoi+S4uiBgRDpcQ29kZVxwb2tld29ybGRg44CCDQo3LiAqKuemgeatouaPkOS6pOa4heWNlSoq55Sx5qC5IGAuZ2l0aWdub3JlYCDmib/mi4XvvIhST00g5omp5bGV5ZCN44CBa2V5c+OAgeaPkOWPlue8k+WtmCBgdXNlci9gIGBjYWNoZS9gIGB0b29scy91c3VtL291dC9g44CBYCoua3R4MmAgYCouYmNoYCDnrYnvvInjgIINCg0KIyMg5ZCO5p6cDQoNCi0g5pen5paH5qGj5Lit55qEIGBEOlxDb2RlXHBva2Vtd29ybGRgIOi3r+W+hOS4uuWOhuWPsuiusOW9le+8jOWunumZheS7k+W6k+W3sui/geiHsyBgRDpcQ29kZVxwb2tld29ybGRg77yI5pen55uu5b2V5L+d55WZ5L2c5b2S5qGj77yJ44CCDQotIOmcgOimgSBgcHJvamVjdC5nb2RvdGAg5Y+Y5pu077yI5Li75Zy65pmv44CB6L6T5YWl44CB5o+S5Lu244CB5L6d6LWW77yJ5pe255SxIExlYWQg5ZCI5bm277yM6YG/5YWN5aSa5Lq65Yay56qB44CCDQotIEcyIOiLpemcgCBBbmRyb2lkIOaPkuS7tu+8jGBhZGRvbnMvYCDkuIvmlrDlop7nm67lvZXvvIzkuI3mlLkgYGdvZG90X2FpYOOAgg0KDQojIyDkv67orqLorrDlvZUNCg0KfCDml6XmnJ8gfCDlj5jmm7QgfA0KfC0tLXwtLS18DQp8IDIwMjYtMTItMjUgfCDliJ3lp4vniYjmnKzvvIhHMO+8ie+8m+iusOW9leS7k+W6k+S7jiBgRDpcQ29kZVxwb2tlbXdvcmxkYCDkuI7ml6flt6XkvZzljLrov4Hoh7MgYEQ6XENvZGVccG9rZXdvcmxkYO+8jGBjb25maWcvbmFtZWAg5pS55Li6IGBwb2tld29ybGRgIHwNCg==
+# ADR-002 仓库目录布局与 Godot 工程留根
+
+- 状态：已接受（Accepted）
+- 日期：2026-12-25
+- 决策者：Lead / 架构（依据规划 V3.0 §7.4、§12-6）
+
+## 背景
+
+- Godot 工程当前位于仓库根（`project.godot` + `scenes/` + `scripts/` + `addons/godot_ai`），旧脚本与场景大量使用 `res://` 根路径。
+- 曾出现一个与工程重复的 Godot 脚手架 `D:\Code\pokeworld\pokeworld-godot`（由 Godot 项目管理器在仓库内创建，内容仅 `project.godot` + `addons/godot_ai`，与主工程 `addons` 逐文件一致）。其编辑器会话仍在运行。
+- 需要确定仓库根、Godot 工程根与 legacy 目录的关系。
+
+## 决策
+
+1. **仓库根 = `D:\Code\pokeworld` = Godot 工程根**。`project.godot` 保留在根目录，不迁到 `client/`（Phase 2 稳定后再评估）。
+2. **新代码路径**（V3.0 骨架，各带 README）：
+   `scripts/{usum,net,battle,ui}`、`scenes/{usum,ui}`、`data/usum`、`shaders/usum`、`importer-java/`、`server/`、`showdown-sidecar/`、`protocol/`、`tests/usum/`、`docs/usum/`、`docs/legacy/`。
+3. **legacy 旧代码冻结不动**：`scripts/{common,stage2,world}`、`scenes/{littleroot,stage2}`、旧 `tests/` 文件、旧 `docs/*.md` 原位保留（不破坏历史链接）；`docs/legacy/README.md` 为索引。
+4. **`importer-java/`、`server/` 各自独立 Gradle wrapper**，互不共享构建，避免 Android 与后端 JDK/插件版本冲突。
+5. **`addons/godot_ai` 保留不动**（Godot 4.8 AI-MCP 插件，版本 4.6.2，与脚手架中版本逐文件一致）。
+6. **重复脚手架 `pokeworld-godot/`**：不再使用，已临时写入 `.git/info/exclude`（不提交）。待编辑器会话关闭后删除，避免嵌套工程干扰 Godot 扫描。主工程为 `D:\Code\pokeworld`。
+7. **禁止提交清单**由根 `.gitignore` 承担（ROM 扩展名、keys、提取缓存 `user/` `cache/` `tools/usum/out/`、`*.ktx2` `*.bch` 等）。
+
+## 后果
+
+- 旧文档中的 `D:\Code\pokemworld` 路径为历史记录，实际仓库已迁至 `D:\Code\pokeworld`（旧目录保留作归档）。
+- 需要 `project.godot` 变更（主场景、输入、插件、依赖）时由 Lead 合并，避免多人冲突。
+- G2 若需 Android 插件，`addons/` 下新增目录，不改 `godot_ai`。
+
+## 修订记录
+
+| 日期 | 变更 |
+|---|---|
+| 2026-12-25 | 初始版本（G0）；记录仓库从 `D:\Code\pokemworld` 与旧工作区迁至 `D:\Code\pokeworld`，`config/name` 改为 `pokeworld` |

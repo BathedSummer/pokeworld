@@ -1,1 +1,123 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5pby5DbG9zZWFibGU7DQppbXBvcnQgamF2YS5uaW8uZmlsZS5GaWxlczsNCmltcG9ydCBqYXZhLm5pby5maWxlLlBhdGg7DQoNCi8qKg0KICogVVNVTSBDQ0kg5a+85YWl5Zmo5YWl5Y+j77ya5omT5byA5Y+q6K+76ZWc5YOP77yM6Kej5p6QIE5DU0Qg4oaSIE5DQ0gg4oaSIFJvbUZT77yM5bm25o+Q5L6bIEdBUkMg6K6/6Zeu44CCDQogKiDkuI3lrp7njrDop6Plr4Yv5a+G6ZKl77yb6KaB5rGCIE5DQ0gg5bey572u5L2NIE5vQ3J5cHRv44CCDQogKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBVc3VtQ2NpIGltcGxlbWVudHMgQ2xvc2VhYmxlIHsNCiAgICAvKiogbWFuaWZlc3Qg55qEIGltcG9ydGVyVmVyc2lvbiDlj5blgLzvvIhHMS0xIOmmluS4queJiOacrO+8ieOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIElNUE9SVEVSX1ZFUlNJT04gPSAiMS4wLjAiOw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1BTklGRVNUX1ZFUlNJT04gPSAxOw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IENBQ0hFX1ZFUlNJT04gPSAxOw0KDQogICAgcHJpdmF0ZSBmaW5hbCBQYXRoIHBhdGg7DQogICAgcHJpdmF0ZSBmaW5hbCBGaWxlQ2hhbm5lbFNvdXJjZSBzb3VyY2U7DQogICAgcHJpdmF0ZSBmaW5hbCBOY3NkIG5jc2Q7DQogICAgcHJpdmF0ZSBmaW5hbCBOY2NoIG5jY2g7DQogICAgcHJpdmF0ZSBmaW5hbCBSb21GcyByb21mczsNCg0KICAgIHByaXZhdGUgVXN1bUNjaShQYXRoIHBhdGgsIEZpbGVDaGFubmVsU291cmNlIHNvdXJjZSwgTmNzZCBuY3NkLCBOY2NoIG5jY2gsIFJvbUZzIHJvbWZzKSB7DQogICAgICAgIHRoaXMucGF0aCA9IHBhdGg7DQogICAgICAgIHRoaXMuc291cmNlID0gc291cmNlOw0KICAgICAgICB0aGlzLm5jc2QgPSBuY3NkOw0KICAgICAgICB0aGlzLm5jY2ggPSBuY2NoOw0KICAgICAgICB0aGlzLnJvbWZzID0gcm9tZnM7DQogICAgfQ0KDQogICAgLyoqIOS7peWPquivu+aWueW8j+aJk+W8gCBDQ0kg5bm26Kej5p6Q5aS05LiOIFJvbUZTIOe0ouW8le+8iOS4jeivu+WPluaWh+S7tuWGheWuue+8ieOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgVXN1bUNjaSBvcGVuKFBhdGggY2NpKSB7DQogICAgICAgIGlmIChjY2kgPT0gbnVsbCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIkNDSSDot6/lvoTkuLrnqboiKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoIUZpbGVzLmlzUmVndWxhckZpbGUoY2NpKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIkNDSSDmlofku7bkuI3lrZjlnKjmiJbkuI3mmK/mma7pgJrmlofku7bvvJoiICsgY2NpKTsNCiAgICAgICAgfQ0KICAgICAgICBGaWxlQ2hhbm5lbFNvdXJjZSBzcmMgPSBuZXcgRmlsZUNoYW5uZWxTb3VyY2UoY2NpKTsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIE5jc2QgbmNzZCA9IE5jc2QucGFyc2Uoc3JjKTsNCiAgICAgICAgICAgIE5jY2ggbmNjaCA9IE5jY2gucGFyc2Uoc3JjLCBuY3NkLm5jY2hPZmZzZXQoKSwgbmNzZC5uY2NoU2l6ZSgpKTsNCiAgICAgICAgICAgIFJvbUZzIHJvbWZzID0gUm9tRnMucGFyc2Uoc3JjLCBuY2NoLnJvbUZzT2Zmc2V0KCksIG5jY2gucm9tRnNTaXplKCkpOw0KICAgICAgICAgICAgcmV0dXJuIG5ldyBVc3VtQ2NpKGNjaSwgc3JjLCBuY3NkLCBuY2NoLCByb21mcyk7DQogICAgICAgIH0gY2F0Y2ggKFJ1bnRpbWVFeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgc3JjLmNsb3NlKCk7DQogICAgICAgICAgICB0aHJvdyBlOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIFBhdGggcGF0aCgpIHsNCiAgICAgICAgcmV0dXJuIHBhdGg7DQogICAgfQ0KDQogICAgLyoqIENDSSDmlofku7blrZfoioLmlbDjgIIgKi8NCiAgICBwdWJsaWMgbG9uZyBzaXplKCkgew0KICAgICAgICByZXR1cm4gc291cmNlLnNpemUoKTsNCiAgICB9DQoNCiAgICBwdWJsaWMgQnl0ZVNvdXJjZSBzb3VyY2UoKSB7DQogICAgICAgIHJldHVybiBzb3VyY2U7DQogICAgfQ0KDQogICAgcHVibGljIE5jc2QgbmNzZCgpIHsNCiAgICAgICAgcmV0dXJuIG5jc2Q7DQogICAgfQ0KDQogICAgcHVibGljIE5jY2ggbmNjaCgpIHsNCiAgICAgICAgcmV0dXJuIG5jY2g7DQogICAgfQ0KDQogICAgcHVibGljIFJvbUZzIHJvbWZzKCkgew0KICAgICAgICByZXR1cm4gcm9tZnM7DQogICAgfQ0KDQogICAgLyoqIOivpSBSb21GUyDmlofku7bmmK/lkKbku6UgR0FSQ++8iENSQUfvvInlvIDlpLTjgIIgKi8NCiAgICBwdWJsaWMgYm9vbGVhbiBpc0dhcmMoUm9tRnMuRmlsZUVudHJ5IGZlKSB7DQogICAgICAgIHJldHVybiBHYXJjLmxvb2tzTGlrZUdhcmMoc291cmNlLCByb21mcy5maWxlRGF0YUJhc2UoKSArIGZlLm9mZnNldCgpLCBmZS5zaXplKCkpOw0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIDAg5a2X6IqC55qEIFJvbUZTIOaWh+S7tuadoeebruiLpeWcqOWFtuWBj+enu+WkhOivu+WIsCBDUkFHIOWktO+8jOWImeWug+aYr+KAnEdBUkMg5Yir5ZCN4oCd77yI5LiO6ZqP5ZCO5paH5Lu255qEIEdBUkMg5YWx55So5YGP56e777yMDQogICAgICog55yf5a6eIFVTVU0g5pyJIDY1IOS4qui/meagt+eahOadoeebru+8ieOAguWug+S7rOiuoeWFpeebmOeCuSBHQVJDIOaVsO+8iOS4jiBldmlkZW5jZS/mjqLpkojlj6PlvoTkuIDoh7TvvInvvIzkvYbkuI3lj6/mjInlrrnlmajop6PmnpDjgIINCiAgICAgKi8NCiAgICBwdWJsaWMgYm9vbGVhbiBpc1plcm9TaXplR2FyY0FsaWFzKFJvbUZzLkZpbGVFbnRyeSBmZSkgew0KICAgICAgICByZXR1cm4gZmUuc2l6ZSgpID09IDAgJiYgR2FyYy5sb29rc0xpa2VHYXJjQXQoc291cmNlLCByb21mcy5maWxlRGF0YUJhc2UoKSArIGZlLm9mZnNldCgpKTsNCiAgICB9DQoNCiAgICAvKiog5omT5byAIFJvbUZTIOaWh+S7tuWvueW6lOeahCBHQVJD77yI5Y+q6K+76KGo5Yy677yJ44CCICovDQogICAgcHVibGljIEdhcmMgb3BlbkdhcmMoUm9tRnMuRmlsZUVudHJ5IGZlKSB7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICByZXR1cm4gR2FyYy5vcGVuKHNvdXJjZSwgcm9tZnMuZmlsZURhdGFCYXNlKCkgKyBmZS5vZmZzZXQoKSwgZmUuc2l6ZSgpKTsNCiAgICAgICAgfSBjYXRjaCAoRm9ybWF0RXhjZXB0aW9uIGUpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIuino+aekCBHQVJDIOWksei0pe+8miIgKyBmZS5wYXRoKCkgKyAi77yaIiArIGUuZ2V0TWVzc2FnZSgpLCBlKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKiDop6Plh7ogR0FSQyDmnaHnm67vvIhlbnRyeUluZGV4LCBzdWJJbmRleO+8ie+8m+WtkOaWh+S7tuS7pSAweDExIOW8gOWktOWImSBMWjExIOino+WOi+OAgiAqLw0KICAgIHB1YmxpYyBHYXJjLkV4dHJhY3Rpb24gZXh0cmFjdEdhcmNFbnRyeShSb21Gcy5GaWxlRW50cnkgZmUsIGludCBlbnRyeUluZGV4LCBpbnQgc3ViSW5kZXgpIHsNCiAgICAgICAgaWYgKCFpc0dhcmMoZmUpKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCLmlofku7bkuI3mmK8gR0FSQ++8iENSQUfvvInlrrnlmajvvIzkuI3og73mjInmnaHnm67op6Plh7rvvJoiICsgZmUucGF0aCgpKTsNCiAgICAgICAgfQ0KICAgICAgICBHYXJjIGcgPSBvcGVuR2FyYyhmZSk7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICByZXR1cm4gZy5leHRyYWN0KGVudHJ5SW5kZXgsIHN1YkluZGV4KTsNCiAgICAgICAgfSBjYXRjaCAoRW50cnlOb3RGb3VuZEV4Y2VwdGlvbiBlKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRW50cnlOb3RGb3VuZEV4Y2VwdGlvbigi6Kej5Ye6ICIgKyBmZS5wYXRoKCkgKyAiIOWksei0pe+8miIgKyBlLmdldE1lc3NhZ2UoKSk7DQogICAgICAgIH0gY2F0Y2ggKFVzdW1FeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIuino+WHuiAiICsgZmUucGF0aCgpICsgIiDmnaHnm64gIiArIGVudHJ5SW5kZXggKyAiIOWtkOaWh+S7tiAiICsgc3ViSW5kZXggKyAiIOWksei0pe+8miINCiAgICAgICAgICAgICAgICAgICAgKyBlLmdldE1lc3NhZ2UoKSwgZSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKiog6K6h566X5bqT5a2Y57uf6K6h77yI6YGN5Y6G5YWo6YOo5paH5Lu277yb6K+75Y+WIEdBUkMg6KGo5Yy65L2G5LiN6K+75pWw5o2u5q6177yJ44CCICovDQogICAgcHVibGljIEludmVudG9yeSBpbnZlbnRvcnkoKSB7DQogICAgICAgIHJldHVybiBJbnZlbnRvcnkuY29tcHV0ZSh0aGlzKTsNCiAgICB9DQoNCiAgICBAT3ZlcnJpZGUNCiAgICBwdWJsaWMgdm9pZCBjbG9zZSgpIHsNCiAgICAgICAgc291cmNlLmNsb3NlKCk7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+import java.io.Closeable;
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+/**
+ * USUM CCI 导入器入口：打开只读镜像，解析 NCSD → NCCH → RomFS，并提供 GARC 访问。
+ * 不实现解密/密钥；要求 NCCH 已置位 NoCrypto。
+ */
+public final class UsumCci implements Closeable {
+    /** manifest 的 importerVersion 取值（G1-1 首个版本）。 */
+    public static final String IMPORTER_VERSION = "1.0.0";
+    public static final int MANIFEST_VERSION = 1;
+    public static final int CACHE_VERSION = 1;
+
+    private final Path path;
+    private final FileChannelSource source;
+    private final Ncsd ncsd;
+    private final Ncch ncch;
+    private final RomFs romfs;
+
+    private UsumCci(Path path, FileChannelSource source, Ncsd ncsd, Ncch ncch, RomFs romfs) {
+        this.path = path;
+        this.source = source;
+        this.ncsd = ncsd;
+        this.ncch = ncch;
+        this.romfs = romfs;
+    }
+
+    /** 以只读方式打开 CCI 并解析头与 RomFS 索引（不读取文件内容）。 */
+    public static UsumCci open(Path cci) {
+        if (cci == null) {
+            throw new UsumException("CCI 路径为空");
+        }
+        if (!Files.isRegularFile(cci)) {
+            throw new UsumException("CCI 文件不存在或不是普通文件：" + cci);
+        }
+        FileChannelSource src = new FileChannelSource(cci);
+        try {
+            Ncsd ncsd = Ncsd.parse(src);
+            Ncch ncch = Ncch.parse(src, ncsd.ncchOffset(), ncsd.ncchSize());
+            RomFs romfs = RomFs.parse(src, ncch.romFsOffset(), ncch.romFsSize());
+            return new UsumCci(cci, src, ncsd, ncch, romfs);
+        } catch (RuntimeException e) {
+            src.close();
+            throw e;
+        }
+    }
+
+    public Path path() {
+        return path;
+    }
+
+    /** CCI 文件字节数。 */
+    public long size() {
+        return source.size();
+    }
+
+    public ByteSource source() {
+        return source;
+    }
+
+    public Ncsd ncsd() {
+        return ncsd;
+    }
+
+    public Ncch ncch() {
+        return ncch;
+    }
+
+    public RomFs romfs() {
+        return romfs;
+    }
+
+    /** 该 RomFS 文件是否以 GARC（CRAG）开头。 */
+    public boolean isGarc(RomFs.FileEntry fe) {
+        return Garc.looksLikeGarc(source, romfs.fileDataBase() + fe.offset(), fe.size());
+    }
+
+    /**
+     * 0 字节的 RomFS 文件条目若在其偏移处读到 CRAG 头，则它是“GARC 别名”（与随后文件的 GARC 共用偏移，
+     * 真实 USUM 有 65 个这样的条目）。它们计入盘点 GARC 数（与 evidence/探针口径一致），但不可按容器解析。
+     */
+    public boolean isZeroSizeGarcAlias(RomFs.FileEntry fe) {
+        return fe.size() == 0 && Garc.looksLikeGarcAt(source, romfs.fileDataBase() + fe.offset());
+    }
+
+    /** 打开 RomFS 文件对应的 GARC（只读表区）。 */
+    public Garc openGarc(RomFs.FileEntry fe) {
+        try {
+            return Garc.open(source, romfs.fileDataBase() + fe.offset(), fe.size());
+        } catch (FormatException e) {
+            throw new FormatException("解析 GARC 失败：" + fe.path() + "：" + e.getMessage(), e);
+        }
+    }
+
+    /** 解出 GARC 条目（entryIndex, subIndex）；子文件以 0x11 开头则 LZ11 解压。 */
+    public Garc.Extraction extractGarcEntry(RomFs.FileEntry fe, int entryIndex, int subIndex) {
+        if (!isGarc(fe)) {
+            throw new FormatException("文件不是 GARC（CRAG）容器，不能按条目解出：" + fe.path());
+        }
+        Garc g = openGarc(fe);
+        try {
+            return g.extract(entryIndex, subIndex);
+        } catch (EntryNotFoundException e) {
+            throw new EntryNotFoundException("解出 " + fe.path() + " 失败：" + e.getMessage());
+        } catch (UsumException e) {
+            throw new UsumException("解出 " + fe.path() + " 条目 " + entryIndex + " 子文件 " + subIndex + " 失败："
+                    + e.getMessage(), e);
+        }
+    }
+
+    /** 计算库存统计（遍历全部文件；读取 GARC 表区但不读数据段）。 */
+    public Inventory inventory() {
+        return Inventory.compute(this);
+    }
+
+    @Override
+    public void close() {
+        source.close();
+    }
+}

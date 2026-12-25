@@ -1,1 +1,188 @@
-ZXh0ZW5kcyBDYW1lcmEzRA0KIyMgVVNVTSAyLjVEIHdvcmxkIGNhbWVyYSAoRzEtMykuDQojIw0KIyMgRml4ZWQgcGVyc3BlY3RpdmUgdG9wLWRvd24gdmlldzogeWF3IDQ1wrAsIHBpdGNoIDQwwrAsIEZPViAzMMKwLiBUaGUgcGxheWVyIGNhbg0KIyMgem9vbSAoRk9WIDI04oCTNDDCsCkgYnV0IG5ldmVyIHJvdGF0ZSB0aGUgY2FtZXJhIGZyZWVseS4gVGhlIGNhbWVyYSBmb2xsb3dzIHRoZQ0KIyMgcGxheWVyIHNtb290aGx5IGFuZCBpcyBwdWxsZWQgaW4gd2hlbiBhIGJ1aWxkaW5nIHdvdWxkIGJsb2NrIHRoZSB2aWV3IG9mIHRoZQ0KIyMgcGxheWVyIChjb2xsaXNpb24gbGF5ZXIgMiA9IG9jY2x1ZGVycykuDQojIw0KIyMgVGhpcyBzY3JpcHQgbmV2ZXIgY2FsbHMgZGlyZWN0X3NwYWNlX3N0YXRlIGluc2lkZSBfcmVhZHkoKTsgdGhlIGZpcnN0IGZyYW1lDQojIyBzaW1wbHkgc25hcHMgdG8gdGhlIHRhcmdldCBmb2N1cy4NCg0KY29uc3QgQ0FNRVJBX1lBV19ERUcgOj0gNDUuMA0KY29uc3QgQ0FNRVJBX1BJVENIX0RFRyA6PSA0MC4wDQpjb25zdCBDQU1FUkFfRk9WX0RFRyA6PSAzMC4wDQpjb25zdCBDQU1FUkFfRk9WX01JTl9ERUcgOj0gMjQuMA0KY29uc3QgQ0FNRVJBX0ZPVl9NQVhfREVHIDo9IDQwLjANCmNvbnN0IENBTUVSQV9GT1ZfWk9PTV9TVEVQX0RFRyA6PSAyLjANCmNvbnN0IENBTUVSQV9ESVNUQU5DRSA6PSA5LjANCmNvbnN0IENBTUVSQV9UQVJHRVRfSEVJR0hUIDo9IDAuMzUNCmNvbnN0IENBTUVSQV9GT0xMT1dfU1BFRUQgOj0gOC4wDQpjb25zdCBDQU1FUkFfTUlOX0RJU1RBTkNFIDo9IDEuNQ0KY29uc3QgQ0FNRVJBX0NPTExJU0lPTl9NQVJHSU4gOj0gMC4zNQ0KY29uc3QgQ0FNRVJBX05FQVIgOj0gMC4xDQpjb25zdCBDQU1FUkFfRkFSIDo9IDEyMC4wDQpjb25zdCBPQ0NMVURFUl9MQVlFUl9NQVNLIDo9IDINCg0KdmFyIHRhcmdldDogTm9kZTNEDQp2YXIgem9vbV9mb3ZfZGVnIDo9IENBTUVSQV9GT1ZfREVHDQp2YXIgZm9sbG93X3NwZWVkIDo9IENBTUVSQV9GT0xMT1dfU1BFRUQNCiMjIEV4dHJhIEZPViBuYXJyb3dpbmcgZHVyaW5nIGEgdHJhbnNpdGlvbiAoZGVncmVlcykuIFNldHRpbmcgaXQgcmUtYXBwbGllcyB0aGUNCiMjIGVmZmVjdGl2ZSBGT1YgaW1tZWRpYXRlbHkgc28gdGhlIHB1c2ggaXMgdmlzaWJsZSBvbiB0aGUgZnJhbWUgaXQgY2hhbmdlcy4NCnZhciB0cmFuc2l0aW9uX3B1c2ggOj0gMC4wOg0KCXNldCh2YWx1ZSk6DQoJCXRyYW5zaXRpb25fcHVzaCA9IHZhbHVlDQoJCV9hcHBseV9mb3YoKQ0KdmFyIGN1cnJlbnRfZGlzdGFuY2UgOj0gQ0FNRVJBX0RJU1RBTkNFDQoNCnZhciBfZm9jdXM6IFZlY3RvcjMgPSBWZWN0b3IzLlpFUk8NCnZhciBfaGFzX2ZvY3VzIDo9IGZhbHNlDQp2YXIgX2hhc190YXJnZXQgOj0gZmFsc2UNCg0KDQpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6DQoJcHJvamVjdGlvbiA9IENhbWVyYTNELlBST0pFQ1RJT05fUEVSU1BFQ1RJVkUNCglyb3RhdGlvbiA9IFZlY3RvcjMoZGVnX3RvX3JhZCgtQ0FNRVJBX1BJVENIX0RFRyksIGRlZ190b19yYWQoQ0FNRVJBX1lBV19ERUcpLCAwLjApDQoJY3VycmVudCA9IHRydWUNCgluZWFyID0gQ0FNRVJBX05FQVINCglmYXIgPSBDQU1FUkFfRkFSDQoJem9vbV9mb3ZfZGVnID0gQ0FNRVJBX0ZPVl9ERUcNCglfYXBwbHlfZm92KCkNCg0KDQojIyBDYWxsZWQgYnkgdGhlIHdvcmxkIG9uY2UgdGhlIGNhbWVyYSBhbmQgdGhlIHBsYXllciBleGlzdC4NCmZ1bmMgc2V0dXAocGxheWVyX3RhcmdldDogTm9kZTNEKSAtPiB2b2lkOg0KCXRhcmdldCA9IHBsYXllcl90YXJnZXQNCglfaGFzX3RhcmdldCA9IHRhcmdldCAhPSBudWxsDQoJaWYgX2hhc190YXJnZXQ6DQoJCV9mb2N1cyA9IF90YXJnZXRfZm9jdXMoKQ0KCQlfaGFzX2ZvY3VzID0gdHJ1ZQ0KCV91cGRhdGVfcG9zZSgwLjAsIHRydWUpDQoNCg0KZnVuYyBnZXRfZm9jdXNfcG9pbnQoKSAtPiBWZWN0b3IzOg0KCXJldHVybiBfZm9jdXMNCg0KDQpmdW5jIGlzX3RyYWNraW5nKCkgLT4gYm9vbDoNCglyZXR1cm4gX2hhc190YXJnZXQgYW5kIF9oYXNfZm9jdXMNCg0KDQojIyBXb3JsZC1zcGFjZSBjYW1lcmEgcG9zaXRpb24gdGhlIHJpZyB3YW50cyBiZWZvcmUgb2NjbHVzaW9uIHB1bGwtaW4uDQpmdW5jIGdldF9kZXNpcmVkX2NhbWVyYV9wb3NpdGlvbigpIC0+IFZlY3RvcjM6DQoJdmFyIG9mZnNldCA6PSBnZXRfZGVzaXJlZF9jYW1lcmFfb2Zmc2V0KCkNCglyZXR1cm4gX2ZvY3VzICsgb2Zmc2V0DQoNCg0KZnVuYyBnZXRfZGVzaXJlZF9jYW1lcmFfb2Zmc2V0KCkgLT4gVmVjdG9yMzoNCgl2YXIgcGl0Y2ggOj0gZGVnX3RvX3JhZChDQU1FUkFfUElUQ0hfREVHKQ0KCXZhciB5YXcgOj0gZGVnX3RvX3JhZChDQU1FUkFfWUFXX0RFRykNCglyZXR1cm4gVmVjdG9yMygNCgkJQ0FNRVJBX0RJU1RBTkNFICogY29zKHBpdGNoKSAqIHNpbih5YXcpLA0KCQlDQU1FUkFfRElTVEFOQ0UgKiBzaW4ocGl0Y2gpLA0KCQlDQU1FUkFfRElTVEFOQ0UgKiBjb3MocGl0Y2gpICogY29zKHlhdykNCgkpDQoNCg0KZnVuYyBnZXRfbW92ZV9iYXNpcygpIC0+IEJhc2lzOg0KCXJldHVybiBCYXNpcy5mcm9tX2V1bGVyKFZlY3RvcjMoMC4wLCBkZWdfdG9fcmFkKENBTUVSQV9ZQVdfREVHKSwgMC4wKSkNCg0KDQpmdW5jIGlzX3ZhbGlkX2Zvdihmb3Y6IGZsb2F0KSAtPiBib29sOg0KCXJldHVybiBmb3YgPj0gQ0FNRVJBX0ZPVl9NSU5fREVHIC0gMC4wMDEgYW5kIGZvdiA8PSBDQU1FUkFfRk9WX01BWF9ERUcgKyAwLjAwMQ0KDQoNCmZ1bmMgc2V0X3pvb21fZm92KGZvdl9kZWc6IGZsb2F0KSAtPiB2b2lkOg0KCXpvb21fZm92X2RlZyA9IGNsYW1wZihmb3ZfZGVnLCBDQU1FUkFfRk9WX01JTl9ERUcsIENBTUVSQV9GT1ZfTUFYX0RFRykNCglfYXBwbHlfZm92KCkNCg0KDQpmdW5jIHpvb21faW4oKSAtPiB2b2lkOg0KCXNldF96b29tX2Zvdih6b29tX2Zvdl9kZWcgLSBDQU1FUkFfRk9WX1pPT01fU1RFUF9ERUcpDQoNCg0KZnVuYyB6b29tX291dCgpIC0+IHZvaWQ6DQoJc2V0X3pvb21fZm92KHpvb21fZm92X2RlZyArIENBTUVSQV9GT1ZfWk9PTV9TVEVQX0RFRykNCg0KDQpmdW5jIHJlc2V0X3pvb20oKSAtPiB2b2lkOg0KCXNldF96b29tX2ZvdihDQU1FUkFfRk9WX0RFRykNCg0KDQpmdW5jIF9hcHBseV9mb3YoKSAtPiB2b2lkOg0KCXZhciBlZmZlY3RpdmUgOj0gY2xhbXBmKHpvb21fZm92X2RlZyAtIHRyYW5zaXRpb25fcHVzaCwgQ0FNRVJBX0ZPVl9NSU5fREVHLCBDQU1FUkFfRk9WX01BWF9ERUcpDQoJZm92ID0gZWZmZWN0aXZlDQoNCg0KZnVuYyBzbmFwX3RvX3RhcmdldCgpIC0+IHZvaWQ6DQoJX2hhc19mb2N1cyA9IF9oYXNfdGFyZ2V0DQoJaWYgX2hhc190YXJnZXQ6DQoJCV9mb2N1cyA9IF90YXJnZXRfZm9jdXMoKQ0KCV91cGRhdGVfcG9zZSgwLjAsIHRydWUpDQoNCg0KZnVuYyBfdGFyZ2V0X2ZvY3VzKCkgLT4gVmVjdG9yMzoNCglpZiBub3QgX2hhc190YXJnZXQgb3IgdGFyZ2V0ID09IG51bGwgb3Igbm90IGlzX2luc3RhbmNlX3ZhbGlkKHRhcmdldCk6DQoJCXJldHVybiBfZm9jdXMNCglpZiB0YXJnZXQgaXMgQ29sbGlzaW9uT2JqZWN0M0Q6DQoJCXZhciBib2R5IDo9IHRhcmdldCBhcyBDb2xsaXNpb25PYmplY3QzRA0KCQlyZXR1cm4gYm9keS5nbG9iYWxfcG9zaXRpb24gKyBWZWN0b3IzKDAuMCwgQ0FNRVJBX1RBUkdFVF9IRUlHSFQsIDAuMCkNCglyZXR1cm4gdGFyZ2V0Lmdsb2JhbF9wb3NpdGlvbiArIFZlY3RvcjMoMC4wLCBDQU1FUkFfVEFSR0VUX0hFSUdIVCwgMC4wKQ0KDQoNCmZ1bmMgX3BoeXNpY3NfcHJvY2VzcyhkZWx0YTogZmxvYXQpIC0+IHZvaWQ6DQoJX3VwZGF0ZV9wb3NlKGRlbHRhLCBmYWxzZSkNCg0KDQpmdW5jIF91cGRhdGVfcG9zZShkZWx0YTogZmxvYXQsIHNuYXA6IGJvb2wpIC0+IHZvaWQ6DQoJaWYgbm90IF9oYXNfdGFyZ2V0IG9yIHRhcmdldCA9PSBudWxsIG9yIG5vdCBpc19pbnN0YW5jZV92YWxpZCh0YXJnZXQpOg0KCQlyZXR1cm4NCglpZiBub3QgX2hhc19mb2N1czoNCgkJX2ZvY3VzID0gX3RhcmdldF9mb2N1cygpDQoJCV9oYXNfZm9jdXMgPSB0cnVlDQoJdmFyIHdhbnRfZm9jdXMgOj0gX3RhcmdldF9mb2N1cygpDQoJaWYgc25hcCBvciBkZWx0YSA8PSAwLjA6DQoJCV9mb2N1cyA9IHdhbnRfZm9jdXMNCgllbHNlOg0KCQl2YXIgdCA6PSAxLjAgLSBleHAoLWZvbGxvd19zcGVlZCAqIGRlbHRhKQ0KCQlfZm9jdXMgPSBfZm9jdXMubGVycCh3YW50X2ZvY3VzLCB0KQ0KDQoJdmFyIGRlc2lyZWRfb2Zmc2V0IDo9IGdldF9kZXNpcmVkX2NhbWVyYV9vZmZzZXQoKQ0KCXZhciBkaXN0YW5jZSA6PSBDQU1FUkFfRElTVEFOQ0UNCgl2YXIgc3BhY2UgOj0gX3NwYWNlX3N0YXRlKCkNCglpZiBzcGFjZSAhPSBudWxsOg0KCQlkaXN0YW5jZSA9IF9jYXN0X2Rpc3RhbmNlKHNwYWNlLCBfZm9jdXMsIGRlc2lyZWRfb2Zmc2V0LCBDQU1FUkFfRElTVEFOQ0UpDQoJY3VycmVudF9kaXN0YW5jZSA9IGRpc3RhbmNlDQoJdmFyIGNhbV9wb3MgOj0gX2ZvY3VzICsgZGVzaXJlZF9vZmZzZXQubm9ybWFsaXplZCgpICogZGlzdGFuY2UNCglnbG9iYWxfcG9zaXRpb24gPSBjYW1fcG9zDQoJbG9va19hdChfZm9jdXMsIFZlY3RvcjMuVVApDQoNCg0KZnVuYyBfc3BhY2Vfc3RhdGUoKSAtPiBQaHlzaWNzRGlyZWN0U3BhY2VTdGF0ZTNEOg0KCWlmIG5vdCBpc19pbnNpZGVfdHJlZSgpOg0KCQlyZXR1cm4gbnVsbA0KCXZhciB3IDo9IGdldF93b3JsZF8zZCgpDQoJaWYgdyA9PSBudWxsOg0KCQlyZXR1cm4gbnVsbA0KCXJldHVybiB3LmRpcmVjdF9zcGFjZV9zdGF0ZQ0KDQoNCmZ1bmMgX2Nhc3RfZGlzdGFuY2Uoc3BhY2U6IFBoeXNpY3NEaXJlY3RTcGFjZVN0YXRlM0QsIGZyb206IFZlY3RvcjMsIGRpcmVjdGlvbjogVmVjdG9yMywgbWF4X2Rpc3RhbmNlOiBmbG9hdCkgLT4gZmxvYXQ6DQoJdmFyIHEgOj0gUGh5c2ljc1JheVF1ZXJ5UGFyYW1ldGVyczNELmNyZWF0ZShmcm9tLCBmcm9tICsgZGlyZWN0aW9uLCBPQ0NMVURFUl9MQVlFUl9NQVNLKQ0KCXEuY29sbGlkZV93aXRoX2FyZWFzID0gZmFsc2UNCglxLmNvbGxpZGVfd2l0aF9ib2RpZXMgPSB0cnVlDQoJdmFyIGhpdCA6PSBzcGFjZS5pbnRlcnNlY3RfcmF5KHEpDQoJaWYgaGl0LmlzX2VtcHR5KCk6DQoJCXJldHVybiBtYXhfZGlzdGFuY2UNCgl2YXIgaGl0X3BvczogVmVjdG9yMyA9IGhpdC5nZXQoInBvc2l0aW9uIiwgZnJvbSkNCgl2YXIgZGlzdCA6PSBmcm9tLmRpc3RhbmNlX3RvKGhpdF9wb3MpIC0gQ0FNRVJBX0NPTExJU0lPTl9NQVJHSU4NCglyZXR1cm4gY2xhbXBmKGRpc3QsIENBTUVSQV9NSU5fRElTVEFOQ0UsIG1heF9kaXN0YW5jZSkNCg0KDQpmdW5jIF91bmhhbmRsZWRfaW5wdXQoZXZlbnQ6IElucHV0RXZlbnQpIC0+IHZvaWQ6DQoJaWYgZXZlbnQgaXMgSW5wdXRFdmVudE1vdXNlQnV0dG9uIGFuZCBldmVudC5wcmVzc2VkOg0KCQl2YXIgbWIgOj0gZXZlbnQgYXMgSW5wdXRFdmVudE1vdXNlQnV0dG9uDQoJCWlmIG1iLmJ1dHRvbl9pbmRleCA9PSBNT1VTRV9CVVRUT05fV0hFRUxfVVA6DQoJCQl6b29tX2luKCkNCgkJZWxpZiBtYi5idXR0b25faW5kZXggPT0gTU9VU0VfQlVUVE9OX1dIRUVMX0RPV046DQoJCQl6b29tX291dCgpDQo=
+extends Camera3D
+## USUM 2.5D world camera (G1-3).
+##
+## Fixed perspective top-down view: yaw 45°, pitch 40°, FOV 30°. The player can
+## zoom (FOV 24–40°) but never rotate the camera freely. The camera follows the
+## player smoothly and is pulled in when a building would block the view of the
+## player (collision layer 2 = occluders).
+##
+## This script never calls direct_space_state inside _ready(); the first frame
+## simply snaps to the target focus.
+
+const CAMERA_YAW_DEG := 45.0
+const CAMERA_PITCH_DEG := 40.0
+const CAMERA_FOV_DEG := 30.0
+const CAMERA_FOV_MIN_DEG := 24.0
+const CAMERA_FOV_MAX_DEG := 40.0
+const CAMERA_FOV_ZOOM_STEP_DEG := 2.0
+const CAMERA_DISTANCE := 9.0
+const CAMERA_TARGET_HEIGHT := 0.35
+const CAMERA_FOLLOW_SPEED := 8.0
+const CAMERA_MIN_DISTANCE := 1.5
+const CAMERA_COLLISION_MARGIN := 0.35
+const CAMERA_NEAR := 0.1
+const CAMERA_FAR := 120.0
+const OCCLUDER_LAYER_MASK := 2
+
+var target: Node3D
+var zoom_fov_deg := CAMERA_FOV_DEG
+var follow_speed := CAMERA_FOLLOW_SPEED
+## Extra FOV narrowing during a transition (degrees). Setting it re-applies the
+## effective FOV immediately so the push is visible on the frame it changes.
+var transition_push := 0.0:
+	set(value):
+		transition_push = value
+		_apply_fov()
+var current_distance := CAMERA_DISTANCE
+
+var _focus: Vector3 = Vector3.ZERO
+var _has_focus := false
+var _has_target := false
+
+
+func _ready() -> void:
+	projection = Camera3D.PROJECTION_PERSPECTIVE
+	rotation = Vector3(deg_to_rad(-CAMERA_PITCH_DEG), deg_to_rad(CAMERA_YAW_DEG), 0.0)
+	current = true
+	near = CAMERA_NEAR
+	far = CAMERA_FAR
+	zoom_fov_deg = CAMERA_FOV_DEG
+	_apply_fov()
+
+
+## Called by the world once the camera and the player exist.
+func setup(player_target: Node3D) -> void:
+	target = player_target
+	_has_target = target != null
+	if _has_target:
+		_focus = _target_focus()
+		_has_focus = true
+	_update_pose(0.0, true)
+
+
+func get_focus_point() -> Vector3:
+	return _focus
+
+
+func is_tracking() -> bool:
+	return _has_target and _has_focus
+
+
+## World-space camera position the rig wants before occlusion pull-in.
+func get_desired_camera_position() -> Vector3:
+	var offset := get_desired_camera_offset()
+	return _focus + offset
+
+
+func get_desired_camera_offset() -> Vector3:
+	var pitch := deg_to_rad(CAMERA_PITCH_DEG)
+	var yaw := deg_to_rad(CAMERA_YAW_DEG)
+	return Vector3(
+		CAMERA_DISTANCE * cos(pitch) * sin(yaw),
+		CAMERA_DISTANCE * sin(pitch),
+		CAMERA_DISTANCE * cos(pitch) * cos(yaw)
+	)
+
+
+func get_move_basis() -> Basis:
+	return Basis.from_euler(Vector3(0.0, deg_to_rad(CAMERA_YAW_DEG), 0.0))
+
+
+func is_valid_fov(fov: float) -> bool:
+	return fov >= CAMERA_FOV_MIN_DEG - 0.001 and fov <= CAMERA_FOV_MAX_DEG + 0.001
+
+
+func set_zoom_fov(fov_deg: float) -> void:
+	zoom_fov_deg = clampf(fov_deg, CAMERA_FOV_MIN_DEG, CAMERA_FOV_MAX_DEG)
+	_apply_fov()
+
+
+func zoom_in() -> void:
+	set_zoom_fov(zoom_fov_deg - CAMERA_FOV_ZOOM_STEP_DEG)
+
+
+func zoom_out() -> void:
+	set_zoom_fov(zoom_fov_deg + CAMERA_FOV_ZOOM_STEP_DEG)
+
+
+func reset_zoom() -> void:
+	set_zoom_fov(CAMERA_FOV_DEG)
+
+
+func _apply_fov() -> void:
+	var effective := clampf(zoom_fov_deg - transition_push, CAMERA_FOV_MIN_DEG, CAMERA_FOV_MAX_DEG)
+	fov = effective
+
+
+func snap_to_target() -> void:
+	_has_focus = _has_target
+	if _has_target:
+		_focus = _target_focus()
+	_update_pose(0.0, true)
+
+
+func _target_focus() -> Vector3:
+	if not _has_target or target == null or not is_instance_valid(target):
+		return _focus
+	if target is CollisionObject3D:
+		var body := target as CollisionObject3D
+		return body.global_position + Vector3(0.0, CAMERA_TARGET_HEIGHT, 0.0)
+	return target.global_position + Vector3(0.0, CAMERA_TARGET_HEIGHT, 0.0)
+
+
+func _physics_process(delta: float) -> void:
+	_update_pose(delta, false)
+
+
+func _update_pose(delta: float, snap: bool) -> void:
+	if not _has_target or target == null or not is_instance_valid(target):
+		return
+	if not _has_focus:
+		_focus = _target_focus()
+		_has_focus = true
+	var want_focus := _target_focus()
+	if snap or delta <= 0.0:
+		_focus = want_focus
+	else:
+		var t := 1.0 - exp(-follow_speed * delta)
+		_focus = _focus.lerp(want_focus, t)
+
+	var desired_offset := get_desired_camera_offset()
+	var distance := CAMERA_DISTANCE
+	var space := _space_state()
+	if space != null:
+		distance = _cast_distance(space, _focus, desired_offset, CAMERA_DISTANCE)
+	current_distance = distance
+	var cam_pos := _focus + desired_offset.normalized() * distance
+	global_position = cam_pos
+	look_at(_focus, Vector3.UP)
+
+
+func _space_state() -> PhysicsDirectSpaceState3D:
+	if not is_inside_tree():
+		return null
+	var w := get_world_3d()
+	if w == null:
+		return null
+	return w.direct_space_state
+
+
+func _cast_distance(space: PhysicsDirectSpaceState3D, from: Vector3, direction: Vector3, max_distance: float) -> float:
+	var q := PhysicsRayQueryParameters3D.create(from, from + direction, OCCLUDER_LAYER_MASK)
+	q.collide_with_areas = false
+	q.collide_with_bodies = true
+	var hit := space.intersect_ray(q)
+	if hit.is_empty():
+		return max_distance
+	var hit_pos: Vector3 = hit.get("position", from)
+	var dist := from.distance_to(hit_pos) - CAMERA_COLLISION_MARGIN
+	return clampf(dist, CAMERA_MIN_DISTANCE, max_distance)
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed:
+		var mb := event as InputEventMouseButton
+		if mb.button_index == MOUSE_BUTTON_WHEEL_UP:
+			zoom_in()
+		elif mb.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+			zoom_out()

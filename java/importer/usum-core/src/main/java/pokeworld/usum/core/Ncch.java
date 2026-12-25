@@ -1,1 +1,179 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKioNCiAqIE5DQ0gg5aS06Kej5p6Q77yIQ0NJIOWIhuWMuiAwIOeahOWGheWuue+8ieOAgg0KICoNCiAqIDxwPuaJgOacieWtl+auteebuOWvuSBOQ0NIIOWfuuWdgO+8iD0gTkNTRCDliIbljLogMCDlgY/np7vvvInvvIzlsI/nq6/vvJoNCiAqIDx1bD4NCiAqICAgPGxpPjB4MTAw77yaIk5DQ0giIOmtlOaVsDwvbGk+DQogKiAgIDxsaT4weDEwNO+8muWGheWuueWkp+Wwj++8iOWqkuS9k+WNleWFgyDDlyAweDIwMO+8iTwvbGk+DQogKiAgIDxsaT4weDExOO+8mueoi+W6jyBJRO+8iHU2NO+8jOWNsyBUaXRsZSBJRO+8iTwvbGk+DQogKiAgIDxsaT4weDE1MO+8muS6p+WTgeegge+8iDE2IOWtl+iKgiBBU0NJSe+8jE5VTCDnu5PlsL7vvIk8L2xpPg0KICogICA8bGk+MHgxODjvvJrmoIflv5fkvY0gOCDlrZfoioLvvJtmbGFnc1szXSA9IOWKoOWvhuaWueW8j++8jGZsYWdzWzddIGJpdCAyICgweDA0KSA9IE5vQ3J5cHRvPC9saT4NCiAqICAgPGxpPjB4MUIwIC8gMHgxQjTvvJpSb21GUyDlgY/np7sgLyDlpKflsI/vvIjlqpLkvZPljZXlhYMgw5cgMHgyMDDvvIznm7jlr7kgTkNDSCDln7rlnYDvvIk8L2xpPg0KICogICA8bGk+MHgxQjggLyAweDFCQ++8mkV4ZUZTIOWBj+enuyAvIOWkp+Wwj++8iOWqkuS9k+WNleWFgyDDlyAweDIwMO+8iTwvbGk+DQogKiA8L3VsPg0KICog5a6e5rWLIFVTVU3vvIhDVFItUC1BMkFB77yJ77yaUm9tRlMg5YGP56e75a2X5q615ZyoIDB4MUIw44CB5aSn5bCP5ZyoIDB4MUI077yIMHgxQjgg5Li6IEV4ZUZTIOWBj+enu++8ieOAgg0KICovDQpwdWJsaWMgZmluYWwgY2xhc3MgTmNjaCB7DQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUVESUFfVU5JVCA9IDB4MjAwOw0KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBIRUFERVJfQllURVMgPSAweEMwOyAvLyDopobnm5YgMHgxMDAuLjB4MUMwDQoNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgYmFzZU9mZnNldDsNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgY29udGVudFNpemU7DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIHByb2dyYW1JZDsNCiAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBwcm9kdWN0Q29kZTsNCiAgICBwcml2YXRlIGZpbmFsIGJ5dGVbXSBmbGFnczsNCiAgICBwcml2YXRlIGZpbmFsIGJvb2xlYW4gbm9DcnlwdG87DQogICAgcHJpdmF0ZSBmaW5hbCBpbnQgY3J5cHRvTWV0aG9kOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyByb21Gc09mZnNldDsNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgcm9tRnNTaXplOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBleGVGc09mZnNldDsNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgZXhlRnNTaXplOw0KDQogICAgcHJpdmF0ZSBOY2NoKGxvbmcgYmFzZU9mZnNldCwgbG9uZyBjb250ZW50U2l6ZSwgbG9uZyBwcm9ncmFtSWQsIFN0cmluZyBwcm9kdWN0Q29kZSwgYnl0ZVtdIGZsYWdzLA0KICAgICAgICAgICAgICAgICBib29sZWFuIG5vQ3J5cHRvLCBpbnQgY3J5cHRvTWV0aG9kLCBsb25nIHJvbUZzT2Zmc2V0LCBsb25nIHJvbUZzU2l6ZSwNCiAgICAgICAgICAgICAgICAgbG9uZyBleGVGc09mZnNldCwgbG9uZyBleGVGc1NpemUpIHsNCiAgICAgICAgdGhpcy5iYXNlT2Zmc2V0ID0gYmFzZU9mZnNldDsNCiAgICAgICAgdGhpcy5jb250ZW50U2l6ZSA9IGNvbnRlbnRTaXplOw0KICAgICAgICB0aGlzLnByb2dyYW1JZCA9IHByb2dyYW1JZDsNCiAgICAgICAgdGhpcy5wcm9kdWN0Q29kZSA9IHByb2R1Y3RDb2RlOw0KICAgICAgICB0aGlzLmZsYWdzID0gZmxhZ3M7DQogICAgICAgIHRoaXMubm9DcnlwdG8gPSBub0NyeXB0bzsNCiAgICAgICAgdGhpcy5jcnlwdG9NZXRob2QgPSBjcnlwdG9NZXRob2Q7DQogICAgICAgIHRoaXMucm9tRnNPZmZzZXQgPSByb21Gc09mZnNldDsNCiAgICAgICAgdGhpcy5yb21Gc1NpemUgPSByb21Gc1NpemU7DQogICAgICAgIHRoaXMuZXhlRnNPZmZzZXQgPSBleGVGc09mZnNldDsNCiAgICAgICAgdGhpcy5leGVGc1NpemUgPSBleGVGc1NpemU7DQogICAgfQ0KDQogICAgLyoqDQogICAgICog6Kej5p6QIE5DQ0gg5aS044CCYmFzZSDkuLogTkNDSCDln7rlnYDvvIxiYXNlICsgbmNjaFBhcnRpdGlvblNpemUg5Li65YiG5Yy66IyD5Zu044CCDQogICAgICoNCiAgICAgKiBAdGhyb3dzIEZvcm1hdEV4Y2VwdGlvbiAgICAgICAgICDprZTmlbAv5a2X5q616Z2e5rOVDQogICAgICogQHRocm93cyBFbmNyeXB0ZWRJbWFnZUV4Y2VwdGlvbiAgTm9DcnlwdG8g5pyq572u5L2N77yI6ZWc5YOP5LuN5Yqg5a+G77yJDQogICAgICovDQogICAgcHVibGljIHN0YXRpYyBOY2NoIHBhcnNlKEJ5dGVTb3VyY2Ugc3JjLCBsb25nIGJhc2UsIGxvbmcgbmNjaFBhcnRpdGlvblNpemUpIHsNCiAgICAgICAgaWYgKGJhc2UgPCAwIHx8IG5jY2hQYXJ0aXRpb25TaXplIDwgMHg0MDAgfHwgYmFzZSArIEhFQURFUl9CWVRFUyArIDB4MTAwID4gc3JjLnNpemUoKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiTkNDSCDlpLTotoXlh7rplZzlg4/ojIPlm7TvvJrln7rlnYAgMHgiICsgTG9uZy50b0hleFN0cmluZyhNYXRoLm1heCgwLCBiYXNlKSkNCiAgICAgICAgICAgICAgICAgICAgKyAi77yM5YiG5Yy65aSn5bCPICIgKyBuY2NoUGFydGl0aW9uU2l6ZSArICLvvIzplZzlg4/lpKflsI8gIiArIHNyYy5zaXplKCkgKyAiIOWtl+iKgiIpOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBoID0gc3JjLnJlYWRGdWxseShiYXNlICsgMHgxMDAsIEhFQURFUl9CWVRFUyk7DQogICAgICAgIGlmICghKGhbMF0gPT0gJ04nICYmIGhbMV0gPT0gJ0MnICYmIGhbMl0gPT0gJ0MnICYmIGhbM10gPT0gJ0gnKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigi5LiN5pivIE5DQ0jvvJrlgY/np7sgMHgiICsgTG9uZy50b0hleFN0cmluZyhiYXNlICsgMHgxMDApDQogICAgICAgICAgICAgICAgICAgICsgIiDlpITprZTmlbDkuLogXCIiICsgQnl0ZXMuYXNjaWkoaCwgMCwgNCkgKyAiXCLvvIzmnJ/mnJsgXCJOQ0NIXCIiKTsNCiAgICAgICAgfQ0KICAgICAgICBsb25nIGNvbnRlbnRTaXplID0gQnl0ZXMudTMybGUoaCwgMHgwNCkgKiBNRURJQV9VTklUOw0KICAgICAgICBpZiAoY29udGVudFNpemUgPT0gMCB8fCBiYXNlICsgY29udGVudFNpemUgPiBzcmMuc2l6ZSgpKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRm9ybWF0RXhjZXB0aW9uKCJOQ0NIIOWGheWuueWkp+Wwj+aXoOaViOaIlui2heWHuumVnOWDj+iMg+WbtO+8muWGheWuueWkp+WwjyAweCIgKyBMb25nLnRvSGV4U3RyaW5nKGNvbnRlbnRTaXplKQ0KICAgICAgICAgICAgICAgICAgICArICLvvIzln7rlnYAgMHgiICsgTG9uZy50b0hleFN0cmluZyhiYXNlKSArICLvvIzplZzlg4/lpKflsI8gIiArIHNyYy5zaXplKCkgKyAiIOWtl+iKgiIpOw0KICAgICAgICB9DQogICAgICAgIGxvbmcgcHJvZ3JhbUlkID0gQnl0ZXMudTY0bGUoaCwgMHgxOCk7DQogICAgICAgIFN0cmluZyBwcm9kdWN0Q29kZSA9IHJlYWRQcm9kdWN0Q29kZShoLCAweDUwKTsNCiAgICAgICAgYnl0ZVtdIGZsYWdzID0gbmV3IGJ5dGVbOF07DQogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoaCwgMHg4OCwgZmxhZ3MsIDAsIDgpOw0KICAgICAgICBpbnQgY3J5cHRvTWV0aG9kID0gZmxhZ3NbM10gJiAweEZGOw0KICAgICAgICBib29sZWFuIG5vQ3J5cHRvID0gKGZsYWdzWzddICYgMHgwNCkgIT0gMDsNCiAgICAgICAgbG9uZyByb21Gc1JlbCA9IEJ5dGVzLnUzMmxlKGgsIDB4QjApOw0KICAgICAgICBsb25nIHJvbUZzU2l6ZVVuaXRzID0gQnl0ZXMudTMybGUoaCwgMHhCNCk7DQogICAgICAgIGxvbmcgZXhlRnNSZWwgPSBCeXRlcy51MzJsZShoLCAweEI4KTsNCiAgICAgICAgbG9uZyBleGVGc1NpemVVbml0cyA9IEJ5dGVzLnUzMmxlKGgsIDB4QkMpOw0KICAgICAgICBpZiAoIW5vQ3J5cHRvKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRW5jcnlwdGVkSW1hZ2VFeGNlcHRpb24oIuivpSBDQ0kg55qEIE5DQ0gg5pyq572u5L2NIE5vQ3J5cHRv77yIZmxhZ3NbN10gYml0IDB4MDQg5Li6IDDvvIxjcnlwdG9NZXRob2Q9IiArIGNyeXB0b01ldGhvZA0KICAgICAgICAgICAgICAgICAgICArICLvvInjgILmnKzlr7zlhaXlmajkuI3lrp7njrDop6Plr4Yv5a+G6ZKl77yM6K+35YWI5o+Q5L6b5bey6Kej5a+G55qE6ZWc5YOP77yIQ0lBIOi9rCBDQ0kg5pe26ZyA5a6M5oiQ6Kej5a+G77yJ44CCIik7DQogICAgICAgIH0NCiAgICAgICAgaWYgKHJvbUZzUmVsID09IDAgfHwgcm9tRnNTaXplVW5pdHMgPT0gMCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiTkNDSCDmnKrljIXlkKsgUm9tRlPvvJrlgY/np7vljZXlhYM9IiArIHJvbUZzUmVsICsgIu+8jOWkp+Wwj+WNleWFgz0iICsgcm9tRnNTaXplVW5pdHMpOw0KICAgICAgICB9DQogICAgICAgIGxvbmcgcm9tRnNPZmZzZXQgPSBiYXNlICsgcm9tRnNSZWwgKiBNRURJQV9VTklUOw0KICAgICAgICBsb25nIHJvbUZzU2l6ZSA9IHJvbUZzU2l6ZVVuaXRzICogTUVESUFfVU5JVDsNCiAgICAgICAgaWYgKHJvbUZzT2Zmc2V0ICsgcm9tRnNTaXplID4gc3JjLnNpemUoKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiUm9tRlMg6LaF5Ye66ZWc5YOP6IyD5Zu077ya5YGP56e7IDB4IiArIExvbmcudG9IZXhTdHJpbmcocm9tRnNPZmZzZXQpDQogICAgICAgICAgICAgICAgICAgICsgIu+8jOWkp+WwjyAweCIgKyBMb25nLnRvSGV4U3RyaW5nKHJvbUZzU2l6ZSkgKyAi77yM6ZWc5YOP5aSn5bCPICIgKyBzcmMuc2l6ZSgpICsgIiDlrZfoioIiKTsNCiAgICAgICAgfQ0KICAgICAgICBsb25nIGV4ZUZzT2Zmc2V0ID0gZXhlRnNSZWwgPT0gMCA/IDAgOiBiYXNlICsgZXhlRnNSZWwgKiBNRURJQV9VTklUOw0KICAgICAgICBsb25nIGV4ZUZzU2l6ZSA9IGV4ZUZzU2l6ZVVuaXRzICogTUVESUFfVU5JVDsNCiAgICAgICAgcmV0dXJuIG5ldyBOY2NoKGJhc2UsIGNvbnRlbnRTaXplLCBwcm9ncmFtSWQsIHByb2R1Y3RDb2RlLCBmbGFncywgbm9DcnlwdG8sIGNyeXB0b01ldGhvZCwNCiAgICAgICAgICAgICAgICByb21Gc09mZnNldCwgcm9tRnNTaXplLCBleGVGc09mZnNldCwgZXhlRnNTaXplKTsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgcmVhZFByb2R1Y3RDb2RlKGJ5dGVbXSBoLCBpbnQgb2ZmKSB7DQogICAgICAgIGludCBsZW4gPSAwOw0KICAgICAgICB3aGlsZSAobGVuIDwgMTYgJiYgaFtvZmYgKyBsZW5dICE9IDApIHsNCiAgICAgICAgICAgIGxlbisrOw0KICAgICAgICB9DQogICAgICAgIGlmIChsZW4gPT0gMCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiTkNDSCDkuqflk4HnoIHkuLrnqbrvvIgweDE1MCDlpITlhajkuLogTlVMIOaIlummluWtl+iKguS4uiBOVUzvvIkiKTsNCiAgICAgICAgfQ0KICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIobGVuKTsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBsZW47IGkrKykgew0KICAgICAgICAgICAgaW50IGMgPSBoW29mZiArIGldICYgMHhGRjsNCiAgICAgICAgICAgIGlmIChjIDwgMHgyMCB8fCBjID4gMHg3RSkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIk5DQ0gg5Lqn5ZOB56CB5YyF5ZCr5LiN5Y+v5omT5Y2w5a2X6IqCIDB4IiArIFN0cmluZy5mb3JtYXQoIiUwMlgiLCBjKSArICLvvIgweDE1MCDotbfnrKwgIiArIGkgKyAiIOWtl+iKgu+8iSIpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgc2IuYXBwZW5kKChjaGFyKSBjKTsNCiAgICAgICAgfQ0KICAgICAgICAvLyDljrvmjonlsL7pg6jnqbrmoLzvvIjpg6jliIbplZzlg4/ku6XnqbrmoLzloavlhYXvvIkNCiAgICAgICAgaW50IGVuZCA9IHNiLmxlbmd0aCgpOw0KICAgICAgICB3aGlsZSAoZW5kID4gMCAmJiBzYi5jaGFyQXQoZW5kIC0gMSkgPT0gJyAnKSB7DQogICAgICAgICAgICBlbmQtLTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAoZW5kID09IDApIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIk5DQ0gg5Lqn5ZOB56CB5Li656m677yIMHgxNTAg5aSE5Z2H5Li656m65qC877yJIik7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHNiLnN1YnN0cmluZygwLCBlbmQpOw0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIGJhc2VPZmZzZXQoKSB7DQogICAgICAgIHJldHVybiBiYXNlT2Zmc2V0Ow0KICAgIH0NCg0KICAgIHB1YmxpYyBsb25nIGNvbnRlbnRTaXplKCkgew0KICAgICAgICByZXR1cm4gY29udGVudFNpemU7DQogICAgfQ0KDQogICAgcHVibGljIGxvbmcgcHJvZ3JhbUlkKCkgew0KICAgICAgICByZXR1cm4gcHJvZ3JhbUlkOw0KICAgIH0NCg0KICAgIC8qKiAxNiDkvY3lpKflhpnljYHlha3ov5vliLYgVGl0bGUgSUTvvIzkvovlpoIgIjAwMDQwMDAwMDAxQjUwMDAi44CCICovDQogICAgcHVibGljIFN0cmluZyB0aXRsZUlkKCkgew0KICAgICAgICByZXR1cm4gQnl0ZXMuaGV4VTY0KHByb2dyYW1JZCk7DQogICAgfQ0KDQogICAgcHVibGljIFN0cmluZyBwcm9kdWN0Q29kZSgpIHsNCiAgICAgICAgcmV0dXJuIHByb2R1Y3RDb2RlOw0KICAgIH0NCg0KICAgIHB1YmxpYyBieXRlW10gZmxhZ3MoKSB7DQogICAgICAgIHJldHVybiBmbGFncy5jbG9uZSgpOw0KICAgIH0NCg0KICAgIHB1YmxpYyBTdHJpbmcgZmxhZ3NIZXgoKSB7DQogICAgICAgIHJldHVybiBCeXRlcy5oZXgoZmxhZ3MpOw0KICAgIH0NCg0KICAgIHB1YmxpYyBib29sZWFuIG5vQ3J5cHRvKCkgew0KICAgICAgICByZXR1cm4gbm9DcnlwdG87DQogICAgfQ0KDQogICAgcHVibGljIGludCBjcnlwdG9NZXRob2QoKSB7DQogICAgICAgIHJldHVybiBjcnlwdG9NZXRob2Q7DQogICAgfQ0KDQogICAgcHVibGljIGxvbmcgcm9tRnNPZmZzZXQoKSB7DQogICAgICAgIHJldHVybiByb21Gc09mZnNldDsNCiAgICB9DQoNCiAgICBwdWJsaWMgbG9uZyByb21Gc1NpemUoKSB7DQogICAgICAgIHJldHVybiByb21Gc1NpemU7DQogICAgfQ0KDQogICAgcHVibGljIGxvbmcgZXhlRnNPZmZzZXQoKSB7DQogICAgICAgIHJldHVybiBleGVGc09mZnNldDsNCiAgICB9DQoNCiAgICBwdWJsaWMgbG9uZyBleGVGc1NpemUoKSB7DQogICAgICAgIHJldHVybiBleGVGc1NpemU7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+/**
+ * NCCH 头解析（CCI 分区 0 的内容）。
+ *
+ * <p>所有字段相对 NCCH 基址（= NCSD 分区 0 偏移），小端：
+ * <ul>
+ *   <li>0x100："NCCH" 魔数</li>
+ *   <li>0x104：内容大小（媒体单元 × 0x200）</li>
+ *   <li>0x118：程序 ID（u64，即 Title ID）</li>
+ *   <li>0x150：产品码（16 字节 ASCII，NUL 结尾）</li>
+ *   <li>0x188：标志位 8 字节；flags[3] = 加密方式，flags[7] bit 2 (0x04) = NoCrypto</li>
+ *   <li>0x1B0 / 0x1B4：RomFS 偏移 / 大小（媒体单元 × 0x200，相对 NCCH 基址）</li>
+ *   <li>0x1B8 / 0x1BC：ExeFS 偏移 / 大小（媒体单元 × 0x200）</li>
+ * </ul>
+ * 实测 USUM（CTR-P-A2AA）：RomFS 偏移字段在 0x1B0、大小在 0x1B4（0x1B8 为 ExeFS 偏移）。
+ */
+public final class Ncch {
+    public static final int MEDIA_UNIT = 0x200;
+    private static final int HEADER_BYTES = 0xC0; // 覆盖 0x100..0x1C0
+
+    private final long baseOffset;
+    private final long contentSize;
+    private final long programId;
+    private final String productCode;
+    private final byte[] flags;
+    private final boolean noCrypto;
+    private final int cryptoMethod;
+    private final long romFsOffset;
+    private final long romFsSize;
+    private final long exeFsOffset;
+    private final long exeFsSize;
+
+    private Ncch(long baseOffset, long contentSize, long programId, String productCode, byte[] flags,
+                 boolean noCrypto, int cryptoMethod, long romFsOffset, long romFsSize,
+                 long exeFsOffset, long exeFsSize) {
+        this.baseOffset = baseOffset;
+        this.contentSize = contentSize;
+        this.programId = programId;
+        this.productCode = productCode;
+        this.flags = flags;
+        this.noCrypto = noCrypto;
+        this.cryptoMethod = cryptoMethod;
+        this.romFsOffset = romFsOffset;
+        this.romFsSize = romFsSize;
+        this.exeFsOffset = exeFsOffset;
+        this.exeFsSize = exeFsSize;
+    }
+
+    /**
+     * 解析 NCCH 头。base 为 NCCH 基址，base + ncchPartitionSize 为分区范围。
+     *
+     * @throws FormatException          魔数/字段非法
+     * @throws EncryptedImageException  NoCrypto 未置位（镜像仍加密）
+     */
+    public static Ncch parse(ByteSource src, long base, long ncchPartitionSize) {
+        if (base < 0 || ncchPartitionSize < 0x400 || base + HEADER_BYTES + 0x100 > src.size()) {
+            throw new FormatException("NCCH 头超出镜像范围：基址 0x" + Long.toHexString(Math.max(0, base))
+                    + "，分区大小 " + ncchPartitionSize + "，镜像大小 " + src.size() + " 字节");
+        }
+        byte[] h = src.readFully(base + 0x100, HEADER_BYTES);
+        if (!(h[0] == 'N' && h[1] == 'C' && h[2] == 'C' && h[3] == 'H')) {
+            throw new FormatException("不是 NCCH：偏移 0x" + Long.toHexString(base + 0x100)
+                    + " 处魔数为 \"" + Bytes.ascii(h, 0, 4) + "\"，期望 \"NCCH\"");
+        }
+        long contentSize = Bytes.u32le(h, 0x04) * MEDIA_UNIT;
+        if (contentSize == 0 || base + contentSize > src.size()) {
+            throw new FormatException("NCCH 内容大小无效或超出镜像范围：内容大小 0x" + Long.toHexString(contentSize)
+                    + "，基址 0x" + Long.toHexString(base) + "，镜像大小 " + src.size() + " 字节");
+        }
+        long programId = Bytes.u64le(h, 0x18);
+        String productCode = readProductCode(h, 0x50);
+        byte[] flags = new byte[8];
+        System.arraycopy(h, 0x88, flags, 0, 8);
+        int cryptoMethod = flags[3] & 0xFF;
+        boolean noCrypto = (flags[7] & 0x04) != 0;
+        long romFsRel = Bytes.u32le(h, 0xB0);
+        long romFsSizeUnits = Bytes.u32le(h, 0xB4);
+        long exeFsRel = Bytes.u32le(h, 0xB8);
+        long exeFsSizeUnits = Bytes.u32le(h, 0xBC);
+        if (!noCrypto) {
+            throw new EncryptedImageException("该 CCI 的 NCCH 未置位 NoCrypto（flags[7] bit 0x04 为 0，cryptoMethod=" + cryptoMethod
+                    + "）。本导入器不实现解密/密钥，请先提供已解密的镜像（CIA 转 CCI 时需完成解密）。");
+        }
+        if (romFsRel == 0 || romFsSizeUnits == 0) {
+            throw new FormatException("NCCH 未包含 RomFS：偏移单元=" + romFsRel + "，大小单元=" + romFsSizeUnits);
+        }
+        long romFsOffset = base + romFsRel * MEDIA_UNIT;
+        long romFsSize = romFsSizeUnits * MEDIA_UNIT;
+        if (romFsOffset + romFsSize > src.size()) {
+            throw new FormatException("RomFS 超出镜像范围：偏移 0x" + Long.toHexString(romFsOffset)
+                    + "，大小 0x" + Long.toHexString(romFsSize) + "，镜像大小 " + src.size() + " 字节");
+        }
+        long exeFsOffset = exeFsRel == 0 ? 0 : base + exeFsRel * MEDIA_UNIT;
+        long exeFsSize = exeFsSizeUnits * MEDIA_UNIT;
+        return new Ncch(base, contentSize, programId, productCode, flags, noCrypto, cryptoMethod,
+                romFsOffset, romFsSize, exeFsOffset, exeFsSize);
+    }
+
+    private static String readProductCode(byte[] h, int off) {
+        int len = 0;
+        while (len < 16 && h[off + len] != 0) {
+            len++;
+        }
+        if (len == 0) {
+            throw new FormatException("NCCH 产品码为空（0x150 处全为 NUL 或首字节为 NUL）");
+        }
+        StringBuilder sb = new StringBuilder(len);
+        for (int i = 0; i < len; i++) {
+            int c = h[off + i] & 0xFF;
+            if (c < 0x20 || c > 0x7E) {
+                throw new FormatException("NCCH 产品码包含不可打印字节 0x" + String.format("%02X", c) + "（0x150 起第 " + i + " 字节）");
+            }
+            sb.append((char) c);
+        }
+        // 去掉尾部空格（部分镜像以空格填充）
+        int end = sb.length();
+        while (end > 0 && sb.charAt(end - 1) == ' ') {
+            end--;
+        }
+        if (end == 0) {
+            throw new FormatException("NCCH 产品码为空（0x150 处均为空格）");
+        }
+        return sb.substring(0, end);
+    }
+
+    public long baseOffset() {
+        return baseOffset;
+    }
+
+    public long contentSize() {
+        return contentSize;
+    }
+
+    public long programId() {
+        return programId;
+    }
+
+    /** 16 位大写十六进制 Title ID，例如 "00040000001B5000"。 */
+    public String titleId() {
+        return Bytes.hexU64(programId);
+    }
+
+    public String productCode() {
+        return productCode;
+    }
+
+    public byte[] flags() {
+        return flags.clone();
+    }
+
+    public String flagsHex() {
+        return Bytes.hex(flags);
+    }
+
+    public boolean noCrypto() {
+        return noCrypto;
+    }
+
+    public int cryptoMethod() {
+        return cryptoMethod;
+    }
+
+    public long romFsOffset() {
+        return romFsOffset;
+    }
+
+    public long romFsSize() {
+        return romFsSize;
+    }
+
+    public long exeFsOffset() {
+        return exeFsOffset;
+    }
+
+    public long exeFsSize() {
+        return exeFsSize;
+    }
+}

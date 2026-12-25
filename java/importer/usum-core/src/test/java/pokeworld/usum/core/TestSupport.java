@@ -1,1 +1,70 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOw0KaW1wb3J0IGphdmEudXRpbC5BcnJheXM7DQoNCi8qKiDljZXmtYvlhbHnlKjnmoTlrZfoioLmnoTpgKDlsI/lt6XlhbfjgIIgKi8NCmZpbmFsIGNsYXNzIFRlc3RTdXBwb3J0IHsNCiAgICBwcml2YXRlIFRlc3RTdXBwb3J0KCkgew0KICAgIH0NCg0KICAgIHN0YXRpYyBieXRlW10gYXNjaWkoU3RyaW5nIHMpIHsNCiAgICAgICAgcmV0dXJuIHMuZ2V0Qnl0ZXMoU3RhbmRhcmRDaGFyc2V0cy5VU19BU0NJSSk7DQogICAgfQ0KDQogICAgc3RhdGljIGJ5dGVbXSB1dGY4KFN0cmluZyBzKSB7DQogICAgICAgIHJldHVybiBzLmdldEJ5dGVzKFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpOw0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOeUn+aIkOS7heWQq+Wtl+mdoumHj+eahOWQiOazlSBMWjExIOa1ge+8iOeUqOS6juaehOmAoCBnemlwIOS5i+WklueahOa1i+ivleWOi+e8qeaVsOaNru+8ie+8mg0KICAgICAqIDB4MTEgKyB1MjRMRSDplb/luqYgKyDmr48gOCDlrZfoioLkuIDkuKrlrZfpnaLph4/nu4TvvIhmbGFnPTB4MDDvvInjgIINCiAgICAgKi8NCiAgICBzdGF0aWMgYnl0ZVtdIGx6MTFMaXRlcmFsKGJ5dGVbXSByYXcpIHsNCiAgICAgICAgaW50IG4gPSByYXcubGVuZ3RoOw0KICAgICAgICBpbnQgZ3JvdXBzID0gKG4gKyA3KSAvIDg7DQogICAgICAgIGJ5dGVbXSBvdXQgPSBuZXcgYnl0ZVs0ICsgZ3JvdXBzICsgbl07DQogICAgICAgIG91dFswXSA9IDB4MTE7DQogICAgICAgIG91dFsxXSA9IChieXRlKSBuOw0KICAgICAgICBvdXRbMl0gPSAoYnl0ZSkgKG4gPj4+IDgpOw0KICAgICAgICBvdXRbM10gPSAoYnl0ZSkgKG4gPj4+IDE2KTsNCiAgICAgICAgaW50IHAgPSA0Ow0KICAgICAgICBpbnQgaSA9IDA7DQogICAgICAgIHdoaWxlIChpIDwgbikgew0KICAgICAgICAgICAgb3V0W3ArK10gPSAweDAwOw0KICAgICAgICAgICAgaW50IGMgPSBNYXRoLm1pbig4LCBuIC0gaSk7DQogICAgICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KHJhdywgaSwgb3V0LCBwLCBjKTsNCiAgICAgICAgICAgIHAgKz0gYzsNCiAgICAgICAgICAgIGkgKz0gYzsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gQXJyYXlzLmNvcHlPZihvdXQsIHApOw0KICAgIH0NCg0KICAgIHN0YXRpYyBieXRlW10gcmVwZWF0KGludCB2YWx1ZSwgaW50IG4pIHsNCiAgICAgICAgYnl0ZVtdIGIgPSBuZXcgYnl0ZVtuXTsNCiAgICAgICAgQXJyYXlzLmZpbGwoYiwgKGJ5dGUpIHZhbHVlKTsNCiAgICAgICAgcmV0dXJuIGI7DQogICAgfQ0KDQogICAgc3RhdGljIGJ5dGVbXSBjb25jYXQoYnl0ZVtdLi4uIHBhcnRzKSB7DQogICAgICAgIGludCBuID0gMDsNCiAgICAgICAgZm9yIChieXRlW10gcCA6IHBhcnRzKSB7DQogICAgICAgICAgICBuICs9IHAubGVuZ3RoOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBvdXQgPSBuZXcgYnl0ZVtuXTsNCiAgICAgICAgaW50IHBvcyA9IDA7DQogICAgICAgIGZvciAoYnl0ZVtdIHAgOiBwYXJ0cykgew0KICAgICAgICAgICAgU3lzdGVtLmFycmF5Y29weShwLCAwLCBvdXQsIHBvcywgcC5sZW5ndGgpOw0KICAgICAgICAgICAgcG9zICs9IHAubGVuZ3RoOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBvdXQ7DQogICAgfQ0KDQogICAgc3RhdGljIGJ5dGVbXSBieXRlcyhpbnQuLi4gdmFscykgew0KICAgICAgICBieXRlW10gYiA9IG5ldyBieXRlW3ZhbHMubGVuZ3RoXTsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCB2YWxzLmxlbmd0aDsgaSsrKSB7DQogICAgICAgICAgICBiW2ldID0gKGJ5dGUpIHZhbHNbaV07DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGI7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+
+/** 单测共用的字节构造小工具。 */
+final class TestSupport {
+    private TestSupport() {
+    }
+
+    static byte[] ascii(String s) {
+        return s.getBytes(StandardCharsets.US_ASCII);
+    }
+
+    static byte[] utf8(String s) {
+        return s.getBytes(StandardCharsets.UTF_8);
+    }
+
+    /**
+     * 生成仅含字面量的合法 LZ11 流（用于构造 gzip 之外的测试压缩数据）：
+     * 0x11 + u24LE 长度 + 每 8 字节一个字面量组（flag=0x00）。
+     */
+    static byte[] lz11Literal(byte[] raw) {
+        int n = raw.length;
+        int groups = (n + 7) / 8;
+        byte[] out = new byte[4 + groups + n];
+        out[0] = 0x11;
+        out[1] = (byte) n;
+        out[2] = (byte) (n >>> 8);
+        out[3] = (byte) (n >>> 16);
+        int p = 4;
+        int i = 0;
+        while (i < n) {
+            out[p++] = 0x00;
+            int c = Math.min(8, n - i);
+            System.arraycopy(raw, i, out, p, c);
+            p += c;
+            i += c;
+        }
+        return Arrays.copyOf(out, p);
+    }
+
+    static byte[] repeat(int value, int n) {
+        byte[] b = new byte[n];
+        Arrays.fill(b, (byte) value);
+        return b;
+    }
+
+    static byte[] concat(byte[]... parts) {
+        int n = 0;
+        for (byte[] p : parts) {
+            n += p.length;
+        }
+        byte[] out = new byte[n];
+        int pos = 0;
+        for (byte[] p : parts) {
+            System.arraycopy(p, 0, out, pos, p.length);
+            pos += p.length;
+        }
+        return out;
+    }
+
+    static byte[] bytes(int... vals) {
+        byte[] b = new byte[vals.length];
+        for (int i = 0; i < vals.length; i++) {
+            b[i] = (byte) vals[i];
+        }
+        return b;
+    }
+}

@@ -1,1 +1,10 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKiog6K+35rGC55qEIFJvbUZTIOi3r+W+hOaIliBHQVJDIOadoeebruS4jeWtmOWcqOOAgiAqLw0KcHVibGljIGZpbmFsIGNsYXNzIEVudHJ5Tm90Rm91bmRFeGNlcHRpb24gZXh0ZW5kcyBVc3VtRXhjZXB0aW9uIHsNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSAxTDsNCg0KICAgIHB1YmxpYyBFbnRyeU5vdEZvdW5kRXhjZXB0aW9uKFN0cmluZyBtZXNzYWdlKSB7DQogICAgICAgIHN1cGVyKG1lc3NhZ2UpOw0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+/** 请求的 RomFS 路径或 GARC 条目不存在。 */
+public final class EntryNotFoundException extends UsumException {
+    private static final long serialVersionUID = 1L;
+
+    public EntryNotFoundException(String message) {
+        super(message);
+    }
+}

@@ -1,1 +1,237 @@
-ZXh0ZW5kcyBOb2RlDQojIyBDYW1lcmEgb2NjbHVzaW9uIGhhbmRsaW5nIGZvciB0aGUgVVNVTSAyLjVEIHdvcmxkIChHMS0zKS4NCiMjDQojIyBDYXN0cyBhIHJheSBmcm9tIHRoZSBjYW1lcmEgZm9jdXMgcG9pbnQgKHRoZSBwbGF5ZXIpIHRvIHRoZSBjYW1lcmEncyBkZXNpcmVkDQojIyBwb3NpdGlvbiBhbmQgZmFkZXMgdGhlIG5lYXJlc3Qgb2NjbHVkZXIgb24gbGF5ZXIgMiB0byAyNSUgYWxwaGEuIENvbGxpc2lvbg0KIyMgc2hhcGVzIHN0YXkgZW5hYmxlZCBhdCBhbGwgdGltZXM7IG9ubHkgdGhlIG1hdGVyaWFsIGFscGhhIGNoYW5nZXMuDQojIw0KIyMgTWF0ZXJpYWxzOiBCYXNlTWF0ZXJpYWwzRC1kZXJpdmVkIG1hdGVyaWFscyBhcmUgZHVwbGljYXRlZCBwZXIgc3VyZmFjZSBhbmQNCiMjIHJlc3RvcmVkIHdoZW4gdGhlIG9jY2x1c2lvbiBlbmRzLiBOb24tQmFzZU1hdGVyaWFsM0QgbWF0ZXJpYWxzIChlLmcuIGN1c3RvbQ0KIyMgc2hhZGVyIG1hdGVyaWFscyBpbiBhIGdsVEYgY2FjaGUgbWFwKSBmYWxsIGJhY2sgdG8gR2VvbWV0cnlJbnN0YW5jZTNEDQojIyB0cmFuc3BhcmVuY3ksIHdoaWNoIGZhZGVzIHRoZSB3aG9sZSBpbnN0YW5jZS4NCg0KY29uc3QgT0NDTFVERVJfTUFTSyA6PSAyDQpjb25zdCBGQURFX0FMUEhBIDo9IDAuMjUNCmNvbnN0IEZBREVfU1BFRUQgOj0gOC4wDQpjb25zdCBSRVNUT1JFX1NQRUVEIDo9IDYuMA0KY29uc3QgRVBTSUxPTiA6PSAwLjAwMQ0KDQp2YXIgY2FtZXJhOiBDYW1lcmEzRA0KdmFyIGV4Y2x1ZGVfcmlkczogQXJyYXlbUklEXSA9IFtdDQoNCiMjIGluc3RhbmNlX2lkIC0+IHsiY29sbGlkZXIiOiBDb2xsaXNpb25PYmplY3QzRCwgImFscGhhIjogZmxvYXQsICJtZXNoZXMiOiBBcnJheSwgInN1cmZhY2VzIjogQXJyYXl9DQp2YXIgX2VudHJpZXM6IERpY3Rpb25hcnkgPSB7fQ0KdmFyIF9hY3RpdmVfaWRzOiBBcnJheVtpbnRdID0gW10NCnZhciBfbGFzdF9oaXRfaWQgOj0gMA0KdmFyIF9yYXlfaGl0c190b3RhbCA6PSAwDQoNCg0KZnVuYyByZXNldCgpIC0+IHZvaWQ6DQoJZm9yIGlkIGluIF9lbnRyaWVzLmtleXMoKToNCgkJX3Jlc3RvcmVfZW50cnkoX2VudHJpZXNbaWRdKQ0KCV9lbnRyaWVzLmNsZWFyKCkNCglfYWN0aXZlX2lkcy5jbGVhcigpDQoJX2xhc3RfaGl0X2lkID0gMA0KDQoNCmZ1bmMgZ2V0X2FjdGl2ZV9jb3VudCgpIC0+IGludDoNCglyZXR1cm4gX2FjdGl2ZV9pZHMuc2l6ZSgpDQoNCg0KZnVuYyBnZXRfbGFzdF9oaXRfaWQoKSAtPiBpbnQ6DQoJcmV0dXJuIF9sYXN0X2hpdF9pZA0KDQoNCmZ1bmMgZ2V0X3JheV9oaXRzX3RvdGFsKCkgLT4gaW50Og0KCXJldHVybiBfcmF5X2hpdHNfdG90YWwNCg0KDQpmdW5jIGlzX2NvbGxpZGVyX2ZhZGVkKGNvbGxpZGVyOiBDb2xsaXNpb25PYmplY3QzRCkgLT4gYm9vbDoNCglpZiBjb2xsaWRlciA9PSBudWxsOg0KCQlyZXR1cm4gZmFsc2UNCglyZXR1cm4gX2VudHJpZXMuaGFzKGNvbGxpZGVyLmdldF9pbnN0YW5jZV9pZCgpKQ0KDQoNCmZ1bmMgZ2V0X2NvbGxpZGVyX2FscGhhKGNvbGxpZGVyOiBDb2xsaXNpb25PYmplY3QzRCkgLT4gZmxvYXQ6DQoJaWYgY29sbGlkZXIgPT0gbnVsbDoNCgkJcmV0dXJuIDEuMA0KCXZhciBpZCA6PSBjb2xsaWRlci5nZXRfaW5zdGFuY2VfaWQoKQ0KCWlmIG5vdCBfZW50cmllcy5oYXMoaWQpOg0KCQlyZXR1cm4gMS4wDQoJcmV0dXJuIGZsb2F0KF9lbnRyaWVzW2lkXVsiYWxwaGEiXSkNCg0KDQojIyBBbHBoYSBjdXJyZW50bHkgYXBwbGllZCB0byBhIG1lc2ggKG92ZXJyaWRlIG1hdGVyaWFsIGFsYmVkbyBhbHBoYSwgb3IgMS4wKS4NCmZ1bmMgZ2V0X21lc2hfYWxwaGEobWVzaDogTWVzaEluc3RhbmNlM0QpIC0+IGZsb2F0Og0KCWlmIG1lc2ggPT0gbnVsbDoNCgkJcmV0dXJuIDEuMA0KCWZvciBpZCBpbiBfZW50cmllcy5rZXlzKCk6DQoJCXZhciBlbnRyeTogRGljdGlvbmFyeSA9IF9lbnRyaWVzW2lkXQ0KCQlmb3IgcyBpbiAoZW50cnlbInN1cmZhY2VzIl0gYXMgQXJyYXkpOg0KCQkJdmFyIHNkOiBEaWN0aW9uYXJ5ID0gcw0KCQkJaWYgc2RbIm1lc2giXSA9PSBtZXNoOg0KCQkJCXJldHVybiBmbG9hdChlbnRyeVsiYWxwaGEiXSkNCgkJZm9yIG0gaW4gKGVudHJ5WyJtZXNoZXMiXSBhcyBBcnJheSk6DQoJCQlpZiBtID09IG1lc2g6DQoJCQkJcmV0dXJuIGZsb2F0KGVudHJ5WyJhbHBoYSJdKQ0KCXJldHVybiAxLjANCg0KDQojIyBDb2xsaWRlciBjdXJyZW50bHkgYmxvY2tpbmcgdGhlIGNhbWVyYSByYXkgKG51bGwgd2hlbiBjbGVhcikuDQpmdW5jIHByb2JlX29jY2x1ZGVyKCkgLT4gQ29sbGlzaW9uT2JqZWN0M0Q6DQoJdmFyIHNwYWNlIDo9IF9zcGFjZV9zdGF0ZSgpDQoJaWYgc3BhY2UgPT0gbnVsbCBvciBjYW1lcmEgPT0gbnVsbCBvciBub3QgY2FtZXJhLmlzX3RyYWNraW5nKCk6DQoJCXJldHVybiBudWxsDQoJdmFyIGhpdCA6PSBfcmF5KHNwYWNlKQ0KCWlmIGhpdC5pc19lbXB0eSgpOg0KCQlyZXR1cm4gbnVsbA0KCXZhciBjb2xsaWRlcjogT2JqZWN0ID0gaGl0LmdldCgiY29sbGlkZXIiLCBudWxsKQ0KCWlmIGNvbGxpZGVyIGlzIENvbGxpc2lvbk9iamVjdDNEOg0KCQlyZXR1cm4gY29sbGlkZXIgYXMgQ29sbGlzaW9uT2JqZWN0M0QNCglyZXR1cm4gbnVsbA0KDQoNCmZ1bmMgX3BoeXNpY3NfcHJvY2VzcyhkZWx0YTogZmxvYXQpIC0+IHZvaWQ6DQoJdXBkYXRlX29jY2x1ZGVycyhkZWx0YSkNCg0KDQpmdW5jIHVwZGF0ZV9vY2NsdWRlcnMoZGVsdGE6IGZsb2F0KSAtPiB2b2lkOg0KCWlmIGNhbWVyYSA9PSBudWxsIG9yIG5vdCBpc19pbnN0YW5jZV92YWxpZChjYW1lcmEpIG9yIG5vdCBjYW1lcmEuaXNfdHJhY2tpbmcoKToNCgkJX2FjdGl2ZV9pZHMgPSBbXQ0KCQlfZmFkZV9vdXRzdGFuZGluZyhkZWx0YSkNCgkJcmV0dXJuDQoJdmFyIHNwYWNlIDo9IF9zcGFjZV9zdGF0ZSgpDQoJaWYgc3BhY2UgPT0gbnVsbDoNCgkJcmV0dXJuDQoJdmFyIGhpdCA6PSBfcmF5KHNwYWNlKQ0KCXZhciBhY3RpdmU6IEFycmF5W2ludF0gPSBbXQ0KCWlmIG5vdCBoaXQuaXNfZW1wdHkoKToNCgkJdmFyIGNvbGxpZGVyOiBPYmplY3QgPSBoaXQuZ2V0KCJjb2xsaWRlciIsIG51bGwpDQoJCWlmIGNvbGxpZGVyIGlzIENvbGxpc2lvbk9iamVjdDNEOg0KCQkJdmFyIGNvIDo9IGNvbGxpZGVyIGFzIENvbGxpc2lvbk9iamVjdDNEDQoJCQl2YXIgaWQgOj0gY28uZ2V0X2luc3RhbmNlX2lkKCkNCgkJCV9sYXN0X2hpdF9pZCA9IGlkDQoJCQlfcmF5X2hpdHNfdG90YWwgKz0gMQ0KCQkJYWN0aXZlLmFwcGVuZChpZCkNCgkJCWlmIG5vdCBfZW50cmllcy5oYXMoaWQpOg0KCQkJCV9lbnRyaWVzW2lkXSA9IF9tYWtlX2VudHJ5KGNvKQ0KCQkJX2VudHJpZXNbaWRdWyJjb2xsaWRlciJdID0gY28NCglfYWN0aXZlX2lkcyA9IGFjdGl2ZQ0KCWZvciBpZCBpbiBfZW50cmllcy5rZXlzKCk6DQoJCXZhciBlbnRyeTogRGljdGlvbmFyeSA9IF9lbnRyaWVzW2lkXQ0KCQl2YXIgdGFyZ2V0IDo9IEZBREVfQUxQSEEgaWYgYWN0aXZlLmhhcyhpZCkgZWxzZSAxLjANCgkJdmFyIGFscGhhIDo9IGZsb2F0KGVudHJ5WyJhbHBoYSJdKQ0KCQl2YXIgc3BlZWQgOj0gRkFERV9TUEVFRCBpZiBhY3RpdmUuaGFzKGlkKSBlbHNlIFJFU1RPUkVfU1BFRUQNCgkJaWYgZGVsdGEgPD0gMC4wOg0KCQkJYWxwaGEgPSB0YXJnZXQNCgkJZWxzZToNCgkJCWFscGhhID0gbW92ZV90b3dhcmQoYWxwaGEsIHRhcmdldCwgc3BlZWQgKiBkZWx0YSkNCgkJZW50cnlbImFscGhhIl0gPSBhbHBoYQ0KCQlfYXBwbHlfYWxwaGEoZW50cnksIGFscGhhKQ0KCQlpZiBhbHBoYSA+PSAxLjAgLSBFUFNJTE9OIGFuZCBub3QgYWN0aXZlLmhhcyhpZCk6DQoJCQlfcmVzdG9yZV9lbnRyeShlbnRyeSkNCgkJCV9lbnRyaWVzLmVyYXNlKGlkKQ0KDQoNCmZ1bmMgX2ZhZGVfb3V0c3RhbmRpbmcoZGVsdGE6IGZsb2F0KSAtPiB2b2lkOg0KCWZvciBpZCBpbiBfZW50cmllcy5rZXlzKCk6DQoJCXZhciBlbnRyeTogRGljdGlvbmFyeSA9IF9lbnRyaWVzW2lkXQ0KCQl2YXIgYWxwaGEgOj0gZmxvYXQoZW50cnlbImFscGhhIl0pDQoJCWFscGhhID0gMS4wIGlmIGRlbHRhIDw9IDAuMCBlbHNlIG1vdmVfdG93YXJkKGFscGhhLCAxLjAsIFJFU1RPUkVfU1BFRUQgKiBkZWx0YSkNCgkJZW50cnlbImFscGhhIl0gPSBhbHBoYQ0KCQlfYXBwbHlfYWxwaGEoZW50cnksIGFscGhhKQ0KCQlpZiBhbHBoYSA+PSAxLjAgLSBFUFNJTE9OOg0KCQkJX3Jlc3RvcmVfZW50cnkoZW50cnkpDQoJCQlfZW50cmllcy5lcmFzZShpZCkNCg0KDQpmdW5jIF9yYXkoc3BhY2U6IFBoeXNpY3NEaXJlY3RTcGFjZVN0YXRlM0QpIC0+IERpY3Rpb25hcnk6DQoJdmFyIGZyb206IFZlY3RvcjMgPSBjYW1lcmEuZ2V0X2ZvY3VzX3BvaW50KCkNCgl2YXIgdG86IFZlY3RvcjMgPSBjYW1lcmEuZ2V0X2Rlc2lyZWRfY2FtZXJhX3Bvc2l0aW9uKCkNCgl2YXIgcSA6PSBQaHlzaWNzUmF5UXVlcnlQYXJhbWV0ZXJzM0QuY3JlYXRlKGZyb20sIHRvLCBPQ0NMVURFUl9NQVNLKQ0KCXEuY29sbGlkZV93aXRoX2FyZWFzID0gZmFsc2UNCglxLmNvbGxpZGVfd2l0aF9ib2RpZXMgPSB0cnVlDQoJaWYgbm90IGV4Y2x1ZGVfcmlkcy5pc19lbXB0eSgpOg0KCQlxLmV4Y2x1ZGUgPSBleGNsdWRlX3JpZHMNCglyZXR1cm4gc3BhY2UuaW50ZXJzZWN0X3JheShxKQ0KDQoNCmZ1bmMgX3NwYWNlX3N0YXRlKCkgLT4gUGh5c2ljc0RpcmVjdFNwYWNlU3RhdGUzRDoNCglpZiBjYW1lcmEgPT0gbnVsbCBvciBub3QgaXNfaW5zdGFuY2VfdmFsaWQoY2FtZXJhKSBvciBub3QgY2FtZXJhLmlzX2luc2lkZV90cmVlKCk6DQoJCXJldHVybiBudWxsDQoJdmFyIHc6IFdvcmxkM0QgPSBjYW1lcmEuZ2V0X3dvcmxkXzNkKCkNCglpZiB3ID09IG51bGw6DQoJCXJldHVybiBudWxsDQoJcmV0dXJuIHcuZGlyZWN0X3NwYWNlX3N0YXRlDQoNCg0KZnVuYyBfbWFrZV9lbnRyeShjb2xsaWRlcjogQ29sbGlzaW9uT2JqZWN0M0QpIC0+IERpY3Rpb25hcnk6DQoJdmFyIG1lc2hlcyA6PSBfY29sbGVjdF9tZXNoZXMoY29sbGlkZXIpDQoJdmFyIHN1cmZhY2VzOiBBcnJheSA9IFtdDQoJZm9yIG0gaW4gbWVzaGVzOg0KCQl2YXIgbWkgOj0gbSBhcyBNZXNoSW5zdGFuY2UzRA0KCQlpZiBtaS5tZXNoID09IG51bGw6DQoJCQljb250aW51ZQ0KCQlmb3IgaSBpbiByYW5nZShtaS5tZXNoLmdldF9zdXJmYWNlX2NvdW50KCkpOg0KCQkJdmFyIG1hdDogTWF0ZXJpYWwgPSBtaS5nZXRfYWN0aXZlX21hdGVyaWFsKGkpDQoJCQlpZiBtYXQgaXMgQmFzZU1hdGVyaWFsM0Q6DQoJCQkJdmFyIGR1cCA6PSAobWF0IGFzIEJhc2VNYXRlcmlhbDNEKS5kdXBsaWNhdGUoKSBhcyBCYXNlTWF0ZXJpYWwzRA0KCQkJCWR1cC50cmFuc3BhcmVuY3kgPSBCYXNlTWF0ZXJpYWwzRC5UUkFOU1BBUkVOQ1lfQUxQSEENCgkJCQltaS5zZXRfc3VyZmFjZV9vdmVycmlkZV9tYXRlcmlhbChpLCBkdXApDQoJCQkJc3VyZmFjZXMuYXBwZW5kKHsibWVzaCI6IG1pLCAic3VyZmFjZSI6IGksICJtYXRlcmlhbCI6IGR1cH0pDQoJcmV0dXJuIHsiY29sbGlkZXIiOiBjb2xsaWRlciwgImFscGhhIjogMS4wLCAibWVzaGVzIjogbWVzaGVzLCAic3VyZmFjZXMiOiBzdXJmYWNlc30NCg0KDQpmdW5jIF9hcHBseV9hbHBoYShlbnRyeTogRGljdGlvbmFyeSwgYWxwaGE6IGZsb2F0KSAtPiB2b2lkOg0KCWZvciBzIGluIChlbnRyeVsic3VyZmFjZXMiXSBhcyBBcnJheSk6DQoJCXZhciBzZDogRGljdGlvbmFyeSA9IHMNCgkJdmFyIG1hdDogQmFzZU1hdGVyaWFsM0QgPSBzZFsibWF0ZXJpYWwiXQ0KCQl2YXIgYyA6PSBtYXQuYWxiZWRvX2NvbG9yDQoJCWMuYSA9IGFscGhhDQoJCW1hdC5hbGJlZG9fY29sb3IgPSBjDQoJZm9yIG0gaW4gKGVudHJ5WyJtZXNoZXMiXSBhcyBBcnJheSk6DQoJCXZhciBtaSA6PSBtIGFzIE1lc2hJbnN0YW5jZTNEDQoJCWlmIGlzX2luc3RhbmNlX3ZhbGlkKG1pKToNCgkJCW1pLnRyYW5zcGFyZW5jeSA9IGNsYW1wZigxLjAgLSBhbHBoYSwgMC4wLCAxLjApDQoNCg0KZnVuYyBfcmVzdG9yZV9lbnRyeShlbnRyeTogRGljdGlvbmFyeSkgLT4gdm9pZDoNCglmb3IgcyBpbiAoZW50cnlbInN1cmZhY2VzIl0gYXMgQXJyYXkpOg0KCQl2YXIgc2Q6IERpY3Rpb25hcnkgPSBzDQoJCXZhciBtaTogTWVzaEluc3RhbmNlM0QgPSBzZFsibWVzaCJdDQoJCWlmIGlzX2luc3RhbmNlX3ZhbGlkKG1pKToNCgkJCXZhciBpZHg6IGludCA9IHNkWyJzdXJmYWNlIl0NCgkJCXZhciBtYXQgOj0gc2RbIm1hdGVyaWFsIl0gYXMgTWF0ZXJpYWwNCgkJCSMgT25seSBjbGVhciB0aGUgb3ZlcnJpZGUgd2hlbiBub2JvZHkgZWxzZSByZXBsYWNlZCBpdCBzaW5jZS4NCgkJCWlmIG1pLmdldF9zdXJmYWNlX292ZXJyaWRlX21hdGVyaWFsKGlkeCkgPT0gbWF0Og0KCQkJCW1pLnNldF9zdXJmYWNlX292ZXJyaWRlX21hdGVyaWFsKGlkeCwgbnVsbCkNCglmb3IgbSBpbiAoZW50cnlbIm1lc2hlcyJdIGFzIEFycmF5KToNCgkJdmFyIG1pMiA6PSBtIGFzIE1lc2hJbnN0YW5jZTNEDQoJCWlmIGlzX2luc3RhbmNlX3ZhbGlkKG1pMik6DQoJCQltaTIudHJhbnNwYXJlbmN5ID0gMC4wDQoNCg0KZnVuYyBfY29sbGVjdF9tZXNoZXMoY29sbGlkZXI6IENvbGxpc2lvbk9iamVjdDNEKSAtPiBBcnJheToNCgl2YXIgb3V0OiBBcnJheSA9IFtdDQoJaWYgY29sbGlkZXIuaGFzX21ldGEoInVzdW1fb2NjbHVkZXJfbWVzaCIpOg0KCQl2YXIgbnA6IFZhcmlhbnQgPSBjb2xsaWRlci5nZXRfbWV0YSgidXN1bV9vY2NsdWRlcl9tZXNoIikNCgkJdmFyIHRhcmdldDogTm9kZSA9IG51bGwNCgkJaWYgbnAgaXMgTm9kZVBhdGggYW5kIG5vdCAobnAgYXMgTm9kZVBhdGgpLmlzX2VtcHR5KCk6DQoJCQl0YXJnZXQgPSBjb2xsaWRlci5nZXRfbm9kZV9vcl9udWxsKG5wIGFzIE5vZGVQYXRoKQ0KCQlpZiB0YXJnZXQgaXMgTWVzaEluc3RhbmNlM0Q6DQoJCQlvdXQuYXBwZW5kKHRhcmdldCkNCgkJCXJldHVybiBvdXQNCglmb3IgYyBpbiBjb2xsaWRlci5nZXRfY2hpbGRyZW4oKToNCgkJX2NvbGxlY3RfZGVzY2VuZGFudF9tZXNoZXMoYywgb3V0KQ0KCWlmIG91dC5pc19lbXB0eSgpOg0KCQl2YXIgcGFyZW50IDo9IGNvbGxpZGVyLmdldF9wYXJlbnQoKQ0KCQlpZiBwYXJlbnQgaXMgTWVzaEluc3RhbmNlM0Q6DQoJCQlvdXQuYXBwZW5kKHBhcmVudCkNCglyZXR1cm4gb3V0DQoNCg0KZnVuYyBfY29sbGVjdF9kZXNjZW5kYW50X21lc2hlcyhuOiBOb2RlLCBvdXQ6IEFycmF5KSAtPiB2b2lkOg0KCWlmIG4gaXMgTWVzaEluc3RhbmNlM0QgYW5kIChuIGFzIE1lc2hJbnN0YW5jZTNEKS5tZXNoICE9IG51bGw6DQoJCW91dC5hcHBlbmQobikNCglmb3IgYyBpbiBuLmdldF9jaGlsZHJlbigpOg0KCQlfY29sbGVjdF9kZXNjZW5kYW50X21lc2hlcyhjLCBvdXQpDQo=
+extends Node
+## Camera occlusion handling for the USUM 2.5D world (G1-3).
+##
+## Casts a ray from the camera focus point (the player) to the camera's desired
+## position and fades the nearest occluder on layer 2 to 25% alpha. Collision
+## shapes stay enabled at all times; only the material alpha changes.
+##
+## Materials: BaseMaterial3D-derived materials are duplicated per surface and
+## restored when the occlusion ends. Non-BaseMaterial3D materials (e.g. custom
+## shader materials in a glTF cache map) fall back to GeometryInstance3D
+## transparency, which fades the whole instance.
+
+const OCCLUDER_MASK := 2
+const FADE_ALPHA := 0.25
+const FADE_SPEED := 8.0
+const RESTORE_SPEED := 6.0
+const EPSILON := 0.001
+
+var camera: Camera3D
+var exclude_rids: Array[RID] = []
+
+## instance_id -> {"collider": CollisionObject3D, "alpha": float, "meshes": Array, "surfaces": Array}
+var _entries: Dictionary = {}
+var _active_ids: Array[int] = []
+var _last_hit_id := 0
+var _ray_hits_total := 0
+
+
+func reset() -> void:
+	for id in _entries.keys():
+		_restore_entry(_entries[id])
+	_entries.clear()
+	_active_ids.clear()
+	_last_hit_id = 0
+
+
+func get_active_count() -> int:
+	return _active_ids.size()
+
+
+func get_last_hit_id() -> int:
+	return _last_hit_id
+
+
+func get_ray_hits_total() -> int:
+	return _ray_hits_total
+
+
+func is_collider_faded(collider: CollisionObject3D) -> bool:
+	if collider == null:
+		return false
+	return _entries.has(collider.get_instance_id())
+
+
+func get_collider_alpha(collider: CollisionObject3D) -> float:
+	if collider == null:
+		return 1.0
+	var id := collider.get_instance_id()
+	if not _entries.has(id):
+		return 1.0
+	return float(_entries[id]["alpha"])
+
+
+## Alpha currently applied to a mesh (override material albedo alpha, or 1.0).
+func get_mesh_alpha(mesh: MeshInstance3D) -> float:
+	if mesh == null:
+		return 1.0
+	for id in _entries.keys():
+		var entry: Dictionary = _entries[id]
+		for s in (entry["surfaces"] as Array):
+			var sd: Dictionary = s
+			if sd["mesh"] == mesh:
+				return float(entry["alpha"])
+		for m in (entry["meshes"] as Array):
+			if m == mesh:
+				return float(entry["alpha"])
+	return 1.0
+
+
+## Collider currently blocking the camera ray (null when clear).
+func probe_occluder() -> CollisionObject3D:
+	var space := _space_state()
+	if space == null or camera == null or not camera.is_tracking():
+		return null
+	var hit := _ray(space)
+	if hit.is_empty():
+		return null
+	var collider: Object = hit.get("collider", null)
+	if collider is CollisionObject3D:
+		return collider as CollisionObject3D
+	return null
+
+
+func _physics_process(delta: float) -> void:
+	update_occluders(delta)
+
+
+func update_occluders(delta: float) -> void:
+	if camera == null or not is_instance_valid(camera) or not camera.is_tracking():
+		_active_ids = []
+		_fade_outstanding(delta)
+		return
+	var space := _space_state()
+	if space == null:
+		return
+	var hit := _ray(space)
+	var active: Array[int] = []
+	if not hit.is_empty():
+		var collider: Object = hit.get("collider", null)
+		if collider is CollisionObject3D:
+			var co := collider as CollisionObject3D
+			var id := co.get_instance_id()
+			_last_hit_id = id
+			_ray_hits_total += 1
+			active.append(id)
+			if not _entries.has(id):
+				_entries[id] = _make_entry(co)
+			_entries[id]["collider"] = co
+	_active_ids = active
+	for id in _entries.keys():
+		var entry: Dictionary = _entries[id]
+		var target := FADE_ALPHA if active.has(id) else 1.0
+		var alpha := float(entry["alpha"])
+		var speed := FADE_SPEED if active.has(id) else RESTORE_SPEED
+		if delta <= 0.0:
+			alpha = target
+		else:
+			alpha = move_toward(alpha, target, speed * delta)
+		entry["alpha"] = alpha
+		_apply_alpha(entry, alpha)
+		if alpha >= 1.0 - EPSILON and not active.has(id):
+			_restore_entry(entry)
+			_entries.erase(id)
+
+
+func _fade_outstanding(delta: float) -> void:
+	for id in _entries.keys():
+		var entry: Dictionary = _entries[id]
+		var alpha := float(entry["alpha"])
+		alpha = 1.0 if delta <= 0.0 else move_toward(alpha, 1.0, RESTORE_SPEED * delta)
+		entry["alpha"] = alpha
+		_apply_alpha(entry, alpha)
+		if alpha >= 1.0 - EPSILON:
+			_restore_entry(entry)
+			_entries.erase(id)
+
+
+func _ray(space: PhysicsDirectSpaceState3D) -> Dictionary:
+	var from: Vector3 = camera.get_focus_point()
+	var to: Vector3 = camera.get_desired_camera_position()
+	var q := PhysicsRayQueryParameters3D.create(from, to, OCCLUDER_MASK)
+	q.collide_with_areas = false
+	q.collide_with_bodies = true
+	if not exclude_rids.is_empty():
+		q.exclude = exclude_rids
+	return space.intersect_ray(q)
+
+
+func _space_state() -> PhysicsDirectSpaceState3D:
+	if camera == null or not is_instance_valid(camera) or not camera.is_inside_tree():
+		return null
+	var w: World3D = camera.get_world_3d()
+	if w == null:
+		return null
+	return w.direct_space_state
+
+
+func _make_entry(collider: CollisionObject3D) -> Dictionary:
+	var meshes := _collect_meshes(collider)
+	var surfaces: Array = []
+	for m in meshes:
+		var mi := m as MeshInstance3D
+		if mi.mesh == null:
+			continue
+		for i in range(mi.mesh.get_surface_count()):
+			var mat: Material = mi.get_active_material(i)
+			if mat is BaseMaterial3D:
+				var dup := (mat as BaseMaterial3D).duplicate() as BaseMaterial3D
+				dup.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+				mi.set_surface_override_material(i, dup)
+				surfaces.append({"mesh": mi, "surface": i, "material": dup})
+	return {"collider": collider, "alpha": 1.0, "meshes": meshes, "surfaces": surfaces}
+
+
+func _apply_alpha(entry: Dictionary, alpha: float) -> void:
+	for s in (entry["surfaces"] as Array):
+		var sd: Dictionary = s
+		var mat: BaseMaterial3D = sd["material"]
+		var c := mat.albedo_color
+		c.a = alpha
+		mat.albedo_color = c
+	for m in (entry["meshes"] as Array):
+		var mi := m as MeshInstance3D
+		if is_instance_valid(mi):
+			mi.transparency = clampf(1.0 - alpha, 0.0, 1.0)
+
+
+func _restore_entry(entry: Dictionary) -> void:
+	for s in (entry["surfaces"] as Array):
+		var sd: Dictionary = s
+		var mi: MeshInstance3D = sd["mesh"]
+		if is_instance_valid(mi):
+			var idx: int = sd["surface"]
+			var mat := sd["material"] as Material
+			# Only clear the override when nobody else replaced it since.
+			if mi.get_surface_override_material(idx) == mat:
+				mi.set_surface_override_material(idx, null)
+	for m in (entry["meshes"] as Array):
+		var mi2 := m as MeshInstance3D
+		if is_instance_valid(mi2):
+			mi2.transparency = 0.0
+
+
+func _collect_meshes(collider: CollisionObject3D) -> Array:
+	var out: Array = []
+	if collider.has_meta("usum_occluder_mesh"):
+		var np: Variant = collider.get_meta("usum_occluder_mesh")
+		var target: Node = null
+		if np is NodePath and not (np as NodePath).is_empty():
+			target = collider.get_node_or_null(np as NodePath)
+		if target is MeshInstance3D:
+			out.append(target)
+			return out
+	for c in collider.get_children():
+		_collect_descendant_meshes(c, out)
+	if out.is_empty():
+		var parent := collider.get_parent()
+		if parent is MeshInstance3D:
+			out.append(parent)
+	return out
+
+
+func _collect_descendant_meshes(n: Node, out: Array) -> void:
+	if n is MeshInstance3D and (n as MeshInstance3D).mesh != null:
+		out.append(n)
+	for c in n.get_children():
+		_collect_descendant_meshes(c, out)

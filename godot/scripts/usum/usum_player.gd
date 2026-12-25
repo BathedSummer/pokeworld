@@ -1,1 +1,250 @@
-ZXh0ZW5kcyBDaGFyYWN0ZXJCb2R5M0QNCiMjIFVTVU0gMi41RCBwbGFjZWhvbGRlciBwbGF5ZXIgKEcxLTMpLg0KIyMNCiMjIENhcHN1bGUgYm9keSBvbiBDaGFyYWN0ZXJCb2R5M0QuIE1vdmVtZW50IGlzIGNhbWVyYS1yZWxhdGl2ZSAoV0FTRCAvIGFycm93cw0KIyMgdmlhIHRoZSBwcm9qZWN0IGlucHV0IGFjdGlvbnMsIHBsdXMgbGVmdCBqb3lzdGljayB2aWEgSW5wdXQuZ2V0X2pveV9heGlzKSwNCiMjIGVpZ2h0LWRpcmVjdGlvbiBub3JtYWxpemVkLCB3aXRoIHNwcmludC4gTm8ganVtcCwgY2xpbWIgb3Igc3dpbS4NCiMjDQojIyBUaGUgd29ybGQgaW5zdGFsbHMgYSBibG9ja2luZ19maWx0ZXIgQ2FsbGFibGUgKHdhdGVyIHJlY3RzICsgbWFwIGJvdW5kcyk7DQojIyB0aGUgY2hhcmFjdGVyIGtlZXBzIGEgYnVpbHQtaW4gMzAgbSBoYXJkIHNhZmV0eSBib3ggYXMgd2VsbC4NCg0KY29uc3QgQ2FtZXJhU2NyaXB0IDo9IHByZWxvYWQoInJlczovL3NjcmlwdHMvdXN1bS91c3VtX2NhbWVyYS5nZCIpDQoNCmNvbnN0IFBMQVlFUl9SQURJVVMgOj0gMC4zNQ0KY29uc3QgUExBWUVSX0hFSUdIVCA6PSAxLjQNCmNvbnN0IFdBTEtfU1BFRUQgOj0gNC4wDQpjb25zdCBTUFJJTlRfU1BFRUQgOj0gNi4wDQpjb25zdCBHUkFWSVRZIDo9IDIwLjANCmNvbnN0IEZMT09SX01BWF9BTkdMRV9ERUcgOj0gNDYuMA0KY29uc3QgRkxPT1JfU05BUF9MRU5HVEggOj0gMC4zNQ0KY29uc3QgU1RFUF9NQVhfSEVJR0hUIDo9IDAuMw0KY29uc3QgU1RFUF9QUk9CRSA6PSAwLjAyDQpjb25zdCBTVEVQX0NMRUFSQU5DRSA6PSAwLjAyDQpjb25zdCBJTlBVVF9ERUFEWk9ORSA6PSAwLjE1DQpjb25zdCBKT1lTVElDS19ERUFEWk9ORSA6PSAwLjI1DQpjb25zdCBKT1lTVElDS19ERVZJQ0UgOj0gMA0KY29uc3QgVFVSTl9TUEVFRCA6PSAxMi4wDQpjb25zdCBTQUZFVFlfTElNSVQgOj0gMzAuMA0KY29uc3QgTEFZRVJfUExBWUVSIDo9IDQNCmNvbnN0IE1BU0tfU09MSUQgOj0gMw0KDQojIyBXaGVuIHRydWUgdGhlIHBsYXllciBpZ25vcmVzIHRoZSBrZXlib2FyZC9qb3lzdGljayBhbmQgdXNlcyB0ZXN0IGlucHV0Lg0KdmFyIHRlc3RfaW5wdXRfZW5hYmxlZCA6PSBmYWxzZQ0KdmFyIHRlc3RfaW5wdXRfd29ybGQgOj0gVmVjdG9yMy5aRVJPDQp2YXIgdGVzdF9pbnB1dF9zY3JlZW4gOj0gVmVjdG9yMi5aRVJPDQp2YXIgdGVzdF9zcHJpbnQgOj0gZmFsc2UNCnZhciBpbnB1dF9sb2NrZWQgOj0gZmFsc2UNCg0KIyMgQ2FsbGFibGUoVmVjdG9yMykgLT4gYm9vbC4gSW5zdGFsbGVkIGJ5IHRoZSB3b3JsZCB0byBibG9jayB3YXRlciAvIG91dC1vZi1ib3VuZHMuDQp2YXIgYmxvY2tpbmdfZmlsdGVyOiBDYWxsYWJsZSA9IENhbGxhYmxlKCkNCg0KdmFyIGxhc3RfbW92ZV9kaXJlY3Rpb24gOj0gVmVjdG9yMy5aRVJPDQp2YXIgbGFzdF9pbnB1dF9kaXJlY3Rpb24gOj0gVmVjdG9yMy5aRVJPDQp2YXIgX3Zpc3VhbDogTm9kZTNEDQp2YXIgX3NoYXBlOiBDYXBzdWxlU2hhcGUzRA0KdmFyIF9mYWNpbmcgOj0gVmVjdG9yMygwLjAsIDAuMCwgLTEuMCkNCg0KDQpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6DQoJY29sbGlzaW9uX2xheWVyID0gTEFZRVJfUExBWUVSDQoJY29sbGlzaW9uX21hc2sgPSBNQVNLX1NPTElEDQoJZmxvb3JfbWF4X2FuZ2xlID0gZGVnX3RvX3JhZChGTE9PUl9NQVhfQU5HTEVfREVHKQ0KCWZsb29yX3NuYXBfbGVuZ3RoID0gRkxPT1JfU05BUF9MRU5HVEgNCglmbG9vcl9zdG9wX29uX3Nsb3BlID0gdHJ1ZQ0KCWZsb29yX2NvbnN0YW50X3NwZWVkID0gdHJ1ZQ0KCW1vdGlvbl9tb2RlID0gQ2hhcmFjdGVyQm9keTNELk1PVElPTl9NT0RFX0dST1VOREVEDQoJdXBfZGlyZWN0aW9uID0gVmVjdG9yMy5VUA0KDQoJdmFyIGNzIDo9IENvbGxpc2lvblNoYXBlM0QubmV3KCkNCgljcy5uYW1lID0gIkJvZHlTaGFwZSINCglfc2hhcGUgPSBDYXBzdWxlU2hhcGUzRC5uZXcoKQ0KCV9zaGFwZS5yYWRpdXMgPSBQTEFZRVJfUkFESVVTDQoJX3NoYXBlLmhlaWdodCA9IFBMQVlFUl9IRUlHSFQNCgljcy5zaGFwZSA9IF9zaGFwZQ0KCWFkZF9jaGlsZChjcykNCg0KCV92aXN1YWwgPSBOb2RlM0QubmV3KCkNCglfdmlzdWFsLm5hbWUgPSAiVmlzdWFsIg0KCWFkZF9jaGlsZChfdmlzdWFsKQ0KDQoJdmFyIGNhcCA6PSBDYXBzdWxlTWVzaC5uZXcoKQ0KCWNhcC5yYWRpdXMgPSBQTEFZRVJfUkFESVVTDQoJY2FwLmhlaWdodCA9IFBMQVlFUl9IRUlHSFQNCgljYXAucmFkaWFsX3NlZ21lbnRzID0gMTYNCgljYXAucmluZ3MgPSA2DQoJdmFyIGJvZHlfbWF0IDo9IFN0YW5kYXJkTWF0ZXJpYWwzRC5uZXcoKQ0KCWJvZHlfbWF0LmFsYmVkb19jb2xvciA9IENvbG9yKCIzZjdiZDkiKQ0KCWJvZHlfbWF0LnJvdWdobmVzcyA9IDAuOA0KCWNhcC5tYXRlcmlhbCA9IGJvZHlfbWF0DQoJdmFyIG1pIDo9IE1lc2hJbnN0YW5jZTNELm5ldygpDQoJbWkubmFtZSA9ICJCb2R5TWVzaCINCgltaS5tZXNoID0gY2FwDQoJX3Zpc3VhbC5hZGRfY2hpbGQobWkpDQoNCgl2YXIgbm9zZSA6PSBCb3hNZXNoLm5ldygpDQoJbm9zZS5zaXplID0gVmVjdG9yMygwLjE2LCAwLjE2LCAwLjIyKQ0KCXZhciBub3NlX21hdCA6PSBTdGFuZGFyZE1hdGVyaWFsM0QubmV3KCkNCglub3NlX21hdC5hbGJlZG9fY29sb3IgPSBDb2xvcigiZmZmZmZmIikNCglub3NlX21hdC5yb3VnaG5lc3MgPSAwLjYNCglub3NlLm1hdGVyaWFsID0gbm9zZV9tYXQNCgl2YXIgbmkgOj0gTWVzaEluc3RhbmNlM0QubmV3KCkNCgluaS5uYW1lID0gIkZhY2luZ01hcmtlciINCgluaS5tZXNoID0gbm9zZQ0KCW5pLnBvc2l0aW9uID0gVmVjdG9yMygwLjAsIDAuMjUsIC1QTEFZRVJfUkFESVVTKQ0KCV92aXN1YWwuYWRkX2NoaWxkKG5pKQ0KDQoNCiMgLS0tIFRlc3QgLyBkZWJ1ZyBob29rcyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNCmZ1bmMgc2V0X3Rlc3Rfd29ybGRfaW5wdXQoZGlyOiBWZWN0b3IzLCBzcHJpbnQ6IGJvb2wgPSBmYWxzZSkgLT4gdm9pZDoNCgl0ZXN0X2lucHV0X2VuYWJsZWQgPSB0cnVlDQoJdGVzdF9pbnB1dF93b3JsZCA9IFZlY3RvcjMoZGlyLngsIDAuMCwgZGlyLnopDQoJdGVzdF9pbnB1dF9zY3JlZW4gPSBWZWN0b3IyLlpFUk8NCgl0ZXN0X3NwcmludCA9IHNwcmludA0KDQoNCmZ1bmMgc2V0X3Rlc3Rfc2NyZWVuX2lucHV0KHNjcmVlbjogVmVjdG9yMiwgc3ByaW50OiBib29sID0gZmFsc2UpIC0+IHZvaWQ6DQoJdGVzdF9pbnB1dF9lbmFibGVkID0gdHJ1ZQ0KCXRlc3RfaW5wdXRfc2NyZWVuID0gc2NyZWVuDQoJdGVzdF9pbnB1dF93b3JsZCA9IFZlY3RvcjMuWkVSTw0KCXRlc3Rfc3ByaW50ID0gc3ByaW50DQoNCg0KZnVuYyBjbGVhcl90ZXN0X2lucHV0KCkgLT4gdm9pZDoNCgl0ZXN0X2lucHV0X2VuYWJsZWQgPSBmYWxzZQ0KCXRlc3RfaW5wdXRfd29ybGQgPSBWZWN0b3IzLlpFUk8NCgl0ZXN0X2lucHV0X3NjcmVlbiA9IFZlY3RvcjIuWkVSTw0KCXRlc3Rfc3ByaW50ID0gZmFsc2UNCg0KDQojIyBGZWV0IHBvc2l0aW9uOiBDaGFyYWN0ZXJCb2R5M0Qgb3JpZ2luIGlzIHRoZSBjYXBzdWxlIGNlbnRyZSwgc28gdGhlIGZlZXQgYXJlDQojIyBoYWxmIGEgY2Fwc3VsZSBoZWlnaHQgYmVsb3cgaXQuDQpmdW5jIHNldF9mZWV0X3Bvc2l0aW9uKGZlZXQ6IFZlY3RvcjMpIC0+IHZvaWQ6DQoJZ2xvYmFsX3Bvc2l0aW9uID0gZmVldCArIFZlY3RvcjMoMC4wLCBQTEFZRVJfSEVJR0hUICogMC41LCAwLjApDQoNCg0KZnVuYyBnZXRfZmVldF9wb3NpdGlvbigpIC0+IFZlY3RvcjM6DQoJcmV0dXJuIGdsb2JhbF9wb3NpdGlvbiAtIFZlY3RvcjMoMC4wLCBQTEFZRVJfSEVJR0hUICogMC41LCAwLjApDQoNCg0KZnVuYyBnZXRfZmFjaW5nX2RpcmVjdGlvbigpIC0+IFZlY3RvcjM6DQoJcmV0dXJuIF9mYWNpbmcNCg0KDQojIC0tLSBJbnB1dCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KDQojIyBDb252ZXJ0IGEgc2NyZWVuLXNwYWNlIG1vdmUgdmVjdG9yICh4ID0gcmlnaHQsIHkgPSBkb3duLCBsaWtlIElucHV0RXZlbnQNCiMjIHN0aWNrIGF4ZXMpIGludG8gYSB3b3JsZC1zcGFjZSBob3Jpem9udGFsIGRpcmVjdGlvbiByZWxhdGl2ZSB0byB0aGUgY2FtZXJhLg0KZnVuYyBjb21wdXRlX2RpcmVjdGlvbihzY3JlZW46IFZlY3RvcjIpIC0+IFZlY3RvcjM6DQoJdmFyIHYgOj0gVmVjdG9yMihjbGFtcGYoc2NyZWVuLngsIC0xLjAsIDEuMCksIGNsYW1wZihzY3JlZW4ueSwgLTEuMCwgMS4wKSkNCglpZiB2Lmxlbmd0aCgpIDwgSU5QVVRfREVBRFpPTkU6DQoJCXJldHVybiBWZWN0b3IzLlpFUk8NCgl2YXIgeWF3IDo9IGRlZ190b19yYWQoQ2FtZXJhU2NyaXB0LkNBTUVSQV9ZQVdfREVHKQ0KCXZhciBmb3J3YXJkIDo9IFZlY3RvcjMoLXNpbih5YXcpLCAwLjAsIC1jb3MoeWF3KSkNCgl2YXIgcmlnaHQgOj0gVmVjdG9yMyhjb3MoeWF3KSwgMC4wLCAtc2luKHlhdykpDQoJdmFyIGRpciA6PSByaWdodCAqIHYueCArIGZvcndhcmQgKiAoLXYueSkNCglyZXR1cm4gZGlyLmxpbWl0X2xlbmd0aCgxLjApDQoNCg0KZnVuYyByZWFkX21vdmVfZGlyZWN0aW9uKCkgLT4gVmVjdG9yMzoNCglpZiBpbnB1dF9sb2NrZWQ6DQoJCXJldHVybiBWZWN0b3IzLlpFUk8NCglpZiB0ZXN0X2lucHV0X2VuYWJsZWQ6DQoJCWlmIHRlc3RfaW5wdXRfd29ybGQubGVuZ3RoX3NxdWFyZWQoKSA+IDAuMDAwMDAxOg0KCQkJcmV0dXJuIFZlY3RvcjModGVzdF9pbnB1dF93b3JsZC54LCAwLjAsIHRlc3RfaW5wdXRfd29ybGQueikubGltaXRfbGVuZ3RoKDEuMCkNCgkJcmV0dXJuIGNvbXB1dGVfZGlyZWN0aW9uKHRlc3RfaW5wdXRfc2NyZWVuKQ0KDQoJdmFyIHggOj0gSW5wdXQuZ2V0X2FjdGlvbl9zdHJlbmd0aCgibW92ZV9yaWdodCIpIC0gSW5wdXQuZ2V0X2FjdGlvbl9zdHJlbmd0aCgibW92ZV9sZWZ0IikNCgl2YXIgeSA6PSBJbnB1dC5nZXRfYWN0aW9uX3N0cmVuZ3RoKCJtb3ZlX2Rvd24iKSAtIElucHV0LmdldF9hY3Rpb25fc3RyZW5ndGgoIm1vdmVfdXAiKQ0KCXZhciBqb3kgOj0gVmVjdG9yMigNCgkJSW5wdXQuZ2V0X2pveV9heGlzKEpPWVNUSUNLX0RFVklDRSwgSk9ZX0FYSVNfTEVGVF9YKSwNCgkJSW5wdXQuZ2V0X2pveV9heGlzKEpPWVNUSUNLX0RFVklDRSwgSk9ZX0FYSVNfTEVGVF9ZKQ0KCSkNCglpZiBqb3kubGVuZ3RoKCkgPiBKT1lTVElDS19ERUFEWk9ORToNCgkJeCArPSBqb3kueA0KCQl5ICs9IGpveS55DQoJcmV0dXJuIGNvbXB1dGVfZGlyZWN0aW9uKFZlY3RvcjIoY2xhbXBmKHgsIC0xLjAsIDEuMCksIGNsYW1wZih5LCAtMS4wLCAxLjApKSkNCg0KDQpmdW5jIGlzX3NwcmludGluZygpIC0+IGJvb2w6DQoJaWYgdGVzdF9pbnB1dF9lbmFibGVkOg0KCQlyZXR1cm4gdGVzdF9zcHJpbnQNCglyZXR1cm4gSW5wdXQuaXNfYWN0aW9uX3ByZXNzZWQoInNwcmludCIpDQoNCg0KIyAtLS0gUGh5c2ljcyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCg0KZnVuYyBfcGh5c2ljc19wcm9jZXNzKGRlbHRhOiBmbG9hdCkgLT4gdm9pZDoNCgl2YXIgZGlyIDo9IHJlYWRfbW92ZV9kaXJlY3Rpb24oKQ0KCWxhc3RfaW5wdXRfZGlyZWN0aW9uID0gZGlyDQoJdmFyIHNwZWVkIDo9IFNQUklOVF9TUEVFRCBpZiBpc19zcHJpbnRpbmcoKSBlbHNlIFdBTEtfU1BFRUQNCgl2ZWxvY2l0eS54ID0gZGlyLnggKiBzcGVlZA0KCXZlbG9jaXR5LnogPSBkaXIueiAqIHNwZWVkDQoJaWYgaXNfb25fZmxvb3IoKToNCgkJdmVsb2NpdHkueSA9IDAuMA0KCWVsc2U6DQoJCXZlbG9jaXR5LnkgLT0gR1JBVklUWSAqIGRlbHRhDQoNCgl2YXIgaG9yaXpvbnRhbCA6PSBWZWN0b3IzKHZlbG9jaXR5LngsIDAuMCwgdmVsb2NpdHkueikNCglpZiBob3Jpem9udGFsLmxlbmd0aF9zcXVhcmVkKCkgPiAwLjAwMDE6DQoJCV9hdHRlbXB0X3N0ZXBfdXAoaG9yaXpvbnRhbCkNCg0KCWlmIG5vdCBkaXIuaXNfemVyb19hcHByb3goKToNCgkJbGFzdF9tb3ZlX2RpcmVjdGlvbiA9IGRpcg0KCQlpZiBfZmFjaW5nLmxlbmd0aF9zcXVhcmVkKCkgPiAwLjA6DQoJCQlfZmFjaW5nID0gX2ZhY2luZy5zbGVycChkaXIsIGNsYW1wZihUVVJOX1NQRUVEICogZGVsdGEsIDAuMCwgMS4wKSkubm9ybWFsaXplZCgpDQoJCWVsc2U6DQoJCQlfZmFjaW5nID0gZGlyDQoJCV92aXN1YWwucm90YXRpb24ueSA9IGF0YW4yKC1fZmFjaW5nLngsIC1fZmFjaW5nLnopDQoNCgkjIE1vdmUsIGJ1dCBuZXZlciBsZWF2ZSB0aGUgYm9keSBpbnNpZGUgYSBibG9ja2VkIHpvbmUgKHdhdGVyIC8gb3V0IG9mDQoJIyBib3VuZHMpLiBXaGVuIHRoZSBmdWxsIHN0ZXAgaXMgYmxvY2tlZCwgcmV0cnkgYWxvbmcgWCB0aGVuIGFsb25nIFogc28gdGhlDQoJIyBwbGF5ZXIgc2xpZGVzIGFsb25nIHRoZSB6b25lIGVkZ2UuDQoJdmFyIGJlZm9yZSA6PSBnbG9iYWxfcG9zaXRpb24NCgltb3ZlX2FuZF9zbGlkZSgpDQoJaWYgX2Jsb2NrZWRfYXQoZ2V0X2ZlZXRfcG9zaXRpb24oKSk6DQoJCWdsb2JhbF9wb3NpdGlvbiA9IGJlZm9yZQ0KCQl2ZWxvY2l0eS54ID0gMC4wDQoJCW1vdmVfYW5kX3NsaWRlKCkNCgkJaWYgX2Jsb2NrZWRfYXQoZ2V0X2ZlZXRfcG9zaXRpb24oKSk6DQoJCQlnbG9iYWxfcG9zaXRpb24gPSBiZWZvcmUNCgkJCXZlbG9jaXR5LnogPSAwLjANCgkJCW1vdmVfYW5kX3NsaWRlKCkNCgkJCWlmIF9ibG9ja2VkX2F0KGdldF9mZWV0X3Bvc2l0aW9uKCkpOg0KCQkJCWdsb2JhbF9wb3NpdGlvbiA9IGJlZm9yZQ0KCQkJCXZlbG9jaXR5LnggPSAwLjANCgkJCQl2ZWxvY2l0eS56ID0gMC4wDQoNCg0KIyMgU21hbGwgbGVkZ2VzICg8PSBTVEVQX01BWF9IRUlHSFQpIGFyZSBjbGltYmVkIGF1dG9tYXRpY2FsbHk6IHByb2JlIGFoZWFkIGF0DQojIyB0aGUgY3VycmVudCBoZWlnaHQsIHRoZW4gYXQgc3RlcCBoZWlnaHQ7IG9ubHkgbGlmdCB0aGUgYm9keSB3aGVuIHRoZSByYWlzZWQNCiMjIHBhdGggaXMgY2xlYXIgQU5EIHRoZXJlIGlzIGdyb3VuZCB1bmRlciB0aGUgbGFuZGluZyBzcG90Lg0KZnVuYyBfYXR0ZW1wdF9zdGVwX3VwKGhvcml6b250YWw6IFZlY3RvcjMpIC0+IHZvaWQ6DQoJaWYgbm90IGlzX29uX2Zsb29yKCk6DQoJCXJldHVybg0KCXZhciBwcm9iZSA6PSBob3Jpem9udGFsLm5vcm1hbGl6ZWQoKSAqIChQTEFZRVJfUkFESVVTICsgMC4xKQ0KCXZhciBjb2wgOj0gS2luZW1hdGljQ29sbGlzaW9uM0QubmV3KCkNCglpZiBub3QgdGVzdF9tb3ZlKGdsb2JhbF90cmFuc2Zvcm0sIHByb2JlLCBjb2wpOg0KCQlyZXR1cm4NCgkjIE9ubHkgcmVjdGFuZ3VsYXIgbGVkZ2VzIGFyZSBzdGVwcGVkOyBhIHdhbGthYmxlIHNsb3BlIChub3JtYWwgcG9pbnRpbmcgdXApDQoJIyBpcyBsZWZ0IHRvIG1vdmVfYW5kX3NsaWRlLg0KCWlmIGNvbC5nZXRfbm9ybWFsKCkueSA+IDAuNToNCgkJcmV0dXJuDQoJdmFyIHJhaXNlZCA6PSBnbG9iYWxfdHJhbnNmb3JtDQoJcmFpc2VkLm9yaWdpbi55ICs9IFNURVBfTUFYX0hFSUdIVCArIFNURVBfUFJPQkUNCglpZiB0ZXN0X21vdmUocmFpc2VkLCBwcm9iZSk6DQoJCXJldHVybg0KCXZhciBsYW5kaW5nIDo9IHJhaXNlZA0KCWxhbmRpbmcub3JpZ2luICs9IHByb2JlDQoJaWYgbm90IHRlc3RfbW92ZShsYW5kaW5nLCBWZWN0b3IzKDAuMCwgLShTVEVQX01BWF9IRUlHSFQgKyBTVEVQX1BST0JFICogMi4wKSwgMC4wKSk6DQoJCXJldHVybg0KCWdsb2JhbF9wb3NpdGlvbiA9IGxhbmRpbmcub3JpZ2luDQoJdmVsb2NpdHkueSA9IDAuMA0KDQoNCmZ1bmMgX2Jsb2NrZWRfYXQoZmVldDogVmVjdG9yMykgLT4gYm9vbDoNCglpZiBhYnNmKGZlZXQueCkgPiBTQUZFVFlfTElNSVQgb3IgYWJzZihmZWV0LnopID4gU0FGRVRZX0xJTUlUIG9yIGZlZXQueSA8IC0xNS4wOg0KCQlyZXR1cm4gdHJ1ZQ0KCWlmIGJsb2NraW5nX2ZpbHRlci5pc192YWxpZCgpOg0KCQlyZXR1cm4gYm9vbChibG9ja2luZ19maWx0ZXIuY2FsbChmZWV0KSkNCglyZXR1cm4gZmFsc2UNCg==
+extends CharacterBody3D
+## USUM 2.5D placeholder player (G1-3).
+##
+## Capsule body on CharacterBody3D. Movement is camera-relative (WASD / arrows
+## via the project input actions, plus left joystick via Input.get_joy_axis),
+## eight-direction normalized, with sprint. No jump, climb or swim.
+##
+## The world installs a blocking_filter Callable (water rects + map bounds);
+## the character keeps a built-in 30 m hard safety box as well.
+
+const CameraScript := preload("res://scripts/usum/usum_camera.gd")
+
+const PLAYER_RADIUS := 0.35
+const PLAYER_HEIGHT := 1.4
+const WALK_SPEED := 4.0
+const SPRINT_SPEED := 6.0
+const GRAVITY := 20.0
+const FLOOR_MAX_ANGLE_DEG := 46.0
+const FLOOR_SNAP_LENGTH := 0.35
+const STEP_MAX_HEIGHT := 0.3
+const STEP_PROBE := 0.02
+const STEP_CLEARANCE := 0.02
+const INPUT_DEADZONE := 0.15
+const JOYSTICK_DEADZONE := 0.25
+const JOYSTICK_DEVICE := 0
+const TURN_SPEED := 12.0
+const SAFETY_LIMIT := 30.0
+const LAYER_PLAYER := 4
+const MASK_SOLID := 3
+
+## When true the player ignores the keyboard/joystick and uses test input.
+var test_input_enabled := false
+var test_input_world := Vector3.ZERO
+var test_input_screen := Vector2.ZERO
+var test_sprint := false
+var input_locked := false
+
+## Callable(Vector3) -> bool. Installed by the world to block water / out-of-bounds.
+var blocking_filter: Callable = Callable()
+
+var last_move_direction := Vector3.ZERO
+var last_input_direction := Vector3.ZERO
+var _visual: Node3D
+var _shape: CapsuleShape3D
+var _facing := Vector3(0.0, 0.0, -1.0)
+
+
+func _ready() -> void:
+	collision_layer = LAYER_PLAYER
+	collision_mask = MASK_SOLID
+	floor_max_angle = deg_to_rad(FLOOR_MAX_ANGLE_DEG)
+	floor_snap_length = FLOOR_SNAP_LENGTH
+	floor_stop_on_slope = true
+	floor_constant_speed = true
+	motion_mode = CharacterBody3D.MOTION_MODE_GROUNDED
+	up_direction = Vector3.UP
+
+	var cs := CollisionShape3D.new()
+	cs.name = "BodyShape"
+	_shape = CapsuleShape3D.new()
+	_shape.radius = PLAYER_RADIUS
+	_shape.height = PLAYER_HEIGHT
+	cs.shape = _shape
+	add_child(cs)
+
+	_visual = Node3D.new()
+	_visual.name = "Visual"
+	add_child(_visual)
+
+	var cap := CapsuleMesh.new()
+	cap.radius = PLAYER_RADIUS
+	cap.height = PLAYER_HEIGHT
+	cap.radial_segments = 16
+	cap.rings = 6
+	var body_mat := StandardMaterial3D.new()
+	body_mat.albedo_color = Color("3f7bd9")
+	body_mat.roughness = 0.8
+	cap.material = body_mat
+	var mi := MeshInstance3D.new()
+	mi.name = "BodyMesh"
+	mi.mesh = cap
+	_visual.add_child(mi)
+
+	var nose := BoxMesh.new()
+	nose.size = Vector3(0.16, 0.16, 0.22)
+	var nose_mat := StandardMaterial3D.new()
+	nose_mat.albedo_color = Color("ffffff")
+	nose_mat.roughness = 0.6
+	nose.material = nose_mat
+	var ni := MeshInstance3D.new()
+	ni.name = "FacingMarker"
+	ni.mesh = nose
+	ni.position = Vector3(0.0, 0.25, -PLAYER_RADIUS)
+	_visual.add_child(ni)
+
+
+# --- Test / debug hooks -------------------------------------------------------
+
+func set_test_world_input(dir: Vector3, sprint: bool = false) -> void:
+	test_input_enabled = true
+	test_input_world = Vector3(dir.x, 0.0, dir.z)
+	test_input_screen = Vector2.ZERO
+	test_sprint = sprint
+
+
+func set_test_screen_input(screen: Vector2, sprint: bool = false) -> void:
+	test_input_enabled = true
+	test_input_screen = screen
+	test_input_world = Vector3.ZERO
+	test_sprint = sprint
+
+
+func clear_test_input() -> void:
+	test_input_enabled = false
+	test_input_world = Vector3.ZERO
+	test_input_screen = Vector2.ZERO
+	test_sprint = false
+
+
+## Feet position: CharacterBody3D origin is the capsule centre, so the feet are
+## half a capsule height below it.
+func set_feet_position(feet: Vector3) -> void:
+	global_position = feet + Vector3(0.0, PLAYER_HEIGHT * 0.5, 0.0)
+
+
+func get_feet_position() -> Vector3:
+	return global_position - Vector3(0.0, PLAYER_HEIGHT * 0.5, 0.0)
+
+
+func get_facing_direction() -> Vector3:
+	return _facing
+
+
+# --- Input --------------------------------------------------------------------
+
+## Convert a screen-space move vector (x = right, y = down, like InputEvent
+## stick axes) into a world-space horizontal direction relative to the camera.
+func compute_direction(screen: Vector2) -> Vector3:
+	var v := Vector2(clampf(screen.x, -1.0, 1.0), clampf(screen.y, -1.0, 1.0))
+	if v.length() < INPUT_DEADZONE:
+		return Vector3.ZERO
+	var yaw := deg_to_rad(CameraScript.CAMERA_YAW_DEG)
+	var forward := Vector3(-sin(yaw), 0.0, -cos(yaw))
+	var right := Vector3(cos(yaw), 0.0, -sin(yaw))
+	var dir := right * v.x + forward * (-v.y)
+	return dir.limit_length(1.0)
+
+
+func read_move_direction() -> Vector3:
+	if input_locked:
+		return Vector3.ZERO
+	if test_input_enabled:
+		if test_input_world.length_squared() > 0.000001:
+			return Vector3(test_input_world.x, 0.0, test_input_world.z).limit_length(1.0)
+		return compute_direction(test_input_screen)
+
+	var x := Input.get_action_strength("move_right") - Input.get_action_strength("move_left")
+	var y := Input.get_action_strength("move_down") - Input.get_action_strength("move_up")
+	var joy := Vector2(
+		Input.get_joy_axis(JOYSTICK_DEVICE, JOY_AXIS_LEFT_X),
+		Input.get_joy_axis(JOYSTICK_DEVICE, JOY_AXIS_LEFT_Y)
+	)
+	if joy.length() > JOYSTICK_DEADZONE:
+		x += joy.x
+		y += joy.y
+	return compute_direction(Vector2(clampf(x, -1.0, 1.0), clampf(y, -1.0, 1.0)))
+
+
+func is_sprinting() -> bool:
+	if test_input_enabled:
+		return test_sprint
+	return Input.is_action_pressed("sprint")
+
+
+# --- Physics ------------------------------------------------------------------
+
+func _physics_process(delta: float) -> void:
+	var dir := read_move_direction()
+	last_input_direction = dir
+	var speed := SPRINT_SPEED if is_sprinting() else WALK_SPEED
+	velocity.x = dir.x * speed
+	velocity.z = dir.z * speed
+	if is_on_floor():
+		velocity.y = 0.0
+	else:
+		velocity.y -= GRAVITY * delta
+
+	var horizontal := Vector3(velocity.x, 0.0, velocity.z)
+	if horizontal.length_squared() > 0.0001:
+		_attempt_step_up(horizontal)
+
+	if not dir.is_zero_approx():
+		last_move_direction = dir
+		if _facing.length_squared() > 0.0:
+			_facing = _facing.slerp(dir, clampf(TURN_SPEED * delta, 0.0, 1.0)).normalized()
+		else:
+			_facing = dir
+		_visual.rotation.y = atan2(-_facing.x, -_facing.z)
+
+	# Move, but never leave the body inside a blocked zone (water / out of
+	# bounds). When the full step is blocked, retry along X then along Z so the
+	# player slides along the zone edge.
+	var before := global_position
+	move_and_slide()
+	if _blocked_at(get_feet_position()):
+		global_position = before
+		velocity.x = 0.0
+		move_and_slide()
+		if _blocked_at(get_feet_position()):
+			global_position = before
+			velocity.z = 0.0
+			move_and_slide()
+			if _blocked_at(get_feet_position()):
+				global_position = before
+				velocity.x = 0.0
+				velocity.z = 0.0
+
+
+## Small ledges (<= STEP_MAX_HEIGHT) are climbed automatically: probe ahead at
+## the current height, then at step height; only lift the body when the raised
+## path is clear AND there is ground under the landing spot.
+func _attempt_step_up(horizontal: Vector3) -> void:
+	if not is_on_floor():
+		return
+	var probe := horizontal.normalized() * (PLAYER_RADIUS + 0.1)
+	var col := KinematicCollision3D.new()
+	if not test_move(global_transform, probe, col):
+		return
+	# Only rectangular ledges are stepped; a walkable slope (normal pointing up)
+	# is left to move_and_slide.
+	if col.get_normal().y > 0.5:
+		return
+	var raised := global_transform
+	raised.origin.y += STEP_MAX_HEIGHT + STEP_PROBE
+	if test_move(raised, probe):
+		return
+	var landing := raised
+	landing.origin += probe
+	if not test_move(landing, Vector3(0.0, -(STEP_MAX_HEIGHT + STEP_PROBE * 2.0), 0.0)):
+		return
+	global_position = landing.origin
+	velocity.y = 0.0
+
+
+func _blocked_at(feet: Vector3) -> bool:
+	if absf(feet.x) > SAFETY_LIMIT or absf(feet.z) > SAFETY_LIMIT or feet.y < -15.0:
+		return true
+	if blocking_filter.is_valid():
+		return bool(blocking_filter.call(feet))
+	return false

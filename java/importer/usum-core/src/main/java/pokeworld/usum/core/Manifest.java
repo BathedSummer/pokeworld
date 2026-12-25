@@ -1,1 +1,89 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsNCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtOw0KaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuU3RhbmRhcmRDaGFyc2V0czsNCmltcG9ydCBqYXZhLm5pby5maWxlLkZpbGVzOw0KaW1wb3J0IGphdmEubmlvLmZpbGUuUGF0aDsNCmltcG9ydCBqYXZhLm5pby5maWxlLlN0YW5kYXJkQ29weU9wdGlvbjsNCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3Q7DQppbXBvcnQgamF2YS5zZWN1cml0eS5Ob1N1Y2hBbGdvcml0aG1FeGNlcHRpb247DQppbXBvcnQgamF2YS50aW1lLk9mZnNldERhdGVUaW1lOw0KaW1wb3J0IGphdmEudGltZS5mb3JtYXQuRGF0ZVRpbWVGb3JtYXR0ZXI7DQppbXBvcnQgamF2YS50aW1lLnRlbXBvcmFsLkNocm9ub1VuaXQ7DQoNCi8qKg0KICog5pyA5bCPIG1hbmlmZXN0Lmpzb24g55qE55Sf5oiQ5LiO5YaZ5Ye677yI5a2X5q615oyJIEFEUi0wMDPvvIxtYW5pZmVzdFZlcnNpb249MeOAgWNhY2hlVmVyc2lvbj0x77yJ44CCDQogKiBtYXBzIOWcqCBHMS0xIOmYtuauteS4uuepuuaVsOe7hO+8iOWcsOWbvuWvvOWFpeWcqOWQjue7remYtuauteWhq+WFhe+8ieOAgg0KICovDQpwdWJsaWMgZmluYWwgY2xhc3MgTWFuaWZlc3Qgew0KICAgIHByaXZhdGUgTWFuaWZlc3QoKSB7DQogICAgfQ0KDQogICAgLyoqIOW9k+WJjeaXtumXtOeahCBJU08tODYwMe+8iOW4puacrOWcsOaXtuWMuuWBj+enu++8jOeyvuehruWIsOenku+8ie+8jOS+i+WmgiAiMjAyNi0xMi0yNVQyMzoxMDowMCswODowMCLjgIIgKi8NCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBub3dJc28oKSB7DQogICAgICAgIHJldHVybiBPZmZzZXREYXRlVGltZS5ub3coKS50cnVuY2F0ZWRUbyhDaHJvbm9Vbml0LlNFQ09ORFMpLmZvcm1hdChEYXRlVGltZUZvcm1hdHRlci5JU09fT0ZGU0VUX0RBVEVfVElNRSk7DQogICAgfQ0KDQogICAgLyoqIOaehOW7uiBtYW5pZmVzdCBKU09OIOaWh+acrO+8iOS4jeWGmeebmO+8ieOAgnNoYTI1NiDkuLogbnVsbCDml7bkuI3lhpkgc2hhMjU2IOWtl+auteOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHRvSnNvbihVc3VtQ2NpIGNjaSwgU3RyaW5nIHNoYTI1NiwgU3RyaW5nIGltcG9ydGVkQXQpIHsNCiAgICAgICAgSnNvbi5Xcml0ZXIgdyA9IEpzb24ud3JpdGVyKCk7DQogICAgICAgIHcuYmVnaW5PYmplY3QoKTsNCiAgICAgICAgdy5uYW1lKCJtYW5pZmVzdFZlcnNpb24iKS52YWx1ZShVc3VtQ2NpLk1BTklGRVNUX1ZFUlNJT04pOw0KICAgICAgICB3Lm5hbWUoImltcG9ydGVyVmVyc2lvbiIpLnZhbHVlKFVzdW1DY2kuSU1QT1JURVJfVkVSU0lPTik7DQogICAgICAgIHcubmFtZSgiY2FjaGVWZXJzaW9uIikudmFsdWUoVXN1bUNjaS5DQUNIRV9WRVJTSU9OKTsNCiAgICAgICAgdy5uYW1lKCJwcm9kdWN0Q29kZSIpLnZhbHVlKGNjaS5uY2NoKCkucHJvZHVjdENvZGUoKSk7DQogICAgICAgIHcubmFtZSgidGl0bGVJZCIpLnZhbHVlKGNjaS5uY2NoKCkudGl0bGVJZCgpKTsNCiAgICAgICAgdy5uYW1lKCJzb3VyY2UiKS5iZWdpbk9iamVjdCgpOw0KICAgICAgICB3Lm5hbWUoInNpemUiKS52YWx1ZShjY2kuc2l6ZSgpKTsNCiAgICAgICAgaWYgKHNoYTI1NiAhPSBudWxsKSB7DQogICAgICAgICAgICB3Lm5hbWUoInNoYTI1NiIpLnZhbHVlKHNoYTI1Nik7DQogICAgICAgIH0NCiAgICAgICAgdy5lbmRPYmplY3QoKTsNCiAgICAgICAgdy5uYW1lKCJpbXBvcnRlZEF0IikudmFsdWUoaW1wb3J0ZWRBdCk7DQogICAgICAgIHcubmFtZSgibWFwcyIpLmJlZ2luQXJyYXkoKTsNCiAgICAgICAgdy5lbmRBcnJheSgpOw0KICAgICAgICB3LmVuZE9iamVjdCgpOw0KICAgICAgICByZXR1cm4gdy5maW5pc2goKTsNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDlhpnlh7ogbWFuaWZlc3QuanNvbiDliLAgb3V0RGly77yI55uu5b2V5LiN5a2Y5Zyo5YiZ5Yib5bu677yJ44CC6Iul5bey5pyJIG1hbmlmZXN0Lmpzb24g5LiU54mI5pys5LiN5YW85a655Lya6KKr6KaG55uWDQogICAgICog77yIQURSLTAwM++8muS4jeivhuWIq+eJiOacrOaXtumHjeW7uue8k+WtmO+8ieOAgui/lOWbnuWGmeWHuueahCBtYW5pZmVzdCDot6/lvoTjgIINCiAgICAgKi8NCiAgICBwdWJsaWMgc3RhdGljIFBhdGggd3JpdGUoVXN1bUNjaSBjY2ksIFBhdGggb3V0RGlyLCBib29sZWFuIHdpdGhTaGEyNTYpIHRocm93cyBJT0V4Y2VwdGlvbiB7DQogICAgICAgIGlmIChGaWxlcy5leGlzdHMob3V0RGlyKSAmJiAhRmlsZXMuaXNEaXJlY3Rvcnkob3V0RGlyKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCLnvJPlrZjovpPlh7rot6/lvoTlt7LlrZjlnKjkuJTkuI3mmK/nm67lvZXvvJoiICsgb3V0RGlyKTsNCiAgICAgICAgfQ0KICAgICAgICBGaWxlcy5jcmVhdGVEaXJlY3RvcmllcyhvdXREaXIpOw0KICAgICAgICBTdHJpbmcgc2hhID0gd2l0aFNoYTI1NiA/IHNoYTI1NihjY2kucGF0aCgpKSA6IG51bGw7DQogICAgICAgIFN0cmluZyBqc29uID0gdG9Kc29uKGNjaSwgc2hhLCBub3dJc28oKSk7DQogICAgICAgIFBhdGggdGFyZ2V0ID0gb3V0RGlyLnJlc29sdmUoIm1hbmlmZXN0Lmpzb24iKTsNCiAgICAgICAgUGF0aCB0bXAgPSBvdXREaXIucmVzb2x2ZSgibWFuaWZlc3QuanNvbi50bXAiKTsNCiAgICAgICAgRmlsZXMud3JpdGVTdHJpbmcodG1wLCBqc29uLCBTdGFuZGFyZENoYXJzZXRzLlVURl84KTsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIEZpbGVzLm1vdmUodG1wLCB0YXJnZXQsIFN0YW5kYXJkQ29weU9wdGlvbi5SRVBMQUNFX0VYSVNUSU5HLCBTdGFuZGFyZENvcHlPcHRpb24uQVRPTUlDX01PVkUpOw0KICAgICAgICB9IGNhdGNoIChJT0V4Y2VwdGlvbiBhdG9taWNVbnN1cHBvcnRlZCkgew0KICAgICAgICAgICAgRmlsZXMubW92ZSh0bXAsIHRhcmdldCwgU3RhbmRhcmRDb3B5T3B0aW9uLlJFUExBQ0VfRVhJU1RJTkcpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiB0YXJnZXQ7DQogICAgfQ0KDQogICAgLyoqIOa1geW8j+iuoeeul+aWh+S7tiBTSEEtMjU277yIMSBNaUIg57yT5Yay77yJ44CCICovDQogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgc2hhMjU2KFBhdGggZmlsZSkgdGhyb3dzIElPRXhjZXB0aW9uIHsNCiAgICAgICAgTWVzc2FnZURpZ2VzdCBtZDsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIG1kID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpOw0KICAgICAgICB9IGNhdGNoIChOb1N1Y2hBbGdvcml0aG1FeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCLlvZPliY0gSkRLIOS4jeaUr+aMgSBTSEEtMjU2IiwgZSk7DQogICAgICAgIH0NCiAgICAgICAgdHJ5IChJbnB1dFN0cmVhbSBpbiA9IEZpbGVzLm5ld0lucHV0U3RyZWFtKGZpbGUpKSB7DQogICAgICAgICAgICBieXRlW10gYnVmID0gbmV3IGJ5dGVbMSA8PCAyMF07DQogICAgICAgICAgICBpbnQgbjsNCiAgICAgICAgICAgIHdoaWxlICgobiA9IGluLnJlYWQoYnVmKSkgPiAwKSB7DQogICAgICAgICAgICAgICAgbWQudXBkYXRlKGJ1ZiwgMCwgbik7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIEJ5dGVzLmhleChtZC5kaWdlc3QoKSk7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.time.OffsetDateTime;
+import java.time.format.DateTimeFormatter;
+import java.time.temporal.ChronoUnit;
+
+/**
+ * 最小 manifest.json 的生成与写出（字段按 ADR-003，manifestVersion=1、cacheVersion=1）。
+ * maps 在 G1-1 阶段为空数组（地图导入在后续阶段填充）。
+ */
+public final class Manifest {
+    private Manifest() {
+    }
+
+    /** 当前时间的 ISO-8601（带本地时区偏移，精确到秒），例如 "2026-12-25T23:10:00+08:00"。 */
+    public static String nowIso() {
+        return OffsetDateTime.now().truncatedTo(ChronoUnit.SECONDS).format(DateTimeFormatter.ISO_OFFSET_DATE_TIME);
+    }
+
+    /** 构建 manifest JSON 文本（不写盘）。sha256 为 null 时不写 sha256 字段。 */
+    public static String toJson(UsumCci cci, String sha256, String importedAt) {
+        Json.Writer w = Json.writer();
+        w.beginObject();
+        w.name("manifestVersion").value(UsumCci.MANIFEST_VERSION);
+        w.name("importerVersion").value(UsumCci.IMPORTER_VERSION);
+        w.name("cacheVersion").value(UsumCci.CACHE_VERSION);
+        w.name("productCode").value(cci.ncch().productCode());
+        w.name("titleId").value(cci.ncch().titleId());
+        w.name("source").beginObject();
+        w.name("size").value(cci.size());
+        if (sha256 != null) {
+            w.name("sha256").value(sha256);
+        }
+        w.endObject();
+        w.name("importedAt").value(importedAt);
+        w.name("maps").beginArray();
+        w.endArray();
+        w.endObject();
+        return w.finish();
+    }
+
+    /**
+     * 写出 manifest.json 到 outDir（目录不存在则创建）。若已有 manifest.json 且版本不兼容会被覆盖
+     * （ADR-003：不识别版本时重建缓存）。返回写出的 manifest 路径。
+     */
+    public static Path write(UsumCci cci, Path outDir, boolean withSha256) throws IOException {
+        if (Files.exists(outDir) && !Files.isDirectory(outDir)) {
+            throw new IOException("缓存输出路径已存在且不是目录：" + outDir);
+        }
+        Files.createDirectories(outDir);
+        String sha = withSha256 ? sha256(cci.path()) : null;
+        String json = toJson(cci, sha, nowIso());
+        Path target = outDir.resolve("manifest.json");
+        Path tmp = outDir.resolve("manifest.json.tmp");
+        Files.writeString(tmp, json, StandardCharsets.UTF_8);
+        try {
+            Files.move(tmp, target, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+        } catch (IOException atomicUnsupported) {
+            Files.move(tmp, target, StandardCopyOption.REPLACE_EXISTING);
+        }
+        return target;
+    }
+
+    /** 流式计算文件 SHA-256（1 MiB 缓冲）。 */
+    public static String sha256(Path file) throws IOException {
+        MessageDigest md;
+        try {
+            md = MessageDigest.getInstance("SHA-256");
+        } catch (NoSuchAlgorithmException e) {
+            throw new IOException("当前 JDK 不支持 SHA-256", e);
+        }
+        try (InputStream in = Files.newInputStream(file)) {
+            byte[] buf = new byte[1 << 20];
+            int n;
+            while ((n = in.read(buf)) > 0) {
+                md.update(buf, 0, n);
+            }
+        }
+        return Bytes.hex(md.digest());
+    }
+}

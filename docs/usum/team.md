@@ -1,1 +1,66 @@
-IyDlm6LpmJ8gcG9rZW1vbndvcmxkLXYyIMK3IOinkuiJsuOAgeaJgOacieadg+S4jiBHMSDliIblt6UNCg0K5L6d5o2uIGBkb2NzL3Byb2plY3QtcGxhbi12My5tZGAgwqc444CC5Y+v5LiA5Lq65aSa6IGM77yb5paH5Lu25Yay56qB5Lul5omA5pyJ5p2D5Li65YeG44CC5YWx5Lqr5paH5Lu277yIYHByb2plY3QuZ29kb3Rg44CBYHByb3RvY29sL2DjgIHop4TliJLjgIHkvp3otZbniYjmnKzvvInnlLEgKipMZWFkIC8g5p625p6EKirlkIjlubbjgIINCg0KIyMg6KeS6Imy5LiO54us5Y2gL+S4u+WGmei3r+W+hA0KDQp8IOinkuiJsiB8IOS4u+imgeiBjOi0oyB8IOeLrOWNoC/kuLvlhpnot6/lvoQgfA0KfC0tLXwtLS18LS0tfA0KfCAqKkxlYWQgLyDmnrbmnoQqKiB8IOiMg+WbtOaOp+WItuOAgeWNj+iuruS4jiBBRFLjgIHpm4bmiJDjgIHmnIDnu4jpqozmlLbjgIHpmLbmrrXlj5HluIMgfCBgZG9jcy91c3VtL2DjgIFgcHJvdG9jb2wvYOOAgWBkb2NzL3Byb2plY3QtcGxhbi12My5tZGDjgIHmoLkgYFJFQURNRS5tZGDjgIFgQ0hBTkdFTE9HLm1kYOOAgWBwcm9qZWN0LmdvZG90YOOAgWAuZ2l0aWdub3JlYCB8DQp8ICoqQ2xpZW50LVdvcmxkKiogfCBHb2RvdCAyLjVEIOebuOacuuOAgeWcsOWbvuWKoOi9veOAgeeisOaSni/ooYzotbDjgIHpga7mjKHjgIHop4bop4kgfCBgc2NyaXB0cy91c3VtL2DjgIFgc2NlbmVzL3VzdW0vYOOAgWBzaGFkZXJzL3VzdW0vYCB8DQp8ICoqQ2xpZW50LU5ldCoqIHwgV2ViU29ja2V0IOWuouaIt+err+OAgeeZu+W9leOAgUhVROOAgeaImOaWlyBVSeOAgeS6i+S7tuaSreaUviB8IGBzY3JpcHRzL25ldC9g44CBYHNjcmlwdHMvYmF0dGxlL2DjgIFgc2NyaXB0cy91aS9g44CBYHNjZW5lcy91aS9gIHwNCnwgKipJbXBvcnRlcioqIHwgSmF2YSBgdXN1bS1jb3JlYOOAgUNMSeOAgUFuZHJvaWQgQUFS44CBU0FG44CB57yT5a2YIHwgYGltcG9ydGVyLWphdmEvYOOAgWB0b29scy91c3VtL2AgfA0KfCAqKldvcmxkLUNvbnZlcnQqKiB8IEJHL0JDSC9QQyDihpIgZ2xURuOAgei0tOWbvuOAgeeisOaSni93YWxrYWJsZeOAgeWcsOWbviBtZXRhIHwgYGltcG9ydGVyLWphdmEvYCDovazmjaLlrZDmqKHlnZfjgIFgdG9vbHMvdXN1bS9g77yI5LiOIEltcG9ydGVyIOWFseeUqOmcgOWNj+iwg++8iSB8DQp8ICoqU2VydmVyKiogfCBKYXZhIOacjeWKoeerr+OAgVNRTGl0ZeOAgeaIv+mXtC/lkIzmraUv5a2Y5qGj44CBc2lkZWNhciDov5vnqIvnrqHnkIYgfCBgc2VydmVyL2AgfA0KfCAqKkJhdHRsZSoqIHwgU2hvd2Rvd24gR2VuNyBzaWRlY2Fy44CB5LqL5Lu25b2S5LiA5YyW44CB5pWw5o2u5pig5bCE44CB5oiY5paX5rWL6K+V5ZCR6YePIHwgYHNob3dkb3duLXNpZGVjYXIvYOOAgWBkb2NzL3VzdW0vYmF0dGxlL2AgfA0KfCAqKlFBIC8gSW50ZWdyYXRpb24qKiB8IOWbnuW9kuOAgemqjOaUtuivgeaNruOAgeaAp+iDveiusOW9leOAgeaehOW7uuWkjeeOsCB8IGB0ZXN0cy91c3VtL2DjgIFgZG9jcy91c3VtL3FhL2AgfA0KDQojIyBHMSDliIblt6XvvIjlvZPliY3vvIkNCg0KfCDku7vliqEgfCBPd25lciB8IOS6pOS7mCB8IOWGmeWFpeiMg+WbtO+8iOaXoOmHjeWPoO+8iSB8IOS+nei1liB8DQp8LS0tfC0tLXwtLS18LS0tfC0tLXwNCnwgKipHMS0xIOWvvOWFpeWZqOaguOW/gyoqIHwgSW1wb3J0ZXIgfCBKYXZhIOivu+WPliBOQ1NEL05DQ0gvUm9tRlMvR0FSQy9MWjEx77ybQ0xJIOWPr+e7n+iuoS/mjInot6/lvoTop6Plh7rmnaHnm67vvJvlkIjmiJDlrZfoioLljZXmtYvvvJvnnJ/lrp4gQ0NJIOmbhuaIkOa1i+ivle+8iOagh+iusCBgcmVxdWlyZXMtbG9jYWwtcm9tYO+8jOWPr+i3s+i/h++8iSB8IGBpbXBvcnRlci1qYXZhL2DvvIhgdXN1bS1jb3JlYOOAgWBjbGlg44CBYGJ1aWxkLnBzMWDjgIFSRUFETUXvvIkgfCBHMC00IHwNCnwgKipHMS0yIEJHL0JDSCDihpIgZ2xURiBzcGlrZSoqIHwgV29ybGQtQ29udmVydCB8IOeUqCBHMS0xIOino+WHuiAxIOW8oCBgYS8wLzgvNmAg5YCZ6YCJ5Zyw5Zu+5p2h55uu77yIQkfvvInvvIzovpPlh7ogYHNjZW5lLmdsYmAgKyDotLTlm74gKyBgY29udmVyc2lvbi1yZXBvcnQuanNvbmDvvJvorrDlvZXlt6Xlhbcv54mI5pysL+WRveS7pC/lpLHotKXpobnvvJvmjqLntKIgQkNIIOaooeWei+i9rOaNoiB8IGB0b29scy91c3VtL2DvvIjnoJTnqbbohJrmnKzvvInjgIFgaW1wb3J0ZXItamF2YS9zcmMvLi4uL2NvbnZlcnQvYO+8iOi9rOaNouWtkOaooeWdl++8jOmcgOS4jiBJbXBvcnRlciDljY/osIPmlofku7bovrnnlYzvvIkgfCBHMS0xIHwNCnwgKipHMS0zIEdvZG90IDIuNUQg5Zy65pmvKiogfCBDbGllbnQtV29ybGQgfCBgc2NlbmVzL3VzdW0vdXN1bV90ZXN0LnRzY25g77ya5Zu65a6a5L+v6KeG6YCP6KeG55u45py677yIeWF3IDQ1wrAvcGl0Y2ggNDDCsC9GT1YgMzDCsOOAgee8qeaUviAyNOKAkzQwwrAg5oiW6Led56a757yp5pS+77yJ44CB6IO25ZuK5Y2g5L2N546p5a6244CBV0FTRC/miYvmn4TooYzotbDjgIHlnaHluqYv5Y+w6Zi244CB5rC05Z+f6Zi75oyh44CB6YGu5oyhL+mAj+aYjuaIliBjdXRhd2F544CBMSBOUEMg5Y2g5L2NICsgMSDop6blj5Hngrkv5Y2g5L2N5a+56K+d77ybYHRlc3RzL3VzdW0vYCDlhpLng58gfCBgc2NyaXB0cy91c3VtL2DjgIFgc2NlbmVzL3VzdW0vYOOAgWBzaGFkZXJzL3VzdW0vYOOAgWB0ZXN0cy91c3VtL3VzdW1fKi5nZGDvvIjkuI4gUUEg5Y2P6LCD77yJIHwg5Y+v5YWI55So5Y2g5L2NIGdsVEYg5byA5bel77ybZ2xURiDmjqXlhaXkvp3otZYgRzEtMiB8DQp8ICoqRzEtNCDlj4zlm77pooTliqDovb0v6L2s5Zy6KiogfCBDbGllbnQtV29ybGQgfCDlkIzlm77lhoXpg6jkuI3liIflnLrmma/vvJvkuKTlvKDlnLDlm77nvJPlrZjlrZjlnKjml7blkI7lj7DpooTliqDovb3vvIzov5vov57mjqXngrkgMC414oCTMXMg5reh5YWlL+mVnOWktOaOqOenu++8jOS4jem7keWxj++8m+i3qOWbvuWQjuWHuueUn+eCueato+ehru+8iOWPr+WFiOeUqOWQjOS4gOWcsOWbvuS4pOS4quWFpeWPo+mqjOivgeacuuWItu+8iSB8IOWQjOS4iu+8iGBzY3JpcHRzL3VzdW0vYOOAgWBzY2VuZXMvdXN1bS9g77yJIHwgRzEtMyB8DQp8ICoqRzEtNSBHMSDpqozmlLYvUUEqKiB8IFFBIHwg6aqM5pS25oql5ZGK44CB5ZG95Luk44CB5pel5b+X44CB5oCn6IO96K+75pWw77yIMTA4MHAvNjBmcHMg55uu5qCHIHZzIOWunua1i+WBj+W3ru+8ieOAgeemgeatouaPkOS6pOajgOafpSB8IGB0ZXN0cy91c3VtL2DvvIjmlrDlop7vvInjgIFgZG9jcy91c3VtL3FhL2AgfCDku6XkuIrlhajpg6ggfA0KDQojIyMg5bm26KGM562W55WlDQoNCi0gRzEtMSDkuI4gRzEtMyDlj68qKueri+WNs+W5tuihjCoq77yI5LqS5LiN5L6d6LWW77yJ77yMRzEtMiDlhYjlgZrmoLzlvI/osIPnoJTkuI7op6PmnpDljp/lnovjgIHlnKggRzEtMSDlj6/op6Plh7rmnaHnm67lkI7mjqXnnJ/lrp7mlbDmja7vvJtHMS00IOaOpSBHMS0z44CCDQotIOaWh+S7tui+ueeVjO+8mmBpbXBvcnRlci1qYXZhL2Ag55SxIEltcG9ydGVyIOS4u+WGme+8m1dvcmxkLUNvbnZlcnQg6Iul6ZyA6KaBIEphdmEg6L2s5o2i5YyF77yM5pS+IGBpbXBvcnRlci1qYXZhL3VzdW0tY29yZS9zcmMvbWFpbi9qYXZhLy4uLi9jb252ZXJ0L2Ag5bm25Zyo57uE5YaF5YWI57qm5a6a55uu5b2V77yM6YG/5YWN5LiOIEltcG9ydGVyIOWcqOWQjOS4gOaWh+S7tuS4iuWGsueqgeOAgg0KLSBHb2RvdCDkvqcgYHByb2plY3QuZ29kb3RgIOeahCBtYWluX3NjZW5lIOaUueWKqOeUsSBMZWFkIOaJp+ihjO+8m2B0ZXN0cy91c3VtL2Ag5b2SIFFB77yM5L2GIEcxLTMg5YaS54Of5rWL6K+V5Y+v5YWI55SxIENsaWVudC1Xb3JsZCDlhpkgYHRlc3RzL3VzdW0vdXN1bV93b3JsZF9zbW9rZS5nZGDvvIxRQSDlj6ror7vlvJXnlKjjgIINCg0KIyMg5bel5L2c6KeE5YiZ77yI5YWo6Zi25q6177yJDQoNCjEuICoq5paH5qGj5YWI6KGMKirvvJrmjqXlj6PjgIHljY/orq7jgIHnvJPlrZjmoLzlvI/jgIHlnLDlm74gbWV0YSDlhYjlnKggYGRvY3MvdXN1bS9gIC8gYHByb3RvY29sL2Ag5YaZ5riF77yM5YaN5YaZ5a6e546w77yb5Y+Y5pu06LWwIEFEUiDmiJbljY/orq7lj5jmm7TorrDlvZXjgIINCjIuICoq5YWI5aWR57qm5ZCO5bm26KGMKirvvJrot6jmqKHlnZflt6XkvZzlhYjnoa7orqTovpPlhaUv6L6T5Ye6L+mqjOaUtuWRveS7pO+8m+aXoOmqjOaUtuagh+WHhuS4jeWIhua0vuOAgg0KMy4gKirlsI/mraXlkIjlubYqKu+8muWIhuaUryBgZmVhdC88YXJlYT4tPHRvcGljPmDjgIFgZml4Ly4uLmDjgIFgc3Bpa2UvLi4uYO+8m+avj+S4qiBQUiDlj6rlgZrkuIDku7bkuovvvIzpmYTmtYvor5Xlkb3ku6TkuI7nu5PmnpzjgIINCjQuICoq5LiN6Leo5omA5pyJ5p2D5pS55paH5Lu2KirvvJrpnIDopoHmlLnliKvkurrot6/lvoTlhYjpgJrnn6Ugb3duZXLvvJvlhbHkuqvmlofku7bnlLEgTGVhZCDlkIjlubbjgIINCjUuICoq5Luj56CB6K+E5a6hKirvvJrlrp7njrDogIXkuI3og73oh6rmibnvvIjlhbPplK7ot6/lvoTvvJpST00g6Kej5p6Q44CB5Y2P6K6u44CB5oiY5paX44CB5a2Y5qGj6Iez5bCR5LiA5ZCN5YW25LuW5oiQ5ZGYIHJldmlld++8m+acrOi9rueUsSBMZWFkIOWkjeaguO+8ieOAgg0KNi4gKiror4Hmja7kvJjlhYgqKu+8mue7k+iuuumZhOWRveS7pOOAgeaXpeW/l+OAgeaIquWbvuOAgei9rOaNouaKpeWRiu+8m+S4jeWGmeOAjOW6lOivpeiDvei3keOAjeOAgg0KNy4gKirml7bpl7Tnm5IqKu+8mkJHL0JDSCDovazmjaLmiJYgU2hvd2Rvd24g5o6l5YWl6L+e57utIDMg5Liq5bel5L2c5pel5peg6L+b5bGVIOKGkiDljYfnuqfnu5kgTGVhZCDorqjorrrmm7/ku6PmlrnmoYjjgIINCjguICoq5LiN5rGh5p+T5LuT5bqTKirvvJrmj5DkuqTliY0gYGdpdCBzdGF0dXNg77ybUk9NL2tleXMv5o+Q5Y+W54mp5Ye6546w56uL5Y2z56e76Zmk44CCDQo5LiAqKuS4jeWIoOaXp+aIkOaenCoq77yabGVnYWN5IOWPquW9kuaho+S4jeaUueWOhuWPsu+8m+WIoOWkp+aWh+S7tuWJjeehruiupOaXoOW8leeUqOOAgg0KDQojIyDku7vliqHljaHmqKHmnb8NCg0KLSAqKuebruaghyoq77ya5LiA5Y+l6K+d5Y+v6aqM5pS255qE57uT5p6c44CCDQotICoq6L6T5YWlL+WJjee9rioq77ya5L6d6LWW55qE5paH5qGj44CBUk9NIOadoeebruOAgeaOpeWPo+OAgg0KLSAqKuS6pOS7mOeJqSoq77ya5paH5Lu2L+WRveS7pC/miqXlkYrjgIINCi0gKirpqozmlLbmoIflh4YqKu+8muWPr+ajgOafpeadoeebru+8iDPigJM2IOadoe+8ieOAgg0KLSAqKumqjOivgeWRveS7pCoq77ya5a6e6ZmF5Y+v5omn6KGM5ZG95Luk5Y+K6aKE5pyf57uT5p6c44CCDQotICoq6IyD5Zu05aSWKirvvJrmmI7noa7kuI3lgZrku4DkuYjjgIINCi0gKirpo47pmakv5pyq55+lKirvvJrpnIAgTGVhZCDlhrPnrZbnmoTkuovpobnjgIINCg0KIyMgRGVmaW5pdGlvbiBvZiBEb25lDQoNCi0g5Luj56CB5Y+v5p6E5bu677yM5pei5pyJ5rWL6K+V5LuN6YCa6L+H77yb5paw5aKeL+S/ruaUueihjOS4uuaciea1i+ivleaIluWPr+WkjeeOsOajgOafpeOAgg0KLSDlr7nlupTmlofmoaPjgIFBRFLjgIHljY/orq4gc2NoZW1hIOW3suabtOaWsOOAgg0KLSDml6AgUk9NL2tleXMv5a6Y5pa557Sg5p2Q6L+b5YWl5LuT5bqT5oiW5p6E5bu65Lqn54mp44CCDQotIOi/kOihjC/mgKfog70v5bey55+l6ZmQ5Yi25YaZ6L+b5oql5ZGK77yb5pyq5a6M5oiQ6aG55pyJ5piO56Gu5ZCO57ut5Lu75Yqh44CCDQoNCiMjIOacrOi9ruaJp+ihjOiusOW9le+8iEcwIOKGkiBHMe+8iQ0KDQotIEcw77yaTGVhZCDlrozmiJDvvIjlhrvnu5Mv6L+B56e7L+mqqOaeti/mlofmoaMv5Y2P6K6uL+Wfuue6v++8ieOAgg0KLSBHMe+8mueUsSBMZWFkIOaLhuWIhuW5tuWnlOa0vueLrOeri+WtkOS7o+eQhu+8iEltcG9ydGVy44CBV29ybGQtQ29udmVydOOAgUNsaWVudC1Xb3JsZO+8ie+8jOe7k+aenOeUsSBMZWFkIOmbhuaIkOOAgeWkjea1i+OAgeaPkOS6pO+8m0cxIOe7k+adn+WBmuS4gOasoemYtuauteaOqOmAge+8iOiLpeS7k+W6k+WPr+eUqO+8ieOAgg0K
+# 团队 pokemonworld-v2 · 角色、所有权与 G1 分工
+
+依据 `docs/project-plan-v3.md` §8。可一人多职；文件冲突以所有权为准。共享文件（`project.godot`、`protocol/`、规划、依赖版本）由 **Lead / 架构**合并。
+
+## 角色与独占/主写路径
+
+| 角色 | 主要职责 | 独占/主写路径 |
+|---|---|---|
+| **Lead / 架构** | 范围控制、协议与 ADR、集成、最终验收、阶段发布 | `docs/usum/`、`protocol/`、`docs/project-plan-v3.md`、根 `README.md`、`CHANGELOG.md`、`project.godot`、`.gitignore` |
+| **Client-World** | Godot 2.5D 相机、地图加载、碰撞/行走、遮挡、视觉 | `scripts/usum/`、`scenes/usum/`、`shaders/usum/` |
+| **Client-Net** | WebSocket 客户端、登录、HUD、战斗 UI、事件播放 | `scripts/net/`、`scripts/battle/`、`scripts/ui/`、`scenes/ui/` |
+| **Importer** | Java `usum-core`、CLI、Android AAR、SAF、缓存 | `importer-java/`、`tools/usum/` |
+| **World-Convert** | BG/BCH/PC → glTF、贴图、碰撞/walkable、地图 meta | `importer-java/` 转换子模块、`tools/usum/`（与 Importer 共用需协调） |
+| **Server** | Java 服务端、SQLite、房间/同步/存档、sidecar 进程管理 | `server/` |
+| **Battle** | Showdown Gen7 sidecar、事件归一化、数据映射、战斗测试向量 | `showdown-sidecar/`、`docs/usum/battle/` |
+| **QA / Integration** | 回归、验收证据、性能记录、构建复现 | `tests/usum/`、`docs/usum/qa/` |
+
+## G1 分工（当前）
+
+| 任务 | Owner | 交付 | 写入范围（无重叠） | 依赖 |
+|---|---|---|---|---|
+| **G1-1 导入器核心** | Importer | Java 读取 NCSD/NCCH/RomFS/GARC/LZ11；CLI 可统计/按路径解出条目；合成字节单测；真实 CCI 集成测试（标记 `requires-local-rom`，可跳过） | `importer-java/`（`usum-core`、`cli`、`build.ps1`、README） | G0-4 |
+| **G1-2 BG/BCH → glTF spike** | World-Convert | 用 G1-1 解出 1 张 `a/0/8/6` 候选地图条目（BG），输出 `scene.glb` + 贴图 + `conversion-report.json`；记录工具/版本/命令/失败项；探索 BCH 模型转换 | `tools/usum/`（研究脚本）、`importer-java/src/.../convert/`（转换子模块，需与 Importer 协调文件边界） | G1-1 |
+| **G1-3 Godot 2.5D 场景** | Client-World | `scenes/usum/usum_test.tscn`：固定俯视透视相机（yaw 45°/pitch 40°/FOV 30°、缩放 24–40° 或距离缩放）、胶囊占位玩家、WASD/手柄行走、坡度/台阶、水域阻挡、遮挡/透明或 cutaway、1 NPC 占位 + 1 触发点/占位对话；`tests/usum/` 冒烟 | `scripts/usum/`、`scenes/usum/`、`shaders/usum/`、`tests/usum/usum_*.gd`（与 QA 协调） | 可先用占位 glTF 开工；glTF 接入依赖 G1-2 |
+| **G1-4 双图预加载/转场** | Client-World | 同图内部不切场景；两张地图缓存存在时后台预加载，进连接点 0.5–1s 淡入/镜头推移，不黑屏；跨图后出生点正确（可先用同一地图两个入口验证机制） | 同上（`scripts/usum/`、`scenes/usum/`） | G1-3 |
+| **G1-5 G1 验收/QA** | QA | 验收报告、命令、日志、性能读数（1080p/60fps 目标 vs 实测偏差）、禁止提交检查 | `tests/usum/`（新增）、`docs/usum/qa/` | 以上全部 |
+
+### 并行策略
+
+- G1-1 与 G1-3 可**立即并行**（互不依赖），G1-2 先做格式调研与解析原型、在 G1-1 可解出条目后接真实数据；G1-4 接 G1-3。
+- 文件边界：`importer-java/` 由 Importer 主写；World-Convert 若需要 Java 转换包，放 `importer-java/usum-core/src/main/java/.../convert/` 并在组内先约定目录，避免与 Importer 在同一文件上冲突。
+- Godot 侧 `project.godot` 的 main_scene 改动由 Lead 执行；`tests/usum/` 归 QA，但 G1-3 冒烟测试可先由 Client-World 写 `tests/usum/usum_world_smoke.gd`，QA 只读引用。
+
+## 工作规则（全阶段）
+
+1. **文档先行**：接口、协议、缓存格式、地图 meta 先在 `docs/usum/` / `protocol/` 写清，再写实现；变更走 ADR 或协议变更记录。
+2. **先契约后并行**：跨模块工作先确认输入/输出/验收命令；无验收标准不分派。
+3. **小步合并**：分支 `feat/<area>-<topic>`、`fix/...`、`spike/...`；每个 PR 只做一件事，附测试命令与结果。
+4. **不跨所有权改文件**：需要改别人路径先通知 owner；共享文件由 Lead 合并。
+5. **代码评审**：实现者不能自批（关键路径：ROM 解析、协议、战斗、存档至少一名其他成员 review；本轮由 Lead 复核）。
+6. **证据优先**：结论附命令、日志、截图、转换报告；不写「应该能跑」。
+7. **时间盒**：BG/BCH 转换或 Showdown 接入连续 3 个工作日无进展 → 升级给 Lead 讨论替代方案。
+8. **不污染仓库**：提交前 `git status`；ROM/keys/提取物出现立即移除。
+9. **不删旧成果**：legacy 只归档不改历史；删大文件前确认无引用。
+
+## 任务卡模板
+
+- **目标**：一句话可验收的结果。
+- **输入/前置**：依赖的文档、ROM 条目、接口。
+- **交付物**：文件/命令/报告。
+- **验收标准**：可检查条目（3–6 条）。
+- **验证命令**：实际可执行命令及预期结果。
+- **范围外**：明确不做什么。
+- **风险/未知**：需 Lead 决策的事项。
+
+## Definition of Done
+
+- 代码可构建，既有测试仍通过；新增/修改行为有测试或可复现检查。
+- 对应文档、ADR、协议 schema 已更新。
+- 无 ROM/keys/官方素材进入仓库或构建产物。
+- 运行/性能/已知限制写进报告；未完成项有明确后续任务。
+
+## 本轮执行记录（G0 → G1）
+
+- G0：Lead 完成（冻结/迁移/骨架/文档/协议/基线）。
+- G1：由 Lead 拆分并委派独立子代理（Importer、World-Convert、Client-World），结果由 Lead 集成、复测、提交；G1 结束做一次阶段推送（若仓库可用）。

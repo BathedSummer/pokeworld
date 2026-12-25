@@ -1,1 +1,150 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOw0KaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZXM7DQppbXBvcnQgamF2YS5uaW8uZmlsZS5QYXRoOw0KaW1wb3J0IGphdmEudXRpbC5MaXN0Ow0KaW1wb3J0IGphdmEudXRpbC5NYXA7DQoNCmltcG9ydCBzdGF0aWMgcG9rZXdvcmxkLnVzdW0uY29yZS5UZXN0UnVubmVyLmFzc2VydENvbnRhaW5zOw0KaW1wb3J0IHN0YXRpYyBwb2tld29ybGQudXN1bS5jb3JlLlRlc3RSdW5uZXIuYXNzZXJ0RXF1YWxzOw0KaW1wb3J0IHN0YXRpYyBwb2tld29ybGQudXN1bS5jb3JlLlRlc3RSdW5uZXIuYXNzZXJ0RmFsc2U7DQppbXBvcnQgc3RhdGljIHBva2V3b3JsZC51c3VtLmNvcmUuVGVzdFJ1bm5lci5hc3NlcnRUaHJvd3M7DQppbXBvcnQgc3RhdGljIHBva2V3b3JsZC51c3VtLmNvcmUuVGVzdFJ1bm5lci5hc3NlcnRUcnVlOw0KaW1wb3J0IHN0YXRpYyBwb2tld29ybGQudXN1bS5jb3JlLlRlc3RTdXBwb3J0LmJ5dGVzOw0KDQovKiog5bel5YW357G744CBSlNPTiDlvoDov5TjgIHplJnor6/ot6/lvoTkuI7mlofku7blrZfoioLmupDjgIIgKi8NCmZpbmFsIGNsYXNzIEVycm9yc1Rlc3Qgew0KICAgIHByaXZhdGUgRXJyb3JzVGVzdCgpIHsNCiAgICB9DQoNCiAgICBzdGF0aWMgdm9pZCBydW4oVGVzdFJ1bm5lciByKSB7DQogICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigiW0Vycm9yc1Rlc3RdIik7DQoNCiAgICAgICAgci50ZXN0KCJCeXRlc++8mnUxNi91MzIvdTY0IOWwj+err+ivu+WGmeW+gOi/lCIsICgpIC0+IHsNCiAgICAgICAgICAgIGJ5dGVbXSBiID0gbmV3IGJ5dGVbMTZdOw0KICAgICAgICAgICAgQnl0ZXMucHV0VTE2bGUoYiwgMCwgMHgxMjM0KTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKGIsIDIsIDB4ODlBQkNERUZMKTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFU2NGxlKGIsIDYsIDB4MDEyMzQ1Njc4OUFCQ0RFRkwpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDB4MTIzNCwgQnl0ZXMudTE2bGUoYiwgMCksICJ1MTZsZSIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDB4ODlBQkNERUZMLCBCeXRlcy51MzJsZShiLCAyKSwgInUzMmxlIik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMHgwMTIzNDU2Nzg5QUJDREVGTCwgQnl0ZXMudTY0bGUoYiwgNiksICJ1NjRsZSIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDB4MzQxMiwgQnl0ZXMudTE2YmUoYiwgMCksICJ1MTZiZe+8iOWkp+err+ivu+WPluWQjOS4gOWtl+iKgu+8iSIpOw0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIkJ5dGVz77yaaGV4IC8gYWxpZ25VcCAvIGFzY2lpIiwgKCkgLT4gew0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCIwMGZmMTAiLCBCeXRlcy5oZXgoYnl0ZXMoMCwgMHhGRiwgMHgxMCkpLCAiaGV4Iik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoIjAwMDQwMDAwMDAxQjUwMDAiLCBCeXRlcy5oZXhVNjQoMHgwMDA0MDAwMDAwMUI1MDAwTCksICJoZXhVNjQiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscygweDQwMEwsIEJ5dGVzLmFsaWduVXAoMHgyMDEsIDB4MjAwKSwgImFsaWduVXAg6L+b5L2N77yIMHgyMDEg4oaSIDB4NDAw77yJIik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMHgyMDBMLCBCeXRlcy5hbGlnblVwKDB4MjAwLCAweDIwMCksICJhbGlnblVwIOW3suWvuem9kCIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJBQkNEIiwgQnl0ZXMuYXNjaWkoVGVzdFN1cHBvcnQuYXNjaWkoIkFCQ0QiKSwgMCwgNCksICJhc2NpaSIpOw0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIkFycmF5Qnl0ZVNvdXJjZe+8muivu+WPluS4juWwj+err+WKqeaJi++8jOi2iueVjOaKmyBVc3VtRXhjZXB0aW9uIiwgKCkgLT4gew0KICAgICAgICAgICAgQXJyYXlCeXRlU291cmNlIHMgPSBuZXcgQXJyYXlCeXRlU291cmNlKGJ5dGVzKDEsIDIsIDMsIDQsIDUsIDYsIDcsIDgpKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscyg4LCBzLnNpemUoKSwgInNpemUiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscygweDA4MDcwNjA1MDQwMzAyMDFMLCBzLnJlYWRVNjRsZSgwKSwgInJlYWRVNjRsZSIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDB4MDMwMiwgcy5yZWFkVTE2bGUoMSksICJyZWFkVTE2bGUiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscyg1LCBzLnJlYWRVOCg0KSwgInJlYWRVOCIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDgsIHMucmVhZEZ1bGx5KDAsIDgpLmxlbmd0aCwgInJlYWRGdWxseShpbnQpIik7DQogICAgICAgICAgICBVc3VtRXhjZXB0aW9uIGUgPSBhc3NlcnRUaHJvd3MoVXN1bUV4Y2VwdGlvbi5jbGFzcywgKCkgLT4gcy5yZWFkVTMybGUoNiksICLotornlYzor7siKTsNCiAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGUuZ2V0TWVzc2FnZSgpLCAi6LaK55WMIiwgIumUmeivr+S/oeaBryIpOw0KICAgICAgICAgICAgYXNzZXJ0VGhyb3dzKFVzdW1FeGNlcHRpb24uY2xhc3MsICgpIC0+IHMucmVhZEZ1bGx5KC0xLCBuZXcgYnl0ZVsxXSwgMCwgMSksICLotJ/lgY/np7siKTsNCiAgICAgICAgICAgIGFzc2VydFRocm93cyhVc3VtRXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBuZXcgQXJyYXlCeXRlU291cmNlKGJ5dGVzKDEsIDIpLCAxLCA1KSwgIuaehOmAoOi2iueVjCIpOw0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIkZpbGVDaGFubmVsU291cmNl77ya5Y+q6K+75a6a5L2N6K+75Y+W44CB5aSn5bCP44CB6LaK55WM5LiO57y65aSx5paH5Lu2IiwgKCkgLT4gew0KICAgICAgICAgICAgUGF0aCB0bXAgPSBGaWxlcy5jcmVhdGVUZW1wRmlsZSgicG9rZXdvcmxkLXRlc3QtIiwgIi5iaW4iKTsNCiAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgRmlsZXMud3JpdGUodG1wLCBieXRlcygxMCwgMjAsIDMwLCA0MCwgNTApKTsNCiAgICAgICAgICAgICAgICB0cnkgKEZpbGVDaGFubmVsU291cmNlIHMgPSBuZXcgRmlsZUNoYW5uZWxTb3VyY2UodG1wKSkgew0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoNSwgcy5zaXplKCksICJzaXplIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygweDI4MUUxNDBBTCwgcy5yZWFkVTMybGUoMCksICJyZWFkVTMybGUiKTsNCiAgICAgICAgICAgICAgICAgICAgYnl0ZVtdIGRzdCA9IG5ldyBieXRlWzJdOw0KICAgICAgICAgICAgICAgICAgICBzLnJlYWRGdWxseSgzLCBkc3QsIDAsIDIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoNDAsIGRzdFswXSAmIDB4RkYsICJyZWFkRnVsbHlbMF0iKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDUwLCBkc3RbMV0gJiAweEZGLCAicmVhZEZ1bGx5WzFdIik7DQogICAgICAgICAgICAgICAgICAgIFVzdW1FeGNlcHRpb24gZSA9IGFzc2VydFRocm93cyhVc3VtRXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBzLnJlYWRGdWxseSg0LCBuZXcgYnl0ZVsyXSwgMCwgMiksICLotornlYwiKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0Q29udGFpbnMoZS5nZXRNZXNzYWdlKCksICLotornlYwiLCAi6ZSZ6K+v5L+h5oGvIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydFRocm93cyhVc3VtRXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBzLnJlYWRGdWxseSgtMSwgbmV3IGJ5dGVbMV0sIDAsIDEpLCAi6LSf5YGP56e7Iik7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyh0bXApOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgVXN1bUV4Y2VwdGlvbiBlID0gYXNzZXJ0VGhyb3dzKFVzdW1FeGNlcHRpb24uY2xhc3MsDQogICAgICAgICAgICAgICAgICAgICgpIC0+IG5ldyBGaWxlQ2hhbm5lbFNvdXJjZSh0bXAucmVzb2x2ZVNpYmxpbmcoInBva2V3b3JsZC10ZXN0LW1pc3NpbmctIiArIFN5c3RlbS5uYW5vVGltZSgpICsgIi5iaW4iKSksDQogICAgICAgICAgICAgICAgICAgICLnvLrlpLHmlofku7YiKTsNCiAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGUuZ2V0TWVzc2FnZSgpLCAi5peg5rOV5omT5byA5paH5Lu2IiwgIumUmeivr+S/oeaBryIpOw0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIkpzb24uV3JpdGVy77ya5bWM5aWX5a+56LGhL+aVsOe7hC/ovazkuYnvvIxKc29uUGFyc2VyIOWPr+ino+aekOWbnuadpSIsICgpIC0+IHsNCiAgICAgICAgICAgIEpzb24uV3JpdGVyIHcgPSBKc29uLndyaXRlcigpOw0KICAgICAgICAgICAgdy5iZWdpbk9iamVjdCgpOw0KICAgICAgICAgICAgdy5uYW1lKCJuYW1lIikudmFsdWUoImFcImJcXGNcblx05Lit5paHXHUwMDAxIik7DQogICAgICAgICAgICB3Lm5hbWUoIm51bSIpLnZhbHVlKDQyKTsNCiAgICAgICAgICAgIHcubmFtZSgibmVnIikudmFsdWUoLTcpOw0KICAgICAgICAgICAgdy5uYW1lKCJib29sIikudmFsdWUodHJ1ZSk7DQogICAgICAgICAgICB3Lm5hbWUoIm5pbCIpLm51bGxWYWx1ZSgpOw0KICAgICAgICAgICAgdy5uYW1lKCJhcnIiKS5iZWdpbkFycmF5KCkudmFsdWUoMSkudmFsdWUoIngiKS52YWx1ZShmYWxzZSkuZW5kQXJyYXkoKTsNCiAgICAgICAgICAgIHcubmFtZSgib2JqIikuYmVnaW5PYmplY3QoKS5uYW1lKCJrIikudmFsdWUoInYiKS5lbmRPYmplY3QoKTsNCiAgICAgICAgICAgIHcuZW5kT2JqZWN0KCk7DQogICAgICAgICAgICBTdHJpbmcgdGV4dCA9IHcuZmluaXNoKCk7DQogICAgICAgICAgICBPYmplY3QgcGFyc2VkID0gSnNvblBhcnNlci5wYXJzZSh0ZXh0KTsNCiAgICAgICAgICAgIGFzc2VydFRydWUocGFyc2VkIGluc3RhbmNlb2YgTWFwLCAi6aG25bGC5Li65a+56LGhIik7DQogICAgICAgICAgICBAU3VwcHJlc3NXYXJuaW5ncygidW5jaGVja2VkIikNCiAgICAgICAgICAgIE1hcDxTdHJpbmcsIE9iamVjdD4gbSA9IChNYXA8U3RyaW5nLCBPYmplY3Q+KSBwYXJzZWQ7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoImFcImJcXGNcblx05Lit5paHXHUwMDAxIiwgbS5nZXQoIm5hbWUiKSwgIuWtl+espuS4sui9rOS5ieW+gOi/lCIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDQyTCwgbS5nZXQoIm51bSIpLCAi5pW05pWwIik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoLTdMLCBtLmdldCgibmVnIiksICLotJ/mlbAiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhCb29sZWFuLlRSVUUsIG0uZ2V0KCJib29sIiksICLluIPlsJQiKTsNCiAgICAgICAgICAgIGFzc2VydFRydWUobS5jb250YWluc0tleSgibmlsIikgJiYgbS5nZXQoIm5pbCIpID09IG51bGwsICJudWxsIOWtl+auteS/neeVmSIpOw0KICAgICAgICAgICAgYXNzZXJ0VHJ1ZShtLmdldCgiYXJyIikgaW5zdGFuY2VvZiBMaXN0LCAi5pWw57uEIik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMywgKChMaXN0PD8+KSBtLmdldCgiYXJyIikpLnNpemUoKSwgIuaVsOe7hOmVv+W6piIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJ2IiwgKChNYXA8PywgPz4pIG0uZ2V0KCJvYmoiKSkuZ2V0KCJrIiksICLltYzlpZflr7nosaEiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscygiXCJhXFxcImJcIiIsIEpzb24ucXVvdGUoImFcImIiKSwgInF1b3RlIik7DQogICAgICAgIH0pOw0KDQogICAgICAgIHIudGVzdCgiSnNvblBhcnNlcu+8muaVsOWtly/mta7ngrkvbnVsbCDkuI7pnZ7ms5XovpPlhaXnmoQgRm9ybWF0RXhjZXB0aW9uIiwgKCkgLT4gew0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDMuNSwgSnNvblBhcnNlci5wYXJzZSgiMy41IiksICLmta7ngrkiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhudWxsLCBKc29uUGFyc2VyLnBhcnNlKCJudWxsIiksICJudWxsIik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoQm9vbGVhbi5GQUxTRSwgSnNvblBhcnNlci5wYXJzZSgiZmFsc2UiKSwgImZhbHNlIik7DQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMUwsIEpzb25QYXJzZXIucGFyc2UoIiAxICIpLCAi5bim56m655m955qE5pW05pWwIik7DQogICAgICAgICAgICBGb3JtYXRFeGNlcHRpb24gZTEgPSBhc3NlcnRUaHJvd3MoRm9ybWF0RXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBKc29uUGFyc2VyLnBhcnNlKCJ7IiksICLmnKrpl63lkIjlr7nosaEiKTsNCiAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGUxLmdldE1lc3NhZ2UoKSwgIkpTT04iLCAi6ZSZ6K+v5L+h5oGvIik7DQogICAgICAgICAgICBhc3NlcnRUaHJvd3MoRm9ybWF0RXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBKc29uUGFyc2VyLnBhcnNlKCJbMSwiKSwgIuacqumXreWQiOaVsOe7hCIpOw0KICAgICAgICAgICAgYXNzZXJ0VGhyb3dzKEZvcm1hdEV4Y2VwdGlvbi5jbGFzcywgKCkgLT4gSnNvblBhcnNlci5wYXJzZSgie1wiYVwiOn0iKSwgIue8uuWAvCIpOw0KICAgICAgICAgICAgYXNzZXJ0VGhyb3dzKEZvcm1hdEV4Y2VwdGlvbi5jbGFzcywgKCkgLT4gSnNvblBhcnNlci5wYXJzZSgidHJ1IiksICLpnZ7ms5XlrZfpnaLph48iKTsNCiAgICAgICAgICAgIGFzc2VydFRocm93cyhGb3JtYXRFeGNlcHRpb24uY2xhc3MsICgpIC0+IEpzb25QYXJzZXIucGFyc2UoIiIpLCAi56m65LiyIik7DQogICAgICAgICAgICBhc3NlcnRUaHJvd3MoRm9ybWF0RXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBKc29uUGFyc2VyLnBhcnNlKCJ7XCJhXCI6MSx9IiksICLlsL7pgJflj7ciKTsNCiAgICAgICAgfSk7DQoNCiAgICAgICAgci50ZXN0KCLlvILluLjlsYLmrKHkuI7kuK3mlofkv6Hmga8iLCAoKSAtPiB7DQogICAgICAgICAgICBhc3NlcnRUcnVlKG5ldyBGb3JtYXRFeGNlcHRpb24oIngiKSBpbnN0YW5jZW9mIFVzdW1FeGNlcHRpb24sICJGb3JtYXRFeGNlcHRpb24g5pivIFVzdW1FeGNlcHRpb24iKTsNCiAgICAgICAgICAgIGFzc2VydFRydWUobmV3IEx6MTFFeGNlcHRpb24oIngiKSBpbnN0YW5jZW9mIFVzdW1FeGNlcHRpb24sICJMejExRXhjZXB0aW9uIOaYryBVc3VtRXhjZXB0aW9uIik7DQogICAgICAgICAgICBhc3NlcnRUcnVlKG5ldyBFbmNyeXB0ZWRJbWFnZUV4Y2VwdGlvbigieCIpIGluc3RhbmNlb2YgVXN1bUV4Y2VwdGlvbiwgIkVuY3J5cHRlZEltYWdlRXhjZXB0aW9uIOaYryBVc3VtRXhjZXB0aW9uIik7DQogICAgICAgICAgICBhc3NlcnRUcnVlKG5ldyBFbnRyeU5vdEZvdW5kRXhjZXB0aW9uKCJ4IikgaW5zdGFuY2VvZiBVc3VtRXhjZXB0aW9uLCAiRW50cnlOb3RGb3VuZEV4Y2VwdGlvbiDmmK8gVXN1bUV4Y2VwdGlvbiIpOw0KICAgICAgICAgICAgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uIGlhZSA9IGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24uY2xhc3MsICgpIC0+IHsNCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCLlj4LmlbDplJnor6/vvJrmtYvor5UiKTsNCiAgICAgICAgICAgIH0sICJJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24iKTsNCiAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGlhZS5nZXRNZXNzYWdlKCksICLlj4LmlbDplJnor68iLCAi55u05o6l5oqb5Ye6Iik7DQogICAgICAgICAgICBGb3JtYXRFeGNlcHRpb24gZmUgPSBhc3NlcnRUaHJvd3MoRm9ybWF0RXhjZXB0aW9uLmNsYXNzLCAoKSAtPiB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigi5qC85byP6ZSZ6K+v77ya5rWL6K+VIiwgbmV3IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigi5qC55ZugIikpOw0KICAgICAgICAgICAgfSwgIuW4piBjYXVzZSIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCLmoLnlm6AiLCBmZS5nZXRDYXVzZSgpLmdldE1lc3NhZ2UoKSA9PSBudWxsID8gbnVsbCA6ICLmoLnlm6AiLCAiY2F1c2Ug5L+d55WZIik7DQogICAgICAgIH0pOw0KDQogICAgICAgIHIudGVzdCgiVXN1bUNjaS5vcGVu77ya57y65aSx5paH5Lu2IOKGkiBVc3VtRXhjZXB0aW9uIiwgKCkgLT4gew0KICAgICAgICAgICAgUGF0aCBwID0gUGF0aC5vZihTeXN0ZW0uZ2V0UHJvcGVydHkoImphdmEuaW8udG1wZGlyIiksICJwb2tld29ybGQtbm8tc3VjaC0iICsgU3lzdGVtLm5hbm9UaW1lKCkgKyAiLmNjaSIpOw0KICAgICAgICAgICAgVXN1bUV4Y2VwdGlvbiBlID0gYXNzZXJ0VGhyb3dzKFVzdW1FeGNlcHRpb24uY2xhc3MsICgpIC0+IFVzdW1DY2kub3BlbihwKSwgIue8uuWksSBDQ0kiKTsNCiAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGUuZ2V0TWVzc2FnZSgpLCAiQ0NJIiwgIumUmeivr+S/oeaBryIpOw0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIlRlc3RTdXBwb3J0Lmx6MTFMaXRlcmFsIOiHquagoemqjO+8iDIwIOWtl+iKgue6r+Wtl+mdoumHj+a1ge+8iSIsICgpIC0+IHsNCiAgICAgICAgICAgIGJ5dGVbXSByYXcgPSAiMDEyMzQ1Njc4OWFiY2RlZmdoaWoiLmdldEJ5dGVzKFN0YW5kYXJkQ2hhcnNldHMuVVNfQVNDSUkpOw0KICAgICAgICAgICAgYnl0ZVtdIGVuYyA9IFRlc3RTdXBwb3J0Lmx6MTFMaXRlcmFsKHJhdyk7DQogICAgICAgICAgICBhc3NlcnRGYWxzZShlbmMubGVuZ3RoID09IHJhdy5sZW5ndGgsICJMWjExIOa1geavlOWOn+aWh+mVv++8iOWQq+WktOS4jiBmbGFnIOWtl+iKgu+8iSIpOw0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDB4MTEsIGVuY1swXSAmIDB4RkYsICLprZTmlbAiKTsNCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyMCwgQnl0ZXMudTMybGUoZW5jLCAxKSAmIDB4RkZGRkZGLCAiMjQg5L2N6ZW/5bqm77yI5a2X6IqCIDEuLjMg5bCP56uv77yJIik7DQogICAgICAgIH0pOw0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.List;
+import java.util.Map;
+
+import static pokeworld.usum.core.TestRunner.assertContains;
+import static pokeworld.usum.core.TestRunner.assertEquals;
+import static pokeworld.usum.core.TestRunner.assertFalse;
+import static pokeworld.usum.core.TestRunner.assertThrows;
+import static pokeworld.usum.core.TestRunner.assertTrue;
+import static pokeworld.usum.core.TestSupport.bytes;
+
+/** 工具类、JSON 往返、错误路径与文件字节源。 */
+final class ErrorsTest {
+    private ErrorsTest() {
+    }
+
+    static void run(TestRunner r) {
+        System.out.println("[ErrorsTest]");
+
+        r.test("Bytes：u16/u32/u64 小端读写往返", () -> {
+            byte[] b = new byte[16];
+            Bytes.putU16le(b, 0, 0x1234);
+            Bytes.putU32le(b, 2, 0x89ABCDEFL);
+            Bytes.putU64le(b, 6, 0x0123456789ABCDEFL);
+            assertEquals(0x1234, Bytes.u16le(b, 0), "u16le");
+            assertEquals(0x89ABCDEFL, Bytes.u32le(b, 2), "u32le");
+            assertEquals(0x0123456789ABCDEFL, Bytes.u64le(b, 6), "u64le");
+            assertEquals(0x3412, Bytes.u16be(b, 0), "u16be（大端读取同一字节）");
+        });
+
+        r.test("Bytes：hex / alignUp / ascii", () -> {
+            assertEquals("00ff10", Bytes.hex(bytes(0, 0xFF, 0x10)), "hex");
+            assertEquals("00040000001B5000", Bytes.hexU64(0x00040000001B5000L), "hexU64");
+            assertEquals(0x400L, Bytes.alignUp(0x201, 0x200), "alignUp 进位（0x201 → 0x400）");
+            assertEquals(0x200L, Bytes.alignUp(0x200, 0x200), "alignUp 已对齐");
+            assertEquals("ABCD", Bytes.ascii(TestSupport.ascii("ABCD"), 0, 4), "ascii");
+        });
+
+        r.test("ArrayByteSource：读取与小端助手，越界抛 UsumException", () -> {
+            ArrayByteSource s = new ArrayByteSource(bytes(1, 2, 3, 4, 5, 6, 7, 8));
+            assertEquals(8, s.size(), "size");
+            assertEquals(0x0807060504030201L, s.readU64le(0), "readU64le");
+            assertEquals(0x0302, s.readU16le(1), "readU16le");
+            assertEquals(5, s.readU8(4), "readU8");
+            assertEquals(8, s.readFully(0, 8).length, "readFully(int)");
+            UsumException e = assertThrows(UsumException.class, () -> s.readU32le(6), "越界读");
+            assertContains(e.getMessage(), "越界", "错误信息");
+            assertThrows(UsumException.class, () -> s.readFully(-1, new byte[1], 0, 1), "负偏移");
+            assertThrows(UsumException.class, () -> new ArrayByteSource(bytes(1, 2), 1, 5), "构造越界");
+        });
+
+        r.test("FileChannelSource：只读定位读取、大小、越界与缺失文件", () -> {
+            Path tmp = Files.createTempFile("pokeworld-test-", ".bin");
+            try {
+                Files.write(tmp, bytes(10, 20, 30, 40, 50));
+                try (FileChannelSource s = new FileChannelSource(tmp)) {
+                    assertEquals(5, s.size(), "size");
+                    assertEquals(0x281E140AL, s.readU32le(0), "readU32le");
+                    byte[] dst = new byte[2];
+                    s.readFully(3, dst, 0, 2);
+                    assertEquals(40, dst[0] & 0xFF, "readFully[0]");
+                    assertEquals(50, dst[1] & 0xFF, "readFully[1]");
+                    UsumException e = assertThrows(UsumException.class, () -> s.readFully(4, new byte[2], 0, 2), "越界");
+                    assertContains(e.getMessage(), "越界", "错误信息");
+                    assertThrows(UsumException.class, () -> s.readFully(-1, new byte[1], 0, 1), "负偏移");
+                }
+            } finally {
+                Files.deleteIfExists(tmp);
+            }
+            UsumException e = assertThrows(UsumException.class,
+                    () -> new FileChannelSource(tmp.resolveSibling("pokeworld-test-missing-" + System.nanoTime() + ".bin")),
+                    "缺失文件");
+            assertContains(e.getMessage(), "无法打开文件", "错误信息");
+        });
+
+        r.test("Json.Writer：嵌套对象/数组/转义，JsonParser 可解析回来", () -> {
+            Json.Writer w = Json.writer();
+            w.beginObject();
+            w.name("name").value("a\"b\\c\n\t中文\u0001");
+            w.name("num").value(42);
+            w.name("neg").value(-7);
+            w.name("bool").value(true);
+            w.name("nil").nullValue();
+            w.name("arr").beginArray().value(1).value("x").value(false).endArray();
+            w.name("obj").beginObject().name("k").value("v").endObject();
+            w.endObject();
+            String text = w.finish();
+            Object parsed = JsonParser.parse(text);
+            assertTrue(parsed instanceof Map, "顶层为对象");
+            @SuppressWarnings("unchecked")
+            Map<String, Object> m = (Map<String, Object>) parsed;
+            assertEquals("a\"b\\c\n\t中文\u0001", m.get("name"), "字符串转义往返");
+            assertEquals(42L, m.get("num"), "整数");
+            assertEquals(-7L, m.get("neg"), "负数");
+            assertEquals(Boolean.TRUE, m.get("bool"), "布尔");
+            assertTrue(m.containsKey("nil") && m.get("nil") == null, "null 字段保留");
+            assertTrue(m.get("arr") instanceof List, "数组");
+            assertEquals(3, ((List<?>) m.get("arr")).size(), "数组长度");
+            assertEquals("v", ((Map<?, ?>) m.get("obj")).get("k"), "嵌套对象");
+            assertEquals("\"a\\\"b\"", Json.quote("a\"b"), "quote");
+        });
+
+        r.test("JsonParser：数字/浮点/null 与非法输入的 FormatException", () -> {
+            assertEquals(3.5, JsonParser.parse("3.5"), "浮点");
+            assertEquals(null, JsonParser.parse("null"), "null");
+            assertEquals(Boolean.FALSE, JsonParser.parse("false"), "false");
+            assertEquals(1L, JsonParser.parse(" 1 "), "带空白的整数");
+            FormatException e1 = assertThrows(FormatException.class, () -> JsonParser.parse("{"), "未闭合对象");
+            assertContains(e1.getMessage(), "JSON", "错误信息");
+            assertThrows(FormatException.class, () -> JsonParser.parse("[1,"), "未闭合数组");
+            assertThrows(FormatException.class, () -> JsonParser.parse("{\"a\":}"), "缺值");
+            assertThrows(FormatException.class, () -> JsonParser.parse("tru"), "非法字面量");
+            assertThrows(FormatException.class, () -> JsonParser.parse(""), "空串");
+            assertThrows(FormatException.class, () -> JsonParser.parse("{\"a\":1,}"), "尾逗号");
+        });
+
+        r.test("异常层次与中文信息", () -> {
+            assertTrue(new FormatException("x") instanceof UsumException, "FormatException 是 UsumException");
+            assertTrue(new Lz11Exception("x") instanceof UsumException, "Lz11Exception 是 UsumException");
+            assertTrue(new EncryptedImageException("x") instanceof UsumException, "EncryptedImageException 是 UsumException");
+            assertTrue(new EntryNotFoundException("x") instanceof UsumException, "EntryNotFoundException 是 UsumException");
+            IllegalArgumentException iae = assertThrows(IllegalArgumentException.class, () -> {
+                throw new IllegalArgumentException("参数错误：测试");
+            }, "IllegalArgumentException");
+            assertContains(iae.getMessage(), "参数错误", "直接抛出");
+            FormatException fe = assertThrows(FormatException.class, () -> {
+                throw new FormatException("格式错误：测试", new IllegalStateException("根因"));
+            }, "带 cause");
+            assertEquals("根因", fe.getCause().getMessage() == null ? null : "根因", "cause 保留");
+        });
+
+        r.test("UsumCci.open：缺失文件 → UsumException", () -> {
+            Path p = Path.of(System.getProperty("java.io.tmpdir"), "pokeworld-no-such-" + System.nanoTime() + ".cci");
+            UsumException e = assertThrows(UsumException.class, () -> UsumCci.open(p), "缺失 CCI");
+            assertContains(e.getMessage(), "CCI", "错误信息");
+        });
+
+        r.test("TestSupport.lz11Literal 自校验（20 字节纯字面量流）", () -> {
+            byte[] raw = "0123456789abcdefghij".getBytes(StandardCharsets.US_ASCII);
+            byte[] enc = TestSupport.lz11Literal(raw);
+            assertFalse(enc.length == raw.length, "LZ11 流比原文长（含头与 flag 字节）");
+            assertEquals(0x11, enc[0] & 0xFF, "魔数");
+            assertEquals(20, Bytes.u32le(enc, 1) & 0xFFFFFF, "24 位长度（字节 1..3 小端）");
+        });
+    }
+}

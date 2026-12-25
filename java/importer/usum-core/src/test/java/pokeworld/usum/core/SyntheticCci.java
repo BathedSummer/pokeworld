@@ -1,1 +1,55 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKiog5ZCI5oiQ5a6M5pW0IENDSe+8iE5DU0QgKyBOQ0NIICsgUm9tRlPvvInvvIznlKjkuo7nq6/liLDnq6/ljZXmtYvvvIjkuI3kvp3otZbnnJ/lrp4gUk9N77yJ44CCICovDQpmaW5hbCBjbGFzcyBTeW50aGV0aWNDY2kgew0KICAgIHByaXZhdGUgU3ludGhldGljQ2NpKCkgew0KICAgIH0NCg0KICAgIHN0YXRpYyBmaW5hbCBsb25nIE5DQ0hfQkFTRSA9IDB4NDAwMDsNCiAgICBzdGF0aWMgZmluYWwgbG9uZyBST01GU19SRUwgPSAweDEwMDAwOyAgICAgICAvLyDnm7jlr7kgTkNDSCDln7rlnYANCiAgICBzdGF0aWMgZmluYWwgbG9uZyBQUk9HUkFNX0lEID0gMHgwMDA0MDAwMDAwMUI1MDAwTDsNCiAgICBzdGF0aWMgZmluYWwgU3RyaW5nIFBST0RVQ1RfQ09ERSA9ICJDVFItUC1UU1QxIjsNCg0KICAgIHN0YXRpYyBieXRlW10gYnVpbGQoUm9tRnNCdWlsZGVyIHJiKSB7DQogICAgICAgIHJldHVybiBidWlsZChyYiwgUFJPRFVDVF9DT0RFLCBQUk9HUkFNX0lELCB0cnVlKTsNCiAgICB9DQoNCiAgICBzdGF0aWMgYnl0ZVtdIGJ1aWxkKFJvbUZzQnVpbGRlciByYiwgU3RyaW5nIHByb2R1Y3RDb2RlLCBsb25nIHByb2dyYW1JZCwgYm9vbGVhbiBub0NyeXB0bykgew0KICAgICAgICBieXRlW10gcm9tZnMgPSByYi5idWlsZCgpOw0KICAgICAgICBsb25nIHJvbWZzUmVnaW9uID0gQnl0ZXMuYWxpZ25VcChyb21mcy5sZW5ndGgsIDB4MjAwKTsNCiAgICAgICAgbG9uZyBwYXJ0aXRpb25TaXplID0gQnl0ZXMuYWxpZ25VcChST01GU19SRUwgKyByb21mc1JlZ2lvbiwgMHgyMDApOw0KICAgICAgICBsb25nIGltYWdlU2l6ZSA9IE5DQ0hfQkFTRSArIHBhcnRpdGlvblNpemU7DQogICAgICAgIGlmIChpbWFnZVNpemUgPiBJbnRlZ2VyLk1BWF9WQUxVRSAtIDgpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIuWQiOaIkOmVnOWDj+i/h+Wkp++8miIgKyBpbWFnZVNpemUpOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBpbWcgPSBuZXcgYnl0ZVsoaW50KSBpbWFnZVNpemVdOw0KDQogICAgICAgIC8vIE5DU0QNCiAgICAgICAgU3lzdGVtLmFycmF5Y29weShUZXN0U3VwcG9ydC5hc2NpaSgiTkNTRCIpLCAwLCBpbWcsIDB4MTAwLCA0KTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUoaW1nLCAweDEwNCwgaW1hZ2VTaXplIC8gMHgyMDApOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShpbWcsIDB4MTIwLCBOQ0NIX0JBU0UgLyAweDIwMCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKGltZywgMHgxMjQsIHBhcnRpdGlvblNpemUgLyAweDIwMCk7DQoNCiAgICAgICAgLy8gTkNDSA0KICAgICAgICBpbnQgbmIgPSAoaW50KSBOQ0NIX0JBU0U7DQogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoVGVzdFN1cHBvcnQuYXNjaWkoIk5DQ0giKSwgMCwgaW1nLCBuYiArIDB4MTAwLCA0KTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUoaW1nLCBuYiArIDB4MTA0LCBwYXJ0aXRpb25TaXplIC8gMHgyMDApOw0KICAgICAgICBCeXRlcy5wdXRVNjRsZShpbWcsIG5iICsgMHgxMTgsIHByb2dyYW1JZCk7DQogICAgICAgIGJ5dGVbXSBwYyA9IFRlc3RTdXBwb3J0LmFzY2lpKHByb2R1Y3RDb2RlKTsNCiAgICAgICAgaWYgKHBjLmxlbmd0aCA+IDE2KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCLkuqflk4HnoIHotoXov4cgMTYg5a2X6IqC77yaIiArIHByb2R1Y3RDb2RlKTsNCiAgICAgICAgfQ0KICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KHBjLCAwLCBpbWcsIG5iICsgMHgxNTAsIHBjLmxlbmd0aCk7DQogICAgICAgIC8vIGZsYWdz77ya5qih5Lu/55yf5a6eIFVTVU0g55qEIDAwIDAwIDAwIDAwIDAxIDAzIDAwIDA077yIY3J5cHRvTWV0aG9kPTDvvJtOb0NyeXB0byDnlLEgYml0IDB4MDQg5Yaz5a6a77yJDQogICAgICAgIGltZ1tuYiArIDB4MTg4ICsgNF0gPSAweDAxOw0KICAgICAgICBpbWdbbmIgKyAweDE4OCArIDVdID0gMHgwMzsNCiAgICAgICAgaW1nW25iICsgMHgxODggKyA3XSA9IChieXRlKSAobm9DcnlwdG8gPyAweDA0IDogMHgwMCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKGltZywgbmIgKyAweDFCMCwgUk9NRlNfUkVMIC8gMHgyMDApOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShpbWcsIG5iICsgMHgxQjQsIHJvbWZzUmVnaW9uIC8gMHgyMDApOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShpbWcsIG5iICsgMHgxQjgsIDApOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShpbWcsIG5iICsgMHgxQkMsIDApOw0KDQogICAgICAgIFN5c3RlbS5hcnJheWNvcHkocm9tZnMsIDAsIGltZywgKGludCkgKE5DQ0hfQkFTRSArIFJPTUZTX1JFTCksIHJvbWZzLmxlbmd0aCk7DQogICAgICAgIHJldHVybiBpbWc7DQogICAgfQ0KfQ0K
+package pokeworld.usum.core;
+
+/** 合成完整 CCI（NCSD + NCCH + RomFS），用于端到端单测（不依赖真实 ROM）。 */
+final class SyntheticCci {
+    private SyntheticCci() {
+    }
+
+    static final long NCCH_BASE = 0x4000;
+    static final long ROMFS_REL = 0x10000;       // 相对 NCCH 基址
+    static final long PROGRAM_ID = 0x00040000001B5000L;
+    static final String PRODUCT_CODE = "CTR-P-TST1";
+
+    static byte[] build(RomFsBuilder rb) {
+        return build(rb, PRODUCT_CODE, PROGRAM_ID, true);
+    }
+
+    static byte[] build(RomFsBuilder rb, String productCode, long programId, boolean noCrypto) {
+        byte[] romfs = rb.build();
+        long romfsRegion = Bytes.alignUp(romfs.length, 0x200);
+        long partitionSize = Bytes.alignUp(ROMFS_REL + romfsRegion, 0x200);
+        long imageSize = NCCH_BASE + partitionSize;
+        if (imageSize > Integer.MAX_VALUE - 8) {
+            throw new IllegalArgumentException("合成镜像过大：" + imageSize);
+        }
+        byte[] img = new byte[(int) imageSize];
+
+        // NCSD
+        System.arraycopy(TestSupport.ascii("NCSD"), 0, img, 0x100, 4);
+        Bytes.putU32le(img, 0x104, imageSize / 0x200);
+        Bytes.putU32le(img, 0x120, NCCH_BASE / 0x200);
+        Bytes.putU32le(img, 0x124, partitionSize / 0x200);
+
+        // NCCH
+        int nb = (int) NCCH_BASE;
+        System.arraycopy(TestSupport.ascii("NCCH"), 0, img, nb + 0x100, 4);
+        Bytes.putU32le(img, nb + 0x104, partitionSize / 0x200);
+        Bytes.putU64le(img, nb + 0x118, programId);
+        byte[] pc = TestSupport.ascii(productCode);
+        if (pc.length > 16) {
+            throw new IllegalArgumentException("产品码超过 16 字节：" + productCode);
+        }
+        System.arraycopy(pc, 0, img, nb + 0x150, pc.length);
+        // flags：模仿真实 USUM 的 00 00 00 00 01 03 00 04（cryptoMethod=0；NoCrypto 由 bit 0x04 决定）
+        img[nb + 0x188 + 4] = 0x01;
+        img[nb + 0x188 + 5] = 0x03;
+        img[nb + 0x188 + 7] = (byte) (noCrypto ? 0x04 : 0x00);
+        Bytes.putU32le(img, nb + 0x1B0, ROMFS_REL / 0x200);
+        Bytes.putU32le(img, nb + 0x1B4, romfsRegion / 0x200);
+        Bytes.putU32le(img, nb + 0x1B8, 0);
+        Bytes.putU32le(img, nb + 0x1BC, 0);
+
+        System.arraycopy(romfs, 0, img, (int) (NCCH_BASE + ROMFS_REL), romfs.length);
+        return img;
+    }
+}

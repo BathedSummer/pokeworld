@@ -1,1 +1,6 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9MiBmb3JtYXQ9M10NCg0KW2V4dF9yZXNvdXJjZSB0eXBlPSJTY3JpcHQiIHBhdGg9InJlczovL3Rlc3RzL3VzdW0vdXN1bV90cmFuc2l0aW9uX3Ntb2tlLmdkIiBpZD0iMV9zbW9rZSJdDQoNCltub2RlIG5hbWU9IlVzdW1UcmFuc2l0aW9uU21va2UiIHR5cGU9Ik5vZGUiXQ0Kc2NyaXB0ID0gRXh0UmVzb3VyY2UoIjFfc21va2UiKQ0K
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/usum/usum_transition_smoke.gd" id="1_smoke"]
+
+[node name="UsumTransitionSmoke" type="Node"]
+script = ExtResource("1_smoke")
