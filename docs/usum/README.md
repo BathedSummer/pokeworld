@@ -14,7 +14,11 @@
 | [decisions/ADR-003-protocol-and-cache-version.md](decisions/ADR-003-protocol-and-cache-version.md) | 协议版本、缓存 manifest 与兼容规则 |
 | [environment.md](environment.md) | 本机环境基线（已确认 / 缺口 / 处置） |
 | [team.md](team.md) | 角色、所有权、G1 分工、工作规则与 DoD |
+| [android-saf.md](android-saf.md) | G2-1 Android SAF CCI 导入设计与构建/安装说明 |
 | [qa/g0-baseline.md](qa/g0-baseline.md) | G0 验收证据（git、测试、目录） |
+| [qa/g2-android.md](qa/g2-android.md) | G2-1 Android SAF 导入 QA（JVM 104/0、Godot 包装 35/0、AAR） |
+| [qa/g2-server.md](qa/g2-server.md) | G2-2 Java 权威服务端 QA（352/0） |
+| [qa/g2-client.md](qa/g2-client.md) | G2-3 Godot 网络客户端与联调 QA（333/36/41） |
 | [evidence/usum-inventory.json](evidence/usum-inventory.json) | 2026-12-25 对本地 CCI 的实测清单（747 文件 / 333 GARC） |
 
 ## 协议与缓存契约

@@ -37,6 +37,9 @@ build/
 out/
 java/importer/out/
 java/server/out/
+java/server/out-test/
+java/server/data/
+java/server/lib/
 *.class
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
