@@ -486,7 +486,11 @@ static func add_trimesh_collision(root: Node3D) -> int:
 				sb.collision_layer = LAYER_SOLID_OCCLUDER
 				sb.collision_mask = 0
 				sb.set_meta("usum_occluder", true)
-				sb.set_meta("usum_occluder_mesh", mi.get_path())
+				# The loader runs before the node is added to the tree, where
+				# Node.get_path() errors ("not in a scene tree"). Leave an
+				# empty NodePath in that case; the occlusion tracker then
+				# falls back to the StaticBody3D's parent mesh instance.
+				sb.set_meta("usum_occluder_mesh", mi.get_path() if mi.is_inside_tree() else NodePath(""))
 				made += 1
 	return made
 

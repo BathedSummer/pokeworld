@@ -202,4 +202,14 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    raise SystemExit(main(sys.argv))
+    if len(sys.argv) < 2:
+        print("用法：python python/usum/wc_verify.py <cache_dir>", file=sys.stderr)
+        raise SystemExit(2)
+    try:
+        raise SystemExit(main(sys.argv))
+    except FileNotFoundError as e:
+        print(f"wc_verify: 缓存不完整或不存在：{e.filename or e}（先运行 wc_convert 重新生成）", file=sys.stderr)
+        raise SystemExit(2)
+    except AssertionError as e:
+        print(f"wc_verify: 校验失败：{e}", file=sys.stderr)
+        raise SystemExit(1)

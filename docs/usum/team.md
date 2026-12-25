@@ -66,3 +66,4 @@
 
 - G0：Lead 完成（冻结/迁移/骨架/文档/协议/基线）。
 - G1：由 Lead 拆分并委派独立子代理（Importer、World-Convert、Client-World），结果由 Lead 集成、复测、提交；G1 结束做一次阶段推送（若仓库可用）。
+- G1 完成（2026-12-25，v3.1.0）：导入器 76/76（带 CCI）/74/74（无 ROM）；`area_3070` 转换 + `wc_verify` ok；Godot `usum_world_smoke` 54/54、`usum_transition_smoke` 54/54、`usum_cache_smoke` 17/17（真实缓存 + 60 s 行走）；验收证据见 `qa/g1-acceptance.md`。下一步 G2。

@@ -18,6 +18,7 @@
 | `gdscript/usum/usum_occlusion.gd` | 相机→玩家球形扫掠命中遮挡物时临时透明（alpha 0.25），碰撞保持启用；离开后恢复 |
 | `gdscript/tests/usum_world_smoke.tscn|.gd` | G1-3 冒烟（54 项断言） |
 | `gdscript/tests/usum_transition_smoke.tscn|.gd` | G1-4 冒烟（54 项断言） |
+| `gdscript/tests/usum_cache_smoke.tscn|.gd` | 真实缓存联调 + 60 s 行走冒烟（17 项断言；无缓存时 SKIP） |
 
 ## 2. 关键常量（脚本常量，测试断言）
 
@@ -38,6 +39,7 @@
 - 水域/越界：世界把 `blocking_filter`（`is_blocked_position`：`bounds` 外 / `water` / `blocked` 矩形，按脚底中心点判定）装到玩家；`move_and_slide` 后若脚底落入阻挡区则回退该步，并依次尝试只沿 X、只沿 Z 位移以贴边滑动，仍阻挡则整步取消（不穿入水域/越界）
 - 掉落复位：脚底 `y < -5`（`FALL_RESET_Y`）或出界过远由世界复位到当前出生点（`reset_player_to_spawn()`，保留 spawn_reason）
 - 八方向归一化：对角线速度与直线一致（4.0，不出现 5.66）
+- 朝向插值：不用 `Vector3.slerp()`（Godot 4.8 在近 90° 转向时把未归一化叉积传给 `Basis.set_axis_angle`，刷 `axis must be normalized` 错误），改为 `_facing.rotated(cross.normalized(), _facing.angle_to(face_dir) * clampf(TURN_SPEED * delta, 0, 1)).normalized()`；面朝方向始终是单位向量
 
 ### 转场 / 预加载（`gdscript/usum/usum_transition.gd`、`gdscript/usum/usum_world.gd`）
 - 总时长 `TOTAL_TIME = 0.72 s`（`FADE_OUT_TIME 0.30` + `HOLD_TIME 0.02` + `FADE_IN_TIME 0.40`，`SWAP_AT = 0.30 s` 时换图），满足 0.5–1 s
@@ -90,13 +92,15 @@
 ```
 godot_run_headless(project_path="D:\\Code\\pokeworld", scene="gdscript/tests/usum_world_smoke.tscn", timeout_ms=180000)
 godot_run_headless(project_path="D:\\Code\\pokeworld", scene="gdscript/tests/usum_transition_smoke.tscn", timeout_ms=180000)
+godot_run_headless(project_path="D:\\Code\\pokeworld", scene="gdscript/tests/usum_cache_smoke.tscn", timeout_ms=300000)
 ```
 
 ### 结果（2026-12-25，Godot 4.8.stable，headless D3D12 工程配置）
 
 - `usum_world_smoke`：**SUMMARY pass=54 fail=0**，exit_code 0，629 physics frames
 - `usum_transition_smoke`：**SUMMARY pass=54 fail=0**，exit_code 0，28 manual physics steps（44 转场帧 ≈ 0.733 s/次）
-- 两份 stderr 都只含测试故意触发的 `push_warning`（缓存缺失回退 / 未知预加载目标），无脚本错误
+- `usum_cache_smoke`（真实 `area_3070` 缓存）：**SUMMARY pass=17 fail=0**，exit_code 0，stderr 干净（含 60 s 行走 5 项，见 §9）
+- world/transition 两份 stderr 都只含测试故意触发的 `push_warning`（缓存缺失回退 / 未知预加载目标），无脚本错误
 
 关键 PASS 行（world smoke）：
 ```
@@ -145,8 +149,8 @@ PASS unknown_preload_fails_with_warning :: state=3 warning=preload('__g1_no_such
 
 ## 8. 未完成项 / 风险
 
-- **真实 glb 缓存未联调**：缓存加载路径只在测试里用最小 `.gltf` + `meta.json` + `collision.json` + `walkable.json` 验证过（`source=cache_gltf`）；`scene.glb` 分支走同一 `GLTFDocument.append_from_file` 路径但未用真实 World-Convert 产物验证，联调时需确认其 `meta.json` 字段名（见 §4 别名）与坐标尺度
-- 遮挡透明只对 `collision.json` 生成的碰撞体 / 占位建筑（层 2/3）生效；若缓存 glTF 的网格不在层 2/3 且无对应碰撞盒，遮挡不会触发（需碰撞数据）
+- ~~**真实 glb 缓存未联调**~~ → 已联调（见 §9）：`area_3070` 的 `scene.glb` + `meta.json` + `walkable.json` 经 `usum_cache_smoke` 验证，`source=cache`；真实图的 `neighbors/entrances/npc/trigger` 仍为空（区域表未解码），真实双图切换待后续
+- 遮挡透明：真实缓存里由 `usum_map_loader` 的 trimesh 回退生成的遮挡碰撞体在层 2/3（`usum_occluder` 元数据，`collision_layer=3`），`usum_occlusion` 能命中并透明化对应 `MeshInstance3D`（`usum_occluder_mesh`）；`collision.json` 碰撞盒同样生效；仅点判定/射线判定，无 cutaway
 - 水域/越界是**点判定**（玩家脚底中心点 + 半径的 5 个采样），矩形边界按脚底中心；边缘处视觉上可能贴边 0.35 m
 - 遮挡仅做透明 + 相机拉近，未做几何 cutaway / dither
 - 无自由镜头旋转（按设计固定 yaw/pitch）；缩放只走 FOV，不改相机距离
@@ -154,3 +158,34 @@ PASS unknown_preload_fails_with_warning :: state=3 warning=preload('__g1_no_such
 - 测试会临时创建并清理 `user://usum/maps/__usum_loader_smoke__/`；若与并行测试冲突，改 `CACHE_TEST_ID`
 - `start_map_id` 为空时启动会读 `user://usum/manifest.json` 决定主地图（有真实缓存时优先该图）；两条冒烟测试都显式固定 `start_map_id = placeholder_a`，不受本地缓存影响
 - 占位地图几何完全程序化（BoxMesh/QuadMesh + StandardMaterial3D 纯色），无任何 ROM 提取物/官方素材
+
+## 9. 真实缓存联调 + 60 秒行走（2026-12-25 补测，Lead）
+
+真实 World-Convert 产物 `area_3070`（`user://usum/maps/area_3070/`：`scene.glb` 31,628 B / 2 mesh / 412 面 / 4 贴图 + `meta.json` + `walkable.json`）经 `gdscript/tests/usum_cache_smoke.tscn` 驱动：
+
+```
+PASS real_cache_map_loaded :: map=area_3070
+PASS real_cache_source_is_cache :: source=cache
+PASS real_cache_display_name_from_meta :: world='Heahea City (f0701ph0201_ev01)'
+PASS real_cache_spawn_from_meta :: spawn=(0.047119, 2.55, -0.061714)
+PASS real_cache_mesh_nodes :: meshes=2
+PASS real_cache_trimesh_colliders :: bodies=2 layers_ok=true
+PASS real_cache_camera_and_occlusion_setup
+PASS real_cache_player_stays_near_spawn :: feet=(0.047119, 2.677423, -0.061714)
+PASS real_cache_player_grounded :: on_floor=true dy=0.127
+PASS real_cache_no_fall_reset :: reason=entry y=2.677
+PASS real_cache_warnings_empty :: warnings=0
+PASS real_cache_no_collision_warning
+PASS cache_walk_60s_no_fall :: min_y=2.500 spawn_y=2.550
+PASS cache_walk_60s_no_spawn_reset :: resets=0
+PASS cache_walk_60s_within_map_bounds :: max_abs_x=26.57 max_abs_z=29.97 limit_x=31.45 limit_z=32.56
+PASS cache_walk_60s_on_floor :: feet=(0.372209, 2.6796, -0.3825)
+PASS cache_walk_60s_warnings_empty :: warnings=0
+SUMMARY pass=17 fail=0
+```
+
+- 加载器修复：`usum_map_loader.gd` 的 trimesh 遮挡回退在节点尚未入树时 `mi.get_path()` 报错（`Cannot get path of node as it is not in a scene tree`），改为 `mi.get_path() if mi.is_inside_tree() else NodePath("")`（遮挡按父网格兜底），复跑无 stderr。
+- 玩家转向修复：`Vector3.slerp()` 改归一化叉积 `rotated()`（见 §2），48 s 四向边缘探针（每向 12 s 顶边）stderr 干净、`min_y=2.500`、`resets=0`、`warnings=0`。
+- 真实图边缘：+X 停 `x≈26.57`、+Z 停 `z≈29.97`、-X 停 `x≈-26.57`、-Z 停 `z≈-29.92`（均在 `walkable.bounds` ±31.45/±32.56 内，未穿出、未掉落）；`on_floor=true` 保持。
+- 性能：`usum_cache_smoke` 全程含 60 s 位移模拟，headless；真实渲染 1080p/60fps 仍未测（见 `g1-acceptance.md` §6）。
+- `usum_cache_smoke` 在无缓存的干净检出上打印 `SKIP` 并 exit 0。

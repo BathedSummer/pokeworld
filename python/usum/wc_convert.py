@@ -713,6 +713,7 @@ def convert(garc_path: str, slot: int, map_id: str, display_name: str, out_dir: 
         "tool": {"name": TOOL_NAME, "version": TOOL_VERSION, "script": "python/usum/wc_convert.py",
                  "parser": "python/usum/wc_parse.py", "python": sys.version.split()[0],
                  "formatReference": "USUM-Studio source (ByteMe6/USUM-Studio) field model/texture codecs"},
+        "timings": {"totalMs": round((_dt.datetime.now(_dt.timezone.utc) - started).total_seconds() * 1000.0, 1)},
         "convertedAt": started.isoformat(),
         "failures": failures,
         "warnings": warnings,

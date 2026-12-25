@@ -191,10 +191,20 @@ func _physics_process(delta: float) -> void:
 
 	if not dir.is_zero_approx():
 		last_move_direction = dir
+		# Turn toward the (unit) move direction. Vector3.slerp() passes its
+		# cross-product axis to Basis.set_axis_angle() without normalizing it,
+		# which spams "axis must be normalized" errors for almost-90-degree
+		# turns, so rotate explicitly around a normalized axis instead.
+		var face_dir := dir.normalized()
 		if _facing.length_squared() > 0.0:
-			_facing = _facing.slerp(dir, clampf(TURN_SPEED * delta, 0.0, 1.0)).normalized()
+			var cross := _facing.cross(face_dir)
+			var weight := clampf(TURN_SPEED * delta, 0.0, 1.0)
+			if cross.length_squared() > 1e-8:
+				_facing = _facing.rotated(cross.normalized(), _facing.angle_to(face_dir) * weight).normalized()
+			else:
+				_facing = face_dir
 		else:
-			_facing = dir
+			_facing = face_dir
 		_visual.rotation.y = atan2(-_facing.x, -_facing.z)
 
 	# Move, but never leave the body inside a blocked zone (water / out of

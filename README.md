@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G0 / Phase 0 完成 · 等待 G1 开工**
+> 当前阶段：**G1 / Phase 1 完成（v3.1.0）· 下一步 G2**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -13,8 +13,8 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 | 阶段 | 内容 | 发布版本 | 状态 |
 |---|---|---|---|
 | G0 / Phase 0 | 冻结旧工程、建立新结构、总纲与契约文档 | `v3.0.0` | ✅ 完成 |
-| G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ⏳ 下一步 |
-| G2 / Phase 2 | Android + 局域网联机 | `v3.2.0` | 未开始 |
+| G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ✅ 完成 |
+| G2 / Phase 2 | Android + 局域网联机 | `v3.2.0` | ⏳ 下一步 |
 | G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | 未开始 |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
@@ -90,7 +90,8 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - 导入器：`java/importer/`（`build.ps1 -Task build|test`，见 `java/importer/README.md`）
 - 世界转换：`python/usum/wc_convert.py`（`uv run python python/usum/wc_convert.py ...`，见 `python/usum/README.md`）
 - 场景：`res://scenes/usum/usum_test.tscn`（脚本 `res://gdscript/usum/usum_world.gd`）
-- 冒烟：`res://gdscript/tests/usum_world_smoke.tscn`、`res://gdscript/tests/usum_transition_smoke.tscn`
+- 冒烟：`res://gdscript/tests/usum_world_smoke.tscn`、`res://gdscript/tests/usum_transition_smoke.tscn`、`res://gdscript/tests/usum_cache_smoke.tscn`（真实缓存联调 + 60 s 行走，无缓存 SKIP）
+- G1 验收汇总：`docs/usum/qa/g1-acceptance.md`
 - 协议：`protocol/v1/schema.json`
 - 缓存目录：`user://usum/maps/<mapId>/`（见 `gdscript/usum/usum_map_loader.gd`）
 
