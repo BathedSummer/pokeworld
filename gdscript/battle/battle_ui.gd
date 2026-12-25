@@ -22,7 +22,7 @@ const LAYER := 40
 
 const COLOR_PANEL := Color(0.07, 0.09, 0.15, 0.96)
 const COLOR_PANEL_BORDER := Color(0.5, 0.64, 0.9, 0.75)
-const COLOR_BACKDROP := Color(0.02, 0.03, 0.06, 0.9)
+const COLOR_BACKDROP := Color(0.02, 0.03, 0.06, 1.0)
 const COLOR_TEXT := Color(0.95, 0.96, 0.98, 1.0)
 const COLOR_DIM := Color(0.68, 0.75, 0.86, 1.0)
 const COLOR_ACCENT := Color(0.58, 0.8, 1.0, 1.0)
@@ -62,6 +62,7 @@ var _result_overlay: CenterContainer
 var _result_label: Label
 var _result_sub_label: Label
 var _dismiss_button: Button
+var _stage_host: Control
 
 var _move_buttons: Dictionary = {}
 var _move_order: Array[String] = []
@@ -111,14 +112,41 @@ func _ensure_built() -> void:
 	root.add_child(backdrop)
 	backdrop.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 
+	# --- 右侧 3D 战斗舞台（本地素材存在时由 BattleStage3D 填充）---
+	_stage_host = Control.new()
+	_stage_host.name = "StageHost"
+	_stage_host.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	root.add_child(_stage_host)
+	_stage_host.anchor_left = 0.6
+	_stage_host.anchor_top = 0.0
+	_stage_host.anchor_right = 1.0
+	_stage_host.anchor_bottom = 1.0
+	_stage_host.offset_left = 0.0
+	_stage_host.offset_top = 0.0
+	_stage_host.offset_right = 0.0
+	_stage_host.offset_bottom = 0.0
+	var stage_bg := ColorRect.new()
+	stage_bg.name = "StageBackground"
+	stage_bg.color = Color(0.03, 0.05, 0.09, 0.92)
+	stage_bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_stage_host.add_child(stage_bg)
+	stage_bg.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
 	var margin := MarginContainer.new()
 	margin.name = "Margin"
 	margin.add_theme_constant_override("margin_left", 32)
-	margin.add_theme_constant_override("margin_right", 32)
+	margin.add_theme_constant_override("margin_right", 24)
 	margin.add_theme_constant_override("margin_top", 24)
 	margin.add_theme_constant_override("margin_bottom", 24)
 	root.add_child(margin)
-	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	margin.anchor_left = 0.0
+	margin.anchor_top = 0.0
+	margin.anchor_right = 0.6
+	margin.anchor_bottom = 1.0
+	margin.offset_left = 0.0
+	margin.offset_top = 0.0
+	margin.offset_right = 0.0
+	margin.offset_bottom = 0.0
 
 	var column := VBoxContainer.new()
 	column.name = "Column"
@@ -255,6 +283,8 @@ func _ensure_built() -> void:
 	_result_overlay.visible = false
 	root.add_child(_result_overlay)
 	_result_overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_result_overlay.anchor_right = 0.6
+	_result_overlay.offset_right = 0.0
 	var result_panel := _make_panel("ResultPanel")
 	result_panel.custom_minimum_size = Vector2(420, 0)
 	_result_overlay.add_child(result_panel)
@@ -274,6 +304,11 @@ func _ensure_built() -> void:
 	_dismiss_button.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
 	result_box.add_child(_dismiss_button)
 	_dismiss_button.pressed.connect(_on_dismiss_pressed)
+
+
+func get_stage_host() -> Control:
+	_ensure_built()
+	return _stage_host
 
 
 func _make_label(text: String, font_size: int = 18, color: Color = COLOR_TEXT) -> Label:

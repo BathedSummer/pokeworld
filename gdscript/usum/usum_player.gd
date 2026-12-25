@@ -9,6 +9,7 @@ extends CharacterBody3D
 ## the character keeps a built-in 30 m hard safety box as well.
 
 const CameraScript := preload("res://gdscript/usum/usum_camera.gd")
+const LocalAssets := preload("res://gdscript/assets/local_assets.gd")
 
 const PLAYER_RADIUS := 0.35
 const PLAYER_HEIGHT := 1.4
@@ -92,6 +93,64 @@ func _ready() -> void:
 	ni.mesh = nose
 	ni.position = Vector3(0.0, 0.25, -PLAYER_RADIUS)
 	_visual.add_child(ni)
+
+	_try_attach_local_model()
+
+
+## G3.5：本地素材存在时用训练家 GLB 替换胶囊显示；碰撞体与移动逻辑完全不变。
+## 没有本地素材时保留胶囊，保证无 ROM 的环境仍可运行和测试。
+func _try_attach_local_model() -> void:
+	var model := LocalAssets.load_model("trainer")
+	if model == null:
+		return
+	var pivot := Node3D.new()
+	pivot.name = "LocalModelPivot"
+	pivot.rotation_degrees = Vector3(0.0, 180.0, 0.0)
+	_visual.add_child(pivot)
+	pivot.add_child(model)
+	var bounds := _bounds_of_model(pivot)
+	if bounds.size.y <= 0.001:
+		_visual.remove_child(pivot)
+		pivot.queue_free()
+		return
+	var target_height := 1.62
+	var scale_factor := target_height / bounds.size.y
+	pivot.scale = Vector3.ONE * scale_factor
+	pivot.position = Vector3(
+		-(bounds.position.x + bounds.size.x * 0.5) * scale_factor,
+		-PLAYER_HEIGHT * 0.5 - bounds.position.y * scale_factor,
+		-(bounds.position.z + bounds.size.z * 0.5) * scale_factor
+	)
+	var body_mesh := _visual.get_node_or_null("BodyMesh")
+	if body_mesh is Node3D:
+		(body_mesh as Node3D).visible = false
+	var marker := _visual.get_node_or_null("FacingMarker")
+	if marker is Node3D:
+		(marker as Node3D).visible = false
+
+
+func _bounds_of_model(root: Node3D) -> AABB:
+	var accumulator: Array = []
+	_walk_model_aabb(root, Transform3D.IDENTITY, accumulator)
+	if accumulator.is_empty():
+		return AABB()
+	return accumulator[0] as AABB
+
+
+func _walk_model_aabb(node: Node, transform: Transform3D, accumulator: Array) -> void:
+	var current := transform
+	if node is Node3D:
+		current = transform * (node as Node3D).transform
+	if node is MeshInstance3D:
+		var mesh_instance := node as MeshInstance3D
+		if mesh_instance.mesh != null:
+			var box: AABB = current * mesh_instance.mesh.get_aabb()
+			if accumulator.is_empty():
+				accumulator.append(box)
+			else:
+				accumulator[0] = (accumulator[0] as AABB).merge(box)
+	for child in node.get_children():
+		_walk_model_aabb(child, current, accumulator)
 
 
 # --- Test / debug hooks -------------------------------------------------------
