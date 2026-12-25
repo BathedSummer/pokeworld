@@ -16,9 +16,11 @@ signal error_occurred(text: String)
 
 const StateScript := preload("res://gdscript/battle/battle_state.gd")
 const UIScript := preload("res://gdscript/battle/battle_ui.gd")
+const StageScript := preload("res://gdscript/battle/battle_stage_3d.gd")
 
 var state: RefCounted
 var ui: CanvasLayer
+var stage_3d: SubViewportContainer
 var send_action: Callable = Callable()
 var send_request: Callable = Callable()
 var last_error := ""
@@ -35,6 +37,9 @@ var _awaiting_since := -1.0
 
 func _init() -> void:
 	state = StateScript.new()
+	state.battle_started.connect(_on_state_battle_started)
+	state.event_queued.connect(_on_state_event_queued)
+	state.battle_cleared.connect(_on_state_battle_cleared)
 
 
 func setup(send_action_cb: Callable, send_request_cb: Callable = Callable()) -> void:
@@ -53,6 +58,39 @@ func _ensure_ui() -> void:
 	ui.item_selected.connect(_on_ui_item)
 	ui.run_selected.connect(_on_ui_run)
 	ui.dismiss_requested.connect(_on_ui_dismiss)
+	_ensure_stage()
+
+
+func _ensure_stage() -> void:
+	if stage_3d != null and is_instance_valid(stage_3d):
+		return
+	if ui == null or not is_instance_valid(ui):
+		return
+	var host: Variant = ui.call("get_stage_host") if ui.has_method("get_stage_host") else null
+	if not (host is Control):
+		return
+	stage_3d = StageScript.new()
+	stage_3d.name = "BattleStage3D"
+	(host as Control).add_child(stage_3d)
+	stage_3d.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
+
+func _on_state_battle_started(_payload: Dictionary) -> void:
+	_ensure_stage()
+	if stage_3d != null:
+		stage_3d.call("start_battle", state)
+
+
+func _on_state_event_queued(record: Dictionary) -> void:
+	if stage_3d == null:
+		_ensure_stage()
+	if stage_3d != null:
+		stage_3d.call("play_event", record)
+
+
+func _on_state_battle_cleared() -> void:
+	if stage_3d != null and is_instance_valid(stage_3d):
+		stage_3d.call("clear_stage")
 
 
 # --------------------------------------------------------------------------
@@ -274,6 +312,10 @@ func get_state():
 
 func get_ui() -> CanvasLayer:
 	return ui
+
+
+func get_stage_3d() -> SubViewportContainer:
+	return stage_3d
 
 
 func get_last_finished() -> Dictionary:

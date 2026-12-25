@@ -22,6 +22,7 @@
 | [qa/g2-android.md](qa/g2-android.md) | G2 Android SAF 插件与 Godot 包装自检（104 / 35） |
 | [qa/g3-server.md](qa/g3-server.md) | G3 Java 战斗编排与 Showdown sidecar 接线 QA（814 断言） |
 | [qa/g3-client.md](qa/g3-client.md) | G3 Godot 战斗状态机 / UI / 真实服务端 E2E QA（207 / 165 / 58 / 15） |
+| [qa/g3-local-assets.md](qa/g3-local-assets.md) | G3.5 本地 USUM 素材解析、模型槽位与正式工程 3D 验证 |
 | [battle/sidecar-protocol.md](battle/sidecar-protocol.md) | 服务端 ↔ Showdown sidecar JSON Lines 协议与事件归一化契约 |
 | [battle/event-normalization.md](battle/event-normalization.md) · [data-mapping.md](battle/data-mapping.md) · [test-vectors.md](battle/test-vectors.md) | G3 事件映射、数据来源与向量 |
 | [evidence/usum-inventory.json](evidence/usum-inventory.json) | 2026-12-25 对本地 CCI 的实测清单（747 文件 / 333 GARC） |
