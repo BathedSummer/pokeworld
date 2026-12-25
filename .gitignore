@@ -71,7 +71,8 @@ venv/
 .DS_Store
 Thumbs.db
 
-# ── Local scratch ──────────────────────────────────────────────────────────
+# ── Task centre / local scratch ────────────────────────────────────────────
+.agents/
 godot-ai-plugin.zip
 *.log
 /tmp/

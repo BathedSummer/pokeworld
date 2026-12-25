@@ -1,82 +1,120 @@
-# PokemonWorld V2.0 · M1 未白镇原型
+# PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-Godot 4.8（Mobile 渲染 / D3D12 / Jolt Physics）的第一阶段可运行原型：固定 45° 斜俯视正交镜头下，在 3D 未白镇中探索。当前只包含 M1 探索范围，不含战斗、联网、Android 导出或后续阶段功能。
+> 当前阶段：**G0 / Phase 0 完成 · 等待 G1 开工**
+> 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
+> 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
-## 打开与运行
+Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen7 sidecar。
+首版目标：**PC 单地图 2.5D 原型（G1）→ Android + 局域网联机（G2）→ 1v1 野生 PvE 战斗（G3）**。
+内容源为 `究极之日`（USUM）本地 CCI，**仓库内不提交任何 ROM、keys 或官方提取素材**（见「禁止提交」）。
+
+## 阶段与发布节奏
+
+| 阶段 | 内容 | 发布版本 | 状态 |
+|---|---|---|---|
+| G0 / Phase 0 | 冻结旧工程、建立新结构、总纲与契约文档 | `v3.0.0` | ✅ 完成 |
+| G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ⏳ 下一步 |
+| G2 / Phase 2 | Android + 局域网联机 | `v3.2.0` | 未开始 |
+| G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | 未开始 |
+
+发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
+
+## 仓库结构（V3.0 目录骨架）
+
+```text
+D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 client/）
+  project.godot                     Godot 4.8 主工程（保留 addons/godot_ai 与 M1 主场景）
+  addons/                           godot_ai（Godot 4.8 AI-MCP 插件，不改）
+  scripts/
+    usum/                           [G1] USUM 地图加载、缓存读取、世界元数据
+    net/                            [G2] WebSocket 客户端、消息编解码
+    battle/                         [G3] 战斗表现、事件队列
+    ui/                             [G2/G3] 登录 / 导入 / 战斗 / HUD
+    common/, stage2/, world/        legacy（旧丰缘 M1 / Stage 2，冻结，仅复用改造）
+  scenes/
+    usum/                           [G1] usum_test.tscn 及后续正式入口
+    ui/                             [G2/G3]
+    littleroot/, stage2/            legacy（冻结）
+  data/usum/                        [G1] 映射表、内容表（不含 ROM 原始素材）
+  shaders/usum/                     [G1] USUM 专用着色器
+  importer-java/                    [G1/G2] Java 多模块导入器（usum-core / cli / android）
+  server/                           [G2] Java 服务端（WebSocket + SQLite）
+  showdown-sidecar/                 [G3] Node.js Showdown Gen7 规则适配
+  protocol/                         [G0] 协议 v1 JSON Schema、样例、变更规则
+  tools/usum/                       探针、格式研究、一次性转换 spike
+  tests/usum/                       [G1] 合成向量、Godot 冒烟、集成测试
+  docs/
+    usum/                           方案、ADR、环境、团队、QA 报告
+    legacy/                         legacy 文档索引
+  _legacy/                          旧文件隔离区
+```
+
+## 快速开始
 
 引擎：`D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe`（Godot 4.8.stable）。
+**注意**：启动 Godot 一律通过本会话的 `godot_*` 工具（`godot_run_project` / `godot_run_headless`），不要从 shell 直接跑 `godot --headless`（会因用户目录写入被沙箱拦截而 signal 11 崩溃）。
 
 ```powershell
-# 编辑器打开（项目根目录 D:\Code\pokemworld）
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64.exe' --editor --path 'D:\Code\pokemworld'
+# 编辑器打开（项目根 D:\Code\pokeworld）
+& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64.exe' --editor --path 'D:\Code\pokeworld'
 
-# 直接启动主场景（真实渲染，D3D12 / Mobile）
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --path 'D:\Code\pokemworld'
+# 编辑器/主场景直接运行（D3D12 / Mobile 渲染）
+& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --path 'D:\Code\pokeworld'
 
-# 无头启动主场景 30 帧（冒烟）
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokemworld' --quit-after 30
+# 无头冒烟：主场景 30 帧
+& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokeworld' --quit-after 30
 ```
 
-主场景为 `res://scenes/main.tscn`，启动即加载 `LittlerootTown`，玩家出生在镇中心广场 `(0.75, 0.10, 1.15)`。`godot_ai` 插件与 `_mcp_game_helper` 自动加载保留；旧 `test.tscn` 已隔离到 `_legacy/test.tscn.bak`，不会参与启动。
+`godot_run_headless` 等价调用示例：`project_path = D:\Code\pokeworld`，`scene = tests/m1_smoke.tscn`。
 
-## 操作
+### legacy 回归测试（旧丰缘 M1，只用于回归）
 
-| 操作 | 按键 |
-| --- | --- |
-| 移动（八方向，斜向已归一化） | `W` `A` `S` `D` 或方向键 `↑` `←` `↓` `→` |
-| 奔跑（×1.6，可配置 `sprint_multiplier`） | 按住 `Shift` |
+| 套件 | 入口 | 结果（G0 基线） |
+|---|---|---|
+| 通用世界工具 | `res://tests/world_tools_smoke.tscn`（14 项） | PASS 14/14 |
+| M1 基线 + 集成 | `res://tests/m1_smoke.tscn`（49 项） | 48/49，已知失败 1 项（见 QA 基线） |
+| 未白镇物理探索 | `res://tests/littleroot_smoke.tscn`（35 项） | PASS 35/35 |
 
-相机为固定朝南 45° 的正交斜俯视（`size=27`、偏移 `(0,22,22)`），平滑跟随玩家但不随玩家转向；当前无鼠标旋转、缩放、跳跃或交互键。走到地标附近时底部提示会切换为对应名称/说明（自己家、邻居家、小田卷研究所、小镇池塘、101 号道路）。
+命令：`godot_run_headless(project_path="D:\\Code\\pokeworld", scene="tests/m1_smoke.tscn")`。
 
-## 当前 M1 范围
+### G1 入口（待实现后填写）
 
-- 未白镇室外：自己家、邻居家、小田卷研究所、101 号道路北侧拱门、参考花圃/信箱/告示牌，以及明确标注为 M1 原创景观扩展的小池塘；327 棵程序化树与四向镇界。
-- t1 胶囊占位玩家、输入与相机；灰色盒地面/边界/参照物已清理。
-- 前景遮挡自动收起：玩家走到建筑北侧、北门招牌下或镇界被树冠挡住时，只收起挡住玩家的那部分视觉；碰撞体保持启用。
-- 中文 HUD：右上未白镇铭牌、底部上下文提示、左上操作提示。
+- 导入器：`importer-java/`（`./gradlew` 构建、`cli` 可执行，见 `importer-java/README.md`）
+- 场景：`res://scenes/usum/usum_test.tscn`
+- 协议：`protocol/v1/schema.json`
 
-## 通用世界构造工具
+## 文档索引
 
-未白镇的地板、树、花丛和小屋已抽成不依赖具体城镇的可复用模块，放在 `scripts/common/world/`，后续城镇直接调用即可：
+- [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0 项目规划（唯一执行版）
+- [docs/usum/README.md](docs/usum/README.md) — USUM 文档总索引
+- [docs/usum/environment.md](docs/usum/environment.md) — 本机环境基线（已确认 / 缺口）
+- [docs/usum/team.md](docs/usum/team.md) — 角色、所有权、G1 分工、工作规则
+- [docs/usum/qa/g0-baseline.md](docs/usum/qa/g0-baseline.md) — G0 验收证据
+- `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
+- [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）
+- legacy 文档：`docs/m1-*.md`、`docs/stage2-*.md`、`docs/world-tools.md`、`docs/littleroot-*.md`（索引见 [docs/legacy/README.md](docs/legacy/README.md)）
+- 证据：`docs/usum/evidence/`（inventory）、`docs/evidence/`（legacy QA 日志）、`docs/screenshots/`（legacy 截图）
 
-| 模块 | 用途 |
-| --- | --- |
-| `ground_builder.gd` | 地形碰撞、重复平铺地表（草坪/沙地）、整幅喷绘地面 |
-| `tree_builder.gd` + `nature_palette.gd` | 4 种树型 × 8 叶团、可调色板/细分参数、可选树干碰撞 |
-| `flower_patch_builder.gd` | 可配数量/配色/随机种子的低模花丛 |
-| `cottage_builder.gd` + `shaders/roof_tiles.gdshader` | 可配宽深高、台基、门窗、瓦顶、材质、颜色、招牌的小屋，自动重排碰撞 |
-| `world_kit.gd` | 上述模块共用的材质、网格、3D 标签与静态碰撞原语 |
+## 操作（legacy M1，保留）
 
-调用方式、可配置参数、默认造型公式与兼容约定见 [docs/world-tools.md](docs/world-tools.md)。未白镇的 `littleroot_kit.gd` / `littleroot_buildings.gd` / `littleroot_nature.gd` 保留为薄兼容包装；未白镇专属的研究所、池塘、HUD 与遮挡逻辑仍留在 `scenes/littleroot/`。
+WASD / 方向键移动，Shift 奔跑。主场景 `res://scenes/main.tscn` 加载未白镇。
+详见 `docs/m1-architecture.md`。
 
-## 测试
+## 禁止提交（硬规则）
 
-```powershell
-# 通用世界工具独立结构测试：14 项
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokemworld' res://tests/world_tools_smoke.tscn
+`*.cci` `*.3ds` `*.cia` `*.xci` `*.nca` `*.nro` `*.nso` `*.gba` `*.nds` `*.rom` `*.sav`
+`*.keys` `boot9.bin`，以及任何从 ROM 提取的模型 / 贴图 / 文本 / 音频（`*.bch` `*.bflim` `*.bclim` `*.ktx2` 等）。
+提取缓存只存在于**用户本机** `user://usum/`（Android 为 App 私有存储）；缓存可删除重建。
+提交前检查：`git status --short` 与 `git diff --cached --name-only`（对照 `.gitignore`）。
 
-# t1 基线 + t4 集成回归：49 项（含 5 项前景遮挡）
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokemworld' res://tests/m1_smoke.tscn
+## 协作约定
 
-# t3 未白镇真实物理探索回归：35 项
-& 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless --path 'D:\Code\pokemworld' res://tests/littleroot_smoke.tscn
-```
+- 角色与所有权：[docs/usum/team.md](docs/usum/team.md)（Lead / Client-World / Client-Net / Importer / World-Convert / Server / Battle / QA）
+- 工作规则：文档先行、先契约后并行、小步合并、不跨所有权改文件、实现者不自批、证据优先、不污染仓库、不删旧成果。
+- 共享文件（`project.godot`、`protocol/`、`docs/project-plan-v3.md`、依赖版本）由 Lead 合并。
 
-## 资源来源
+## 旧工程说明
 
-未白镇布局、参考元格图集、地图数据与提取/验证方法见 [docs/assets-littleroot.md](docs/assets-littleroot.md) 与 `assets/littleroot/`。3D 场景为基于参考拓扑的原创低模程序化重建，未把原始 ROM/压缩包/可执行文件复制进工程；池塘为原创景观扩展，非参考地图原有内容。来源与授权注意以 `docs/assets-littleroot.md` 为准。
-
-## 文档
-
-- [docs/m1-architecture.md](docs/m1-architecture.md)：M1 架构、节点树、接口、控制键、运行命令与各阶段验证记录（§9 为最终集成态）。
-- [docs/m1-integration-report.md](docs/m1-integration-report.md)：t4 集成与验收报告、实机读数与截图。
-- [docs/littleroot-build.md](docs/littleroot-build.md)：未白镇 3D 场景设计、蓝图与构建说明。
-- [docs/world-tools.md](docs/world-tools.md)：通用世界构造工具的 API、配置项、默认造型与复用约定。
-- `docs/screenshots/`：各阶段真实渲染截图（`t4-littleroot-*.png` 为最终态）。
-
-## 已知限制
-
-- 前景遮挡处理是即时收起/恢复（cutaway），不是渐隐；隐藏整栋建筑后原址会露出草地/小径，碰撞仍有效。
-- 遮挡判定基于固定南向相机和屏幕投影包围盒/叶团球；极少数边缘位置可能多隐藏一棵树或少隐藏一点叶团边角，后续若引入可旋转相机会需要调整 `scenes/littleroot/scripts/littleroot_occluders.gd`。
-- 移动是相对世界轴（因相机永不旋转，当前等价于屏幕方向）；没有跳跃、战斗、联网、存档、室内场景、NPC 对话或 Android 导出。
-- 未白镇内建筑室内、后续道路等后续阶段内容不在 M1 范围；地标提示会说明“后续开放”。
+旧丰缘单机原型（M1 未白镇 / Stage 2）已冻结为 git 分支 `legacy/hoenn-v2.1` 与 tag `legacy-hoenn-v2.1`，基线提交 `2fac968`。
+其文档与代码保持原位，不再演进；仅复用 `scripts/common/world/` 等已测模块。未白镇主场景 `main.tscn` 仍可运行，作为回归资产。
+旧工作区 `D:\Code\pokemworld`（无 git）保留作归档；本仓库位于 `D:\Code\pokeworld`。

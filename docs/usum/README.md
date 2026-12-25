@@ -1,0 +1,27 @@
+# USUM / 阿罗拉 2.5D 文档索引
+
+唯一执行规划：[../project-plan-v3.md](../project-plan-v3.md)（V3.0）
+主方案：[implementation-plan-A.md](implementation-plan-A.md)
+
+## 本目录
+
+| 文件 | 内容 |
+|---|---|
+| [decisions/ADR-001-scope.md](decisions/ADR-001-scope.md) | 首版范围与非目标（G0–G3 / 不做什么） |
+| [decisions/ADR-002-repo-layout.md](decisions/ADR-002-repo-layout.md) | 仓库目录、Godot 留根、legacy 处理 |
+| [decisions/ADR-003-protocol-and-cache-version.md](decisions/ADR-003-protocol-and-cache-version.md) | 协议版本、缓存 manifest 与兼容规则 |
+| [environment.md](environment.md) | 本机环境基线（已确认 / 缺口 / 处置） |
+| [team.md](team.md) | 角色、所有权、G1 分工、工作规则与 DoD |
+| [qa/g0-baseline.md](qa/g0-baseline.md) | G0 验收证据（git、测试、目录） |
+| [evidence/usum-inventory.json](evidence/usum-inventory.json) | 2026-12-25 对本地 CCI 的实测清单（747 文件 / 333 GARC） |
+
+## 协议与缓存契约
+
+- 协议 v1：[../../protocol/README.md](../../protocol/README.md)、[../../protocol/v1/schema.json](../../protocol/v1/schema.json)、[../../protocol/v1/examples.json](../../protocol/v1/examples.json)
+- 缓存布局：`user://usum/`，见 ADR-003 与规划 §4.5、§5.2。
+
+## 变更流程
+
+- 范围/架构变更：在 `decisions/` 新增 `ADR-00X-<slug>.md`，并在本文档索引追加一行。
+- 协议变更：改 `protocol/v1/schema.json` 前先写 `protocol/CHANGELOG.md` 条目（见 protocol/README.md）。
+- 验收证据：放 `docs/usum/qa/`；日志放 `docs/usum/qa/` 或 `docs/usum/evidence/`。

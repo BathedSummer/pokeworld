@@ -1,0 +1,446 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pokeworld.local/protocol/v1/schema.json",
+  "title": "PokemonWorld protocol v1",
+  "description": "Unified JSON envelope and the 16 message types of the first-version protocol. Additive changes stay in v1; breaking changes require v2.",
+  "$ref": "#/$defs/messages",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[cs]-[A-Za-z0-9_.-]+$"
+    },
+    "vec3": {
+      "type": "object",
+      "required": ["x", "y", "z"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" }
+      },
+      "additionalProperties": true
+    },
+    "spawn": {
+      "type": "object",
+      "required": ["x", "y", "z", "yaw"],
+      "properties": {
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "z": { "type": "number" },
+        "yaw": { "type": "number" }
+      },
+      "additionalProperties": true
+    },
+    "characterSummary": {
+      "type": "object",
+      "required": ["id", "name", "mapId"],
+      "properties": {
+        "id": { "type": "integer", "minimum": 1 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "mapId": { "type": "string", "minLength": 1, "maxLength": 64 }
+      },
+      "additionalProperties": true
+    },
+    "playerState": {
+      "type": "object",
+      "required": ["characterId", "name", "pos", "yaw"],
+      "properties": {
+        "characterId": { "type": "integer", "minimum": 1 },
+        "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+        "pos": { "$ref": "#/$defs/vec3" },
+        "yaw": { "type": "number" }
+      },
+      "additionalProperties": true
+    },
+    "battleSide": {
+      "type": "object",
+      "required": ["speciesId", "level", "hp", "maxHp"],
+      "properties": {
+        "speciesId": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "level": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "hp": { "type": "integer", "minimum": 0 },
+        "maxHp": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": true
+    },
+    "envelope": {
+      "type": "object",
+      "required": ["v", "id", "type", "payload"],
+      "properties": {
+        "v": { "const": 1 },
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "type": "string" },
+        "payload": { "type": "object" }
+      },
+      "additionalProperties": false
+    },
+    "auth.login": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "auth.login" },
+            "payload": {
+              "type": "object",
+              "required": ["username", "password"],
+              "properties": {
+                "username": { "type": "string", "minLength": 1, "maxLength": 32 },
+                "password": { "type": "string", "minLength": 1, "maxLength": 128 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "auth.ok": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "auth.ok" },
+            "payload": {
+              "type": "object",
+              "required": ["token", "character"],
+              "properties": {
+                "token": { "type": "string", "minLength": 8, "maxLength": 512 },
+                "character": { "$ref": "#/$defs/characterSummary" },
+                "expiresAt": { "type": "string", "format": "date-time" }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.enter": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.enter" },
+            "payload": {
+              "type": "object",
+              "required": ["mapId"],
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "entranceId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.snapshot": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.snapshot" },
+            "payload": {
+              "type": "object",
+              "required": ["mapId", "self", "players", "serverTime"],
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "self": { "$ref": "#/$defs/playerState" },
+                "players": {
+                  "type": "array",
+                  "items": { "$ref": "#/$defs/playerState" },
+                  "maxItems": 256
+                },
+                "serverTime": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "player.move.c2s": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "player.move" },
+            "payload": {
+              "type": "object",
+              "required": ["seq", "pos", "yaw"],
+              "properties": {
+                "seq": { "type": "integer", "minimum": 0 },
+                "pos": { "$ref": "#/$defs/vec3" },
+                "yaw": { "type": "number" }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "player.move.s2c": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "player.move" },
+            "payload": {
+              "type": "object",
+              "required": ["characterId", "pos", "yaw", "serverTime"],
+              "properties": {
+                "characterId": { "type": "integer", "minimum": 1 },
+                "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+                "pos": { "$ref": "#/$defs/vec3" },
+                "yaw": { "type": "number" },
+                "serverTime": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.map_change": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.map_change" },
+            "payload": {
+              "type": "object",
+              "required": ["toMapId", "entranceId"],
+              "properties": {
+                "toMapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "entranceId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "world.map_changed": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "world.map_changed" },
+            "payload": {
+              "type": "object",
+              "required": ["mapId", "entranceId", "spawn"],
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "entranceId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "spawn": { "$ref": "#/$defs/spawn" }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "chat.send": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "chat.send" },
+            "payload": {
+              "type": "object",
+              "required": ["text"],
+              "properties": {
+                "text": { "type": "string", "minLength": 1, "maxLength": 200 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "chat.message": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "chat.message" },
+            "payload": {
+              "type": "object",
+              "required": ["channel", "from", "text", "serverTime"],
+              "properties": {
+                "channel": { "const": "map" },
+                "from": {
+                  "type": "object",
+                  "required": ["characterId", "name"],
+                  "properties": {
+                    "characterId": { "type": "integer", "minimum": 1 },
+                    "name": { "type": "string", "minLength": 1, "maxLength": 24 }
+                  },
+                  "additionalProperties": true
+                },
+                "text": { "type": "string", "minLength": 1, "maxLength": 200 },
+                "serverTime": { "type": "integer", "minimum": 0 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.action": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.action" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "action"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "action": { "enum": ["move", "switch", "item", "run"] },
+                "moveId": { "type": "string", "minLength": 1, "maxLength": 32 },
+                "target": { "type": "integer", "minimum": 0 },
+                "slot": { "type": "integer", "minimum": 0 },
+                "itemId": { "type": "string", "minLength": 1, "maxLength": 32 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.start": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.start" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "kind", "self", "opponent", "turn"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "kind": { "const": "wild" },
+                "self": { "$ref": "#/$defs/battleSide" },
+                "opponent": { "$ref": "#/$defs/battleSide" },
+                "turn": { "type": "integer", "minimum": 1 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.event": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.event" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "seq", "event"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "seq": { "type": "integer", "minimum": 0 },
+                "event": { "type": "object", "additionalProperties": true }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "battle.end": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.end" },
+            "payload": {
+              "type": "object",
+              "required": ["battleId", "result", "state"],
+              "properties": {
+                "battleId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "result": { "enum": ["win", "lose", "run", "capture"] },
+                "state": { "type": "object", "additionalProperties": true }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "ping": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "ping" },
+            "payload": {
+              "type": "object",
+              "properties": { "nonce": { "type": "string", "maxLength": 64 } },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "pong": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "pong" },
+            "payload": {
+              "type": "object",
+              "properties": { "nonce": { "type": "string", "maxLength": 64 } },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "error": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "error" },
+            "payload": {
+              "type": "object",
+              "required": ["code", "message"],
+              "properties": {
+                "code": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "message": { "type": "string", "minLength": 1, "maxLength": 512 },
+                "refId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
+    "messages": {
+      "oneOf": [
+        { "$ref": "#/$defs/auth.login" },
+        { "$ref": "#/$defs/auth.ok" },
+        { "$ref": "#/$defs/world.enter" },
+        { "$ref": "#/$defs/world.snapshot" },
+        { "$ref": "#/$defs/player.move.c2s" },
+        { "$ref": "#/$defs/player.move.s2c" },
+        { "$ref": "#/$defs/world.map_change" },
+        { "$ref": "#/$defs/world.map_changed" },
+        { "$ref": "#/$defs/chat.send" },
+        { "$ref": "#/$defs/chat.message" },
+        { "$ref": "#/$defs/battle.action" },
+        { "$ref": "#/$defs/battle.start" },
+        { "$ref": "#/$defs/battle.event" },
+        { "$ref": "#/$defs/battle.end" },
+        { "$ref": "#/$defs/ping" },
+        { "$ref": "#/$defs/pong" },
+        { "$ref": "#/$defs/error" }
+      ]
+    }
+  }
+}

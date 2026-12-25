@@ -1,0 +1,118 @@
+{
+  "protocol": 1,
+  "examples": [
+    {
+      "name": "chat",
+      "message": { "v": 1, "id": "c-000123", "type": "chat.send", "payload": { "text": "你好" } }
+    },
+    {
+      "name": "login",
+      "message": { "v": 1, "id": "c-000001", "type": "auth.login", "payload": { "username": "ash", "password": "pikachu-password" } }
+    },
+    {
+      "name": "auth.ok",
+      "message": {
+        "v": 1,
+        "id": "s-000001",
+        "type": "auth.ok",
+        "payload": {
+          "token": "opaque-session-token",
+          "character": { "id": 1, "name": "小智", "mapId": "hauoli_city" }
+        }
+      }
+    },
+    {
+      "name": "world.enter",
+      "message": { "v": 1, "id": "c-000002", "type": "world.enter", "payload": { "mapId": "hauoli_city", "entranceId": "south" } }
+    },
+    {
+      "name": "world.snapshot",
+      "message": {
+        "v": 1,
+        "id": "s-000002",
+        "type": "world.snapshot",
+        "payload": {
+          "mapId": "hauoli_city",
+          "self": { "characterId": 1, "name": "小智", "pos": { "x": 12.5, "y": 0.0, "z": 3.0 }, "yaw": 1.57 },
+          "players": [],
+          "serverTime": 1766700000000
+        }
+      }
+    },
+    {
+      "name": "player.move.c2s",
+      "message": { "v": 1, "id": "c-000003", "type": "player.move", "payload": { "seq": 42, "pos": { "x": 12.6, "y": 0.0, "z": 3.0 }, "yaw": 1.57 } }
+    },
+    {
+      "name": "player.move.s2c",
+      "message": {
+        "v": 1,
+        "id": "s-000003",
+        "type": "player.move",
+        "payload": { "characterId": 2, "name": "小霞", "pos": { "x": 9.0, "y": 0.0, "z": 1.2 }, "yaw": 0.2, "serverTime": 1766700000123 }
+      }
+    },
+    {
+      "name": "world.map_change",
+      "message": { "v": 1, "id": "c-000004", "type": "world.map_change", "payload": { "toMapId": "route1", "entranceId": "north_gate" } }
+    },
+    {
+      "name": "world.map_changed",
+      "message": {
+        "v": 1,
+        "id": "s-000004",
+        "type": "world.map_changed",
+        "payload": { "mapId": "route1", "entranceId": "north_gate", "spawn": { "x": 1.6, "y": 0.0, "z": -12.5, "yaw": 3.14 } }
+      }
+    },
+    {
+      "name": "battle.action",
+      "message": { "v": 1, "id": "c-000010", "type": "battle.action", "payload": { "battleId": "b-0001", "action": "move", "moveId": "tackle", "target": 0 } }
+    },
+    {
+      "name": "battle.start",
+      "message": {
+        "v": 1,
+        "id": "s-000010",
+        "type": "battle.start",
+        "payload": {
+          "battleId": "b-0001",
+          "kind": "wild",
+          "self": { "speciesId": "pikachu", "level": 5, "hp": 19, "maxHp": 19 },
+          "opponent": { "speciesId": "rattata", "level": 3, "hp": 13, "maxHp": 13 },
+          "turn": 1
+        }
+      }
+    },
+    {
+      "name": "battle.event",
+      "message": {
+        "v": 1,
+        "id": "s-000011",
+        "type": "battle.event",
+        "payload": { "battleId": "b-0001", "seq": 3, "event": { "type": "damage", "target": "opponent", "amount": 6 } }
+      }
+    },
+    {
+      "name": "battle.end",
+      "message": {
+        "v": 1,
+        "id": "s-000012",
+        "type": "battle.end",
+        "payload": { "battleId": "b-0001", "result": "win", "state": { "experience": 30 } }
+      }
+    },
+    {
+      "name": "ping",
+      "message": { "v": 1, "id": "c-000020", "type": "ping", "payload": { "nonce": "abc123" } }
+    },
+    {
+      "name": "pong",
+      "message": { "v": 1, "id": "s-000020", "type": "pong", "payload": { "nonce": "abc123" } }
+    },
+    {
+      "name": "error",
+      "message": { "v": 1, "id": "s-000030", "type": "error", "payload": { "code": "BAD_MESSAGE", "message": "missing field: type", "refId": "c-000123" } }
+    }
+  ]
+}
