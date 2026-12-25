@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G2 / Phase 2 完成（v3.2.0）· 下一步 G3**
+> 当前阶段：**G3 / Phase 3 完成（v3.3.0）· 下一阶段待规划**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -15,7 +15,7 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 | G0 / Phase 0 | 冻结旧工程、建立新结构、总纲与契约文档 | `v3.0.0` | ✅ 完成 |
 | G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ✅ 完成 |
 | G2 / Phase 2 | Android SAF 导入 + Java 权威服务端 + Godot 局域网联机客户端 | `v3.2.0` | ✅ 完成 |
-| G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | 未开始 |
+| G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | ✅ 完成 |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
 
@@ -104,6 +104,14 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - Android 包装自检：`res://gdscript/android/usum_saf_import_selftest.gd`
 - G2 验收记录：`docs/usum/qa/g2-android.md`、`docs/usum/qa/g2-server.md`、`docs/usum/qa/g2-client.md`
 
+### G3 入口
+
+- Showdown sidecar：`javascript/showdown-sidecar/`（`npm install` 后 `npm test`；由服务端自动拉起）
+- Java 战斗编排：`java/server/` 的 `BattleManager` / `BattleRules` / `SidecarProcess`；启动与测试同上
+- Godot 战斗 UI/状态机：`gdscript/battle/`（`battle_state.gd` / `battle_controller.gd` / `battle_ui.gd`）；世界挂接在 `gdscript/usum/usum_world.gd`
+- 客户端冒烟：`res://gdscript/tests/battle/test_battle_logic.gd`、`test_battle_ui.tscn`、`test_battle_world.tscn`、`test_battle_e2e.tscn`（真实服务端，可选）
+- 战斗契约与 QA：`docs/usum/battle/`、`docs/usum/qa/g3-server.md`、`docs/usum/qa/g3-client.md`
+
 ## 文档索引
 
 - [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0 项目规划（唯一执行版）
@@ -113,6 +121,8 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - [docs/usum/qa/g0-baseline.md](docs/usum/qa/g0-baseline.md) — G0 验收证据
 - [docs/usum/android-saf.md](docs/usum/android-saf.md) — Android SAF 导入插件与无 Gradle 构建
 - [docs/usum/qa/g2-server.md](docs/usum/qa/g2-server.md) · [docs/usum/qa/g2-client.md](docs/usum/qa/g2-client.md) · [docs/usum/qa/g2-android.md](docs/usum/qa/g2-android.md) — G2 分项 QA
+- [docs/usum/qa/g3-server.md](docs/usum/qa/g3-server.md) · [docs/usum/qa/g3-client.md](docs/usum/qa/g3-client.md) — G3 分项 QA
+- [docs/usum/battle/sidecar-protocol.md](docs/usum/battle/sidecar-protocol.md) — 服务端 ↔ Showdown sidecar 协议与事件归一化约定
 - `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
 - [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）
 - legacy 文档：`docs/m1-*.md`、`docs/stage2-*.md`、`docs/world-tools.md`、`docs/littleroot-*.md`（索引见 [docs/legacy/README.md](docs/legacy/README.md)）

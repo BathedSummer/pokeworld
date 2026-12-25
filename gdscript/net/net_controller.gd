@@ -13,10 +13,14 @@ extends Node
 const NetSession := preload("res://gdscript/net/net_session.gd")
 const RemotePlayers := preload("res://gdscript/net/net_remote_players.gd")
 const NetUI := preload("res://gdscript/net/net_ui.gd")
+const BattleController := preload("res://gdscript/battle/battle_controller.gd")
+const BattleStateScript := preload("res://gdscript/battle/battle_state.gd")
 
 const DEFAULT_SERVER_URL := "ws://127.0.0.1:8765"
 ## Chat focus key (T) — E / Enter are the G1 interact keys.
 const CHAT_FOCUS_KEY := KEY_T
+## G3 wild-battle request key (only when logged in and not in battle / not typing).
+const BATTLE_TRIGGER_KEY := KEY_B
 const UI_REFRESH_INTERVAL := 0.25
 
 var world: Node
@@ -24,6 +28,7 @@ var player: Node
 var session: RefCounted
 var remote_players: Node3D
 var ui: CanvasLayer
+var battle: Node
 
 ## Test seams: assign before connect; forwarded to the session.
 var transport_factory: Callable = Callable()
@@ -58,6 +63,16 @@ func setup(world_node: Node, player_node: Node) -> void:
 	ui.name = "NetUI"
 	add_child(ui)
 
+	# G3 battle: controller owns the state machine + overlay UI (layer 40).
+	battle = BattleController.new()
+	battle.name = "Battle"
+	add_child(battle)
+	battle.setup(Callable(self, "_send_battle_action"), Callable(self, "_send_battle_request"))
+	battle.battle_begun.connect(_on_battle_begun)
+	battle.battle_finished.connect(_on_battle_finished)
+	battle.battle_closed.connect(_on_battle_closed)
+	battle.battle_aborted.connect(_on_battle_aborted)
+
 	session.state_changed.connect(_on_state_changed)
 	session.auth_ok.connect(_on_auth_ok)
 	session.snapshot_received.connect(_on_snapshot)
@@ -67,6 +82,9 @@ func setup(world_node: Node, player_node: Node) -> void:
 	session.error_received.connect(_on_error)
 	session.connection_lost.connect(_on_connection_lost)
 	session.latency_updated.connect(_on_latency)
+	session.battle_started.connect(_on_battle_start)
+	session.battle_event_received.connect(_on_battle_event)
+	session.battle_ended.connect(_on_battle_end)
 
 	ui.login_requested.connect(_on_ui_login_requested)
 	ui.disconnect_requested.connect(disconnect_from_ui)
@@ -98,6 +116,42 @@ func get_remote_players_node() -> Node3D:
 ## movement / interact input without fighting its own input_locked state.
 func is_ui_typing() -> bool:
 	return ui != null and is_instance_valid(ui) and ui.is_typing()
+
+
+## G3: battle controller node (tests / world hooks).
+func get_battle() -> Node:
+	return battle
+
+
+## G3: true while a battle is in progress (world locks player movement on this).
+func is_battle_active() -> bool:
+	return battle != null and is_instance_valid(battle) and battle.is_active()
+
+
+## G3: request a wild battle. Only when logged in (session READY) and not in battle.
+func request_battle() -> bool:
+	if session == null or not session.is_connected_ready():
+		if ui != null and is_instance_valid(ui) and not is_ui_typing():
+			ui.append_system("尚未连接服务器，无法发起战斗")
+		return false
+	if is_battle_active():
+		return false
+	if battle == null or not is_instance_valid(battle):
+		return false
+	var sent: bool = battle.request_battle(_world_map_id())
+	if sent and ui != null and is_instance_valid(ui):
+		ui.append_system("已发送战斗请求…")
+	return sent
+
+
+func _send_battle_action(payload: Dictionary) -> bool:
+	return session.send_battle_action(payload) if session != null else false
+
+
+func _send_battle_request(payload: Dictionary) -> bool:
+	if session == null:
+		return false
+	return session.send_battle_request(str(payload.get("mapId", "")), str(payload.get("encounterId", "")))
 
 
 func connect_from_ui() -> bool:
@@ -175,6 +229,11 @@ func _unhandled_input(event: InputEvent) -> void:
 			if not is_ui_typing():
 				ui.focus_chat()
 				get_viewport().set_input_as_handled()
+		elif key.keycode == BATTLE_TRIGGER_KEY and not key.ctrl_pressed and not key.alt_pressed and not key.meta_pressed:
+			# Only when logged in, not typing (chat focus), and not already in a battle.
+			if not is_ui_typing() and not is_battle_active():
+				request_battle()
+				get_viewport().set_input_as_handled()
 
 
 func _refresh_ui(now: float) -> void:
@@ -247,6 +306,14 @@ func _on_ui_login_requested(url: String, username: String, password: String) -> 
 
 
 func _on_state_changed(new_state: int) -> void:
+	if battle != null and is_instance_valid(battle):
+		match new_state:
+			NetSession.STATE_CONNECTED:
+				battle.on_reconnected()
+			NetSession.STATE_RECONNECTING:
+				battle.on_transport_lost()
+			NetSession.STATE_DISCONNECTED:
+				battle.on_disconnected()
 	if ui == null or not is_instance_valid(ui):
 		return
 	ui.set_status(new_state, session.state_text())
@@ -331,10 +398,59 @@ func _on_map_changed(map_id: String, entrance_id: String, spawn: Vector3, yaw: f
 
 
 func _on_error(code: String, message: String, _ref_id: String) -> void:
+	var text := message if message != "" else code
+	if battle != null and is_instance_valid(battle):
+		battle.on_battle_error(code, text)
 	if ui == null or not is_instance_valid(ui):
 		return
-	var text := message if message != "" else code
+	# A missed throw is normal turn feedback shown by the battle UI, not a network error.
+	if code == "BATTLE_CAPTURE_MISSED":
+		return
 	ui.show_error("网络错误 %s：%s" % [code, text])
+
+
+# --- G3 battle handlers ----------------------------------------------------------------
+
+func _on_battle_start(payload: Dictionary) -> void:
+	if battle == null or not is_instance_valid(battle):
+		return
+	# The battle overlay owns the keyboard while it is open.
+	if ui != null and is_instance_valid(ui):
+		ui.release_chat_focus()
+	if not battle.handle_start(payload):
+		if ui != null and is_instance_valid(ui):
+			ui.show_error("战斗数据无效：%s" % battle.last_error)
+		battle.last_error = ""
+
+
+func _on_battle_event(payload: Dictionary) -> void:
+	if battle != null and is_instance_valid(battle):
+		battle.handle_event(payload)
+
+
+func _on_battle_end(payload: Dictionary) -> void:
+	if battle != null and is_instance_valid(battle):
+		battle.handle_end(payload)
+
+
+func _on_battle_begun(battle_id: String) -> void:
+	if ui != null and is_instance_valid(ui):
+		ui.append_system("进入战斗：%s" % battle_id)
+
+
+func _on_battle_finished(battle_id: String, result: String) -> void:
+	if ui != null and is_instance_valid(ui):
+		ui.append_system("战斗结束（%s）：%s" % [battle_id, BattleStateScript.result_label(result)])
+
+
+func _on_battle_closed(battle_id: String, _result: String) -> void:
+	if ui != null and is_instance_valid(ui):
+		ui.append_system("已离开战斗：%s" % battle_id)
+
+
+func _on_battle_aborted(reason: String) -> void:
+	if ui != null and is_instance_valid(ui):
+		ui.append_system("战斗已中止：%s" % reason)
 
 
 func _on_connection_lost(reason: String) -> void:

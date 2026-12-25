@@ -62,6 +62,10 @@ signal protocol_warning(message: String)
 signal connection_lost(reason: String)
 signal reconnect_scheduled(attempt: int, delay: float)
 signal latency_updated(latency_ms: int)
+# G3 battle (docs/usum/battle/sidecar-protocol.md). Forwarded to BattleController.
+signal battle_started(payload: Dictionary)
+signal battle_event_received(payload: Dictionary)
+signal battle_ended(payload: Dictionary)
 
 ## Server URL, e.g. ws://127.0.0.1:8765
 var url := "ws://127.0.0.1:8765"
@@ -288,6 +292,36 @@ func send_map_change(to_map_id: String, to_entrance_id: String) -> bool:
 		return false
 	var eid := to_entrance_id if not to_entrance_id.is_empty() else "entrance"
 	return _send("world.map_change", {"toMapId": to_map_id, "entranceId": eid})
+
+
+## G3: request a wild battle (B key). Only sent once the session is READY.
+func send_battle_request(map_id_arg: String = "", encounter_id: String = "") -> bool:
+	if state != STATE_CONNECTED or _phase != PHASE_READY:
+		error_received.emit("CLIENT_NOT_CONNECTED", "尚未连接服务器", "")
+		return false
+	var raw := {}
+	if not map_id_arg.strip_edges().is_empty():
+		raw["mapId"] = map_id_arg.strip_edges()
+	if not encounter_id.strip_edges().is_empty():
+		raw["encounterId"] = encounter_id.strip_edges()
+	var clean := Protocol.sanitize_battle_request(raw)
+	if not clean.get("ok", false):
+		error_received.emit("CLIENT_INVALID_INPUT", "无效的战斗请求", "")
+		return false
+	return _send("battle.request", clean["payload"] as Dictionary)
+
+
+## G3: send one battle.action. The payload is whitelisted (battleId + action fields);
+## the client never computes or sends hp / damage / result.
+func send_battle_action(payload: Dictionary) -> bool:
+	if state != STATE_CONNECTED or _phase != PHASE_READY:
+		error_received.emit("CLIENT_NOT_CONNECTED", "尚未连接服务器", "")
+		return false
+	var clean := Protocol.sanitize_battle_action(payload)
+	if not clean.get("ok", false):
+		error_received.emit("CLIENT_INVALID_INPUT", "无效的战斗操作", "")
+		return false
+	return _send("battle.action", clean["payload"] as Dictionary)
 
 
 # --- Getters -------------------------------------------------------------------------
@@ -532,6 +566,12 @@ func _on_text(text: String, t: float) -> void:
 			_on_chat_message(payload)
 		"world.map_changed":
 			_on_map_changed(payload)
+		"battle.start":
+			_on_battle_start(payload)
+		"battle.event":
+			_on_battle_event(payload)
+		"battle.end":
+			_on_battle_end(payload)
 		"pong":
 			_on_pong(payload, t)
 		"ping":
@@ -540,6 +580,30 @@ func _on_text(text: String, t: float) -> void:
 			_on_error(payload)
 		_:
 			_unknown_type_count += 1
+
+
+func _on_battle_start(payload: Dictionary) -> void:
+	var parsed := Protocol.parse_battle_start(payload)
+	if not parsed.get("ok", false):
+		_protocol_bad("battle.start: " + str(parsed.get("error", "bad")))
+		return
+	battle_started.emit(parsed["payload"] as Dictionary)
+
+
+func _on_battle_event(payload: Dictionary) -> void:
+	var parsed := Protocol.parse_battle_event(payload)
+	if not parsed.get("ok", false):
+		_protocol_bad("battle.event: " + str(parsed.get("error", "bad")))
+		return
+	battle_event_received.emit(parsed["payload"] as Dictionary)
+
+
+func _on_battle_end(payload: Dictionary) -> void:
+	var parsed := Protocol.parse_battle_end(payload)
+	if not parsed.get("ok", false):
+		_protocol_bad("battle.end: " + str(parsed.get("error", "bad")))
+		return
+	battle_ended.emit(parsed["payload"] as Dictionary)
 
 
 func _on_player_move(payload: Dictionary, _t: float) -> void:

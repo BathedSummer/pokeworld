@@ -19,7 +19,9 @@ import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.CompletionStage;
 import java.util.concurrent.LinkedBlockingQueue;
@@ -321,6 +323,578 @@ public final class ServerTest {
         checkNear(name + ".z", queryDouble(db, "SELECT z FROM player_state WHERE character_id = ?", characterId), z);
     }
 
+    // ---- G3 battle test helpers ----------------------------------------------------------------
+
+    /**
+     * Awaits a {@code battle.start} and validates the common shape (battleId b-*, kind wild,
+     * positive turn, self/opponent with speciesId/level/hp/maxHp/moves and hp <= maxHp).
+     * Returns the payload or null.
+     */
+    private static JsonObject awaitBattleStart(TestClient c, String label, String expectedBattleId) throws Exception {
+        JsonObject env = c.awaitType("battle.start");
+        if (env == null) {
+            return null;
+        }
+        JsonObject p = payload(env);
+        String bid = str(p, "battleId");
+        if (expectedBattleId != null) {
+            checkEq(label + " battle.start battleId", bid, expectedBattleId);
+        }
+        check(label + " battle.start battleId is b-*", bid != null && bid.startsWith("b-") && bid.length() > 4);
+        checkEq(label + " battle.start kind", str(p, "kind"), "wild");
+        check(label + " battle.start turn >= 1", p.has("turn") && p.get("turn").isJsonPrimitive()
+                && p.get("turn").getAsInt() >= 1);
+        JsonObject self = p.get("self") != null && p.get("self").isJsonObject() ? p.getAsJsonObject("self") : null;
+        JsonObject opp = p.get("opponent") != null && p.get("opponent").isJsonObject() ? p.getAsJsonObject("opponent") : null;
+        check(label + " battle.start self/opponent are objects", self != null && opp != null);
+        for (JsonObject sd : new JsonObject[]{self, opp}) {
+            if (sd == null) {
+                continue;
+            }
+            boolean shape = str(sd, "speciesId") != null && sd.has("level") && sd.has("hp") && sd.has("maxHp")
+                    && sd.get("moves") != null && sd.get("moves").isJsonArray()
+                    && sd.get("hp").getAsInt() <= sd.get("maxHp").getAsInt()
+                    && sd.get("hp").getAsInt() >= 0;
+            check(label + " battleSide shape " + str(sd, "speciesId"), shape);
+        }
+        return p;
+    }
+
+    /** Awaits one battle.event and validates battleId/seq; returns the event object or null. */
+    private static JsonObject awaitBattleEvent(TestClient c, String battleId, long expectedSeq) throws Exception {
+        JsonObject env = c.awaitType("battle.event");
+        if (env == null) {
+            return null;
+        }
+        JsonObject p = payload(env);
+        checkEq("battle.event battleId", str(p, "battleId"), battleId);
+        JsonElement seqEl = p.get("seq");
+        boolean seqOk = seqEl != null && seqEl.isJsonPrimitive() && seqEl.getAsJsonPrimitive().isNumber()
+                && seqEl.getAsLong() == expectedSeq;
+        checkEq("battle.event seq", seqOk ? String.valueOf(expectedSeq) : String.valueOf(seqEl), String.valueOf(expectedSeq));
+        JsonObject ev = p.get("event") != null && p.get("event").isJsonObject() ? p.getAsJsonObject("event") : null;
+        check("battle.event has event.type", ev != null && str(ev, "type") != null);
+        return ev;
+    }
+
+    /**
+     * Reads battle.event messages (validating battleId and seq continuity) until a turn event or
+     * battle.end. Events are appended to {@code events}; {@code endOut[0]} becomes the battle.end
+     * result string (null when a turn event ended the read) and {@code endOut[1]} the payload.
+     * Returns the next expected seq.
+     */
+    private static long readBattleTurn(TestClient c, String battleId, long expectedSeq, List<JsonObject> events,
+                                       Object[] endOut) throws Exception {
+        endOut[0] = null;
+        endOut[1] = null;
+        events.clear();
+        while (true) {
+            JsonObject env = c.next(RECV_TIMEOUT_MS);
+            if (env == null) {
+                failed.add(c.tag + ": timed out waiting for battle events");
+                System.out.println("  FAIL " + c.tag + ": timed out waiting for battle events");
+                return expectedSeq;
+            }
+            String type = str(env, "type");
+            JsonObject p = payload(env);
+            if ("battle.event".equals(type)) {
+                checkEq("battle.event battleId", str(p, "battleId"), battleId);
+                JsonElement seqEl = p.get("seq");
+                boolean seqOk = seqEl != null && seqEl.isJsonPrimitive() && seqEl.getAsJsonPrimitive().isNumber()
+                        && seqEl.getAsLong() == expectedSeq;
+                checkEq("battle.event seq continuous", seqOk ? String.valueOf(expectedSeq) : String.valueOf(seqEl),
+                        String.valueOf(expectedSeq));
+                expectedSeq++;
+                JsonObject ev = p.get("event") != null && p.get("event").isJsonObject() ? p.getAsJsonObject("event") : null;
+                check("battle.event has event.type", ev != null && str(ev, "type") != null);
+                if (ev != null) {
+                    events.add(ev);
+                    if ("turn".equals(str(ev, "type"))) {
+                        return expectedSeq;
+                    }
+                }
+            } else if ("battle.end".equals(type)) {
+                checkEq("battle.end battleId", str(p, "battleId"), battleId);
+                check("battle.end state is an object", p.get("state") != null && p.get("state").isJsonObject());
+                endOut[0] = str(p, "result");
+                endOut[1] = p;
+                return expectedSeq;
+            } else {
+                check("unexpected message while waiting for battle events: " + type + " " + env, false);
+                return expectedSeq;
+            }
+        }
+    }
+
+    private static TestClient connectAndLogin(int port, String tag, String username, String password,
+                                              List<TestClient> clients) throws Exception {
+        TestClient c = track(clients, new TestClient(tag).connect(port));
+        c.send("auth.login", obj("username", username, "password", password));
+        JsonObject auth = c.awaitType("auth.ok");
+        check(tag + " auth.ok", auth != null);
+        return c;
+    }
+
+    private static void drainInitialEvents(TestClient c, String battleId, int count) throws Exception {
+        for (int i = 0; i < count; i++) {
+            awaitBattleEvent(c, battleId, i + 1);
+        }
+    }
+
+    /**
+     * G3 battle suite (T25..T33) on its own SQLite file and fake sidecar
+     * ({@code java/server/src/test/resources/fake-sidecar.js}). The fake sidecar is fully
+     * deterministic: wild level 3..5, maxHp = 4*level+10, p1 deals 7, p2 deals 2, p1 moves kill
+     * the opponent in 4 (maxHp 22/26) or 5 (maxHp 30) uses.
+     */
+    private static void runBattleSuite(Path dir, List<TestClient> clients, List<GameServer> servers) throws Exception {
+        Path battleDir = dir.resolve("battle");
+        Files.createDirectories(battleDir);
+        Path battleDb = battleDir.resolve("battle.db");
+        Path fakeScriptPath = Path.of("src", "test", "resources", "fake-sidecar.js").toAbsolutePath().normalize();
+        if (!Files.isRegularFile(fakeScriptPath)) {
+            fakeScriptPath = Path.of("java", "server", "src", "test", "resources", "fake-sidecar.js").toAbsolutePath().normalize();
+        }
+        String fakeScript = fakeScriptPath.toString();
+        Path crashFile = battleDir.resolve("crash.flag");
+        Path failCreateFile = battleDir.resolve("fail-create.flag");
+        Path stallFile = battleDir.resolve("stall.flag");
+        Map<String, String> env = new HashMap<>();
+        env.put("FAKE_SIDECAR_CRASH_FILE", crashFile.toString());
+        env.put("FAKE_SIDECAR_FAIL_CREATE_FILE", failCreateFile.toString());
+        env.put("FAKE_SIDECAR_STALL_FILE", stallFile.toString());
+        String user = "battle-ash";
+        String pass = "pikachu-password";
+
+        GameServer bs = new GameServer(new ServerConfig("127.0.0.1", freePort(), battleDb.toString())
+                .withSidecar("node", fakeScript, env));
+        bs.start();
+        servers.add(bs);
+        int port = bs.getPort();
+        System.out.println("battle test server started on 127.0.0.1:" + port + " db=" + battleDb);
+
+        // ---- T25: battle.request -> battle.start + initial events -------------------------------------------------
+        section("T25 battle.request creates a wild battle: battle.start, initial events, DB snapshot, resend");
+        TestClient c = connectAndLogin(port, "battle-c", user, pass, clients);
+        String reqNotInWorld = c.send("battle.request", new JsonObject());
+        c.expectError(reqNotInWorld, "NOT_IN_WORLD", null);
+        c.send("world.enter", obj("mapId", "placeholder_a"));
+        check("T25 world.snapshot received", c.awaitType("world.snapshot") != null);
+        String actNoBattle = c.send("battle.action", obj("battleId", "b-none", "action", "move", "moveId", "thunderbolt"));
+        c.expectError(actNoBattle, "BATTLE_NOT_FOUND", null);
+        String actBadAction = c.send("battle.action", obj("battleId", "b-none", "action", "hack"));
+        c.expectError(actBadAction, "BATTLE_ACTION_INVALID", null);
+
+        c.send("battle.request", new JsonObject());
+        JsonObject start1 = awaitBattleStart(c, "T25", null);
+        String battleId = start1 == null ? null : str(start1, "battleId");
+        int oppMaxHp = start1 == null ? -1 : start1.getAsJsonObject("opponent").get("maxHp").getAsInt();
+        if (start1 != null) {
+            JsonObject self = start1.getAsJsonObject("self");
+            JsonObject opp = start1.getAsJsonObject("opponent");
+            checkEq("T25 self.speciesId (default team)", str(self, "speciesId"), "pikachu");
+            checkEq("T25 self.level", self.get("level").getAsInt(), 5);
+            checkEq("T25 self.hp", self.get("hp").getAsInt(), 30);
+            checkEq("T25 self.maxHp", self.get("maxHp").getAsInt(), 30);
+            checkEq("T25 self.moves size", self.getAsJsonArray("moves").size(), 2);
+            checkEq("T25 self.moves[0]", self.getAsJsonArray("moves").get(0).getAsString(), "thunderbolt");
+            checkEq("T25 self.moves[1]", self.getAsJsonArray("moves").get(1).getAsString(), "quickattack");
+            checkEq("T25 opponent.speciesId (map placeholder_a -> rattata)", str(opp, "speciesId"), "rattata");
+            int oppLevel = opp.get("level").getAsInt();
+            check("T25 opponent.level in 3..5", oppLevel >= 3 && oppLevel <= 5);
+            checkEq("T25 opponent.hp == maxHp at start", opp.get("hp").getAsInt(), opp.get("maxHp").getAsInt());
+            checkEq("T25 opponent.maxHp = 4*level+10 (fake sidecar)", opp.get("maxHp").getAsInt(), 4 * oppLevel + 10);
+            check("T25 opponent.moves present", opp.getAsJsonArray("moves").size() >= 1);
+            checkEq("T25 turn 1", start1.get("turn").getAsInt(), 1);
+            check("T25 self has no status field while healthy", !self.has("status"));
+        }
+        if (battleId != null) {
+            String[] initTypes = {"turn", "switch", "switch"};
+            for (int i = 0; i < initTypes.length; i++) {
+                JsonObject ev = awaitBattleEvent(c, battleId, i + 1);
+                if (ev != null) {
+                    checkEq("T25 initial event " + (i + 1) + " type", str(ev, "type"), initTypes[i]);
+                }
+            }
+            String snapJson = queryString(battleDb, "SELECT state_json FROM battle_sessions WHERE id = ?", battleId);
+            check("T25 DB battle_sessions row holds snapshot (battleId/seed/p1/p2/actions)", snapJson != null
+                    && snapJson.contains(battleId) && snapJson.contains("\"seed\"") && snapJson.contains("\"p1\"")
+                    && snapJson.contains("\"p2\"") && snapJson.contains("\"actions\"") && snapJson.contains("\"turn\":1"));
+            checkEq("T25 DB battle_sessions row belongs to the character",
+                    queryString(battleDb, "SELECT ch.name FROM battle_sessions bs JOIN characters ch ON ch.id = bs.character_id WHERE bs.id = ?", battleId),
+                    user);
+            // second battle.request while a battle is active: resend the snapshot, no new events
+            c.send("battle.request", new JsonObject());
+            JsonObject resent = awaitBattleStart(c, "T25-resend", battleId);
+            check("T25 resend keeps turn 1", resent != null && resent.get("turn").getAsInt() == 1);
+            check("T25 resend emits no duplicate events", c.silent(SILENCE_MS, "battle.request resend"));
+        }
+
+        // ---- T26: move advances the turn; invalid choices; forged numbers ignored ----------------------------------
+        section("T26 battle.action move -> events in seq order -> turn 2; invalid choices and forged numbers");
+        long seq = 1;
+        if (battleId != null) {
+            seq = 4;
+            String badMoveId = c.send("battle.action", obj("battleId", battleId, "action", "move", "moveId", "tackle"));
+            c.expectError(badMoveId, "BATTLE_ACTION_INVALID", null);
+            String missingMoveId = c.send("battle.action", obj("battleId", battleId, "action", "move"));
+            c.expectError(missingMoveId, "BATTLE_ACTION_INVALID", null);
+            String wrongBattle = c.send("battle.action", obj("battleId", "b-deadbeef", "action", "move", "moveId", "thunderbolt"));
+            c.expectError(wrongBattle, "BATTLE_NOT_FOUND", null);
+            String badItem = c.send("battle.action", obj("battleId", battleId, "action", "item", "itemId", "potion"));
+            c.expectError(badItem, "BATTLE_ACTION_INVALID", null);
+            String missingItem = c.send("battle.action", obj("battleId", battleId, "action", "item"));
+            c.expectError(missingItem, "BATTLE_ACTION_INVALID", null);
+            JsonObject switchSlot = new JsonObject();
+            switchSlot.addProperty("battleId", battleId);
+            switchSlot.addProperty("action", "switch");
+            switchSlot.addProperty("slot", 1);
+            String badSwitch = c.send("battle.action", switchSlot);
+            c.expectError(badSwitch, "BATTLE_ACTION_INVALID", null);
+            check("T26 failed validations emitted no battle messages", c.silent(150, "after invalid actions"));
+
+            JsonObject forged = obj("battleId", battleId, "action", "move", "moveId", "thunderbolt");
+            forged.addProperty("damage", 999);
+            forged.addProperty("hp", 0);
+            forged.addProperty("opponentHp", 0);
+            forged.addProperty("seq", 999);
+            c.send("battle.action", forged);
+            Object[] turnOut = new Object[2];
+            List<JsonObject> events = new ArrayList<>();
+            seq = readBattleTurn(c, battleId, seq, events, turnOut);
+            check("T26 move round did not end the battle", turnOut[0] == null);
+            checkEq("T26 events in one move round (move/damage/move/damage/turn)", seq - 4L, 5L);
+            JsonObject p2Damage = null;
+            JsonObject p1Damage = null;
+            JsonObject p2Move = null;
+            for (JsonObject ev : events) {
+                String t = str(ev, "type");
+                if ("damage".equals(t) && "p2".equals(str(ev, "target"))) {
+                    p2Damage = ev;
+                }
+                if ("damage".equals(t) && "p1".equals(str(ev, "target"))) {
+                    p1Damage = ev;
+                }
+                if ("move".equals(t) && "p2".equals(str(ev, "side"))) {
+                    p2Move = ev;
+                }
+            }
+            check("T26 damage to opponent is exactly 7 (client numbers ignored)", p2Damage != null
+                    && p2Damage.get("amount").getAsInt() == 7);
+            checkEq("T26 opponent hp after first move", p2Damage == null ? -1 : p2Damage.get("hp").getAsInt(), oppMaxHp - 7);
+            checkEq("T26 opponent maxHp unchanged in damage event", p2Damage == null ? -1 : p2Damage.get("maxHp").getAsInt(), oppMaxHp);
+            check("T26 opponent hit back for 2", p1Damage != null && p1Damage.get("amount").getAsInt() == 2
+                    && p1Damage.get("hp").getAsInt() == 28);
+            check("T26 opponent move event names its move", p2Move != null && str(p2Move, "move") != null);
+            JsonObject lastEvent = events.isEmpty() ? null : events.get(events.size() - 1);
+            check("T26 last event is turn 2", lastEvent != null && "turn".equals(str(lastEvent, "type"))
+                    && lastEvent.get("turn").getAsInt() == 2);
+
+            c.send("battle.request", new JsonObject());
+            JsonObject afterMove = awaitBattleStart(c, "T26-state", battleId);
+            if (afterMove != null) {
+                checkEq("T26 snapshot turn 2", afterMove.get("turn").getAsInt(), 2);
+                checkEq("T26 snapshot self.hp 28", afterMove.getAsJsonObject("self").get("hp").getAsInt(), 28);
+                checkEq("T26 snapshot opponent.hp", afterMove.getAsJsonObject("opponent").get("hp").getAsInt(), oppMaxHp - 7);
+            }
+            check("T26 snapshot resend emits no events", c.silent(150, "T26 snapshot resend"));
+            String movedSnap = queryString(battleDb, "SELECT state_json FROM battle_sessions WHERE id = ?", battleId);
+            check("T26 DB snapshot updated (turn 2, move recorded, lastSentSeq 8)", movedSnap != null
+                    && movedSnap.contains("\"turn\":2") && movedSnap.contains("\"moveId\":\"thunderbolt\"")
+                    && movedSnap.contains("\"lastSentSeq\":8") && movedSnap.contains("\"captureAttempts\":0"));
+        }
+
+        // ---- T27: run ----------------------------------------------------------------------------------------------
+        section("T27 battle.action run settles server-side with result=run");
+        if (battleId != null) {
+            c.send("battle.action", obj("battleId", battleId, "action", "run"));
+            JsonObject end = c.awaitType("battle.end");
+            if (end != null) {
+                JsonObject ep = payload(end);
+                checkEq("T27 battle.end battleId", str(ep, "battleId"), battleId);
+                checkEq("T27 battle.end result", str(ep, "result"), "run");
+                JsonObject st = ep.get("state") != null && ep.get("state").isJsonObject() ? ep.getAsJsonObject("state") : null;
+                checkEq("T27 battle.end state.reason", st == null ? null : str(st, "reason"), "run");
+                checkEq("T27 battle.end state.turn", st == null ? -1 : st.get("turn").getAsInt(), 2);
+                checkEq("T27 battle.end state.opponent.hp", st == null ? -1
+                        : st.getAsJsonObject("opponent").get("hp").getAsInt(), oppMaxHp - 7);
+            }
+            check("T27 run sends no battle.event after the server-settled battle.end", c.silent(200, "after run"));
+            check("T27 DB battle_sessions row removed", queryDouble(battleDb,
+                    "SELECT COUNT(*) FROM battle_sessions WHERE id = ?", battleId) == 0.0);
+            checkEq("T27 DB battle_results result run", queryString(battleDb,
+                    "SELECT result FROM battle_results WHERE battle_id = ?", battleId), "run");
+            checkEq("T27 DB battle_results reason run", queryString(battleDb,
+                    "SELECT reason FROM battle_results WHERE battle_id = ?", battleId), "run");
+            String afterRun = c.send("battle.action", obj("battleId", battleId, "action", "move", "moveId", "thunderbolt"));
+            c.expectError(afterRun, "BATTLE_NOT_FOUND", null);
+            check("T27 action after run emits nothing else", c.silent(100, "after post-run action error"));
+        }
+
+        // ---- T28: capture ------------------------------------------------------------------------------------------
+        section("T28 battle.action item pokeball -> deterministic capture; full HP never captures");
+        if (battleId != null) {
+            c.send("battle.request", new JsonObject());
+            JsonObject cs = awaitBattleStart(c, "T28", null);
+            String capBattle = cs == null ? null : str(cs, "battleId");
+            check("T28 new battle created after run (new battleId)", capBattle != null && !capBattle.equals(battleId));
+            int capOppMax = cs == null ? -1 : cs.getAsJsonObject("opponent").get("maxHp").getAsInt();
+            if (capBattle != null) {
+                drainInitialEvents(c, capBattle, 3);
+                c.send("battle.action", obj("battleId", capBattle, "action", "move", "moveId", "quickattack"));
+                Object[] capTurn = new Object[2];
+                List<JsonObject> capEvents = new ArrayList<>();
+                long capSeq = readBattleTurn(c, capBattle, 4, capEvents, capTurn);
+                check("T28 move round leaves the battle running", capTurn[0] == null);
+                checkEq("T28 next seq after one move round", capSeq, 9L);
+                int capHp = capOppMax - 7;
+                int successAt = -1;
+                for (int attempt = 1; attempt <= 100; attempt++) {
+                    if (BattleRules.captureSucceeds(capBattle, attempt, capHp, capOppMax)) {
+                        successAt = attempt;
+                        break;
+                    }
+                }
+                check("T28 capture becomes possible below full HP within 100 attempts", successAt > 0);
+                if (successAt > 0) {
+                    List<String> missRefs = new ArrayList<>();
+                    for (int attempt = 1; attempt < successAt; attempt++) {
+                        missRefs.add(c.send("battle.action", obj("battleId", capBattle, "action", "item", "itemId", "pokeball")));
+                    }
+                    for (String ref : missRefs) {
+                        c.expectError(ref, Protocol.ERR_BATTLE_CAPTURE_MISSED, null);
+                    }
+                    check("T28 failed capture attempts advance nothing (no battle.event/battle.end before the throw)",
+                            c.silent(200, "failed capture attempts"));
+                    c.send("battle.action", obj("battleId", capBattle, "action", "item", "itemId", "pokeball"));
+                    JsonObject cend = c.awaitType("battle.end");
+                    if (cend != null) {
+                        JsonObject ep = payload(cend);
+                        checkEq("T28 battle.end battleId", str(ep, "battleId"), capBattle);
+                        checkEq("T28 battle.end result", str(ep, "result"), "capture");
+                        JsonObject st = ep.get("state") != null && ep.get("state").isJsonObject()
+                                ? ep.getAsJsonObject("state") : null;
+                        checkEq("T28 battle.end state.opponent.hp", st == null ? -1
+                                : st.getAsJsonObject("opponent").get("hp").getAsInt(), capHp);
+                    }
+                    checkEq("T28 DB battle_results result capture", queryString(battleDb,
+                            "SELECT result FROM battle_results WHERE battle_id = ?", capBattle), "capture");
+                    check("T28 DB battle_sessions row removed after capture", queryDouble(battleDb,
+                            "SELECT COUNT(*) FROM battle_sessions WHERE id = ?", capBattle) == 0.0);
+                }
+            }
+            // full HP: captureChance is 0, so no number of balls can succeed
+            c.send("battle.request", new JsonObject());
+            JsonObject fs = awaitBattleStart(c, "T28-full", null);
+            String fullBattle = fs == null ? null : str(fs, "battleId");
+            if (fullBattle != null) {
+                drainInitialEvents(c, fullBattle, 3);
+                for (int i = 0; i < 20; i++) {
+                    String ref = c.send("battle.action", obj("battleId", fullBattle, "action", "item", "itemId", "pokeball"));
+                    c.expectError(ref, Protocol.ERR_BATTLE_CAPTURE_MISSED, null);
+                }
+                check("T28 pokeball at full HP never captures (20 attempts, 20 misses)", c.silent(250, "full-HP capture attempts"));
+                c.send("battle.request", new JsonObject());
+                JsonObject still = awaitBattleStart(c, "T28-full-resend", fullBattle);
+                check("T28 full-HP battle still active at turn 1", still != null && still.get("turn").getAsInt() == 1
+                        && still.getAsJsonObject("opponent").get("hp").getAsInt() == still.getAsJsonObject("opponent").get("maxHp").getAsInt());
+                String fullSnap = queryString(battleDb, "SELECT state_json FROM battle_sessions WHERE id = ?", fullBattle);
+                check("T28 DB snapshot counted 20 failed attempts", fullSnap != null && fullSnap.contains("\"captureAttempts\":20"));
+            }
+        }
+
+        // ---- T29: not your turn (stalled engine) -------------------------------------------------------------------
+        section("T29 battle.action while the engine waits for the opponent -> BATTLE_ACTION_INVALID, run still works");
+        if (battleId != null) {
+            String active = queryString(battleDb, "SELECT id FROM battle_sessions LIMIT 1");
+            if (active != null) {
+                Files.writeString(stallFile, "stall");
+                c.send("battle.action", obj("battleId", active, "action", "move", "moveId", "thunderbolt"));
+                check("T29 stalled move emits no events", c.silent(250, "stalled move"));
+                String notYourTurn = c.send("battle.action", obj("battleId", active, "action", "move", "moveId", "thunderbolt"));
+                c.expectError(notYourTurn, "BATTLE_ACTION_INVALID", null);
+                String notYourTurnItem = c.send("battle.action", obj("battleId", active, "action", "item", "itemId", "pokeball"));
+                c.expectError(notYourTurnItem, "BATTLE_ACTION_INVALID", null);
+                c.send("battle.request", new JsonObject());
+                JsonObject stalledSnap = awaitBattleStart(c, "T29", active);
+                check("T29 rejected actions did not advance the turn", stalledSnap != null && stalledSnap.get("turn").getAsInt() == 1);
+                Files.deleteIfExists(stallFile);
+                c.send("battle.action", obj("battleId", active, "action", "run"));
+                JsonObject end = c.awaitType("battle.end");
+                check("T29 run settles even while the engine waits for the opponent", end != null
+                        && "run".equals(str(payload(end), "result")));
+                check("T29 no events after run", c.silent(150, "T29 after run"));
+            }
+        }
+
+        // ---- T30: disconnect / reconnect resend --------------------------------------------------------------------
+        section("T30 world.enter after reconnect resends battle.start from battle.state, no replayed events");
+        String reconnectBattle = null;
+        if (battleId != null) {
+            c.send("battle.request", new JsonObject());
+            JsonObject rs = awaitBattleStart(c, "T30", null);
+            reconnectBattle = rs == null ? null : str(rs, "battleId");
+            int rsOppMax = rs == null ? -1 : rs.getAsJsonObject("opponent").get("maxHp").getAsInt();
+            if (reconnectBattle != null) {
+                drainInitialEvents(c, reconnectBattle, 3);
+                c.send("battle.action", obj("battleId", reconnectBattle, "action", "move", "moveId", "thunderbolt"));
+                Object[] to = new Object[2];
+                List<JsonObject> evs = new ArrayList<>();
+                readBattleTurn(c, reconnectBattle, 4, evs, to);
+                c.close();
+                Thread.sleep(400);
+                TestClient c2 = connectAndLogin(port, "battle-c2", user, pass, clients);
+                c2.send("world.enter", obj("mapId", "placeholder_a"));
+                check("T30 reconnect world.snapshot", c2.awaitType("world.snapshot") != null);
+                JsonObject resend = awaitBattleStart(c2, "T30-resend", reconnectBattle);
+                if (resend != null) {
+                    checkEq("T30 resend turn 2", resend.get("turn").getAsInt(), 2);
+                    checkEq("T30 resend self.hp 28", resend.getAsJsonObject("self").get("hp").getAsInt(), 28);
+                    checkEq("T30 resend opponent.hp", resend.getAsJsonObject("opponent").get("hp").getAsInt(), rsOppMax - 7);
+                    checkEq("T30 resend self.moves", resend.getAsJsonObject("self").getAsJsonArray("moves").get(0).getAsString(), "thunderbolt");
+                }
+                check("T30 resend does not replay battle.event", c2.silent(250, "after battle.start resend"));
+                // the battle is live on the new connection and continues where it stopped
+                c2.send("battle.action", obj("battleId", reconnectBattle, "action", "move", "moveId", "thunderbolt"));
+                Object[] to2 = new Object[2];
+                List<JsonObject> evs2 = new ArrayList<>();
+                long afterSeq = readBattleTurn(c2, reconnectBattle, 9, evs2, to2);
+                check("T30 action after reconnect advances the turn", to2[0] == null && afterSeq > 9);
+                // finish it
+                c2.send("battle.action", obj("battleId", reconnectBattle, "action", "run"));
+                JsonObject end = c2.awaitType("battle.end");
+                check("T30 run after reconnect", end != null && "run".equals(str(payload(end), "result"))
+                        && reconnectBattle.equals(str(payload(end), "battleId")));
+                check("T30 no delayed events after run", c2.silent(150, "T30 after run"));
+            }
+        }
+
+        // ---- T31: sidecar crash does not crash the server -----------------------------------------------------------------
+        section("T31 sidecar crash abandons the battle, tells the player, keeps the world alive");
+        TestClient c2 = null;
+        for (TestClient cl : clients) {
+            if (cl.tag.equals("battle-c2")) {
+                c2 = cl;
+            }
+        }
+        if (c2 != null && battleId != null) {
+            c2.send("battle.request", new JsonObject());
+            JsonObject crashStart = awaitBattleStart(c2, "T31", null);
+            String crashBattle = crashStart == null ? null : str(crashStart, "battleId");
+            if (crashBattle != null) {
+                drainInitialEvents(c2, crashBattle, 3);
+                Files.writeString(crashFile, "crash");
+                JsonObject err = c2.awaitType("error");
+                if (err != null) {
+                    JsonObject ep = payload(err);
+                    checkEq("T31 error.code on sidecar crash", str(ep, "code"), "BATTLE_UNAVAILABLE");
+                    checkEq("T31 error.message hides engine detail", str(ep, "message"), "battle engine unavailable");
+                    check("T31 error.message contains no engine internals", !str(ep, "message").contains("exit=")
+                            && !str(ep, "message").contains("SECRET"));
+                    check("T31 error has no protocolCode", !ep.has("protocolCode"));
+                }
+                check("T31 sidecar crash emits no battle.end", c2.silent(200, "after crash error"));
+                checkEq("T31 DB result abandoned", queryString(battleDb,
+                        "SELECT result FROM battle_results WHERE battle_id = ?", crashBattle), "abandoned");
+                checkEq("T31 DB reason sidecar_lost", queryString(battleDb,
+                        "SELECT reason FROM battle_results WHERE battle_id = ?", crashBattle), "sidecar_lost");
+                check("T31 DB battle_sessions empty after crash", queryDouble(battleDb,
+                        "SELECT COUNT(*) FROM battle_sessions") == 0.0);
+                c2.send("battle.action", obj("battleId", crashBattle, "action", "move", "moveId", "thunderbolt"));
+                c2.expectError(null, "BATTLE_NOT_FOUND", null);
+                c2.send("battle.request", new JsonObject());
+                c2.expectError(null, "BATTLE_UNAVAILABLE", null);
+                // the world is still fully alive
+                c2.send("ping", obj("nonce", "after-crash"));
+                JsonObject pong = c2.awaitType("pong");
+                check("T31 server answers ping after sidecar crash", pong != null
+                        && "after-crash".equals(str(payload(pong), "nonce")));
+                JsonObject move = movePayload(0, 2.2, 0, 7, 0);
+                c2.send("player.move", move);
+                check("T31 player.move still works after sidecar crash", c2.silent(150, "T31 move (no echo)"));
+                Files.deleteIfExists(crashFile);
+            }
+        }
+        bs.stop();
+        check("T31 server stop with dead sidecar returns cleanly", true);
+
+        // ---- T32: restart recovers a working engine; stale snapshots are harmless ------------------------------------------
+        section("T32 restart with a healthy sidecar: new battles work; stale battle_sessions cleared at startup");
+        Path bs2Db = battleDb;
+        check("T32 DB has abandoned results from the crashed battle", queryDouble(bs2Db,
+                "SELECT COUNT(*) FROM battle_results WHERE result = 'abandoned'") >= 1.0);
+        Files.writeString(battleDir.resolve("battle-sessions-marker.txt"), "marker");
+        GameServer bs2 = new GameServer(new ServerConfig("127.0.0.1", freePort(), bs2Db.toString())
+                .withSidecar("node", fakeScript, env));
+        bs2.start();
+        servers.add(bs2);
+        int port2 = bs2.getPort();
+        TestClient c3 = connectAndLogin(port2, "battle-c3", user, pass, clients);
+        c3.send("world.enter", obj("mapId", "placeholder_b"));
+        check("T32 world.snapshot on restarted server", c3.awaitType("world.snapshot") != null);
+        check("T32 no battle.start for the abandoned battle", c3.silent(200, "after restart enter"));
+        c3.send("battle.request", new JsonObject());
+        JsonObject startB = awaitBattleStart(c3, "T32", null);
+        String battleB = startB == null ? null : str(startB, "battleId");
+        if (startB != null) {
+            checkEq("T32 map placeholder_b -> pidgey", str(startB.getAsJsonObject("opponent"), "speciesId"), "pidgey");
+            check("T32 new battle after restart is a fresh battleId", battleB != null && !battleB.equals(battleId));
+        }
+        if (battleB != null) {
+            drainInitialEvents(c3, battleB, 3);
+            checkEq("T32 DB battle_sessions has exactly one active row for the new battle", queryString(battleDb,
+                    "SELECT id FROM battle_sessions"), battleB);
+        }
+
+        // ---- T33: engine errors are not leaked; battles of two characters stay independent ------------------------------------
+        section("T33 engine create failure hides internal detail; two characters' events stay separate");
+        TestClient c4 = connectAndLogin(port2, "battle-c4", "battle-misty", "starmie-password", clients);
+        c4.send("world.enter", obj("mapId", "placeholder_a"));
+        check("T33 battle-c4 world.snapshot", c4.awaitType("world.snapshot") != null);
+        Files.writeString(failCreateFile, "fail");
+        c4.send("battle.request", new JsonObject());
+        JsonObject failErr = c4.awaitType("error");
+        if (failErr != null) {
+            JsonObject ep = payload(failErr);
+            checkEq("T33 error.code on engine create failure", str(ep, "code"), "BATTLE_UNAVAILABLE");
+            checkEq("T33 error.message hides engine detail", str(ep, "message"), "battle engine unavailable");
+            check("T33 error.message does not leak SECRET_INTERNAL_DETAIL", !str(ep, "message").contains("SECRET_INTERNAL_DETAIL"));
+        }
+        check("T33 failed create leaves no new battle_sessions row", queryDouble(battleDb,
+                "SELECT COUNT(*) FROM battle_sessions") == (battleB == null ? 0.0 : 1.0));
+        Files.deleteIfExists(failCreateFile);
+        c4.send("battle.request", new JsonObject());
+        JsonObject start4 = awaitBattleStart(c4, "T33", null);
+        String battle4 = start4 == null ? null : str(start4, "battleId");
+        if (start4 != null) {
+            checkEq("T33 create works again after the failure clears (rattata)", str(start4.getAsJsonObject("opponent"), "speciesId"), "rattata");
+        }
+        if (battle4 != null) {
+            drainInitialEvents(c4, battle4, 3);
+            if (battleB != null) {
+                c3.send("battle.action", obj("battleId", battleB, "action", "move", "moveId", "thunderbolt"));
+                Object[] to = new Object[2];
+                List<JsonObject> evs = new ArrayList<>();
+                readBattleTurn(c3, battleB, 4, evs, to);
+                check("T33 c3 move round finished without end", to[0] == null);
+                check("T33 c4 receives none of c3's battle events", c4.silent(250, "T33 cross-character events"));
+            }
+            c4.send("battle.action", obj("battleId", battle4, "action", "run"));
+            JsonObject end4 = c4.awaitType("battle.end");
+            check("T33 c4 run settles", end4 != null && battle4.equals(str(payload(end4), "battleId")));
+            if (battleB != null) {
+                check("T33 c3 receives none of c4's battle.end", c3.silent(150, "T33 cross-character end"));
+                c3.send("battle.action", obj("battleId", battleB, "action", "run"));
+                JsonObject end3 = c3.awaitType("battle.end");
+                check("T33 c3 run settles", end3 != null && battleB.equals(str(payload(end3), "battleId")));
+            }
+        }
+        check("T33 both battles settled in DB", queryDouble(battleDb,
+                "SELECT COUNT(*) FROM battle_sessions") == 0.0
+                && queryDouble(battleDb, "SELECT COUNT(*) FROM battle_results") >= 5.0);
+        System.out.println("  (DB rows: battle_results=" + queryDouble(battleDb, "SELECT COUNT(*) FROM battle_results") + ")");
+    }
+
     // ---- main scenario ------------------------------------------------------------------------
 
     public static void main(String[] args) throws Exception {
@@ -336,6 +910,7 @@ public final class ServerTest {
         GameServer server = null;
         GameServer server2 = null;
         List<TestClient> clients = new ArrayList<>();
+        List<GameServer> battleServers = new ArrayList<>();
         int exit = 0;
         try {
             int port = freePort();
@@ -514,8 +1089,14 @@ public final class ServerTest {
                 checkEq("B character.mapId", str(ch, "mapId"), "placeholder_a");
                 check("B token present", str(payload(authB), "token") != null);
             }
-            String battleId = b.send("battle.action", obj("action", "tackle", "target", charA));
-            b.expectError(battleId, "NOT_SUPPORTED", null);
+            // G3: battle.request needs a world session; battle.action validates the action first
+            // and then reports unknown battles with BATTLE_NOT_FOUND (this server has no sidecar).
+            String reqBeforeWorld = b.send("battle.request", new JsonObject());
+            b.expectError(reqBeforeWorld, "NOT_IN_WORLD", null);
+            String battleId = b.send("battle.action", obj("battleId", "b-none", "action", "move", "moveId", "thunderbolt", "target", charA));
+            b.expectError(battleId, "BATTLE_NOT_FOUND", null);
+            String badAction = b.send("battle.action", obj("battleId", "b-none", "action", "tackle", "target", charA));
+            b.expectError(badAction, "BATTLE_ACTION_INVALID", null);
             b.send("world.enter", obj("mapId", "placeholder_a"));
             JsonObject snapB = b.awaitType("world.snapshot");
             if (snapB != null) {
@@ -926,6 +1507,9 @@ public final class ServerTest {
             server2.stop();
             server2 = null;
             checkDbState("DB A after stop (connected player)", db, charA, "placeholder_b", 1.1, 0, 1.0);
+
+            // ---- T25..T33: G3 battle loop against the deterministic fake sidecar ----------------
+            runBattleSuite(dir, clients, battleServers);
         } catch (Throwable t) {
             failed.add("EXCEPTION: " + t);
             System.out.println("UNEXPECTED EXCEPTION");
@@ -946,6 +1530,12 @@ public final class ServerTest {
             if (server2 != null) {
                 try {
                     server2.stop();
+                } catch (RuntimeException ignored) {
+                }
+            }
+            for (GameServer bs : battleServers) {
+                try {
+                    bs.stop();
                 } catch (RuntimeException ignored) {
                 }
             }

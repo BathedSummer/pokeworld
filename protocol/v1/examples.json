@@ -66,6 +66,10 @@
       }
     },
     {
+      "name": "battle.request",
+      "message": { "v": 1, "id": "c-000009", "type": "battle.request", "payload": { "mapId": "placeholder_a" } }
+    },
+    {
       "name": "battle.action",
       "message": { "v": 1, "id": "c-000010", "type": "battle.action", "payload": { "battleId": "b-0001", "action": "move", "moveId": "tackle", "target": 0 } }
     },

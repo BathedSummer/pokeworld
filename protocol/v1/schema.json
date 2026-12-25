@@ -60,7 +60,12 @@
         "speciesId": { "type": "string", "minLength": 1, "maxLength": 32 },
         "level": { "type": "integer", "minimum": 1, "maximum": 100 },
         "hp": { "type": "integer", "minimum": 0 },
-        "maxHp": { "type": "integer", "minimum": 1 }
+        "maxHp": { "type": "integer", "minimum": 1 },
+        "status": { "type": "string", "maxLength": 8 },
+        "moves": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 32 }
+        }
       },
       "additionalProperties": true
     },
@@ -286,6 +291,24 @@
         }
       ]
     },
+    "battle.request": {
+      "allOf": [
+        { "$ref": "#/$defs/envelope" },
+        {
+          "properties": {
+            "type": { "const": "battle.request" },
+            "payload": {
+              "type": "object",
+              "properties": {
+                "mapId": { "type": "string", "minLength": 1, "maxLength": 64 },
+                "encounterId": { "type": "string", "minLength": 1, "maxLength": 64 }
+              },
+              "additionalProperties": true
+            }
+          }
+        }
+      ]
+    },
     "battle.action": {
       "allOf": [
         { "$ref": "#/$defs/envelope" },
@@ -433,6 +456,7 @@
         { "$ref": "#/$defs/world.map_changed" },
         { "$ref": "#/$defs/chat.send" },
         { "$ref": "#/$defs/chat.message" },
+        { "$ref": "#/$defs/battle.request" },
         { "$ref": "#/$defs/battle.action" },
         { "$ref": "#/$defs/battle.start" },
         { "$ref": "#/$defs/battle.event" },

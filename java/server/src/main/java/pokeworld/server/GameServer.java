@@ -54,6 +54,7 @@ public final class GameServer {
     private Map<String, GameMap> maps = Map.of();
     private Database db;
     private WsEndpoint endpoint;
+    private BattleManager battles;
 
     public GameServer(ServerConfig config) {
         this.config = config;
@@ -65,6 +66,12 @@ public final class GameServer {
         maps = Maps.builtin();
         db = new Database(config.dbPath());
         db.open();
+        int staleBattles = db.clearBattleSessions();
+        if (staleBattles > 0) {
+            log("cleared " + staleBattles + " stale battle session(s) from a previous server run");
+        }
+        battles = new BattleManager(this, config, db);
+        battles.start();
         endpoint = new WsEndpoint(this, config.host(), config.port());
         endpoint.setReuseAddr(true);
         endpoint.setConnectionLostTimeout(CONNECTION_LOST_TIMEOUT_SECONDS);
@@ -93,6 +100,9 @@ public final class GameServer {
             Thread.currentThread().interrupt();
         }
         synchronized (lock) {
+            if (battles != null) {
+                battles.shutdownLocked();
+            }
             for (ClientSession s : new ArrayList<>(sessions.values())) {
                 if (s.inWorld) {
                     persist(s, true);
@@ -103,6 +113,10 @@ public final class GameServer {
             if (db != null) {
                 db.close();
             }
+        }
+        // The sidecar process is stopped outside the lock: its exit dispatcher may need the lock.
+        if (battles != null) {
+            battles.close();
         }
         log("stopped");
     }
@@ -213,10 +227,17 @@ public final class GameServer {
                 requireInWorld(s);
                 handleMapChange(s, p);
             }
-            case "battle.action", "battle.start", "battle.event", "battle.end" -> {
+            case "battle.request" -> {
                 requireAuth(s);
-                throw new ProtocolError(Protocol.ERR_NOT_SUPPORTED, "battle is not implemented in G2 (type " + type + ")");
+                requireInWorld(s);
+                battles.handleRequest(s, p);
             }
+            case "battle.action" -> {
+                requireAuth(s);
+                battles.handleAction(s, p);
+            }
+            case "battle.start", "battle.event", "battle.end" ->
+                    throw new ProtocolError(Protocol.ERR_BAD_MESSAGE, "type " + type + " is server-to-client only");
             case "auth.ok", "world.snapshot", "world.map_changed", "chat.message", "pong", "error" ->
                     throw new ProtocolError(Protocol.ERR_BAD_MESSAGE, "type " + type + " is server-to-client only");
             default -> throw new ProtocolError(Protocol.ERR_UNKNOWN_TYPE, "unknown message type: " + type,
@@ -315,6 +336,8 @@ public final class GameServer {
         mapMembers.computeIfAbsent(mapId, k -> new LinkedHashSet<>()).add(s);
         persist(s, true);
         broadcastSnapshots(mapId, s);
+        // Reconnect: an active battle is resumed by resending battle.start from the engine's state.
+        battles.onWorldEnterLocked(s);
         log("enter session=" + s.sessionId + " character=" + s.characterId + " map=" + mapId
                 + " pos=(" + fmt(s.x) + "," + fmt(s.y) + "," + fmt(s.z) + ")");
     }
@@ -560,7 +583,29 @@ public final class GameServer {
 
     // ---- outbound -----------------------------------------------------------------------------
 
-    private void send(ClientSession s, String type, JsonObject payload) {
+    /** The monitor guarding all game state (BattleManager runs under this lock as well). */
+    Object lock() {
+        return lock;
+    }
+
+    /** Sends to every online connection of one character (normally exactly one). */
+    void sendToCharacter(long characterId, String type, JsonObject payload) {
+        for (ClientSession s : new ArrayList<>(sessions.values())) {
+            if (s.authenticated() && s.characterId == characterId) {
+                send(s, type, payload);
+            }
+        }
+    }
+
+    void sendErrorToCharacter(long characterId, String code, String protocolCode, String message, String refId) {
+        for (ClientSession s : new ArrayList<>(sessions.values())) {
+            if (s.authenticated() && s.characterId == characterId) {
+                sendError(s, code, protocolCode, message, refId);
+            }
+        }
+    }
+
+    void send(ClientSession s, String type, JsonObject payload) {
         if (!s.conn.isOpen()) {
             return;
         }
@@ -576,7 +621,7 @@ public final class GameServer {
         }
     }
 
-    private void sendError(ClientSession s, String code, String protocolCode, String message, String refId) {
+    void sendError(ClientSession s, String code, String protocolCode, String message, String refId) {
         JsonObject payload = new JsonObject();
         payload.addProperty("code", code);
         payload.addProperty("message", message == null || message.isEmpty() ? code : Protocol.truncateCodePoints(message, 512));
@@ -609,7 +654,7 @@ public final class GameServer {
         return String.format(Locale.ROOT, "%.3f", v);
     }
 
-    private static void log(String message) {
+    static void log(String message) {
         System.out.println(Instant.now() + " [pokeworld] " + message);
     }
 }

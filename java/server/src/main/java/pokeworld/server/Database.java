@@ -10,10 +10,12 @@ import java.sql.Statement;
 /**
  * SQLite persistence for accounts, characters and player position.
  *
- * <p>G2 populates {@code accounts}, {@code characters} and {@code player_state}; the tables
- * {@code party}, {@code inventory}, {@code flags} and {@code battle_sessions} are created with
- * their G3 semantics but stay empty in G2. One JDBC connection is shared by the server; all
- * methods are synchronized, and callers in {@link GameServer} hold the server lock as well.</p>
+ * <p>The server populates {@code accounts}, {@code characters}, {@code player_state} and, since
+ * G3, {@code battle_sessions} (active battle snapshots) and {@code battle_results} (final
+ * outcomes). The tables {@code party}, {@code inventory} and {@code flags} are created with their
+ * G3 semantics but stay empty for now. One JDBC connection is shared by the server; all methods
+ * are synchronized, and callers in {@link GameServer} / {@link BattleManager} hold the server
+ * lock as well.</p>
  */
 public final class Database implements AutoCloseable {
     /** Result of a successful login (or first-time development-mode registration). */
@@ -88,7 +90,18 @@ public final class Database implements AutoCloseable {
                 state_json TEXT NOT NULL,
                 updated_at INTEGER NOT NULL
             )
+            """,
             """
+            CREATE TABLE IF NOT EXISTS battle_results (
+                battle_id TEXT PRIMARY KEY,
+                character_id INTEGER NOT NULL REFERENCES characters(id),
+                result TEXT NOT NULL,
+                reason TEXT,
+                state_json TEXT NOT NULL,
+                finished_at INTEGER NOT NULL
+            )
+            """,
+            "CREATE INDEX IF NOT EXISTS idx_battle_results_character ON battle_results(character_id)"
     };
 
     private final String path;
@@ -220,6 +233,64 @@ public final class Database implements AutoCloseable {
             ps.setDouble(6, yaw);
             ps.setLong(7, System.currentTimeMillis());
             ps.executeUpdate();
+        }
+    }
+
+    // ---- G3 battle persistence -----------------------------------------------------------------
+
+    /** Inserts or replaces the active-battle snapshot for a battle id. */
+    public synchronized void saveBattleSession(String battleId, long characterId, String stateJson) throws SQLException {
+        ensureOpen();
+        try (PreparedStatement ps = conn.prepareStatement(
+                "INSERT INTO battle_sessions(id, character_id, state_json, updated_at) VALUES(?,?,?,?) "
+                        + "ON CONFLICT(id) DO UPDATE SET character_id=excluded.character_id, "
+                        + "state_json=excluded.state_json, updated_at=excluded.updated_at")) {
+            ps.setString(1, battleId);
+            ps.setLong(2, characterId);
+            ps.setString(3, stateJson);
+            ps.setLong(4, System.currentTimeMillis());
+            ps.executeUpdate();
+        }
+    }
+
+    /** Removes the active-battle snapshot (battle ended or was abandoned). */
+    public synchronized void deleteBattleSession(String battleId) throws SQLException {
+        ensureOpen();
+        try (PreparedStatement ps = conn.prepareStatement("DELETE FROM battle_sessions WHERE id = ?")) {
+            ps.setString(1, battleId);
+            ps.executeUpdate();
+        }
+    }
+
+    /**
+     * Removes every active-battle snapshot left behind by a previous server process. The whole
+     * table is stale after a restart: the sidecar's in-memory battles do not survive either.
+     * Returns the number of removed rows.
+     */
+    public synchronized int clearBattleSessions() throws SQLException {
+        ensureOpen();
+        try (Statement st = conn.createStatement()) {
+            return st.executeUpdate("DELETE FROM battle_sessions");
+        }
+    }
+
+    /**
+     * Records the final outcome of a battle. The battle id is the primary key and an existing row
+     * is never overwritten, so a duplicate settlement attempt is a no-op.
+     */
+    public synchronized boolean saveBattleResult(String battleId, long characterId, String result, String reason,
+                                                 String stateJson) throws SQLException {
+        ensureOpen();
+        try (PreparedStatement ps = conn.prepareStatement(
+                "INSERT INTO battle_results(battle_id, character_id, result, reason, state_json, finished_at) "
+                        + "VALUES(?,?,?,?,?,?) ON CONFLICT(battle_id) DO NOTHING")) {
+            ps.setString(1, battleId);
+            ps.setLong(2, characterId);
+            ps.setString(3, result);
+            ps.setString(4, reason);
+            ps.setString(5, stateJson);
+            ps.setLong(6, System.currentTimeMillis());
+            return ps.executeUpdate() > 0;
         }
     }
 

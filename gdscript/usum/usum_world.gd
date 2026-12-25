@@ -219,7 +219,7 @@ func _build_ui() -> void:
 	_hint_label = Label.new()
 	_hint_label.name = "HintLabel"
 	_hint_label.position = Vector2(24.0, 48.0)
-	_hint_label.text = "WASD/方向键 移动 · Shift 冲刺 · 滚轮缩放 · E 交互"
+	_hint_label.text = "WASD/方向键 移动 · Shift 冲刺 · 滚轮缩放 · E 交互 · B 遇敌战斗 · T 聊天"
 	_hint_label.add_theme_font_size_override("font_size", 15)
 	root.add_child(_hint_label)
 
@@ -270,14 +270,17 @@ func _physics_process(delta: float) -> void:
 	step_all(delta)
 
 
-## The only input lock owner in physics mode: transition or chat typing. The
-## net layer never writes player.input_locked directly, so the G1 transition
-## state machine and the UI can never unlock each other by accident.
+## The only input lock owner in physics mode: transition, chat typing or an
+## active G3 battle. The net layer never writes player.input_locked directly,
+## so the G1 transition state machine and the UI can never unlock each other
+## by accident.
 func _sync_net_input_lock() -> void:
 	if player == null:
 		return
 	var locked := _transitioning or (transition != null and transition.active)
 	if net != null and net.is_ui_typing():
+		locked = true
+	if net != null and net.has_method("is_battle_active") and net.is_battle_active():
 		locked = true
 	player.input_locked = locked
 
@@ -687,6 +690,10 @@ func simulate_action(action_name: String) -> bool:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if net != null and net.is_ui_typing():
+		return
+	# G3: while the battle overlay is open it owns the keyboard (its own
+	# _unhandled_input handles Enter/Space to dismiss the result panel).
+	if net != null and net.has_method("is_battle_active") and net.is_battle_active():
 		return
 	if event is InputEventKey and event.pressed and not event.echo:
 		var key := event as InputEventKey

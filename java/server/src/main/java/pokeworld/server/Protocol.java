@@ -37,6 +37,13 @@ public final class Protocol {
     public static final String ERR_RATE_LIMITED = "RATE_LIMITED";
     public static final String ERR_NOT_SUPPORTED = "NOT_SUPPORTED";
     public static final String ERR_INTERNAL = "INTERNAL";
+    // G3 battle loop (documented in java/server/README.md; protocol/README.md lists the first two)
+    public static final String ERR_BATTLE_NOT_FOUND = "BATTLE_NOT_FOUND";
+    public static final String ERR_BATTLE_ACTION_INVALID = "BATTLE_ACTION_INVALID";
+    /** Server-side extension: a thrown ball missed; the battle stays open and the player may act again. */
+    public static final String ERR_BATTLE_CAPTURE_MISSED = "BATTLE_CAPTURE_MISSED";
+    /** Server-side extension: the battle engine (sidecar) is not running or failed the request. */
+    public static final String ERR_BATTLE_UNAVAILABLE = "BATTLE_UNAVAILABLE";
 
     // ---- error code aliases from protocol/README.md (sent as payload.protocolCode) ----
     public static final String ALIAS_UNKNOWN_MESSAGE_TYPE = "UNKNOWN_MESSAGE_TYPE";

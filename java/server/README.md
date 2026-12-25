@@ -1,9 +1,10 @@
-# server — Java 服务端（G2-2 最小权威服务端）
+# server — Java 服务端（G3 权威战斗闭环）
 
-G2 的可运行最小服务端：WebSocket 文本 JSON（协议 v1）、SQLite 存档、内置 `placeholder_a` / `placeholder_b` 两张占位地图。不实现战斗（`battle.*` 统一回 `NOT_SUPPORTED`）。
+G2 的可运行最小服务端：WebSocket 文本 JSON（协议 v1）、SQLite 存档、内置 `placeholder_a` / `placeholder_b` 两张占位地图。G3 起在服务端接入**权威战斗闭环**：服务端管理战斗会话、校验动作、做 run/capture 判定与持久化，**规则计算交给 Node sidecar**（`javascript/showdown-sidecar`，JSON Lines over stdin/stdout）；服务端不实现伤害/命中计算，也不接受客户端提供的任何数值（伤害、血量等）。
 
 - 协议以 `protocol/v1/schema.json` / `protocol/v1/examples.json` 为准（v1 冻结，服务端不改 schema、不新增非 schema 字段）。
 - 源码包 `pokeworld.server`，Java 17 源码级，无 Gradle；用 `javac` + PowerShell 脚本构建。
+- 战斗 sidecar 契约见 `docs/usum/battle/sidecar-protocol.md`。
 
 ## 目录
 
@@ -17,9 +18,14 @@ G2 的可运行最小服务端：WebSocket 文本 JSON（协议 v1）、SQLite �
 | `src/main/java/pokeworld/server/PasswordHasher.java` | PBKDF2WithHmacSHA256 哈希与校验 |
 | `src/main/java/pokeworld/server/Maps.java`、`GameMap.java` | 内置地图表、出生点/入口/边界 |
 | `src/main/java/pokeworld/server/ClientSession.java` | 单连接会话状态（角色、位置、seq、限速窗口、token） |
-| `src/main/java/pokeworld/server/ServerConfig.java` | 配置 record 与默认值 |
+| `src/main/java/pokeworld/server/ServerConfig.java` | 配置（host/port/db 与 sidecar 的 node/脚本/工作目录/环境变量）与默认值 |
 | `src/main/java/pokeworld/server/ProtocolError.java` | 协议错误（`code`/`protocolCode`/`message`/`refId`） |
-| `src/test/java/pokeworld/server/ServerTest.java` | 无 JUnit 依赖的可执行测试（`main`，352 项断言，24 个场景） |
+| `src/main/java/pokeworld/server/SidecarProcess.java` | battle sidecar 进程管理：`ProcessBuilder` 启动、stdin/stdout JSON Lines 收发、stderr 日志、失败/超时/重连、关闭清理 |
+| `src/main/java/pokeworld/server/BattleRules.java` | sidecar 不可用或开发兜底用的**确定性**伤害/捕获判定（真正的规则以 sidecar 为准） |
+| `src/main/java/pokeworld/server/BattleSession.java` | 单场战斗的内存状态：battleId、seed、地图、双方队伍、turn、lastState、lastSentSeq、pendingEvents、动作缓冲、captureAttempts 等 |
+| `src/main/java/pokeworld/server/BattleManager.java` | 战斗会话管理：`battle.request`/`battle.action`、每角色至多一场活跃战斗、sidecar 事件转发与终局落库、断线快照恢复 |
+| `src/test/java/pokeworld/server/ServerTest.java` | 无 JUnit 依赖的可执行测试（`main`，814 项断言，33 个场景；T25–T33 为 G3 战斗） |
+| `src/test/resources/fake-sidecar.js` | 测试用假 sidecar：确定性 `battle.create`/`battle.action`/`battle.state`/`battle.forceEnd` 与事件/终局通知，支持 crash/fail-create/stall 故障注入 |
 | `build.ps1` / `run.ps1` / `test.ps1` | 构建 / 启动 / 测试 |
 | `lib/`、`out/`、`out-test/`、`data/` | 下载的依赖、编译产物、测试产物、默认数据库（均不提交） |
 
@@ -60,6 +66,12 @@ java -cp "java/server/out;java/server/lib/*" pokeworld.server.Main --host 0.0.0.
 | `--host <addr>` | `0.0.0.0` | 监听地址；仅本机联调可用 `127.0.0.1` |
 | `--port <port>` | `8765` | 1..65535；`0` 会启动失败 |
 | `--db <path>` | `java/server/data/pokeworld.db`（相对当前工作目录） | SQLite 文件；父目录不存在会自动创建 |
+| `--node <exe>` | `node` | 启动 battle sidecar 的 Node 可执行文件（按 PATH 解析或绝对路径） |
+| `--sidecar <js>` | `javascript/showdown-sidecar/src/sidecar.js` | sidecar 入口脚本；相对 sidecar 工作目录或绝对路径 |
+| `--sidecar-dir <dir>` | 当前工作目录（从仓库根启动即仓库根） | sidecar 进程工作目录 |
+
+- `run.ps1` 对应参数 `-ListenHost`/`-Port`/`-Db`/`-Node`/`-Sidecar`/`-SidecarDir`；不传时使用默认值。
+- sidecar 默认在**仓库根**作为工作目录启动 `node javascript/showdown-sidecar/src/sidecar.js`；服务器从仓库根启动时工作目录即仓库根。sidecar 启动失败/中途退出不会让服务器崩溃：启动时只记录日志，`battle.request`/`battle.action` 返回 `BATTLE_UNAVAILABLE`，其他功能（登录、移动、聊天）不受影响；下一次 `battle.request` 会尝试重新拉起 sidecar。`Database` 启动时清空上次遗留的 `battle_sessions` 行（sidecar 进程已不在，无法恢复）。
 
 - `run.ps1` 的 `-ListenHost` 不叫 `-Host`，避免和 PowerShell 自动变量 `$Host` 冲突；`-Db` 缺省时脚本传的是 `java/server/data/pokeworld.db` 的绝对路径。
 - 停止：Ctrl+C（SIGINT）。关闭钩子会把仍在线的角色位置落库、广播 `close(1001, "server shutting down")` 并关闭数据库。
@@ -74,7 +86,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java/server/test.ps1
 
 - 先编译，再运行 `pokeworld.server.ServerTest`。测试用**临时目录里的 SQLite** 和**随机空闲端口**（`ServerSocket(0)`），不碰默认库、不碰 8765；退出码 0 = 全过，非 0 = 有失败；`--keep-db` 保留临时数据库便于排查。
 - 覆盖场景（T01–T24）：ping/pong、未知类型、未认证拒绝、坏 JSON/信封错误且连接保持、`auth.login` 参数校验与自动注册、密码哈希落库形态、错误密码、同账号再登录、用户名截断 24 码点、`world.enter` 与未知地图、A/B 同图互见（`players` 不含 self）、第三客户端 C 加入后互见、移动广播（不回显给发送者）、无效移动（越界/瞬移/重复 seq/负数/非有限数/缺字段）、聊天同图广播且跨图隔离、聊天限速 5 条/2 秒与冷却后恢复、`world.map_change`（回执、旧图/新图 snapshot、DB 落库）、未知地图切换、地图 b 移动隔离、断线移除 + 位置落库、重连恢复位置、**用同一 DB 重启服务端**后位置/地图恢复、服务端停止时在线角色落库。
-- 最近一次实测：`PASSED=352 FAILED=0`（详见 `docs/usum/qa/g2-server.md`）。
+- 覆盖场景（T25–T33，G3 战斗，使用 `src/test/resources/fake-sidecar.js` 确定性假 sidecar，不依赖真实 showdown sidecar）：`battle.request` → `battle.start` + 初始事件 1..3 + DB 快照 + 重复 request 重发快照；`battle.action` move 推进（事件 seq 连续、客户端伪造的 damage/hp/seq 被忽略、turn 2 快照、DB 快照更新）；run；item pokeball 确定性捕获（含满血永不捕获）；sidecar 等待对手时的二次 action 被拒（非玩家回合）且 run 仍可用；断线重连后 `world.enter` 重发 `battle.start` 快照（turn/hp 来自 `battle.state`）且不重放事件；sidecar 崩溃不崩服（错误 `BATTLE_UNAVAILABLE`、不泄露引擎原文、DB 记 `abandoned`）；同 DB 重启后正常运行且新战斗使用新 battleId；引擎 create 失败不泄露内部信息；两个角色战斗事件互不串线。
+- 最近一次实测：`PASSED=814 FAILED=0`（退出码 0；详见 `docs/usum/qa/g3-server.md`）。
 
 ## 开发模式账号（重要）
 
@@ -109,7 +122,10 @@ G2 是开发模式，**没有独立注册接口**：
 | `UNKNOWN_MAP` | `world.enter` / `world.map_change` 的 mapId 未知 | `MAP_NOT_FOUND` |
 | `BAD_MOVE` | seq 非递增/为负、坐标或 yaw 非有限数、越界、超过速度上限 | `MOVE_REJECTED` |
 | `RATE_LIMITED` | 聊天超过 5 条/2 秒 | — |
-| `NOT_SUPPORTED` | 任何 `battle.*`（G2 未实现战斗） | — |
+| `BATTLE_NOT_FOUND` | `battle.action` 的 battleId 不存在/已结束/已换角色（也用于断线后战斗已不可恢复时的旧 battleId） | — |
+| `BATTLE_ACTION_INVALID` | `battle.action` 的 action/moveId/itemId 非法，或当前不在玩家回合，或战斗结束后仍有动作 | — |
+| `BATTLE_CAPTURE_MISSED` | 精灵球没有捕获成功；正常战斗反馈，战斗仍开启、回合不推进，客户端应解锁并允许重新选择行动 | — |
+| `BATTLE_UNAVAILABLE` | sidecar 不可用（启动失败、崩溃、超时、create/action/state/forceEnd 失败），或断线重连时发现 sidecar 已不支持该战斗 | — |
 | `INTERNAL` | 服务端内部异常（兜底，不断连） | — |
 
 ### 逐消息
@@ -123,7 +139,11 @@ G2 是开发模式，**没有独立注册接口**：
 | C→S | `chat.send` | `{text}` | 文本 1..200 字符；按会话限速 **5 条 / 2 秒**（滑动窗口，跨地图共用）；通过则广播 `chat.message {channel:"map", from{characterId,name}, text, serverTime}` 给**同图所有客户端，含发送者**（便于回显）；超限回 `RATE_LIMITED`，不广播 |
 | C→S | `world.map_change` | `{toMapId, entranceId}`（`entranceId` 必填，1..64 字符） | 校验 toMapId；出生点 = `entranceId` 对应的到达点（未知 entranceId 回退到目标图默认出生点）；给发送者回 `world.map_changed {mapId, entranceId, spawn{x,y,z,yaw}}`；然后向**旧地图**和**新地图**的在线客户端分别广播 `world.snapshot`（各自 `self` 不同、`players` 不含 self）；立即写库 |
 | C→S | `ping` | `{nonce?}` | 回 `pong {nonce}`（原样回显；不带 nonce 则 `pong` 不带该字段） |
-| C→S | `battle.*` | 任意 | `NOT_SUPPORTED`（未认证时先回 `AUTH_REQUIRED`） |
+| C→S | `battle.request` | `{}`（无必填字段；被忽略） | 校验：未认证 `AUTH_REQUIRED`、未 `world.enter` `NOT_IN_WORLD`。若该角色已有活跃战斗 → 直接重发当前 `battle.start` 快照（断线恢复用），不重复生成事件。否则按当前地图的遇敌表生成野生对手（`placeholder_a`→`rattata`、`placeholder_b`→`pidgey`，level 3–5，固定表+按 battleId 取确定性等级），调用 sidecar `battle.create`，回 `battle.start`（含 self/opponent、turn、moves、可选 status）并把 sidecar 的初始事件以 `battle.event` 按 seq 转发 |
+| C→S | `battle.action` | `{battleId, action, moveId?, itemId?}` | 校验 battleId（必须属于该角色活跃战斗）、action ∈ {move,item,run,switch?}、moveId ∈ 队伍招式、itemId = "pokeball"；**只转发选择给 sidecar，不接受任何客户端伤害/血量数值**。`move` → 映射 moveId 到队伍招式序号后向 sidecar 发 `battle.action {battleId, side:"p1", choice:"move N", autoOpponent:true}`；`item` → 服务端确定性捕获判定（失败不消耗回合、记入 captureAttempts 并返回 `BATTLE_CAPTURE_MISSED` 错误，成功后 `battle.end {result:"capture"}`）；`run` → 服务端直接 `forceEnd` 并回 `battle.end {result:"run"}`；无效/非玩家回合回 `BATTLE_ACTION_INVALID`，battleId 不匹配回 `BATTLE_NOT_FOUND` |
+| S→C | `battle.start` | `{battleId, kind:"wild", turn, self{…,moves[]}, opponent{…,moves[]}}` | 战斗开始/快照重发（来自 `battle.state` 或 `battle.create`）；`battleId` 形如 `b-<12 hex>` |
+| S→C | `battle.event` | `{battleId, seq, event{type,…}}` | sidecar 归一化事件的顺序转发（seq 从 1 单调递增、每玩家每战斗独立）；`event.type` 至少含 `turn`/`switch`/`move`/`damage`/`heal`/`faint`/`status`/`end` 等 |
+| S→C | `battle.end` | `{battleId, result, state{…}}` | 终局：sidecar `battle.end` 的 p1→`win`、p2→`lose`、tie→`tie`、其余→`abandoned`；服务端结算的 `run` / `capture` 直接由服务端发；`state` 含 reason/turn/self/opponent（与 sidecar 的 state 结构一致） |
 
 WebSocket 层：只处理文本帧；二进制帧回 `BAD_MESSAGE`（不关闭）；单条文本 > 16 KB UTF-8 回 `BAD_MESSAGE` 后以 1009 关闭（Java-WebSocket 帧上限 64 KB，更大由库直接 1009）；库自动应答 WebSocket ping/pong，30 秒无响应判为断线（`CONNECTION_LOST_TIMEOUT_SECONDS=30`）。
 
@@ -146,6 +166,34 @@ WebSocket 层：只处理文本帧；二进制帧回 `BAD_MESSAGE`（不关闭�
 - 重连：同一账号重新 `auth.login` → `auth.ok.character.mapId` 是存档地图 → 对同一地图 `world.enter` 恢复存档位置（坐标不在边界内等无效存档回退默认出生点）。
 - 服务端重启（同一 `--db`）：在线角色在关服时已落库，重启后按上述路径恢复。
 
+## G3 战斗闭环（Java 服务端 ↔ Node sidecar）
+
+服务端只做**权威会话与决策**，伤害/命中/回合顺序等规则计算全部在 sidecar；服务端从不接受客户端提交的伤害、血量或结果数值。契约见 `docs/usum/battle/sidecar-protocol.md`（JSON Lines over stdin/stdout：请求 `{v:1, id, op, …平铺字段}`，如 `battle.create {battleId, seed, p1, p2}`、`battle.action {battleId, side:"p1", choice:"move N", autoOpponent:true}`、`battle.state {battleId}`、`battle.forceEnd {battleId, result:"run"|"capture"}`；ok 响应为 `{id, ok:true, op:"<op>.ok", …}`；异步通知为 `{op:"battle.event", battleId, seq, event}` 与 `{op:"battle.end", battleId, result, winner?, reason?}`）。
+
+### 启动与故障
+
+- 启动：`GameServer.start()` 调 `BattleManager.start()` → `SidecarProcess` 用 `ProcessBuilder(node, script)` 在仓库根启动，环境变量附加 `SidecarProcess` 配置；启动即发 `hello` 握手。握手失败只记录日志，服务器照常启动（`battle.*` 返回 `BATTLE_UNAVAILABLE`，其他功能正常）。
+- 运行：独立 reader 线程解析 stdout（JSON Lines）、独立 stderr 线程逐行写日志；请求按 id 关联、带超时（`REQUEST_TIMEOUT_MS=5000`，各 op 统一 5 秒），超时/进程退出 → 该请求失败。
+- 进程意外退出：`BattleManager.onEngineUnavailable` 把依赖它的活跃战斗逐个结束——给在线玩家发 `error{code:"BATTLE_UNAVAILABLE", message:"battle engine unavailable"}`（不转发 sidecar 内部错误原文）、DB 写 `battle_results(result="abandoned", reason="sidecar_lost")` 并删 `battle_sessions` 行；服务器本身不受影响，下一次 `battle.request` 会尝试重新拉起 sidecar。
+- 关闭：`GameServer.stop()` 先 `BattleManager.stop()`（终止子进程，destroy → 等待 → destroyForcibly），再关连接和 DB。
+- 可配置：`ServerConfig`（`withSidecar(node, script, env)`、`withSidecarWorkdir`）或命令行 `--node/--sidecar/--sidecar-dir`。
+
+### 会话与动作
+
+- **每角色至多一场活跃战斗**（`BattleManager` 以 characterId 建索引）；重复 `battle.request` 不新建，只重发当前 `battle.start` 快照（不重放 `battle.event`）。
+- `battle.request`（未认证 `AUTH_REQUIRED`、未进世界 `NOT_IN_WORLD`）：按当前地图的遇敌表生成野生对手（`placeholder_a`→`rattata`、`placeholder_b`→`pidgey`，level 3–5，确定性）；玩家队伍当前为默认队伍（pikachu L5，moves `["thunderbolt","quickattack"]`，ability `static`；后续接 `party` 表）；生成 `battleId`（`b-` + 12 位十六进制，SecureRandom）、`seed`；调 sidecar `battle.create`，再 `battle.state` 取权威初始状态；回 `battle.start {battleId, kind:"wild", turn, self, opponent}`，随后按 seq 转发 sidecar 初始事件（fake sidecar 为 `turn,switch,switch`）。
+- `battle.action`：校验 battleId 属于该角色活跃战斗（否则 `BATTLE_NOT_FOUND`）；`run` 无需轮到玩家，服务端直接 `battle.forceEnd` 并对玩家发 `battle.end {result:"run", state:{reason:"run", turn, self, opponent}}`；其余动作要求**当前轮到玩家**且没有未决的引擎动作（否则 `BATTLE_ACTION_INVALID`）。`move` 需 `moveId` 在队伍招式中（映射为序号 `move N`，发 `battle.action {battleId, side:"p1", choice:"move N", autoOpponent:true}`）；`item` 首版只接受 `itemId:"pokeball"`；`switch` 首版被拒绝（单人默认队伍无替补）。任何额外的 `damage`/`hp`/`seq` 等字段一律忽略。
+- 捕获判定（服务端确定性）：`captureChance = 1 - hp/maxHp`（满血 0，hp≤1 为 1），掷点 `captureRoll = hash(battleId + "#" + attempt)`（attempt 从 1 递增，只在失败时 +1），成功则服务端 `battle.forceEnd` 并给玩家发 `battle.end {result:"capture", state:{reason:"capture", …}}`；失败不消耗回合、不发 `battle.event`，但会返回 `error {code:"BATTLE_CAPTURE_MISSED", refId:<本次 action id>}` 作为正常反馈（客户端解锁后可立即重新选择行动，下次 action 重试掷点）。满血时无论多少次都不会成功（由 `BattleRules` 单测兜底）。
+- 事件顺序：sidecar 每个 `battle.event` 先按 seq 缓冲；`BattleManager.pump` 从 `lastSentSeq+1` 起连续取事件，**先更新 DB 快照（含 lastSentSeq）再逐条发** `battle.event {battleId, seq, event}`；`turn` 事件到达即当前动作轮结束（该玩家可再次 action）。同一玩家同一连接上事件与 action 序列一致（动作校验期间引擎事件只会追加在缓冲区，pump 在动作提交后、动作入口处与锁内串行化）。
+- 终局映射：sidecar `battle.end` 的 `p1`→`win`、`p2`→`lose`、`tie`→`tie`、其他/未知→`abandoned`；服务端发 `battle.end {battleId, result, state}`（`state` 为 sidecar 给的最终状态或服务端组装的最小状态），随后清内存会话、删除 `battle_sessions` 行、写 `battle_results`（battle_id 主键去重，重复 end 不重复结算）。
+
+### 断线 / 重连 / 重启
+
+- 断线**不结束战斗**：活跃会话留在内存与 DB，`player_state` 照旧落库。
+- 重连后 `world.enter`：若该角色有活跃战斗且 sidecar 仍在，`BattleManager` 调 `battle.state` 取当前权威状态，向该玩家重发 `battle.start` 快照（battleId/turn/当前 hp 等，字段结构同首发的 `battle.start`），**不重放历史 `battle.event`**；若 sidecar 已不可用或 `battle.state` 失败：给玩家发 `error BATTLE_UNAVAILABLE`，并 `finish(..., "abandoned", "sidecar_lost")` 清理/记录结果，之后可重新 `battle.request` 开新战斗（不会卡死）。
+- 服务端重启（同一 DB）：sidecar 是子进程，重启后旧会话无法恢复；`Database` 初始化时清空遗留 `battle_sessions` 行并记日志，玩家重新 `world.enter` 不会再收到旧战斗快照，可重新 `battle.request`（新 battleId）。
+- 重启前已结束的战斗结果保留在 `battle_results`（`battle_id` 主键，不会重复结算）。
+
 ## 地图表
 
 | mapId | 默认出生点 (x,y,z) / yaw | 边界 x,z | 边界 y | 入口 arrival（`entranceId`） |
@@ -167,14 +215,17 @@ WebSocket 层：只处理文本帧；二进制帧回 `BAD_MESSAGE`（不关闭�
 | `party` | `character_id`, `slot`, `species_id`, `level`, `moves_json`, `hp`, `status` | 预留（G2 不读写，表已建） |
 | `inventory` | `character_id`, `item_id`, `count` | 预留 |
 | `flags` | `character_id`, `key`, `value` | 预留 |
-| `battle_sessions` | `id TEXT PK`, `character_id`, `state_json`, `updated_at` | 预留（G2 无战斗） |
+| `battle_sessions` | `id TEXT PK`（battleId `b-…`）, `character_id INTEGER NOT NULL REFERENCES characters(id)`, `state_json TEXT NOT NULL`, `updated_at INTEGER NOT NULL` | 活跃战斗快照（G3）：`state_json` 最小 JSON 含 `battleId/seed/mapId/kind/turn/p1/p2/lastTurn/lastState/lastSentSeq/pendingEvents/actions/captureAttempts/lastActionSeq/updatedAt`；每回合/每次捕获尝试/断线重连快照时更新；终局或 sidecar 丢失时删除；服务器启动时清空遗留行 |
+| `battle_results` | `battle_id TEXT PK`, `character_id INTEGER NOT NULL REFERENCES characters(id)`, `result TEXT NOT NULL`, `reason TEXT`, `state_json TEXT NOT NULL`, `finished_at INTEGER NOT NULL` | 终局结果（G3）：`result` ∈ `win`/`lose`/`tie`/`run`/`capture`/`abandoned`（其他未知引擎结果落 `abandoned`），`reason` 记 `run`/`capture`/`battle_end`/`sidecar_lost` 等；索引 `idx_battle_results_character(character_id)`；`INSERT OR REPLACE` 保证同 battleId 不重复结算 |
 
 密码哈希格式：`pbkdf2_sha256$<iterations>$<saltBase64>$<hashBase64>`，当前 `iterations=120000`、盐 16 字节、派生 256 位；校验用常量时间比较（`MessageDigest.isEqual`）。迭代次数写在哈希串里，便于以后提升参数。
 
 ## 已知限制
 
 - **无 TLS**：`ws://` 明文，仅适合局域网/本机开发；不要暴露到公网。
-- **无战斗**：`battle.*` 一律 `NOT_SUPPORTED`；`party`/`inventory`/`flags`/`battle_sessions` 表为空壳。
+- **战斗规则在 sidecar**：Java 端只做一个确定性兜底/捕获判定与协议编排；`javascript/showdown-sidecar` 尚未合并到本分支时，默认的 `battle.request` 会拿到 `BATTLE_UNAVAILABLE`（集成点即 `docs/usum/battle/sidecar-protocol.md` 的 JSON Lines 契约；测试用 `src/test/resources/fake-sidecar.js` 自洽通过）。`switch` 首版不支持（队伍无替补），`party`/`inventory`/`flags` 表仍为空壳，玩家默认队伍写死在 `BattleRules`。服务端不做命中/伤害数值计算、不做多角色 PV P 战斗、战斗中也未禁止玩家移动/聊天（由客户端体验决定）。
+- **服务端重启不恢复战斗**：sidecar 为子进程，重启会清空遗留 `battle_sessions`，已进行的战斗丢失（已结束的结果保留在 `battle_results`）。
+- **真实 sidecar 联调**：需要 Node（>=18，ESM），入口 `javascript/showdown-sidecar/src/sidecar.js`；可用 `--sidecar`/`--sidecar-dir` 指向其他路径。若 sidecar 的 `battle.state`/`battle.end` 字段名与 fake 不同，只需改 `BattleManager.buildStartFromState`/`buildEndState`（协议层不变）。
 - **开发模式自动注册**：任何用户名+密码都能创建账号，无邮箱/验证码/管理员审批；角色名自动生成；无改密、删号、找回密码接口。
 - **token 只签发不使用**：v1 没有 token 认证消息；`token`/`expiresAt` 不参与后续鉴权，重连必须 `auth.login`。会话级"已认证"只绑定在 WebSocket 连接上。
 - **无生产部署安全加固**：无 Origin 校验、无连接数/IP 限速、无登录失败锁定、无审计日志、无指标/健康检查端点；错误消息可能回显部分输入（截断）。

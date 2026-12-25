@@ -343,3 +343,194 @@ static func parse_map_changed(payload: Dictionary) -> Dictionary:
 static func is_valid_chat_text(text: String) -> bool:
 	var t := text.strip_edges()
 	return not t.is_empty() and t.length() <= CHAT_MAX_LENGTH
+
+
+# --- G3 battle wire helpers (docs/usum/battle/sidecar-protocol.md) -------------------
+
+const BATTLE_ID_MAX_LENGTH := 64
+const BATTLE_MOVE_MAX_LENGTH := 32
+const BATTLE_STATUS_MAX_LENGTH := 8
+const BATTLE_ACTION_VALUES := ["move", "switch", "item", "run"]
+const BATTLE_RESULT_VALUES := ["win", "lose", "run", "capture"]
+const BATTLE_SPECIES_MAX_LENGTH := 64
+
+
+static func _nonempty_limited_string(value: Variant, max_length: int) -> String:
+	if not (value is String):
+		return ""
+	var s := (value as String).strip_edges()
+	if s.is_empty() or s.length() > max_length:
+		return ""
+	return s
+
+
+## battleSide: {speciesId, level, hp, maxHp, status?, moves?}
+static func _parse_battle_side(raw: Dictionary) -> Dictionary:
+	var species := _nonempty_limited_string(raw.get("speciesId"), BATTLE_SPECIES_MAX_LENGTH)
+	if species == "":
+		return {"ok": false, "error": "bad_species"}
+	var level_v: Variant = raw.get("level")
+	if not _is_finite_number(level_v) or int(level_v) != float(level_v) or int(level_v) < 1 or int(level_v) > 100:
+		return {"ok": false, "error": "bad_level"}
+	var max_hp_v: Variant = raw.get("maxHp")
+	if not _is_finite_number(max_hp_v) or int(max_hp_v) < 1:
+		return {"ok": false, "error": "bad_max_hp"}
+	var hp_v: Variant = raw.get("hp")
+	if not _is_finite_number(hp_v) or int(hp_v) < 0:
+		return {"ok": false, "error": "bad_hp"}
+	var side := {
+		"speciesId": species,
+		"level": int(level_v),
+		"hp": int(hp_v),
+		"maxHp": int(max_hp_v),
+	}
+	var status_v: Variant = raw.get("status", null)
+	if status_v != null:
+		if not (status_v is String):
+			return {"ok": false, "error": "bad_status"}
+		var status := (status_v as String).strip_edges().to_lower()
+		if status.length() > BATTLE_STATUS_MAX_LENGTH:
+			return {"ok": false, "error": "bad_status"}
+		side["status"] = status
+	var moves_v: Variant = raw.get("moves", null)
+	if moves_v != null:
+		if not (moves_v is Array):
+			return {"ok": false, "error": "bad_moves"}
+		var moves: Array = []
+		for item in (moves_v as Array):
+			var move_id := _nonempty_limited_string(item, BATTLE_MOVE_MAX_LENGTH)
+			if move_id == "":
+				continue
+			if not moves.has(move_id):
+				moves.append(move_id)
+		if not moves.is_empty():
+			side["moves"] = moves
+	return {"ok": true, "side": side}
+
+
+## S->C battle.start payload: {battleId, kind:"wild", self, opponent, turn}
+static func parse_battle_start(payload: Dictionary) -> Dictionary:
+	var battle_id := _nonempty_limited_string(payload.get("battleId"), BATTLE_ID_MAX_LENGTH)
+	if battle_id == "":
+		return {"ok": false, "error": "battle_start_missing_id"}
+	var kind_v: Variant = payload.get("kind", null)
+	if kind_v != null and (not (kind_v is String) or str(kind_v) != "wild"):
+		return {"ok": false, "error": "battle_start_bad_kind"}
+	var self_v: Variant = payload.get("self")
+	var opponent_v: Variant = payload.get("opponent")
+	if not (self_v is Dictionary) or not (opponent_v is Dictionary):
+		return {"ok": false, "error": "battle_start_missing_sides"}
+	var self_r := _parse_battle_side(self_v as Dictionary)
+	if not self_r.get("ok", false):
+		return {"ok": false, "error": "battle_start_self_" + str(self_r.get("error", "bad"))}
+	var opponent_r := _parse_battle_side(opponent_v as Dictionary)
+	if not opponent_r.get("ok", false):
+		return {"ok": false, "error": "battle_start_opponent_" + str(opponent_r.get("error", "bad"))}
+	var turn := 1
+	if payload.has("turn") and payload.get("turn") != null:
+		var turn_v: Variant = payload.get("turn")
+		if not _is_finite_number(turn_v) or int(turn_v) < 1:
+			return {"ok": false, "error": "battle_start_bad_turn"}
+		turn = int(turn_v)
+	return {
+		"ok": true,
+		"payload": {
+			"battleId": battle_id,
+			"kind": "wild",
+			"self": self_r["side"],
+			"opponent": opponent_r["side"],
+			"turn": turn,
+		},
+	}
+
+
+## S->C battle.event payload: {battleId, seq, event:{type, ...}}
+static func parse_battle_event(payload: Dictionary) -> Dictionary:
+	var battle_id := _nonempty_limited_string(payload.get("battleId"), BATTLE_ID_MAX_LENGTH)
+	if battle_id == "":
+		return {"ok": false, "error": "battle_event_missing_id"}
+	var seq_v: Variant = payload.get("seq")
+	if not _is_finite_number(seq_v) or int(seq_v) < 0:
+		return {"ok": false, "error": "battle_event_bad_seq"}
+	var event_v: Variant = payload.get("event")
+	if not (event_v is Dictionary):
+		return {"ok": false, "error": "battle_event_missing_event"}
+	var event_dict := event_v as Dictionary
+	var type_v: Variant = event_dict.get("type")
+	if not (type_v is String) or str(type_v).strip_edges().is_empty():
+		return {"ok": false, "error": "battle_event_missing_type"}
+	return {
+		"ok": true,
+		"payload": {"battleId": battle_id, "seq": int(seq_v), "event": event_dict},
+	}
+
+
+## S->C battle.end payload: {battleId, result:"win"|"lose"|"run"|"capture", state}
+static func parse_battle_end(payload: Dictionary) -> Dictionary:
+	var battle_id := _nonempty_limited_string(payload.get("battleId"), BATTLE_ID_MAX_LENGTH)
+	if battle_id == "":
+		return {"ok": false, "error": "battle_end_missing_id"}
+	var result_v: Variant = payload.get("result")
+	if not (result_v is String) or not BATTLE_RESULT_VALUES.has(str(result_v)):
+		return {"ok": false, "error": "battle_end_bad_result"}
+	var state_v: Variant = payload.get("state", {})
+	if state_v == null:
+		state_v = {}
+	if not (state_v is Dictionary):
+		return {"ok": false, "error": "battle_end_bad_state"}
+	return {
+		"ok": true,
+		"payload": {"battleId": battle_id, "result": str(result_v), "state": state_v as Dictionary},
+	}
+
+
+## C->S battle.action: only whitelisted fields are forwarded. The client never
+## sends hp/damage/result fields.
+static func sanitize_battle_action(payload: Dictionary) -> Dictionary:
+	var battle_id := _nonempty_limited_string(payload.get("battleId"), BATTLE_ID_MAX_LENGTH)
+	if battle_id == "":
+		return {"ok": false, "error": "battle_action_missing_battle_id"}
+	var action_v: Variant = payload.get("action")
+	if not (action_v is String) or not BATTLE_ACTION_VALUES.has(str(action_v)):
+		return {"ok": false, "error": "battle_action_bad_action"}
+	var action := str(action_v)
+	var clean := {"battleId": battle_id, "action": action}
+	match action:
+		"move":
+			var move_id := _nonempty_limited_string(payload.get("moveId"), BATTLE_MOVE_MAX_LENGTH)
+			if move_id == "":
+				return {"ok": false, "error": "battle_action_missing_move"}
+			clean["moveId"] = move_id
+			var target := 0
+			if payload.has("target") and payload.get("target") != null:
+				var target_v: Variant = payload.get("target")
+				if not _is_finite_number(target_v) or int(target_v) < 0:
+					return {"ok": false, "error": "battle_action_bad_target"}
+				target = int(target_v)
+			clean["target"] = target
+		"item":
+			var item_id := _nonempty_limited_string(payload.get("itemId"), BATTLE_MOVE_MAX_LENGTH)
+			if item_id == "":
+				return {"ok": false, "error": "battle_action_missing_item"}
+			clean["itemId"] = item_id
+		"switch":
+			if payload.has("slot") and payload.get("slot") != null:
+				var slot_v: Variant = payload.get("slot")
+				if not _is_finite_number(slot_v) or int(slot_v) < 0:
+					return {"ok": false, "error": "battle_action_bad_slot"}
+				clean["slot"] = int(slot_v)
+		"run":
+			pass
+	return {"ok": true, "payload": clean}
+
+
+## C->S battle.request: optional mapId / encounterId.
+static func sanitize_battle_request(payload: Dictionary) -> Dictionary:
+	var clean := {}
+	for key in ["mapId", "encounterId"]:
+		if payload.has(key) and payload.get(key) != null:
+			var v := _nonempty_limited_string(payload.get(key), BATTLE_ID_MAX_LENGTH)
+			if v == "":
+				return {"ok": false, "error": "battle_request_bad_" + key}
+			clean[key] = v
+	return {"ok": true, "payload": clean}

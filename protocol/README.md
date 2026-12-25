@@ -34,6 +34,7 @@
 | S→C | `world.map_changed` | 确认切图并给出生点 | `mapId`, `entranceId`, `spawn{x,y,z,yaw}` |
 | C→S | `chat.send` | 地图聊天 | `text`（1–200 字符） |
 | S→C | `chat.message` | 广播聊天 | `channel`, `from{characterId,name}`, `text`, `serverTime` |
+| C→S | `battle.request` | 发起野生遭遇（服务端按地图/遇敌表创建战斗） | `mapId?`, `encounterId?` |
 | C→S | `battle.action` | 选择技能/精灵球/逃跑 | `battleId`, `action`, `moveId?`, `target?` |
 | S→C | `battle.start` | 战斗开始 | `battleId`, `kind`, `self{}`, `opponent{}`, `turn` |
 | S→C | `battle.event` | 战斗事件流 | `battleId`, `seq`, `event{}` |

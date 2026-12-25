@@ -1,0 +1,1794 @@
+{
+  "source": "pokemon-showdown@0.11.11 Dex.mod('gen7') for English names/types/base stats; Chinese names are Simplified Chinese official-style names maintained by the project.",
+  "count": 82,
+  "species": [
+    {
+      "id": "bulbasaur",
+      "num": 1,
+      "name": "Bulbasaur",
+      "nameZh": "妙蛙种子",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "atk": 49,
+        "def": 49,
+        "spa": 65,
+        "spd": 65,
+        "spe": 45
+      },
+      "abilities": [
+        "overgrow",
+        "chlorophyll"
+      ]
+    },
+    {
+      "id": "ivysaur",
+      "num": 2,
+      "name": "Ivysaur",
+      "nameZh": "妙蛙草",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 62,
+        "def": 63,
+        "spa": 80,
+        "spd": 80,
+        "spe": 60
+      },
+      "abilities": [
+        "overgrow",
+        "chlorophyll"
+      ]
+    },
+    {
+      "id": "venusaur",
+      "num": 3,
+      "name": "Venusaur",
+      "nameZh": "妙蛙花",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 82,
+        "def": 83,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": [
+        "overgrow",
+        "chlorophyll"
+      ]
+    },
+    {
+      "id": "charmander",
+      "num": 4,
+      "name": "Charmander",
+      "nameZh": "小火龙",
+      "types": [
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 39,
+        "atk": 52,
+        "def": 43,
+        "spa": 60,
+        "spd": 50,
+        "spe": 65
+      },
+      "abilities": [
+        "blaze",
+        "solarpower"
+      ]
+    },
+    {
+      "id": "charmeleon",
+      "num": 5,
+      "name": "Charmeleon",
+      "nameZh": "火恐龙",
+      "types": [
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 58,
+        "atk": 64,
+        "def": 58,
+        "spa": 80,
+        "spd": 65,
+        "spe": 80
+      },
+      "abilities": [
+        "blaze",
+        "solarpower"
+      ]
+    },
+    {
+      "id": "charizard",
+      "num": 6,
+      "name": "Charizard",
+      "nameZh": "喷火龙",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 84,
+        "def": 78,
+        "spa": 109,
+        "spd": 85,
+        "spe": 100
+      },
+      "abilities": [
+        "blaze",
+        "solarpower"
+      ]
+    },
+    {
+      "id": "squirtle",
+      "num": 7,
+      "name": "Squirtle",
+      "nameZh": "杰尼龟",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 44,
+        "atk": 48,
+        "def": 65,
+        "spa": 50,
+        "spd": 64,
+        "spe": 43
+      },
+      "abilities": [
+        "torrent",
+        "raindish"
+      ]
+    },
+    {
+      "id": "wartortle",
+      "num": 8,
+      "name": "Wartortle",
+      "nameZh": "卡咪龟",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 59,
+        "atk": 63,
+        "def": 80,
+        "spa": 65,
+        "spd": 80,
+        "spe": 58
+      },
+      "abilities": [
+        "torrent",
+        "raindish"
+      ]
+    },
+    {
+      "id": "blastoise",
+      "num": 9,
+      "name": "Blastoise",
+      "nameZh": "水箭龟",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 79,
+        "atk": 83,
+        "def": 100,
+        "spa": 85,
+        "spd": 105,
+        "spe": 78
+      },
+      "abilities": [
+        "torrent",
+        "raindish"
+      ]
+    },
+    {
+      "id": "caterpie",
+      "num": 10,
+      "name": "Caterpie",
+      "nameZh": "绿毛虫",
+      "types": [
+        "Bug"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "atk": 30,
+        "def": 35,
+        "spa": 20,
+        "spd": 20,
+        "spe": 45
+      },
+      "abilities": [
+        "shielddust",
+        "runaway"
+      ]
+    },
+    {
+      "id": "metapod",
+      "num": 11,
+      "name": "Metapod",
+      "nameZh": "铁甲蛹",
+      "types": [
+        "Bug"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "atk": 20,
+        "def": 55,
+        "spa": 25,
+        "spd": 25,
+        "spe": 30
+      },
+      "abilities": [
+        "shedskin"
+      ]
+    },
+    {
+      "id": "butterfree",
+      "num": 12,
+      "name": "Butterfree",
+      "nameZh": "巴大蝶",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 45,
+        "def": 50,
+        "spa": 90,
+        "spd": 80,
+        "spe": 70
+      },
+      "abilities": [
+        "compoundeyes",
+        "tintedlens"
+      ]
+    },
+    {
+      "id": "weedle",
+      "num": 13,
+      "name": "Weedle",
+      "nameZh": "独角虫",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "atk": 35,
+        "def": 30,
+        "spa": 20,
+        "spd": 20,
+        "spe": 50
+      },
+      "abilities": [
+        "shielddust",
+        "runaway"
+      ]
+    },
+    {
+      "id": "kakuna",
+      "num": 14,
+      "name": "Kakuna",
+      "nameZh": "铁壳蛹",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "atk": 25,
+        "def": 50,
+        "spa": 25,
+        "spd": 25,
+        "spe": 35
+      },
+      "abilities": [
+        "shedskin"
+      ]
+    },
+    {
+      "id": "beedrill",
+      "num": 15,
+      "name": "Beedrill",
+      "nameZh": "大针蜂",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 40,
+        "spa": 45,
+        "spd": 80,
+        "spe": 75
+      },
+      "abilities": [
+        "swarm",
+        "sniper"
+      ]
+    },
+    {
+      "id": "pidgey",
+      "num": 16,
+      "name": "Pidgey",
+      "nameZh": "波波",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 40,
+        "spa": 35,
+        "spd": 35,
+        "spe": 56
+      },
+      "abilities": [
+        "keeneye",
+        "tangledfeet",
+        "bigpecks"
+      ]
+    },
+    {
+      "id": "pidgeotto",
+      "num": 17,
+      "name": "Pidgeotto",
+      "nameZh": "比比鸟",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 63,
+        "atk": 60,
+        "def": 55,
+        "spa": 50,
+        "spd": 50,
+        "spe": 71
+      },
+      "abilities": [
+        "keeneye",
+        "tangledfeet",
+        "bigpecks"
+      ]
+    },
+    {
+      "id": "pidgeot",
+      "num": 18,
+      "name": "Pidgeot",
+      "nameZh": "大比鸟",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 83,
+        "atk": 80,
+        "def": 75,
+        "spa": 70,
+        "spd": 70,
+        "spe": 101
+      },
+      "abilities": [
+        "keeneye",
+        "tangledfeet",
+        "bigpecks"
+      ]
+    },
+    {
+      "id": "rattata",
+      "num": 19,
+      "name": "Rattata",
+      "nameZh": "小拉达",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "atk": 56,
+        "def": 35,
+        "spa": 25,
+        "spd": 35,
+        "spe": 72
+      },
+      "abilities": [
+        "runaway",
+        "guts",
+        "hustle"
+      ]
+    },
+    {
+      "id": "rattataalola",
+      "num": 19,
+      "name": "Rattata-Alola",
+      "nameZh": "阿罗拉小拉达",
+      "types": [
+        "Dark",
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 30,
+        "atk": 56,
+        "def": 35,
+        "spa": 25,
+        "spd": 35,
+        "spe": 72
+      },
+      "abilities": [
+        "gluttony",
+        "hustle",
+        "thickfat"
+      ]
+    },
+    {
+      "id": "raticate",
+      "num": 20,
+      "name": "Raticate",
+      "nameZh": "拉达",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "atk": 81,
+        "def": 60,
+        "spa": 50,
+        "spd": 70,
+        "spe": 97
+      },
+      "abilities": [
+        "runaway",
+        "guts",
+        "hustle"
+      ]
+    },
+    {
+      "id": "raticatealola",
+      "num": 20,
+      "name": "Raticate-Alola",
+      "nameZh": "阿罗拉拉达",
+      "types": [
+        "Dark",
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 71,
+        "def": 70,
+        "spa": 40,
+        "spd": 80,
+        "spe": 77
+      },
+      "abilities": [
+        "gluttony",
+        "hustle",
+        "thickfat"
+      ]
+    },
+    {
+      "id": "spearow",
+      "num": 21,
+      "name": "Spearow",
+      "nameZh": "烈雀",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "atk": 60,
+        "def": 30,
+        "spa": 31,
+        "spd": 31,
+        "spe": 70
+      },
+      "abilities": [
+        "keeneye",
+        "sniper"
+      ]
+    },
+    {
+      "id": "fearow",
+      "num": 22,
+      "name": "Fearow",
+      "nameZh": "大嘴雀",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 65,
+        "spa": 61,
+        "spd": 61,
+        "spe": 100
+      },
+      "abilities": [
+        "keeneye",
+        "sniper"
+      ]
+    },
+    {
+      "id": "ekans",
+      "num": 23,
+      "name": "Ekans",
+      "nameZh": "阿柏蛇",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "atk": 60,
+        "def": 44,
+        "spa": 40,
+        "spd": 54,
+        "spe": 55
+      },
+      "abilities": [
+        "intimidate",
+        "shedskin",
+        "unnerve"
+      ]
+    },
+    {
+      "id": "arbok",
+      "num": 24,
+      "name": "Arbok",
+      "nameZh": "阿柏怪",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 95,
+        "def": 69,
+        "spa": 65,
+        "spd": 79,
+        "spe": 80
+      },
+      "abilities": [
+        "intimidate",
+        "shedskin",
+        "unnerve"
+      ]
+    },
+    {
+      "id": "pikachu",
+      "num": 25,
+      "name": "Pikachu",
+      "nameZh": "皮卡丘",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "atk": 55,
+        "def": 40,
+        "spa": 50,
+        "spd": 50,
+        "spe": 90
+      },
+      "abilities": [
+        "static",
+        "lightningrod"
+      ]
+    },
+    {
+      "id": "raichu",
+      "num": 26,
+      "name": "Raichu",
+      "nameZh": "雷丘",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 90,
+        "def": 55,
+        "spa": 90,
+        "spd": 80,
+        "spe": 110
+      },
+      "abilities": [
+        "static",
+        "lightningrod"
+      ]
+    },
+    {
+      "id": "raichualola",
+      "num": 26,
+      "name": "Raichu-Alola",
+      "nameZh": "阿罗拉雷丘",
+      "types": [
+        "Electric",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 85,
+        "def": 50,
+        "spa": 95,
+        "spd": 85,
+        "spe": 110
+      },
+      "abilities": [
+        "surgesurfer"
+      ]
+    },
+    {
+      "id": "sandshrew",
+      "num": 27,
+      "name": "Sandshrew",
+      "nameZh": "穿山鼠",
+      "types": [
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "atk": 75,
+        "def": 85,
+        "spa": 20,
+        "spd": 30,
+        "spe": 40
+      },
+      "abilities": [
+        "sandveil",
+        "sandrush"
+      ]
+    },
+    {
+      "id": "sandslash",
+      "num": 28,
+      "name": "Sandslash",
+      "nameZh": "穿山王",
+      "types": [
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 100,
+        "def": 110,
+        "spa": 45,
+        "spd": 55,
+        "spe": 65
+      },
+      "abilities": [
+        "sandveil",
+        "sandrush"
+      ]
+    },
+    {
+      "id": "nidoranf",
+      "num": 29,
+      "name": "Nidoran-F",
+      "nameZh": "尼多兰",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "atk": 47,
+        "def": 52,
+        "spa": 40,
+        "spd": 40,
+        "spe": 41
+      },
+      "abilities": [
+        "poisonpoint",
+        "rivalry",
+        "hustle"
+      ]
+    },
+    {
+      "id": "nidorina",
+      "num": 30,
+      "name": "Nidorina",
+      "nameZh": "尼多娜",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 62,
+        "def": 67,
+        "spa": 55,
+        "spd": 55,
+        "spe": 56
+      },
+      "abilities": [
+        "poisonpoint",
+        "rivalry",
+        "hustle"
+      ]
+    },
+    {
+      "id": "nidoqueen",
+      "num": 31,
+      "name": "Nidoqueen",
+      "nameZh": "尼多后",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 92,
+        "def": 87,
+        "spa": 75,
+        "spd": 85,
+        "spe": 76
+      },
+      "abilities": [
+        "poisonpoint",
+        "rivalry",
+        "sheerforce"
+      ]
+    },
+    {
+      "id": "nidoranm",
+      "num": 32,
+      "name": "Nidoran-M",
+      "nameZh": "尼多朗",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 46,
+        "atk": 57,
+        "def": 40,
+        "spa": 40,
+        "spd": 40,
+        "spe": 50
+      },
+      "abilities": [
+        "poisonpoint",
+        "rivalry",
+        "hustle"
+      ]
+    },
+    {
+      "id": "nidorino",
+      "num": 33,
+      "name": "Nidorino",
+      "nameZh": "尼多力诺",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 61,
+        "atk": 72,
+        "def": 57,
+        "spa": 55,
+        "spd": 55,
+        "spe": 65
+      },
+      "abilities": [
+        "poisonpoint",
+        "rivalry",
+        "hustle"
+      ]
+    },
+    {
+      "id": "nidoking",
+      "num": 34,
+      "name": "Nidoking",
+      "nameZh": "尼多王",
+      "types": [
+        "Poison",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 81,
+        "atk": 102,
+        "def": 77,
+        "spa": 85,
+        "spd": 75,
+        "spe": 85
+      },
+      "abilities": [
+        "poisonpoint",
+        "rivalry",
+        "sheerforce"
+      ]
+    },
+    {
+      "id": "vulpixalola",
+      "num": 37,
+      "name": "Vulpix-Alola",
+      "nameZh": "阿罗拉六尾",
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 38,
+        "atk": 41,
+        "def": 40,
+        "spa": 50,
+        "spd": 65,
+        "spe": 65
+      },
+      "abilities": [
+        "snowcloak",
+        "snowwarning"
+      ]
+    },
+    {
+      "id": "vulpix",
+      "num": 37,
+      "name": "Vulpix",
+      "nameZh": "六尾",
+      "types": [
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 38,
+        "atk": 41,
+        "def": 40,
+        "spa": 50,
+        "spd": 65,
+        "spe": 65
+      },
+      "abilities": [
+        "flashfire",
+        "drought"
+      ]
+    },
+    {
+      "id": "ninetalesalola",
+      "num": 38,
+      "name": "Ninetales-Alola",
+      "nameZh": "阿罗拉九尾",
+      "types": [
+        "Ice",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 73,
+        "atk": 67,
+        "def": 75,
+        "spa": 81,
+        "spd": 100,
+        "spe": 109
+      },
+      "abilities": [
+        "snowcloak",
+        "snowwarning"
+      ]
+    },
+    {
+      "id": "meowthalola",
+      "num": 52,
+      "name": "Meowth-Alola",
+      "nameZh": "阿罗拉喵喵",
+      "types": [
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "atk": 35,
+        "def": 35,
+        "spa": 50,
+        "spd": 40,
+        "spe": 90
+      },
+      "abilities": [
+        "pickup",
+        "technician",
+        "rattled"
+      ]
+    },
+    {
+      "id": "meowth",
+      "num": 52,
+      "name": "Meowth",
+      "nameZh": "喵喵",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 40,
+        "atk": 45,
+        "def": 35,
+        "spa": 40,
+        "spd": 40,
+        "spe": 90
+      },
+      "abilities": [
+        "pickup",
+        "technician",
+        "unnerve"
+      ]
+    },
+    {
+      "id": "grimer",
+      "num": 88,
+      "name": "Grimer",
+      "nameZh": "臭泥",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 80,
+        "def": 50,
+        "spa": 40,
+        "spd": 50,
+        "spe": 25
+      },
+      "abilities": [
+        "stench",
+        "stickyhold",
+        "poisontouch"
+      ]
+    },
+    {
+      "id": "muk",
+      "num": 89,
+      "name": "Muk",
+      "nameZh": "臭臭泥",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 105,
+        "atk": 105,
+        "def": 75,
+        "spa": 65,
+        "spd": 100,
+        "spe": 50
+      },
+      "abilities": [
+        "stench",
+        "stickyhold",
+        "poisontouch"
+      ]
+    },
+    {
+      "id": "magikarp",
+      "num": 129,
+      "name": "Magikarp",
+      "nameZh": "鲤鱼王",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 20,
+        "atk": 10,
+        "def": 55,
+        "spa": 15,
+        "spd": 20,
+        "spe": 80
+      },
+      "abilities": [
+        "swiftswim",
+        "rattled"
+      ]
+    },
+    {
+      "id": "gyarados",
+      "num": 130,
+      "name": "Gyarados",
+      "nameZh": "暴鲤龙",
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 125,
+        "def": 79,
+        "spa": 60,
+        "spd": 100,
+        "spe": 81
+      },
+      "abilities": [
+        "intimidate",
+        "moxie"
+      ]
+    },
+    {
+      "id": "rowlet",
+      "num": 722,
+      "name": "Rowlet",
+      "nameZh": "木木枭",
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 55,
+        "def": 55,
+        "spa": 50,
+        "spd": 50,
+        "spe": 42
+      },
+      "abilities": [
+        "overgrow",
+        "longreach"
+      ]
+    },
+    {
+      "id": "dartrix",
+      "num": 723,
+      "name": "Dartrix",
+      "nameZh": "投羽枭",
+      "types": [
+        "Grass",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 75,
+        "def": 75,
+        "spa": 70,
+        "spd": 70,
+        "spe": 52
+      },
+      "abilities": [
+        "overgrow",
+        "longreach"
+      ]
+    },
+    {
+      "id": "decidueye",
+      "num": 724,
+      "name": "Decidueye",
+      "nameZh": "狙射树枭",
+      "types": [
+        "Grass",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 107,
+        "def": 75,
+        "spa": 100,
+        "spd": 100,
+        "spe": 70
+      },
+      "abilities": [
+        "overgrow",
+        "longreach"
+      ]
+    },
+    {
+      "id": "litten",
+      "num": 725,
+      "name": "Litten",
+      "nameZh": "火斑喵",
+      "types": [
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "atk": 65,
+        "def": 40,
+        "spa": 60,
+        "spd": 40,
+        "spe": 70
+      },
+      "abilities": [
+        "blaze",
+        "intimidate"
+      ]
+    },
+    {
+      "id": "torracat",
+      "num": 726,
+      "name": "Torracat",
+      "nameZh": "炎热喵",
+      "types": [
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 85,
+        "def": 50,
+        "spa": 80,
+        "spd": 50,
+        "spe": 90
+      },
+      "abilities": [
+        "blaze",
+        "intimidate"
+      ]
+    },
+    {
+      "id": "incineroar",
+      "num": 727,
+      "name": "Incineroar",
+      "nameZh": "炽焰咆哮虎",
+      "types": [
+        "Fire",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 115,
+        "def": 90,
+        "spa": 80,
+        "spd": 90,
+        "spe": 60
+      },
+      "abilities": [
+        "blaze",
+        "intimidate"
+      ]
+    },
+    {
+      "id": "popplio",
+      "num": 728,
+      "name": "Popplio",
+      "nameZh": "球球海狮",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "atk": 54,
+        "def": 54,
+        "spa": 66,
+        "spd": 56,
+        "spe": 40
+      },
+      "abilities": [
+        "torrent",
+        "liquidvoice"
+      ]
+    },
+    {
+      "id": "brionne",
+      "num": 729,
+      "name": "Brionne",
+      "nameZh": "花漾海狮",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 69,
+        "def": 69,
+        "spa": 91,
+        "spd": 81,
+        "spe": 50
+      },
+      "abilities": [
+        "torrent",
+        "liquidvoice"
+      ]
+    },
+    {
+      "id": "primarina",
+      "num": 730,
+      "name": "Primarina",
+      "nameZh": "西狮海壬",
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 74,
+        "def": 74,
+        "spa": 126,
+        "spd": 116,
+        "spe": 60
+      },
+      "abilities": [
+        "torrent",
+        "liquidvoice"
+      ]
+    },
+    {
+      "id": "pikipek",
+      "num": 731,
+      "name": "Pikipek",
+      "nameZh": "小笃儿",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 35,
+        "atk": 75,
+        "def": 30,
+        "spa": 30,
+        "spd": 30,
+        "spe": 65
+      },
+      "abilities": [
+        "keeneye",
+        "skilllink",
+        "pickup"
+      ]
+    },
+    {
+      "id": "trumbeak",
+      "num": 732,
+      "name": "Trumbeak",
+      "nameZh": "喇叭啄鸟",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "atk": 85,
+        "def": 50,
+        "spa": 40,
+        "spd": 50,
+        "spe": 75
+      },
+      "abilities": [
+        "keeneye",
+        "skilllink",
+        "pickup"
+      ]
+    },
+    {
+      "id": "toucannon",
+      "num": 733,
+      "name": "Toucannon",
+      "nameZh": "铳嘴大鸟",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 75,
+        "spa": 75,
+        "spd": 75,
+        "spe": 60
+      },
+      "abilities": [
+        "keeneye",
+        "skilllink",
+        "sheerforce"
+      ]
+    },
+    {
+      "id": "yungoos",
+      "num": 734,
+      "name": "Yungoos",
+      "nameZh": "猫鼬少",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 48,
+        "atk": 70,
+        "def": 30,
+        "spa": 30,
+        "spd": 30,
+        "spe": 45
+      },
+      "abilities": [
+        "stakeout",
+        "strongjaw",
+        "adaptability"
+      ]
+    },
+    {
+      "id": "gumshoos",
+      "num": 735,
+      "name": "Gumshoos",
+      "nameZh": "猫鼬探长",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 88,
+        "atk": 110,
+        "def": 60,
+        "spa": 55,
+        "spd": 60,
+        "spe": 45
+      },
+      "abilities": [
+        "stakeout",
+        "strongjaw",
+        "adaptability"
+      ]
+    },
+    {
+      "id": "grubbin",
+      "num": 736,
+      "name": "Grubbin",
+      "nameZh": "强颚鸡母虫",
+      "types": [
+        "Bug"
+      ],
+      "baseStats": {
+        "hp": 47,
+        "atk": 62,
+        "def": 45,
+        "spa": 55,
+        "spd": 45,
+        "spe": 46
+      },
+      "abilities": [
+        "swarm"
+      ]
+    },
+    {
+      "id": "charjabug",
+      "num": 737,
+      "name": "Charjabug",
+      "nameZh": "虫电宝",
+      "types": [
+        "Bug",
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 57,
+        "atk": 82,
+        "def": 95,
+        "spa": 55,
+        "spd": 75,
+        "spe": 36
+      },
+      "abilities": [
+        "battery"
+      ]
+    },
+    {
+      "id": "vikavolt",
+      "num": 738,
+      "name": "Vikavolt",
+      "nameZh": "锹农炮虫",
+      "types": [
+        "Bug",
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 77,
+        "atk": 70,
+        "def": 90,
+        "spa": 145,
+        "spd": 75,
+        "spe": 43
+      },
+      "abilities": [
+        "levitate"
+      ]
+    },
+    {
+      "id": "crabrawler",
+      "num": 739,
+      "name": "Crabrawler",
+      "nameZh": "好胜蟹",
+      "types": [
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 47,
+        "atk": 82,
+        "def": 57,
+        "spa": 42,
+        "spd": 47,
+        "spe": 63
+      },
+      "abilities": [
+        "hypercutter",
+        "ironfist",
+        "angerpoint"
+      ]
+    },
+    {
+      "id": "crabominable",
+      "num": 740,
+      "name": "Crabominable",
+      "nameZh": "好胜毛蟹",
+      "types": [
+        "Fighting",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 97,
+        "atk": 132,
+        "def": 77,
+        "spa": 62,
+        "spd": 67,
+        "spe": 43
+      },
+      "abilities": [
+        "hypercutter",
+        "ironfist",
+        "angerpoint"
+      ]
+    },
+    {
+      "id": "rockruff",
+      "num": 744,
+      "name": "Rockruff",
+      "nameZh": "岩狗狗",
+      "types": [
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "atk": 65,
+        "def": 40,
+        "spa": 30,
+        "spd": 40,
+        "spe": 60
+      },
+      "abilities": [
+        "keeneye",
+        "vitalspirit",
+        "steadfast",
+        "owntempo"
+      ]
+    },
+    {
+      "id": "lycanroc",
+      "num": 745,
+      "name": "Lycanroc",
+      "nameZh": "鬃岩狼人",
+      "types": [
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 115,
+        "def": 65,
+        "spa": 55,
+        "spd": 65,
+        "spe": 112
+      },
+      "abilities": [
+        "keeneye",
+        "sandrush",
+        "steadfast"
+      ]
+    },
+    {
+      "id": "salandit",
+      "num": 757,
+      "name": "Salandit",
+      "nameZh": "夜盗火蜥",
+      "types": [
+        "Poison",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 48,
+        "atk": 44,
+        "def": 40,
+        "spa": 71,
+        "spd": 40,
+        "spe": 77
+      },
+      "abilities": [
+        "corrosion",
+        "oblivious"
+      ]
+    },
+    {
+      "id": "salazzle",
+      "num": 758,
+      "name": "Salazzle",
+      "nameZh": "焰后蜥",
+      "types": [
+        "Poison",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 64,
+        "def": 60,
+        "spa": 111,
+        "spd": 60,
+        "spe": 117
+      },
+      "abilities": [
+        "corrosion",
+        "oblivious"
+      ]
+    },
+    {
+      "id": "oranguru",
+      "num": 765,
+      "name": "Oranguru",
+      "nameZh": "智挥猩",
+      "types": [
+        "Normal",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 60,
+        "def": 80,
+        "spa": 90,
+        "spd": 110,
+        "spe": 60
+      },
+      "abilities": [
+        "innerfocus",
+        "telepathy",
+        "symbiosis"
+      ]
+    },
+    {
+      "id": "passimian",
+      "num": 766,
+      "name": "Passimian",
+      "nameZh": "投掷猴",
+      "types": [
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 120,
+        "def": 90,
+        "spa": 40,
+        "spd": 60,
+        "spe": 80
+      },
+      "abilities": [
+        "receiver",
+        "defiant"
+      ]
+    },
+    {
+      "id": "wimpod",
+      "num": 767,
+      "name": "Wimpod",
+      "nameZh": "胆小虫",
+      "types": [
+        "Bug",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 25,
+        "atk": 35,
+        "def": 40,
+        "spa": 20,
+        "spd": 30,
+        "spe": 80
+      },
+      "abilities": [
+        "wimpout"
+      ]
+    },
+    {
+      "id": "golisopod",
+      "num": 768,
+      "name": "Golisopod",
+      "nameZh": "具甲武者",
+      "types": [
+        "Bug",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 140,
+        "spa": 60,
+        "spd": 90,
+        "spe": 40
+      },
+      "abilities": [
+        "emergencyexit"
+      ]
+    },
+    {
+      "id": "minior",
+      "num": 774,
+      "name": "Minior",
+      "nameZh": "小陨星",
+      "types": [
+        "Rock",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 100,
+        "def": 60,
+        "spa": 100,
+        "spd": 60,
+        "spe": 120
+      },
+      "abilities": [
+        "shieldsdown"
+      ]
+    },
+    {
+      "id": "komala",
+      "num": 775,
+      "name": "Komala",
+      "nameZh": "树枕尾熊",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 115,
+        "def": 65,
+        "spa": 75,
+        "spd": 95,
+        "spe": 65
+      },
+      "abilities": [
+        "comatose"
+      ]
+    },
+    {
+      "id": "turtonator",
+      "num": 776,
+      "name": "Turtonator",
+      "nameZh": "爆焰龟兽",
+      "types": [
+        "Fire",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 78,
+        "def": 135,
+        "spa": 91,
+        "spd": 85,
+        "spe": 36
+      },
+      "abilities": [
+        "shellarmor"
+      ]
+    },
+    {
+      "id": "togedemaru",
+      "num": 777,
+      "name": "Togedemaru",
+      "nameZh": "托戈德玛尔",
+      "types": [
+        "Electric",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 98,
+        "def": 63,
+        "spa": 40,
+        "spd": 73,
+        "spe": 96
+      },
+      "abilities": [
+        "ironbarbs",
+        "lightningrod",
+        "sturdy"
+      ]
+    },
+    {
+      "id": "mimikyu",
+      "num": 778,
+      "name": "Mimikyu",
+      "nameZh": "谜拟丘",
+      "types": [
+        "Ghost",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "atk": 90,
+        "def": 80,
+        "spa": 50,
+        "spd": 105,
+        "spe": 96
+      },
+      "abilities": [
+        "disguise"
+      ]
+    },
+    {
+      "id": "drampa",
+      "num": 780,
+      "name": "Drampa",
+      "nameZh": "老翁龙",
+      "types": [
+        "Normal",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 60,
+        "def": 85,
+        "spa": 135,
+        "spd": 91,
+        "spe": 36
+      },
+      "abilities": [
+        "berserk",
+        "sapsipper",
+        "cloudnine"
+      ]
+    },
+    {
+      "id": "jangmoo",
+      "num": 782,
+      "name": "Jangmo-o",
+      "nameZh": "心鳞宝",
+      "types": [
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 45,
+        "atk": 55,
+        "def": 65,
+        "spa": 45,
+        "spd": 45,
+        "spe": 45
+      },
+      "abilities": [
+        "bulletproof",
+        "soundproof",
+        "overcoat"
+      ]
+    },
+    {
+      "id": "hakamoo",
+      "num": 783,
+      "name": "Hakamo-o",
+      "nameZh": "鳞甲龙",
+      "types": [
+        "Dragon",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 55,
+        "atk": 75,
+        "def": 90,
+        "spa": 65,
+        "spd": 70,
+        "spe": 65
+      },
+      "abilities": [
+        "bulletproof",
+        "soundproof",
+        "overcoat"
+      ]
+    },
+    {
+      "id": "kommoo",
+      "num": 784,
+      "name": "Kommo-o",
+      "nameZh": "杖尾鳞甲龙",
+      "types": [
+        "Dragon",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 110,
+        "def": 125,
+        "spa": 100,
+        "spd": 105,
+        "spe": 85
+      },
+      "abilities": [
+        "bulletproof",
+        "soundproof",
+        "overcoat"
+      ]
+    }
+  ]
+}

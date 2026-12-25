@@ -16,6 +16,9 @@ param(
     [string]$ListenHost = '0.0.0.0',
     [int]$Port = 8765,
     [string]$Db = '',
+    [string]$Node = '',
+    [string]$Sidecar = '',
+    [string]$SidecarDir = '',
     [switch]$NoBuild
 )
 
@@ -51,5 +54,9 @@ if ($DbDir -and -not (Test-Path $DbDir)) {
 
 $Cp = "$Root\out;$Root\lib\*"
 Write-Host "starting: ws://${ListenHost}:${Port}  db=$Db"
-& $Java -cp $Cp pokeworld.server.Main --host $ListenHost --port $Port --db $Db
+$RunArgs = @('-cp', $Cp, 'pokeworld.server.Main', '--host', $ListenHost, '--port', "$Port", '--db', $Db)
+if ($Node) { $RunArgs += @('--node', $Node) }
+if ($Sidecar) { $RunArgs += @('--sidecar', $Sidecar) }
+if ($SidecarDir) { $RunArgs += @('--sidecar-dir', $SidecarDir) }
+& $Java @RunArgs
 exit $LASTEXITCODE

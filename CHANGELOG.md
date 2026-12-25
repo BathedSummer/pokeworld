@@ -3,6 +3,27 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## v3.3.0 — G3 / Phase 3：1v1 野生 PvE 战斗闭环（Showdown Gen7）（2026-12-26）
+
+**主线**：在 G2 联机底座上接入 Node.js `pokemon-showdown` Gen7 sidecar，打通 `battle.request → battle.start → battle.action → battle.event → battle.end`：服务端权威编排与 SQLite 持久化、客户端战斗 UI/状态机/输入锁、真实引擎 E2E 冒烟。G3 先提交到 `feature/g3-battle`，验收后合并 `release` 与 `main`。
+
+### 新增
+
+- **Showdown Gen7 sidecar（`javascript/showdown-sidecar/`）**：stdio JSON Lines 协议（`hello` / `battle.create` / `battle.action` / `battle.state` / `battle.forceEnd` / `battle.destroy`）；`src/sidecar.js` 入口、`normalizer.js`（Showdown 原始行 → `turn/move/damage/heal/status/...` 归一化事件）、`team.js`、`rng.js`；依赖 `pokemon-showdown@0.11.11`（`gen7customgame`，`noCatch`）。测试 `npm test` 40/40 通过（协议、战斗、数据映射、15 条测试向量、真实子进程 stdio 链路；`Math.random` 禁用检查）。
+- **战斗数据（`data/usum/battle/`）**：`species.json` 82 个 Gen7 物种、`moves.json` 53 个招式、`test-vectors.json` 15 条（克制/麻痹/睡眠/天气）。
+- **Java 服务端战斗编排（`java/server/`）**：`BattleManager`（每角色单活跃战斗、请求/动作校验、事件按 seq 转发、断线重连快照重发、run/capture 结算、DB 落库）、`BattleRules`（遇敌表、默认 pikachu L5、确定性捕获 `1 - hp/maxHp`）、`BattleSession`、`SidecarProcess`（进程生命周期、5 s 超时、崩溃隔离）。新增错误码 `BATTLE_NOT_FOUND`、`BATTLE_ACTION_INVALID`、`BATTLE_CAPTURE_MISSED`（捕获失败即时反馈、不推进回合）、`BATTLE_UNAVAILABLE`。新增 `battle_sessions` / `battle_results` 表；`battle.request`/`battle.action` 取代 G2 的 `NOT_SUPPORTED`。
+- **Godot 战斗客户端（`gdscript/battle/`）**：`battle_state.gd`（纯状态机，按 battleId+seq 去重/乱序容错、HP/状态/回合/天气/日志）、`battle_controller.gd`（网络接线、动作锁定/回滚、8 s 看门狗、错误处理、结果关闭）、`battle_ui.gd`（运行时自建中文战斗 UI：双方 HP、等级、状态、招式、精灵球、逃跑、日志、结果面板）；`net_controller`/`net_session`/`net_protocol` 接线，`usum_world.gd` 战斗中锁定移动/交互。联网后按 **B** 请求野生战斗。
+- **协议**：`battle.request`（C→S）与 `battleSide` 可选 `status`/`moves` 加入 `protocol/v1/schema.json`、`examples.json`、`protocol/README.md`、`CHANGELOG.md`；sidecar 契约与数据映射文档写入 `docs/usum/battle/`。
+- **测试**：sidecar 40/40；Java `ServerTest` 814 断言 / 0 失败（新增 T25–T33：请求/事件 seq/run/capture/保留动作校验/重连快照/sidecar 崩溃/重启/多角色隔离）；Godot 战斗逻辑 207/207、UI 165/165、世界集成 58/58、真实服务端 E2E 15/15；网络回归 333/333、36/36；G1 回归 54/54、54/54、17/17；Android ImportCore 104/104。
+- **文档**：`docs/usum/battle/{sidecar-protocol,event-normalization,data-mapping,test-vectors}.md`、`docs/usum/qa/g3-server.md`、`docs/usum/qa/g3-client.md`。
+
+### 已知边界 / 下一步
+
+- 战斗暂无逐条演出动画、PP/属性/威力展示与切换 UI；`switch` 首版无替补（服务端拒绝）；玩家队伍目前为固定 pikachu L5，`party` 表未接线；遇敌表只覆盖 `placeholder_a`/`placeholder_b` 两张占位地图。
+- 真实 sidecar 的 live E2E 依赖 `node_modules`，为可选冒烟；重连恢复 E2E 尚未在真实服务端覆盖（假 transport 已覆盖）。
+- 捕获失败现在由 `BATTLE_CAPTURE_MISSED` 立即解锁重试；捕获成功暂无捕捉演出。
+- 下一步：G1/G2 遗留的资源管线（SAF → ImportCore → 全地图/角色转换 → `user://usum` manifest 自动写入）与真实设备/APK 导出验证，再进入 G4 规划。
+
 ## v3.2.0 — G2 / Phase 2：Android SAF 导入 + 局域网联机最小闭环（2026-12-26）
 
 **主线**：在 G1 单机原型的按语言分目录基线上，补齐 Android SAF 只读文件描述符导入入口、Java 权威服务端与 Godot 同图联机客户端（认证、快照、移动、聊天、切图、SQLite 持久化）；G2 先提交到 `feature/g2-android-online`，验收后合并 `release` 与 `main`。

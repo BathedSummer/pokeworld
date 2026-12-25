@@ -1,0 +1,479 @@
+{
+  "schema": "pokeworld.sidecar.test-vectors.v1",
+  "engine": "pokemon-showdown@0.11.11 (gen7customgame)",
+  "description": "Deterministic acceptance vectors for the G3 Showdown sidecar. Each vector is replayed over the real stdio JSON Lines protocol by javascript/showdown-sidecar/test/vectors.test.js. Teams omit ability/ivs/evs/nature on purpose so the sidecar must fill them from the Gen7 Dex (ability 0, IV 31, EV 0, Serious).",
+  "expectSemantics": {
+    "events": "Ordered subsequence: each pattern must match a later normalized event than the previous one; unrelated events in between are allowed.",
+    "absent": "No normalized event may match any of these patterns.",
+    "occurrences": "Exact number of normalized events matching the pattern over the whole battle.",
+    "between": "Inside the slice strictly after the 'after' marker and before the 'before' marker, absent patterns must not match and present patterns must all match.",
+    "final": "Subset match against the battle.state response after the last step."
+  },
+  "vectors": [
+    {
+      "id": "type-electric-vs-water-flying-4x",
+      "category": "type-effectiveness",
+      "title": "电系打水/飞行四倍克制（十万伏特 vs 暴鲤龙）",
+      "description": "L20 皮卡丘（SpA 31）十万伏特（90 威力）打 L50 暴鲤龙（SpD 120，HP 170，水/飞行），电→水 2×、电→飞行 2×，合计 4×。暴鲤龙自动补齐的威吓特性会在开场对皮卡丘产生 atk -1 的 boost 事件。",
+      "seed": [1, 18, 34, 50],
+      "p1": { "name": "p1", "team": [{ "species": "pikachu", "level": 20, "moves": ["thunderbolt"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "gyarados", "level": 50, "moves": ["splash"] }] },
+      "steps": [{ "side": "p1", "choice": "move thunderbolt", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "switch", "side": "p2", "speciesId": "gyarados", "level": 50, "maxHp": 170 },
+          { "type": "boost", "target": "p1", "stat": "atk", "amount": -1 },
+          { "type": "turn", "turn": 1 },
+          { "type": "move", "side": "p1", "move": "thunderbolt" },
+          { "type": "damage", "target": "p2", "amount": 28, "hp": 142, "maxHp": 170 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "final": {
+          "turn": 2,
+          "finished": false,
+          "winner": null,
+          "p1": { "speciesId": "pikachu", "level": 20, "hp": 50, "maxHp": 50, "status": null },
+          "p2": { "speciesId": "gyarados", "level": 50, "hp": 142, "maxHp": 170, "status": null }
+        }
+      },
+      "observed": {
+        "damage": 28,
+        "damageRange": [28, 36],
+        "note": "4× 非暴击伤害区间 28–36（按 Gen7 公式随机数 85–100 推得）；本 seed 取 28 且未暴击。"
+      }
+    },
+    {
+      "id": "type-water-vs-fire-2x",
+      "category": "type-effectiveness",
+      "title": "水系打火系两倍克制（水枪 vs 小火龙）",
+      "description": "L20 杰尼龟水枪（40 威力）打 L20 小火龙（火），水→火 2×；小火龙先手叫声只降低杰尼龟攻击，不影响水枪的特殊伤害。",
+      "seed": [201, 202, 203, 204],
+      "p1": { "name": "p1", "team": [{ "species": "squirtle", "level": 20, "moves": ["watergun"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 20, "moves": ["growl"] }] },
+      "steps": [{ "side": "p1", "choice": "move watergun", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p2", "move": "growl" },
+          { "type": "boost", "target": "p1", "stat": "atk", "amount": -1 },
+          { "type": "move", "side": "p1", "move": "watergun" },
+          { "type": "damage", "target": "p2", "amount": 26, "hp": 25, "maxHp": 51 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "final": {
+          "turn": 2,
+          "finished": false,
+          "p1": { "hp": 53, "maxHp": 53, "status": null },
+          "p2": { "hp": 25, "maxHp": 51, "status": null }
+        }
+      },
+      "observed": { "damage": 26, "damageRange": [24, 30], "note": "2× 非暴击伤害区间 24–30；本 seed 取 26。" }
+    },
+    {
+      "id": "type-water-vs-water-resisted",
+      "category": "type-effectiveness",
+      "title": "水系打水系抵抗（水枪 vs 鲤鱼王）",
+      "description": "L20 杰尼龟水枪打 L20 鲤鱼王（纯水），水→水 0.5×。",
+      "seed": [1, 18, 34, 50],
+      "p1": { "name": "p1", "team": [{ "species": "squirtle", "level": 20, "moves": ["watergun"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "magikarp", "level": 20, "moves": ["splash"] }] },
+      "steps": [{ "side": "p1", "choice": "move watergun", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "watergun" },
+          { "type": "damage", "target": "p2", "amount": 9, "hp": 35, "maxHp": 44 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "final": {
+          "turn": 2,
+          "finished": false,
+          "p2": { "speciesId": "magikarp", "level": 20, "hp": 35, "maxHp": 44, "status": null }
+        }
+      },
+      "observed": { "damage": 9, "damageRange": [9, 11], "note": "0.5× 非暴击伤害区间 9–11；本 seed 取 9（非暴击）。" }
+    },
+    {
+      "id": "type-electric-vs-ground-immune",
+      "category": "type-effectiveness",
+      "title": "电系打地面无效（十万伏特 vs 穿山鼠）",
+      "description": "十万伏特打地面系穿山鼠无效：Showdown 原始协议输出 |-immune|p2a，归一化没有对应事件类型（见 event-normalization.md），因此不应出现对 p2 的 damage 事件；穿山鼠的抓击 13 点命中皮卡丘。",
+      "seed": [301, 302, 303, 304],
+      "p1": { "name": "p1", "team": [{ "species": "pikachu", "level": 20, "moves": ["thunderbolt"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "sandshrew", "level": 20, "moves": ["scratch"] }] },
+      "steps": [{ "side": "p1", "choice": "move thunderbolt", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "thunderbolt" },
+          { "type": "move", "side": "p2", "move": "scratch" },
+          { "type": "damage", "target": "p1", "amount": 13, "hp": 37, "maxHp": 50 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "absent": [{ "type": "damage", "target": "p2" }, { "type": "status", "target": "p2" }],
+        "final": {
+          "turn": 2,
+          "finished": false,
+          "p1": { "hp": 37, "maxHp": 50, "status": null },
+          "p2": { "hp": 56, "maxHp": 56, "status": null }
+        }
+      },
+      "observed": { "p2Damage": 0, "note": "| -immune| 未映射为独立事件；用「无 p2 damage 事件 + p2 满血」验证免疫。" }
+    },
+    {
+      "id": "par-nuzzle-guaranteed",
+      "category": "paralysis",
+      "title": "蹭蹭脸颊必定麻痹",
+      "description": "皮卡丘（Static）先手蹭蹭脸颊（20 威力、100% 命中、必定麻痹非电属性目标）打小拉达：造成伤害并产生 par 状态事件。",
+      "seed": [501, 502, 503, 504],
+      "p1": { "name": "p1", "team": [{ "species": "pikachu", "level": 20, "moves": ["nuzzle", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "rattata", "level": 20, "moves": ["tackle"] }] },
+      "steps": [{ "side": "p1", "choice": "move nuzzle", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "nuzzle" },
+          { "type": "damage", "target": "p2", "amount": 9, "hp": 39, "maxHp": 48 },
+          { "type": "status", "target": "p2", "status": "par", "hp": 39, "maxHp": 48 },
+          { "type": "move", "side": "p2", "move": "tackle" },
+          { "type": "damage", "target": "p1", "amount": 13, "hp": 37, "maxHp": 50 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "occurrences": [{ "pattern": { "type": "status", "target": "p2", "status": "par" }, "count": 1 }],
+        "final": {
+          "turn": 2,
+          "p1": { "hp": 37, "maxHp": 50, "status": null },
+          "p2": { "hp": 39, "maxHp": 48, "status": "par" }
+        }
+      },
+      "observed": { "damage": 9, "status": "par", "note": "麻痹状态事件带当前 hp/maxHp 39/48。" }
+    },
+    {
+      "id": "par-thunderwave-accurate",
+      "category": "paralysis",
+      "title": "电磁波命中并麻痹",
+      "description": "喵喵（更快）先手电磁波（90% 命中）命中妙蛙种子；本 seed 命中并产生 p1 par 状态事件。",
+      "seed": [2, 19, 35, 51],
+      "p1": { "name": "p1", "team": [{ "species": "bulbasaur", "level": 20, "moves": ["tackle"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "meowth", "level": 20, "moves": ["thunderwave"] }] },
+      "steps": [{ "side": "p1", "choice": "move tackle", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p2", "move": "thunderwave" },
+          { "type": "status", "target": "p1", "status": "par", "hp": 54, "maxHp": 54 },
+          { "type": "move", "side": "p1", "move": "tackle" },
+          { "type": "damage", "target": "p2", "amount": 10, "hp": 42, "maxHp": 52 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "final": {
+          "turn": 2,
+          "p1": { "hp": 54, "maxHp": 54, "status": "par" },
+          "p2": { "hp": 42, "maxHp": 52, "status": null }
+        }
+      },
+      "observed": { "status": "par", "hit": true, "note": "同模板 seed [1,18,34,50] 为电磁波未命中（无 status 事件），可作为命中/未命中的对照。" }
+    },
+    {
+      "id": "par-idempotent-no-repeat",
+      "category": "paralysis",
+      "title": "重复麻痹不重复发状态事件",
+      "description": "对已麻痹的小拉达再次使用蹭蹭脸颊：仍造成伤害，但不再发送第二个 status 事件（normalizer 状态去重）。",
+      "seed": [601, 602, 603, 604],
+      "p1": { "name": "p1", "team": [{ "species": "pikachu", "level": 20, "moves": ["nuzzle", "quickattack"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "rattata", "level": 20, "moves": ["tackle"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move nuzzle", "autoOpponent": true },
+        { "side": "p1", "choice": "move nuzzle", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "status", "target": "p2", "status": "par", "hp": 39, "maxHp": 48 },
+          { "type": "turn", "turn": 2 },
+          { "type": "move", "side": "p1", "move": "nuzzle" },
+          { "type": "damage", "target": "p2", "amount": 9, "hp": 30, "maxHp": 48 },
+          { "type": "turn", "turn": 3 }
+        ],
+        "occurrences": [{ "pattern": { "type": "status", "target": "p2", "status": "par" }, "count": 1 }],
+        "final": {
+          "turn": 3,
+          "p1": { "hp": 37, "maxHp": 50, "status": null },
+          "p2": { "hp": 30, "maxHp": 48, "status": "par" }
+        }
+      },
+      "observed": { "statusEventsForP2": 1, "totalDamageToP2": 18 }
+    },
+    {
+      "id": "par-full-paralysis-turn-skip",
+      "category": "paralysis",
+      "title": "麻痹导致整回合无法行动",
+      "description": "小拉达第 1 回合被蹭蹭脸颊麻痹并在攻击后命中皮卡丘（13 点）；第 2 回合陷入完全麻痹无法行动：原始协议 |cant|p2a|par 未被映射为事件（见 event-normalization.md），因此用 turn 2→turn 3 区间内没有 p2 的 move 事件来验证。第 3 回合恢复行动。",
+      "seed": [15, 32, 48, 64],
+      "p1": { "name": "p1", "team": [{ "species": "pikachu", "level": 20, "moves": ["nuzzle", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "rattata", "level": 20, "moves": ["tackle"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move nuzzle", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "status", "target": "p2", "status": "par" },
+          { "type": "move", "side": "p2", "move": "tackle" },
+          { "type": "damage", "target": "p1", "amount": 13, "hp": 37, "maxHp": 50 },
+          { "type": "turn", "turn": 2 },
+          { "type": "turn", "turn": 3 },
+          { "type": "move", "side": "p2", "move": "tackle" },
+          { "type": "damage", "target": "p1", "amount": 15, "hp": 22, "maxHp": 50 },
+          { "type": "turn", "turn": 4 }
+        ],
+        "between": [
+          {
+            "after": { "type": "turn", "turn": 2 },
+            "before": { "type": "turn", "turn": 3 },
+            "present": [{ "type": "move", "side": "p1", "move": "splash" }],
+            "absent": [{ "type": "move", "side": "p2" }]
+          }
+        ],
+        "final": {
+          "turn": 4,
+          "p1": { "hp": 22, "maxHp": 50, "status": null },
+          "p2": { "hp": 39, "maxHp": 48, "status": "par" }
+        }
+      },
+      "observed": { "turn2P2Moved": false, "turn3P2DamageToP1": 15, "note": "|cant|p2a|par 被忽略，用区间内无 p2 move 事件表达整回合跳过。" }
+    },
+    {
+      "id": "slp-spore-and-wake",
+      "category": "sleep",
+      "title": "蘑菇孢子催眠、睡眠中不能行动、醒来解除",
+      "description": "妙蛙种子用蘑菇孢子（100% 命中，对非草属性生效）催眠小火龙；此后 3 个回合小火龙处于睡眠（|cant|p2a|slp 未映射，无 move 事件），第 5 回合醒来时产生 curestatus slp 事件并恢复行动。",
+      "seed": [701, 702, 703, 704],
+      "p1": { "name": "p1", "team": [{ "species": "bulbasaur", "level": 20, "moves": ["spore", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 20, "moves": ["scratch"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move spore", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p2", "move": "scratch" },
+          { "type": "damage", "target": "p1", "amount": 9, "hp": 45, "maxHp": 54 },
+          { "type": "move", "side": "p1", "move": "spore" },
+          { "type": "status", "target": "p2", "status": "slp", "hp": 51, "maxHp": 51 },
+          { "type": "turn", "turn": 2 },
+          { "type": "curestatus", "target": "p2", "status": "slp" },
+          { "type": "move", "side": "p2", "move": "scratch" },
+          { "type": "damage", "target": "p1", "amount": 9, "hp": 36, "maxHp": 54 },
+          { "type": "turn", "turn": 6 }
+        ],
+        "between": [
+          {
+            "after": { "type": "turn", "turn": 2 },
+            "before": { "type": "curestatus", "target": "p2", "status": "slp" },
+            "present": [{ "type": "move", "side": "p1", "move": "splash" }],
+            "absent": [{ "type": "move", "side": "p2" }]
+          }
+        ],
+        "occurrences": [
+          { "pattern": { "type": "status", "target": "p2", "status": "slp" }, "count": 1 },
+          { "pattern": { "type": "curestatus", "target": "p2", "status": "slp" }, "count": 1 }
+        ],
+        "final": {
+          "turn": 6,
+          "finished": false,
+          "p1": { "hp": 36, "maxHp": 54, "status": null },
+          "p2": { "hp": 51, "maxHp": 51, "status": null }
+        }
+      },
+      "observed": { "sleepTurns": 3, "wokeOnTurn": 5, "note": "本 seed 睡眠持续到第 5 回合开始（3 个完全睡眠回合），醒来后立刻行动。" }
+    },
+    {
+      "id": "slp-sleeppowder-hit",
+      "category": "sleep",
+      "title": "催眠粉命中",
+      "description": "巴大蝶（更快）用催眠粉（75% 命中）命中小火龙并催眠；小火龙本回合未能行动。",
+      "seed": [1, 18, 34, 50],
+      "p1": { "name": "p1", "team": [{ "species": "butterfree", "level": 20, "moves": ["sleeppowder", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 20, "moves": ["scratch"] }] },
+      "steps": [{ "side": "p1", "choice": "move sleeppowder", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "sleeppowder" },
+          { "type": "status", "target": "p2", "status": "slp", "hp": 51, "maxHp": 51 },
+          { "type": "turn", "turn": 2 }
+        ],
+        "occurrences": [{ "pattern": { "type": "status", "target": "p2", "status": "slp" }, "count": 1 }],
+        "final": {
+          "turn": 2,
+          "p1": { "hp": 60, "maxHp": 60, "status": null },
+          "p2": { "hp": 51, "maxHp": 51, "status": "slp" }
+        }
+      },
+      "observed": { "status": "slp", "hit": true }
+    },
+    {
+      "id": "slp-powder-vs-grass-immune",
+      "category": "sleep",
+      "title": "蘑菇孢子对草属性无效",
+      "description": "第七世代粉末类招式对草属性宝可梦无效：妙蛙种子对妙蛙种子使用蘑菇孢子，不产生 status 事件（原始协议 |-immune|）。",
+      "seed": [801, 802, 803, 804],
+      "p1": { "name": "p1", "team": [{ "species": "bulbasaur", "level": 20, "moves": ["spore"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "bulbasaur", "level": 20, "moves": ["tackle"] }] },
+      "steps": [{ "side": "p1", "choice": "move spore", "autoOpponent": true }],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p2", "move": "tackle" },
+          { "type": "damage", "target": "p1", "amount": 10, "hp": 44, "maxHp": 54 },
+          { "type": "move", "side": "p1", "move": "spore" },
+          { "type": "turn", "turn": 2 }
+        ],
+        "absent": [{ "type": "status" }],
+        "final": {
+          "turn": 2,
+          "p1": { "hp": 44, "maxHp": 54, "status": null },
+          "p2": { "hp": 54, "maxHp": 54, "status": null }
+        }
+      },
+      "observed": { "status": null, "note": "粉末免疫走 |-immune|，归一化无独立事件，因此以「无 status 事件 + p2 status null」验证。" }
+    },
+    {
+      "id": "weather-sunnyday-five-turns",
+      "category": "weather",
+      "title": "大晴天持续 5 回合后结束",
+      "description": "六尾使用大晴天，同一回合产生 weather sunnyday 事件；天气在 5 个回合后（第 5 回合结束前）产生 weather none 事件。六尾自动补齐特性为引火（Flash Fire），不触发任何事件。",
+      "seed": [901, 902, 903, 904],
+      "p1": { "name": "p1", "team": [{ "species": "vulpix", "level": 20, "moves": ["sunnyday", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 20, "moves": ["growl"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move sunnyday", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "sunnyday" },
+          { "type": "weather", "weather": "sunnyday" },
+          { "type": "turn", "turn": 2 },
+          { "type": "weather", "weather": "none" },
+          { "type": "turn", "turn": 6 },
+          { "type": "turn", "turn": 7 }
+        ],
+        "occurrences": [
+          { "pattern": { "type": "weather", "weather": "sunnyday" }, "count": 1 },
+          { "pattern": { "type": "weather", "weather": "none" }, "count": 1 }
+        ],
+        "final": {
+          "turn": 7,
+          "finished": false,
+          "p1": { "hp": 51, "maxHp": 51, "status": null },
+          "p2": { "hp": 51, "maxHp": 51, "status": null }
+        }
+      },
+      "observed": { "weatherEvents": ["sunnyday", "none"], "note": "天气在 turn 6 事件之前（turn 5 结束 upkeep）变为 none。" }
+    },
+    {
+      "id": "weather-raindance-five-turns",
+      "category": "weather",
+      "title": "求雨持续 5 回合后结束",
+      "description": "杰尼龟使用求雨，产生 weather raindance 事件；5 回合后产生 weather none 事件。",
+      "seed": [1001, 1002, 1003, 1004],
+      "p1": { "name": "p1", "team": [{ "species": "squirtle", "level": 20, "moves": ["raindance", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 20, "moves": ["growl"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move raindance", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true },
+        { "side": "p1", "choice": "move splash", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "raindance" },
+          { "type": "weather", "weather": "raindance" },
+          { "type": "weather", "weather": "none" },
+          { "type": "turn", "turn": 6 },
+          { "type": "turn", "turn": 7 }
+        ],
+        "occurrences": [
+          { "pattern": { "type": "weather", "weather": "raindance" }, "count": 1 },
+          { "pattern": { "type": "weather", "weather": "none" }, "count": 1 }
+        ],
+        "final": {
+          "turn": 7,
+          "finished": false,
+          "p1": { "hp": 53, "maxHp": 53, "status": null },
+          "p2": { "hp": 51, "maxHp": 51, "status": null }
+        }
+      },
+      "observed": { "weatherEvents": ["raindance", "none"] }
+    },
+    {
+      "id": "weather-sunny-then-rain-overwrite",
+      "category": "weather",
+      "title": "天气被新天气覆盖（晴天 → 雨天）",
+      "description": "妙蛙种子大晴天后下一回合求雨：产生 weather sunnyday 后再产生 weather raindance，且全程不出现 weather none。",
+      "seed": [1101, 1102, 1103, 1104],
+      "p1": { "name": "p1", "team": [{ "species": "bulbasaur", "level": 20, "moves": ["sunnyday", "raindance", "splash"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 20, "moves": ["growl"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move sunnyday", "autoOpponent": true },
+        { "side": "p1", "choice": "move raindance", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "sunnyday" },
+          { "type": "weather", "weather": "sunnyday" },
+          { "type": "turn", "turn": 2 },
+          { "type": "move", "side": "p1", "move": "raindance" },
+          { "type": "weather", "weather": "raindance" },
+          { "type": "turn", "turn": 3 }
+        ],
+        "occurrences": [
+          { "pattern": { "type": "weather", "weather": "sunnyday" }, "count": 1 },
+          { "pattern": { "type": "weather", "weather": "raindance" }, "count": 1 },
+          { "pattern": { "type": "weather", "weather": "none" }, "count": 0 }
+        ],
+        "final": {
+          "turn": 3,
+          "finished": false,
+          "p1": { "hp": 54, "maxHp": 54, "status": null },
+          "p2": { "hp": 51, "maxHp": 51, "status": null }
+        }
+      },
+      "observed": { "weatherEvents": ["sunnyday", "raindance"] }
+    },
+    {
+      "id": "weather-rain-boosts-water-damage",
+      "category": "weather",
+      "title": "雨天水系伤害 1.5 倍",
+      "description": "L50 杰尼龟先求雨，下一回合水枪打 L50 小火龙：雨天水系威力 ×1.5，非暴击伤害区间由 24–30 提升到 68–84；本 seed 取 78（小火龙 114 HP → 36 HP）。",
+      "seed": [1, 18, 34, 50],
+      "p1": { "name": "p1", "team": [{ "species": "squirtle", "level": 50, "moves": ["raindance", "watergun"] }] },
+      "p2": { "name": "p2", "team": [{ "species": "charmander", "level": 50, "moves": ["growl"] }] },
+      "steps": [
+        { "side": "p1", "choice": "move raindance", "autoOpponent": true },
+        { "side": "p1", "choice": "move watergun", "autoOpponent": true }
+      ],
+      "expect": {
+        "events": [
+          { "type": "move", "side": "p1", "move": "raindance" },
+          { "type": "weather", "weather": "raindance" },
+          { "type": "turn", "turn": 2 },
+          { "type": "move", "side": "p1", "move": "watergun" },
+          { "type": "damage", "target": "p2", "amount": 78, "hp": 36, "maxHp": 114 },
+          { "type": "turn", "turn": 3 }
+        ],
+        "final": {
+          "turn": 3,
+          "finished": false,
+          "p1": { "hp": 119, "maxHp": 119, "status": null },
+          "p2": { "hp": 36, "maxHp": 114, "status": null }
+        }
+      },
+      "observed": { "damage": 78, "rainRange": [68, 84], "noRainRange": [24, 30], "note": "无天气时同配置 L50 水枪（对 2× 火）非暴击区间 24–30；雨天为 68–84。" }
+    }
+  ]
+}

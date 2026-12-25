@@ -49,7 +49,7 @@ public final class Main {
                 value = args[++i];
             }
             switch (key) {
-                case "host", "port", "db" -> opts.put(key, value);
+                case "host", "port", "db", "node", "sidecar", "sidecar-dir" -> opts.put(key, value);
                 default -> {
                     System.err.println("unknown option: --" + key);
                     printUsage();
@@ -77,7 +77,13 @@ public final class Main {
             Files.createDirectories(dbPath.getParent());
         }
 
-        GameServer server = new GameServer(new ServerConfig(host, port, dbPath.toString()));
+        String node = opts.getOrDefault("node", ServerConfig.DEFAULT_NODE);
+        String sidecarScript = opts.getOrDefault("sidecar", ServerConfig.DEFAULT_SIDECAR_SCRIPT);
+        ServerConfig config = new ServerConfig(host, port, dbPath.toString(), node, sidecarScript, null, Map.of());
+        if (opts.containsKey("sidecar-dir")) {
+            config = config.withSidecarWorkdir(opts.get("sidecar-dir"));
+        }
+        GameServer server = new GameServer(config);
         Runtime.getRuntime().addShutdownHook(new Thread(server::stop, "pokeworld-shutdown"));
         server.start();
         System.out.println("[pokeworld] server ready: ws://" + host + ":" + server.getPort() + "  db=" + dbPath);
@@ -92,6 +98,10 @@ public final class Main {
         System.out.println("  --host <addr>   listen address (default " + ServerConfig.DEFAULT_HOST + ")");
         System.out.println("  --port <port>   listen port (default " + ServerConfig.DEFAULT_PORT + ")");
         System.out.println("  --db <path>     SQLite file (default " + ServerConfig.DEFAULT_DB + ")");
+        System.out.println("  --node <exe>    Node executable for the battle sidecar (default " + ServerConfig.DEFAULT_NODE + ")");
+        System.out.println("  --sidecar <js>  Sidecar entry script, relative to the sidecar working directory or absolute");
+        System.out.println("                  (default " + ServerConfig.DEFAULT_SIDECAR_SCRIPT + ")");
+        System.out.println("  --sidecar-dir   Sidecar working directory (default: current working directory = repo root)");
         System.out.println("  --help          show this help");
     }
 }
