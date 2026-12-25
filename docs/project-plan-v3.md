@@ -4,7 +4,7 @@
 > 文档版本：V3.0（2026-12-25）  
 > 状态：当前唯一执行规划；取代 V2.1 中的“丰缘单机 3D”内容  
 > 技术主方案：[安卓-USUM-阿罗拉实施方案.md](file:///D:/DSH%20space/宝可梦游戏分析/安卓-USUM-阿罗拉实施方案.md)  
-> 实测证据：`D:\DSH space\宝可梦游戏分析\usum-inventory.json`、`tools/usum_probe.py`  
+> 实测证据：`D:\DSH space\宝可梦游戏分析\usum-inventory.json`、`python/usum/usum_probe.py`  
 > 首版 ROM 基线：`D:\Pokemon.onl\精灵宝可梦：究极之日.cci`（3,695,591,424 字节，产品码 `CTR-P-A2AA`，Title ID `00040000001B5000`）  
 > 旧版备份：[PokemonWorld_V2.0_项目规划_V2.1_备份_20261225.md](file:///D:/Downloads/PokemonWorld_V2.0_项目规划_V2.1_备份_20261225.md)  
 > 性质：个人、非公开分发的同人项目。仓库、安装包和团队共享空间不存放 ROM、官方素材、密钥或解密密钥。
@@ -200,7 +200,7 @@
 | Android AAR | 把 `usum-core` 接到 SAF，提供线程和进度回调 | 在 Godot 主线程做重 I/O |
 | Java 服务端 | 登录、房间、地图切换、玩家同步、世界权威、存档、战斗会话 | 解析 ROM、渲染、向客户端发素材 |
 | Showdown sidecar | Gen7 规则判定、回合推进、事件输出 | 账号、地图、存档、UI |
-| 研究工具 `tools/usum/` | Python 探针、格式验证、一次性转换 spike | 不能作为生产依赖上 Android |
+| 研究工具 `python/usum/` | Python 探针、格式验证、一次性转换 spike | 不能作为生产依赖上 Android |
 
 ### 4.2 关键技术选择
 
@@ -420,7 +420,7 @@ mapId/
 1. **冻结旧基线**：初始化 Git（或至少做完整压缩备份）；把当前状态提交为基线；建立 `legacy/hoenn-v2.1` 分支或 tag。旧测试继续可跑，证明冻结前是绿的。
 2. **禁止继续扩旧内容**：除迁移/复用改造外，不再给丰缘/未白镇加新地图、建筑、剧情；所有新功能进新模块。
 3. **建立 `.gitignore`**：忽略 `.godot/`（按团队习惯决定是否提交导入缓存）、`*.cci`、`*.3ds`、`*.cia`、`*.xci`、`*.gba`、`*.nds`、`boot9.bin`、`*.keys`、`user://` 缓存拷贝、提取出的模型/贴图/文本/音频、构建产物。
-4. **把方案与证据纳入仓库**：复制 `安卓-USUM-阿罗拉实施方案.md` 到 `docs/usum/`（或 `docs/decisions/` 归档），复制 `usum-inventory.json` 到 `docs/usum/evidence/`，复制 `usum_probe.py` 到 `tools/usum/`；本文件同步为 `docs/project-plan-v3.md`。
+4. **把方案与证据纳入仓库**：复制 `安卓-USUM-阿罗拉实施方案.md` 到 `docs/usum/`（或 `docs/decisions/` 归档），复制 `usum-inventory.json` 到 `docs/usum/evidence/`，复制 `usum_probe.py` 到 `python/usum/`；本文件同步为 `docs/project-plan-v3.md`。
 5. **建新目录骨架**：见 7.4；每个目录放 README，写清职责、负责人、禁止事项。
 6. **记录 ADR**：ADR-001“采用 USUM/阿罗拉 + 2.5D + 方案 A”；ADR-002“模块目录与 Godot 工程暂留根目录”；ADR-003“协议/缓存 schema 版本策略”。
 7. **保持旧入口可用**：Phase 1 之前不把 `scenes/main.tscn` 改成 USUM 场景以免影响旧测试；新增 `scenes/usum/` 独立入口，稳定后再切换默认启动。
@@ -431,24 +431,29 @@ mapId/
 D:\Code\pokemworld\
   project.godot                       # Godot 客户端；暂留根目录，不整体搬迁
   addons/                             # godot_ai（现有）+ 后续 Java Android 插件
-  scripts/
+  gdscript/                           # 新：GDScript 客户端代码（2026-12-25 起按语言分目录，ADR-004）
     usum/                             # 新：USUM 地图加载、缓存读取、世界元数据客户端
     net/                              # 新：WebSocket 客户端、消息编解码
     battle/                           # 新：战斗表现、事件队列
     ui/                               # 新：登录/导入/战斗/HUD
-    common/, stage2/, world/          # 旧：legacy，仅复用改造
-  scenes/
+    tests/                            # 新：合成向量测试、Godot 冒烟、集成测试
+  java/                               # 新：Java 代码
+    importer/                         # 新：Java Gradle 多模块（usum-core、cli、android）
+    server/                           # 新：Java 服务端（Gradle）
+  javascript/                         # 新：JavaScript / Node.js 代码
+    showdown-sidecar/                 # 新：Node.js Gen7 规则适配
+  python/                             # 新：Python 代码
+    usum/                             # 新：探针、格式研究、一次性转换 spike
+  scenes/                             # Godot 场景资源（非代码）
     usum/                             # 新：USUM 测试入口与后续正式入口
     ui/
     littleroot/, stage2/              # 旧：冻结
   data/usum/                          # 新：映射表、内容表（不含 ROM 原始素材）
-  shaders/usum/                       # 新：如有
-  importer-java/                      # 新：Java Gradle 多模块（usum-core、cli、android）
-  server/                             # 新：Java 服务端（Gradle）
-  showdown-sidecar/                   # 新：Node.js Gen7 规则适配
+  shaders/usum/                       # 新：如有（GDShader）
   protocol/                           # 新：JSON Schema、样例、变更记录
-  tools/usum/                         # 新：探针、格式研究、一次性转换 spike
-  tests/usum/                         # 新：合成向量测试、Godot 冒烟、集成测试
+  scripts/                            # 旧：legacy GDScript（common/, stage2/, world/），冻结
+  tests/                              # 旧：legacy 测试，冻结
+  tools/                              # 旧：legacy 工具，冻结
   docs/
     usum/                             # 新：方案、ADR、验收、风险
     legacy/                           # 旧 M1/Stage 2 文档索引
@@ -456,7 +461,7 @@ D:\Code\pokemworld\
 ```
 
 - 暂不把 Godot 工程迁到 `client/`，避免大规模路径改动和团队冲突；等 Phase 2 稳定后再评估。
-- `importer-java/`、`server/` 的 Gradle wrapper 各自独立，避免 Android 与后端 JDK/插件版本互相污染。
+- `java/importer/`、`java/server/` 的 Gradle wrapper 各自独立，避免 Android 与后端 JDK/插件版本互相污染。
 
 ### 7.5 环境基线（已确认 / 待补齐）
 
@@ -473,7 +478,7 @@ D:\Code\pokemworld\
 | 可用设备 | 本机 Windows 开发；Android 真机/模拟器待确认；尚无 AVD |
 | 旧工程验证命令 | `Godot --headless --path D:\Code\pokemworld res://tests/m1_smoke.tscn` 等（见 repo README；只用于 legacy 回归） |
 
-> 说明：Godot Android 构建的 JDK/Gradle/AGP 版本组合是高风险点。先锁定一组可构建版本，写进 `importer-java/android/README.md`，不要每个成员各自试版本。
+> 说明：Godot Android 构建的 JDK/Gradle/AGP 版本组合是高风险点。先锁定一组可构建版本，写进 `java/importer/android/README.md`，不要每个成员各自试版本。
 
 ---
 
@@ -486,13 +491,13 @@ D:\Code\pokemworld\
 | 角色 | 主要职责 | 建议独占/主写路径 |
 |---|---|---|
 | Lead / 架构 | 范围控制、协议与 ADR、集成、最终验收 | `docs/usum/`、`protocol/`、本规划 |
-| Client-World | Godot 2.5D 相机、地图加载、碰撞/行走、遮挡、视觉 | `scripts/usum/`、`scenes/usum/`、`shaders/usum/` |
-| Client-Net | WebSocket 客户端、登录、HUD、战斗 UI、事件播放 | `scripts/net/`、`scripts/battle/`、`scripts/ui/`、`scenes/ui/` |
-| Importer | Java `usum-core`、CLI、Android AAR、SAF、缓存 | `importer-java/`、`tools/usum/` |
-| World-Convert | BG/BCH/PC → glTF、贴图、碰撞/walkable、地图 meta | `importer-java/` 中转换子模块、`tools/usum/`（与 Importer 共用需协调） |
-| Server | Java 服务端、SQLite、房间/同步/存档、sidecar 进程管理 | `server/` |
-| Battle | Showdown Gen7 sidecar、事件归一化、数据映射、战斗测试向量 | `showdown-sidecar/`、`docs/usum/battle/` |
-| QA / Integration | 回归、验收证据、性能记录、构建复现 | `tests/usum/`、`docs/usum/qa/` |
+| Client-World | Godot 2.5D 相机、地图加载、碰撞/行走、遮挡、视觉 | `gdscript/usum/`、`scenes/usum/`、`shaders/usum/` |
+| Client-Net | WebSocket 客户端、登录、HUD、战斗 UI、事件播放 | `gdscript/net/`、`gdscript/battle/`、`gdscript/ui/`、`scenes/ui/` |
+| Importer | Java `usum-core`、CLI、Android AAR、SAF、缓存 | `java/importer/`、`python/usum/` |
+| World-Convert | BG/BCH/PC → glTF、贴图、碰撞/walkable、地图 meta | `java/importer/` 中转换子模块、`python/usum/`（与 Importer 共用需协调） |
+| Server | Java 服务端、SQLite、房间/同步/存档、sidecar 进程管理 | `java/server/` |
+| Battle | Showdown Gen7 sidecar、事件归一化、数据映射、战斗测试向量 | `javascript/showdown-sidecar/`、`docs/usum/battle/` |
+| QA / Integration | 回归、验收证据、性能记录、构建复现 | `gdscript/tests/`、`docs/usum/qa/` |
 
 ### 8.2 工作规则
 

@@ -21,7 +21,7 @@ G2（联机）与 G3（战斗）都依赖同一套消息信封；G1 的导入缓
   - **同一 `v` 内可加字段**（新增可选字段不影响旧端；解析端忽略未知字段）。新消息类型也视为加字段。
   - 删除字段、改语义、改类型、改必填 → **升 `v`**（`v=2`），旧端必须被明确拒绝（`error.code = PROTOCOL_VERSION_UNSUPPORTED`），不得静默错配。
   - 服务端对未知 `type` 返回 `error`（`UNKNOWN_MESSAGE_TYPE`），不断开连接；对非法 JSON/缺字段返回 `BAD_MESSAGE`。
-  - 所有消息必带 `v`、`type`；服务端按会话做速率限制（首版阈值在服务端实现时写入 `server/README.md`，但限速机制必须在 G2 前启用）。
+  - 所有消息必带 `v`、`type`；服务端按会话做速率限制（首版阈值在服务端实现时写入 `java/server/README.md`，但限速机制必须在 G2 前启用）。
 - 变更记录：改 `protocol/v1/schema.json` 前先在 `protocol/CHANGELOG.md` 写一条（日期 + 类型 + 说明）。
 
 ### 2. 缓存 manifest 与版本

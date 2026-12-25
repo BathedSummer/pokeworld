@@ -17,7 +17,7 @@
 | Android Studio | 2026.2.3.7（`D:\DevTool\Android\Android Studio`） |
 | Android 设备/模拟器 | **无**：`adb devices` 无设备；无 AVD（`C:\Users\1\.android\avd` 不存在） |
 | Node.js | **v26.15.1**（nvm 管理：`C:\Users\1\AppData\Local\Author Software\nvm\.nodejs\node.exe`）；npm 11.21.3 |
-| Python | 无可用解释器（`python` 是 Windows Store 别名）；可用 `uv`（`C:\Users\1\.local\bin\uv.exe`）→ `uv run --with pyctr python tools/usum/usum_probe.py ...` |
+| Python | 无可用解释器（`python` 是 Windows Store 别名）；可用 `uv`（`C:\Users\1\.local\bin\uv.exe`）→ `uv run --with pyctr python python/usum/usum_probe.py ...` |
 | 网络 | `repo.maven.apache.org` 200；`github.com` 200；`api.adoptium.net` 200；`registry.npmjs.org` 200；**`services.gradle.org` 连接被关闭** |
 | Godot 导出模板 | `C:\Users\1\AppData\Roaming\Godot\export_templates` **为空**（未安装） |
 | 本地 ROM | `D:\Pokemon.onl\精灵宝可梦：究极之日.cci`，**3,695,591,424** 字节；产品码 `CTR-P-A2AA`；Title ID `00040000001B5000`；NoCrypto 已置位；RomFS 绝对偏移 `0x641000`，`data_offset=0xD420`，文件基址 `0x64E420`；747 文件 / 333 GARC（CRYAG v6）。**只读，绝不入库** |
@@ -28,8 +28,8 @@
 
 | 缺口 | 影响 | 处置（G0 决定） |
 |---|---|---|
-| 无 JDK 17/21（仅 JBR 25） | 规划建议 JDK 21 LTS | G1 用 **JBR 25 + `javac --release 17`** 编译（源码级别锁定 17）；`importer-java/README.md` 记录 JDK 路径与校验方式。若后续 Gradle/AGP 需要可另装 Temurin 21（`api.adoptium.net` 可达） |
-| 无 Gradle；`services.gradle.org` 不可达 | wrapper 不能直接下载 | G1 **不依赖 Gradle**：导入器用 `javac`/`java` + `importer-java/build.ps1`（或 `.sh`）脚本，零第三方运行时依赖；测试用自带的极简断言 runner（不引 JUnit 依赖），需要时再引入 JUnit standalone jar（Maven Central 可达）。G2/G3 若需 Gradle，从 GitHub `gradle-distributions` release 或镜像获取 |
+| 无 JDK 17/21（仅 JBR 25） | 规划建议 JDK 21 LTS | G1 用 **JBR 25 + `javac --release 17`** 编译（源码级别锁定 17）；`java/importer/README.md` 记录 JDK 路径与校验方式。若后续 Gradle/AGP 需要可另装 Temurin 21（`api.adoptium.net` 可达） |
+| 无 Gradle；`services.gradle.org` 不可达 | wrapper 不能直接下载 | G1 **不依赖 Gradle**：导入器用 `javac`/`java` + `java/importer/build.ps1`（或 `.sh`）脚本，零第三方运行时依赖；测试用自带的极简断言 runner（不引 JUnit 依赖），需要时再引入 JUnit standalone jar（Maven Central 可达）。G2/G3 若需 Gradle，从 GitHub `gradle-distributions` release 或镜像获取 |
 | Node 26 非 LTS 20 | Showdown 兼容性未知 | G1 不涉及；G3 先在 Node 26 上做 Showdown Gen7 最小加载实验，若失败用 nvm 切 20 LTS（nvm 已装） |
 | 无 Godot Android 导出模板 | G2 无法导出 APK | G1 结束后、G2 前安装与 4.8 匹配的导出模板（或记录阻塞）；G1 不处理 |
 | 无 AVD / 真机 | G2 设备验收缺环境 | G2 前建 AVD 或用真机；现在记录为 G2 阻塞 |
@@ -52,7 +52,7 @@ git --version
 #   scene = tests/m1_smoke.tscn            → 48/49（1 项已知失败，见 docs/usum/qa/g0-baseline.md）
 
 # 研究探针（需 pyctr，经 uv 临时环境；输出只写本地、不入库）
-uv run --with pyctr python tools/usum/usum_probe.py "D:\Pokemon.onl\精灵宝可梦：究极之日.cci" "$env:TEMP\usum-inventory.json"
+uv run --with pyctr python python/usum/usum_probe.py "D:\Pokemon.onl\精灵宝可梦：究极之日.cci" "$env:TEMP\usum-inventory.json"
 ```
 
 ## 环境变更记录

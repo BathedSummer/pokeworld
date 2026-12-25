@@ -41,16 +41,16 @@
 已建立且各带 `README.md`：
 
 ```
-scripts/{usum,net,battle,ui}/
+gdscript/{usum,net,battle,ui}/
 scenes/{usum,ui}/
 data/usum/
 shaders/usum/
-importer-java/
-server/
-showdown-sidecar/
+java/importer/
+java/server/
+javascript/showdown-sidecar/
 protocol/            (README.md + CHANGELOG.md + v1/{schema.json,examples.json})
-tools/usum/          (usum_probe.py + README.md)
-tests/usum/
+python/usum/          (usum_probe.py + README.md)
+gdscript/tests/
 docs/usum/           (README.md, implementation-plan-A.md, evidence/, decisions/, qa/, environment.md, team.md)
 docs/legacy/         (legacy 文档索引)
 ```
@@ -66,7 +66,7 @@ legacy 原位保留：`scripts/{common,stage2,world}`、`scenes/{littleroot,stag
 - `docs/usum/README.md`、`environment.md`、`team.md`
 - `docs/usum/decisions/ADR-001-scope.md`、`ADR-002-repo-layout.md`、`ADR-003-protocol-and-cache-version.md`
 - `protocol/README.md`、`protocol/CHANGELOG.md`、`protocol/v1/schema.json`、`protocol/v1/examples.json`
-- `docs/project-plan-v3.md`、`docs/usum/implementation-plan-A.md`、`docs/usum/evidence/usum-inventory.json`、`tools/usum/usum_probe.py`
+- `docs/project-plan-v3.md`、`docs/usum/implementation-plan-A.md`、`docs/usum/evidence/usum-inventory.json`、`python/usum/usum_probe.py`
 
 协议样例校验（Node，Node 26.15.1）：16 个样例均匹配 schema 中对应 `type`/必填 payload 字段（ALL EXAMPLES MATCH）；两个 JSON 文件 `JSON.parse` 通过。
 

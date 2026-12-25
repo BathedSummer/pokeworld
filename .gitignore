@@ -26,8 +26,8 @@ caches/
 # — extracted / generated official content and import caches —
 cache/usum/
 user/usum/
-tools/usum/out/
-tests/usum/out/
+python/usum/out/
+gdscript/tests/out/
 docs/usum/qa/screenshots-*
 *.ktx2
 *.bflim
@@ -48,8 +48,8 @@ out/
 *.jks
 local.properties
 captures/
-importer-java/**/build/
-server/build/
+java/importer/**/build/
+java/server/build/
 
 # ── Node ───────────────────────────────────────────────────────────────────
 node_modules/

@@ -19,7 +19,7 @@
 
 - 服务端对缺 `v`/`type`、非法 JSON 返回 `error`（`BAD_MESSAGE`）；未知 `type` 返回 `error`（`UNKNOWN_MESSAGE_TYPE`）且不断开。
 - 首版文本 JSON 便于调试；事件文本不得当作 HTML 渲染。
-- 限速：服务端按连接会话限速（G2 实现并在 `server/README.md` 写明阈值）。
+- 限速：服务端按连接会话限速（G2 实现并在 `java/server/README.md` 写明阈值）。
 
 ## 消息类型
 

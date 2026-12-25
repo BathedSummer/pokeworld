@@ -13,13 +13,13 @@
 ## 决策
 
 1. **仓库根 = `D:\Code\pokeworld` = Godot 工程根**。`project.godot` 保留在根目录，不迁到 `client/`（Phase 2 稳定后再评估）。
-2. **新代码路径**（V3.0 骨架，各带 README）：
-   `scripts/{usum,net,battle,ui}`、`scenes/{usum,ui}`、`data/usum`、`shaders/usum`、`importer-java/`、`server/`、`showdown-sidecar/`、`protocol/`、`tests/usum/`、`docs/usum/`、`docs/legacy/`。
-3. **legacy 旧代码冻结不动**：`scripts/{common,stage2,world}`、`scenes/{littleroot,stage2}`、旧 `tests/` 文件、旧 `docs/*.md` 原位保留（不破坏历史链接）；`docs/legacy/README.md` 为索引。
-4. **`importer-java/`、`server/` 各自独立 Gradle wrapper**，互不共享构建，避免 Android 与后端 JDK/插件版本冲突。
+2. **新代码路径**（V3.0 骨架，各带 README；2026-12-25 起按语言分目录，见 ADR-004）：
+   `gdscript/{usum,net,battle,ui,tests}`、`scenes/{usum,ui}`、`data/usum`、`shaders/usum`、`java/importer/`、`java/server/`、`javascript/showdown-sidecar/`、`protocol/`、`python/usum/`、`docs/usum/`、`docs/legacy/`。
+3. **legacy 旧代码冻结不动**：`scripts/{common,stage2,world}`、`scenes/{littleroot,stage2}`、旧 `tests/` 文件、旧 `tools/`、旧 `docs/*.md` 原位保留（不破坏历史链接）；`docs/legacy/README.md` 为索引。
+4. **`java/importer/`、`java/server/` 各自独立 Gradle wrapper**，互不共享构建，避免 Android 与后端 JDK/插件版本冲突。
 5. **`addons/godot_ai` 保留不动**（Godot 4.8 AI-MCP 插件，版本 4.6.2，与脚手架中版本逐文件一致）。
 6. **重复脚手架 `pokeworld-godot/`**：不再使用，已临时写入 `.git/info/exclude`（不提交）。待编辑器会话关闭后删除，避免嵌套工程干扰 Godot 扫描。主工程为 `D:\Code\pokeworld`。
-7. **禁止提交清单**由根 `.gitignore` 承担（ROM 扩展名、keys、提取缓存 `user/` `cache/` `tools/usum/out/`、`*.ktx2` `*.bch` 等）。
+7. **禁止提交清单**由根 `.gitignore` 承担（ROM 扩展名、keys、提取缓存 `user/` `cache/` `python/usum/out/`、`*.ktx2` `*.bch` 等）。
 
 ## 后果
 
@@ -32,3 +32,4 @@
 | 日期 | 变更 |
 |---|---|
 | 2026-12-25 | 初始版本（G0）；记录仓库从 `D:\Code\pokemworld` 与旧工作区迁至 `D:\Code\pokeworld`，`config/name` 改为 `pokeworld` |
+| 2026-12-25 | 按 ADR-004 调整：新代码迁入语言目录（`gdscript/`、`java/`、`python/`、`javascript/`），legacy 不动 |

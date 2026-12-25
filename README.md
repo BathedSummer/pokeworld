@@ -19,30 +19,38 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
 
-## 仓库结构（V3.0 目录骨架）
+## 仓库结构（按编程语言分目录）
+
+> 自 2026-12-25 起，**新代码按编程语言分目录**：GDScript → `gdscript/`，Java → `java/`，Python → `python/`，JavaScript/Node → `javascript/`。Godot 工程根仍是仓库根（`project.godot` 在根目录）。详见 [ADR-004](docs/usum/decisions/ADR-004-language-directories.md)。
+> legacy 代码（`scripts/{common,stage2,world}`、旧 `tests/`、`tools/`）冻结原位保留，不参与新目录规则。
 
 ```text
 D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 client/）
   project.godot                     Godot 4.8 主工程（保留 addons/godot_ai 与 M1 主场景）
   addons/                           godot_ai（Godot 4.8 AI-MCP 插件，不改）
-  scripts/
+  gdscript/                         GDScript 代码
     usum/                           [G1] USUM 地图加载、缓存读取、世界元数据
     net/                            [G2] WebSocket 客户端、消息编解码
     battle/                         [G3] 战斗表现、事件队列
     ui/                             [G2/G3] 登录 / 导入 / 战斗 / HUD
-    common/, stage2/, world/        legacy（旧丰缘 M1 / Stage 2，冻结，仅复用改造）
-  scenes/
+    tests/                          [G1] 合成向量、Godot 冒烟、集成测试
+  java/                             Java 代码
+    importer/                       [G1/G2] 多模块导入器（usum-core / cli / android）
+    server/                         [G2] 服务端（WebSocket + SQLite）
+  javascript/                       JavaScript / Node.js 代码
+    showdown-sidecar/               [G3] Showdown Gen7 规则适配
+  python/                           Python 代码
+    usum/                           探针、格式研究、一次性转换 spike
+  scenes/                           Godot 场景资源（数据，非代码）
     usum/                           [G1] usum_test.tscn 及后续正式入口
     ui/                             [G2/G3]
     littleroot/, stage2/            legacy（冻结）
   data/usum/                        [G1] 映射表、内容表（不含 ROM 原始素材）
-  shaders/usum/                     [G1] USUM 专用着色器
-  importer-java/                    [G1/G2] Java 多模块导入器（usum-core / cli / android）
-  server/                           [G2] Java 服务端（WebSocket + SQLite）
-  showdown-sidecar/                 [G3] Node.js Showdown Gen7 规则适配
+  shaders/usum/                     [G1] USUM 专用着色器（GDShader）
   protocol/                         [G0] 协议 v1 JSON Schema、样例、变更规则
-  tools/usum/                       探针、格式研究、一次性转换 spike
-  tests/usum/                       [G1] 合成向量、Godot 冒烟、集成测试
+  scripts/                          legacy GDScript（common/, stage2/, world/ 冻结）
+  tests/                            legacy 测试（冻结）
+  tools/                            legacy 工具（assets/, littleroot/, world/ 冻结）
   docs/
     usum/                           方案、ADR、环境、团队、QA 报告
     legacy/                         legacy 文档索引
@@ -77,11 +85,14 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 
 命令：`godot_run_headless(project_path="D:\\Code\\pokeworld", scene="tests/m1_smoke.tscn")`。
 
-### G1 入口（待实现后填写）
+### G1 入口
 
-- 导入器：`importer-java/`（`./gradlew` 构建、`cli` 可执行，见 `importer-java/README.md`）
-- 场景：`res://scenes/usum/usum_test.tscn`
+- 导入器：`java/importer/`（`build.ps1 -Task build|test`，见 `java/importer/README.md`）
+- 世界转换：`python/usum/wc_convert.py`（`uv run python python/usum/wc_convert.py ...`，见 `python/usum/README.md`）
+- 场景：`res://scenes/usum/usum_test.tscn`（脚本 `res://gdscript/usum/usum_world.gd`）
+- 冒烟：`res://gdscript/tests/usum_world_smoke.tscn`、`res://gdscript/tests/usum_transition_smoke.tscn`
 - 协议：`protocol/v1/schema.json`
+- 缓存目录：`user://usum/maps/<mapId>/`（见 `gdscript/usum/usum_map_loader.gd`）
 
 ## 文档索引
 

@@ -258,7 +258,7 @@ files/cache/usum/
 
 **交付**
 - 本方案；
-- `tools/usum_probe.py`（研究探针）；
+- `python/usum/usum_probe.py`（研究探针）；
 - `usum-inventory.json`（747 文件、333 GARC 的实测清单）；
 - CCI 结构/条目表/解压成功的证据。
 
