@@ -1,1 +1,274 @@
-IiIiV29ybGQtQ29udmVydCDnoJTnqbbohJrmnKzvvJrnm7TmjqXor7sgQ0NJIOeahCBHQVJDIHY2IC8gTFoxMe+8iOS4jeS+nei1liBweWN0cu+8ieOAgg0KDQrnlKjms5XvvIhDQ0kg6Lev5b6E77yaLS1jY2kg5pi+5byP5Y+C5pWw5LyY5YWI77yM5YW25qyh546v5aKD5Y+Y6YePIFBPS0VXT1JMRF9VU1VNX0NDSe+8m+aXoOehrOe8luegge+8jOe8uuecgeaKpemUme+8ie+8mg0KICBzZXQgUE9LRVdPUkxEX1VTVU1fQ0NJPTxDQ0kg6Lev5b6EPiAgIO+8iOaIluavj+adoeWRveS7pOWKoCAtLWNjaSA8Q0NJIOi3r+W+hD7vvIkNCiAgdXYgcnVuIHB5dGhvbiB0b29scy91c3VtL3djX2dhcmMucHkgbGlzdCA8Z2FyY19wYXRoPiBbbG9dIFtoaV0gICAjIOWIl+WHuuadoeebrg0KICB1diBydW4gcHl0aG9uIHRvb2xzL3VzdW0vd2NfZ2FyYy5weSBleHRyYWN0IDxnYXJjX3BhdGg+IDxzbG90PiA8b3V0X2ZpbGU+DQogIHV2IHJ1biBweXRob24gdG9vbHMvdXN1bS93Y19nYXJjLnB5IGR1bXAgPGdhcmNfcGF0aD4gPHNsb3Q+IFtieXRlc10NCg0KUm9tRlMg5paH5Lu25riF5Y2V77yIcm9tZnNfZGF0YV9iYXNlICsgZmlsZXNbXe+8iem7mOiupOivu+S7k+W6k+WGhQ0KZG9jcy91c3VtL2V2aWRlbmNlL3VzdW0taW52ZW50b3J5Lmpzb27vvIjlj6/nlKggLS1pbnZlbnRvcnkg6KaG55uW77yJ77yb5LiN5L6d6LWWICVURU1QJeOAgg0K5riF5Y2V57y65aSx5pe255SoIHRvb2xzL3VzdW0vdXN1bV9wcm9iZS5weSA8Q0NJPiA8aW52ZW50b3J5Lmpzb24+IOS7jiBDQ0kg6YeN5paw55Sf5oiQ44CCDQoNCuWunua1iyBHQVJDIHY277yIVVNVTSBhLzAvOC8277yJ77yaDQogIGhlYWRlciAweDI077yaQ1JBRyB8IGhlYWRlcl9zaXplPTB4MjQgfCBieXRlX29yZGVyPUZFRkYgfCB2ZXJzaW9uPTB4MDYwMCB8IC4uLiB8DQogICAgICAgICAgICAgICBkYXRhX29mZnNldEAweDEwIHwgZmlsZV9zaXplQDB4MTQgfCBnYXJjX3NpemVAMHgxOD8gfCAuLi4gfCBPVEFGQGhlYWRlcl9zaXplDQogIE9UQUbvvJptYWdpYyxsZW4sY291bnQsMHhGRkZGICsgY291bnQqdTMyKOadoeebruWBj+enuykNCiAgQlRBRu+8mm1hZ2ljLGxlbixjb3VudCw/ICsgY291bnQgKiAxNiDlrZfoioIgW2JpdHMsc3RhcnQsZW5kLGxlbmd0aF0NCiAgICAgICAgc3RhcnQvZW5kIOaYr+aVsOaNruWMuu+8iGRhdGFfb2Zmc2V0IOi1t++8ieWGheeahOi3qOW6pu+8jGxlbmd0aCDmmK/lhbbkuK3ljovnvKnmtYHplb/luqYNCiAgTFoxMe+8mummluWtl+iKgiAweDExICsgMyDlrZfoioLop6Pljovplb/luqbvvJvmoIflv5fkvY0gMT3lm57muq/lnZfvvJszIOenjemVv+W6pi/kvY3np7vnvJbnoIHjgIINCg0KQ0NJIOWBj+enu+adpeiHqiBkb2NzL3VzdW0vZXZpZGVuY2UvdXN1bS1pbnZlbnRvcnkuanNvbu+8iFJvbUZTIOaWh+S7tuWfuuWdgCAweDY0RTQyMO+8ieOAgg0K5Y+q6K+7IFJPTe+8m+i+k+WHuuWPquWGmeiwg+eUqOiAheaMh+Wumui3r+W+hO+8iOS4tOaXtuebruW9lSAvIOe8k+WtmO+8ie+8jOe7neS4jeWGmeWFpeS7k+W6k+OAgg0KIiIiDQpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zDQoNCmltcG9ydCBqc29uDQppbXBvcnQgb3MNCmltcG9ydCBzdHJ1Y3QNCmltcG9ydCBzeXMNCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aA0KDQpkZWYgX2ZpbmRfcmVwb19yb290KHN0YXJ0OiBQYXRoKSAtPiBQYXRoOg0KICAgICIiIuWQkeS4iuaJvuS7k+W6k+ague+8iOWQqyBkb2NzL3VzdW0vZXZpZGVuY2UvdXN1bS1pbnZlbnRvcnkuanNvbu+8ie+8m+WFvOWuuSBweXRob24vdG9vbHMvdXN1bSDkuI7ml6cgdG9vbHMvdXN1bSDluIPlsYDjgIIiIiINCiAgICBmb3IgcCBpbiAoc3RhcnQsICpzdGFydC5wYXJlbnRzKToNCiAgICAgICAgaWYgKHAgLyAiZG9jcyIgLyAidXN1bSIgLyAiZXZpZGVuY2UiIC8gInVzdW0taW52ZW50b3J5Lmpzb24iKS5pc19maWxlKCk6DQogICAgICAgICAgICByZXR1cm4gcA0KICAgIHJldHVybiBzdGFydC5wYXJlbnRzWzNdIGlmIGxlbihzdGFydC5wYXJlbnRzKSA+IDMgZWxzZSBzdGFydC5wYXJlbnRzWy0xXQ0KDQoNClJPT1QgPSBfZmluZF9yZXBvX3Jvb3QoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudCkNCklOVkVOVE9SWSA9IFJPT1QgLyAiZG9jcyIgLyAidXN1bSIgLyAiZXZpZGVuY2UiIC8gInVzdW0taW52ZW50b3J5Lmpzb24iDQpDQ0lfRU5WID0gIlBPS0VXT1JMRF9VU1VNX0NDSSINCg0KDQpkZWYgcmVzb2x2ZV9jY2koZXhwbGljaXQ6IHN0ciB8IFBhdGggfCBOb25lID0gTm9uZSkgLT4gUGF0aDoNCiAgICAiIiLlrprkvY0gVVNVTSBDQ0nvvJrmmL7lvI/lj4LmlbDvvIgtLWNjaSAvIENjaShwYXRoKe+8iT4g546v5aKD5Y+Y6YePIFBPS0VXT1JMRF9VU1VNX0NDSeOAguayoeacieehrOe8lueggei3r+W+hOOAgiIiIg0KICAgIGNhbmQgPSBleHBsaWNpdCBvciBvcy5lbnZpcm9uLmdldChDQ0lfRU5WKQ0KICAgIGlmIG5vdCBjYW5kOg0KICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KA0KICAgICAgICAgICAgIuacquaMh+WumiBVU1VNIENDSeOAguivt+eUqCAtLWNjaSA86Lev5b6EPiDmiJbnjq/looPlj5jph48gUE9LRVdPUkxEX1VTVU1fQ0NJPTzot6/lvoQ+IOaMh+WumuWPquivu+eahCBVU1VNIENDSSDmlofku7bjgIIiKQ0KICAgIHAgPSBQYXRoKGNhbmQpLmV4cGFuZHVzZXIoKQ0KICAgIGlmIG5vdCBwLmlzX2ZpbGUoKToNCiAgICAgICAgcmFpc2UgU3lzdGVtRXhpdChmIlVTVU0gQ0NJIOS4jeWtmOWcqO+8mntwfe+8iOeUqCAtLWNjaSDmiJbnjq/looPlj5jph48gUE9LRVdPUkxEX1VTVU1fQ0NJIOaMh+Wumu+8iSIpDQogICAgcmV0dXJuIHANCg0KDQpkZWYgbG9hZF9pbnZlbnRvcnkocGF0aDogc3RyIHwgUGF0aCB8IE5vbmUgPSBOb25lKSAtPiBkaWN0Og0KICAgICIiIuivu+WPluS7k+W6k+WGheeahCBSb21GUyDmlofku7bmuIXljZXvvIhkb2NzL3VzdW0vZXZpZGVuY2UvdXN1bS1pbnZlbnRvcnkuanNvbu+8ieOAgg0KDQogICAg5LiN5L6d6LWWICVURU1QJSDmiJbku7vkvZXlhbblroPmnLrlmajnmoTmrovnlZnmlofku7bjgILoi6XmuIXljZXnvLrlpLHvvIznlKggdXN1bV9wcm9iZS5weSDku44gQ0NJIOmHjeaWsOeUn+aIkA0KICAgIO+8iOingeaKpemUmeaMh+W8le+8ieOAgua4heWNleiusOW9leS6hiBSb21GUyDmlofku7bln7rlnYDkuI4gNzQ3IOS4quaWh+S7tueahCBvZmZzZXQvc2l6Ze+8jOaYr+WumuS9jSBHQVJDIOeahOWJjeaPkOOAgg0KICAgICIiIg0KICAgIHAgPSBQYXRoKHBhdGgpIGlmIHBhdGggZWxzZSBJTlZFTlRPUlkNCiAgICBpZiBub3QgcC5pc19maWxlKCk6DQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoDQogICAgICAgICAgICBmIue8uuWwkSBSb21GUyDmlofku7bmuIXljZXvvJp7cH1cbiINCiAgICAgICAgICAgIGYiICDCtyDlroPnlLEgdG9vbHMvdXN1bS91c3VtX3Byb2JlLnB5IOS7juWQiOazleaMgeacieeahCBDQ0kg55Sf5oiQ77yI5LiN5L6d6LWWICVURU1QJSDmrovnlZnvvInvvJpcbiINCiAgICAgICAgICAgIGYiICAgIHV2IHJ1biAtLXdpdGggcHljdHIgcHl0aG9uIHRvb2xzL3VzdW0vdXN1bV9wcm9iZS5weSA8Q0NJ6Lev5b6EPiBcIntJTlZFTlRPUll9XCJcbiINCiAgICAgICAgICAgIGYiICDCtyDmiJbnlKggLS1pbnZlbnRvcnkgPOi3r+W+hD4g5oyH5a6a5Y+m5LiA5Lu9IHVzdW0taW52ZW50b3J5Lmpzb27vvIjpnIDlkIznu5PmnoTvvJpyb21mc19kYXRhX2Jhc2UgKyBmaWxlc1td77yJIikNCiAgICByZXR1cm4ganNvbi5sb2FkcyhwLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkNCg0KDQpkZWYgbHoxMV9kZWNvbXByZXNzKGRhdGE6IGJ5dGVzKSAtPiBieXRlczoNCiAgICAiIiJMWjExIOino+WOi++8iOaMieekvuWMuiBsejExLmMg5a6e546w77ybMyDnp43lm57muq/nvJbnoIHvvInjgIIiIiINCiAgICBpZiBsZW4oZGF0YSkgPCA0IG9yIGRhdGFbMF0gIT0gMHgxMToNCiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigibm90IExaMTEgKGZpcnN0IGJ5dGUgIT0gMHgxMSkiKQ0KICAgIHNpemUgPSBkYXRhWzFdIHwgKGRhdGFbMl0gPDwgOCkgfCAoZGF0YVszXSA8PCAxNikNCiAgICBvdXQgPSBieXRlYXJyYXkoKQ0KICAgIHAgPSA0DQogICAgd2hpbGUgbGVuKG91dCkgPCBzaXplOg0KICAgICAgICBmbGFncyA9IGRhdGFbcF0NCiAgICAgICAgcCArPSAxDQogICAgICAgIGZvciBpIGluIHJhbmdlKDgpOg0KICAgICAgICAgICAgaWYgbGVuKG91dCkgPj0gc2l6ZToNCiAgICAgICAgICAgICAgICBicmVhaw0KICAgICAgICAgICAgaWYgKGZsYWdzICYgKDB4ODAgPj4gaSkpID09IDA6DQogICAgICAgICAgICAgICAgb3V0LmFwcGVuZChkYXRhW3BdKQ0KICAgICAgICAgICAgICAgIHAgKz0gMQ0KICAgICAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgICAgICBiID0gZGF0YVtwXQ0KICAgICAgICAgICAgaGkgPSBiID4+IDQNCiAgICAgICAgICAgIGlmIGhpID09IDA6ICAjIGV4dGVuZGVkIGJsb2NrDQogICAgICAgICAgICAgICAgbGVuZ3RoID0gKChiIDw8IDQpIHwgKGRhdGFbcCArIDFdID4+IDQpKSArIDB4MTENCiAgICAgICAgICAgICAgICBkaXNwID0gKCgoZGF0YVtwICsgMV0gJiAweDBGKSA8PCA4KSB8IGRhdGFbcCArIDJdKSArIDENCiAgICAgICAgICAgICAgICBwICs9IDMNCiAgICAgICAgICAgIGVsaWYgaGkgPT0gMTogICMgZXh0cmEgZXh0ZW5kZWQgYmxvY2sNCiAgICAgICAgICAgICAgICBsZW5ndGggPSAoKChiICYgMHgwRikgPDwgMTIpIHwgKGRhdGFbcCArIDFdIDw8IDQpIHwgKGRhdGFbcCArIDJdID4+IDQpKSArIDB4MTExDQogICAgICAgICAgICAgICAgZGlzcCA9ICgoKGRhdGFbcCArIDJdICYgMHgwRikgPDwgOCkgfCBkYXRhW3AgKyAzXSkgKyAxDQogICAgICAgICAgICAgICAgcCArPSA0DQogICAgICAgICAgICBlbHNlOiAgIyBub3JtYWwNCiAgICAgICAgICAgICAgICBsZW5ndGggPSBoaSArIDENCiAgICAgICAgICAgICAgICBkaXNwID0gKCgoYiAmIDB4MEYpIDw8IDgpIHwgZGF0YVtwICsgMV0pICsgMQ0KICAgICAgICAgICAgICAgIHAgKz0gMg0KICAgICAgICAgICAgaWYgZGlzcCA+IGxlbihvdXQpIG9yIGRpc3AgPD0gMDoNCiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiYmFkIExaMTEgZGlzcCB7ZGlzcH0gYXQgb3V0IHtsZW4ob3V0KX0iKQ0KICAgICAgICAgICAgZm9yIF8gaW4gcmFuZ2UobGVuZ3RoKToNCiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKG91dFstZGlzcF0pDQogICAgcmV0dXJuIGJ5dGVzKG91dFs6c2l6ZV0pDQoNCg0KY2xhc3MgQ2NpOg0KICAgIGRlZiBfX2luaXRfXyhzZWxmLCBwYXRoOiBzdHIgfCBQYXRoIHwgTm9uZSA9IE5vbmUsIGludmVudG9yeTogc3RyIHwgUGF0aCB8IE5vbmUgPSBOb25lKToNCiAgICAgICAgc2VsZi5wYXRoID0gcmVzb2x2ZV9jY2kocGF0aCkgICAgICAgICAgIyDmmL7lvI/lj4LmlbAgPiBQT0tFV09STERfVVNVTV9DQ0nvvJvnu53kuI3noaznvJbnoIENCiAgICAgICAgaW52ID0gbG9hZF9pbnZlbnRvcnkoaW52ZW50b3J5KSAgICAgICAgIyDku5PlupPlhoXmuIXljZXvvJvnvLrlpLHml7bnu5nlh7ogdXN1bV9wcm9iZS5weSDmjIflvJUNCiAgICAgICAgc2VsZi5pbnYgPSBpbnYNCiAgICAgICAgc2VsZi5iYXNlID0gaW52WyJyb21mc19kYXRhX2Jhc2UiXQ0KICAgICAgICBzZWxmLmZpbGVzID0ge2ZbInBhdGgiXTogZiBmb3IgZiBpbiBpbnZbImZpbGVzIl19DQogICAgICAgIHNlbGYuX2ZwID0gTm9uZQ0KDQogICAgZGVmIF9fZW50ZXJfXyhzZWxmKToNCiAgICAgICAgcmV0dXJuIHNlbGYNCg0KICAgIGRlZiBfX2V4aXRfXyhzZWxmLCAqZXhjKToNCiAgICAgICAgc2VsZi5jbG9zZSgpDQoNCiAgICBkZWYgb3BlbihzZWxmKToNCiAgICAgICAgaWYgc2VsZi5fZnAgaXMgTm9uZToNCiAgICAgICAgICAgIHNlbGYuX2ZwID0gc2VsZi5wYXRoLm9wZW4oInJiIikNCiAgICAgICAgcmV0dXJuIHNlbGYuX2ZwDQoNCiAgICBkZWYgcmVhZChzZWxmLCByb21mc19wYXRoOiBzdHIsIG9mZnNldDogaW50ID0gMCwgc2l6ZTogaW50IHwgTm9uZSA9IE5vbmUpIC0+IGJ5dGVzOg0KICAgICAgICBmID0gc2VsZi5maWxlcy5nZXQocm9tZnNfcGF0aCkNCiAgICAgICAgaWYgZiBpcyBOb25lOg0KICAgICAgICAgICAgcmFpc2UgS2V5RXJyb3IoZiJSb21GUyDmlofku7Yge3JvbWZzX3BhdGghcn0g5LiN5ZyoIGludmVudG9yeSDkuK3vvIjlhbEge2xlbihzZWxmLmZpbGVzKX0g5Liq5paH5Lu277yJIikNCiAgICAgICAgaWYgc2l6ZSBpcyBOb25lOg0KICAgICAgICAgICAgc2l6ZSA9IGZbInNpemUiXSAtIG9mZnNldA0KICAgICAgICBmcCA9IHNlbGYub3BlbigpDQogICAgICAgIGZwLnNlZWsoc2VsZi5iYXNlICsgZlsib2Zmc2V0Il0gKyBvZmZzZXQpDQogICAgICAgIHJldHVybiBmcC5yZWFkKHNpemUpDQoNCiAgICBkZWYgY2xvc2Uoc2VsZik6DQogICAgICAgIGlmIHNlbGYuX2ZwOg0KICAgICAgICAgICAgc2VsZi5fZnAuY2xvc2UoKQ0KICAgICAgICAgICAgc2VsZi5fZnAgPSBOb25lDQoNCg0KZGVmIHBhcnNlX2dhcmMoZGF0YTogYnl0ZXMpIC0+IGRpY3Q6DQogICAgaWYgZGF0YVs6NF0gIT0gYiJDUkFHIjoNCiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigibm90IEdBUkMiKQ0KICAgIGhlYWRlcl9zaXplID0gc3RydWN0LnVucGFja19mcm9tKCI8SSIsIGRhdGEsIDQpWzBdDQogICAgYnl0ZV9vcmRlciA9IHN0cnVjdC51bnBhY2tfZnJvbSgiPEgiLCBkYXRhLCA4KVswXQ0KICAgIHZlcl93b3JkID0gc3RydWN0LnVucGFja19mcm9tKCI8SCIsIGRhdGEsIDB4MEEpWzBdDQogICAgZGF0YV9vZmYsIGZpbGVfc2l6ZSA9IHN0cnVjdC51bnBhY2tfZnJvbSgiPElJIiwgZGF0YSwgMHgxMCkNCiAgICBvdGFmX3BvcyA9IGhlYWRlcl9zaXplDQogICAgaWYgZGF0YVtvdGFmX3BvczpvdGFmX3BvcyArIDRdICE9IGIiT1RBRiI6DQogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIm5vIE9UQUYgYXQgaGVhZGVyX3NpemUiKQ0KICAgIG90YWZfbGVuID0gc3RydWN0LnVucGFja19mcm9tKCI8SSIsIGRhdGEsIG90YWZfcG9zICsgNClbMF0NCiAgICBjb3VudCA9IHN0cnVjdC51bnBhY2tfZnJvbSgiPEgiLCBkYXRhLCBvdGFmX3BvcyArIDgpWzBdDQogICAgYnRhZl9wb3MgPSBvdGFmX3BvcyArIG90YWZfbGVuDQogICAgaWYgZGF0YVtidGFmX3BvczpidGFmX3BvcyArIDRdICE9IGIiQlRBRiI6DQogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIm5vIEJUQUYiKQ0KICAgIGJ0YWZfbGVuLCBidGFmX2NvdW50ID0gc3RydWN0LnVucGFja19mcm9tKCI8SUgiLCBkYXRhLCBidGFmX3BvcyArIDQpDQogICAgZW50cmllcyA9IFtdDQogICAgZm9yIGkgaW4gcmFuZ2UoY291bnQpOg0KICAgICAgICBiaXRzLCBzdGFydCwgZW5kLCBsZW5ndGggPSBzdHJ1Y3QudW5wYWNrX2Zyb20oIjxJSUlJIiwgZGF0YSwgYnRhZl9wb3MgKyAweDBDICsgaSAqIDB4MTApDQogICAgICAgIGVudHJpZXMuYXBwZW5kKHsic2xvdCI6IGksICJiaXRzIjogYml0cywgInN0YXJ0Ijogc3RhcnQsICJlbmQiOiBlbmQsICJsZW5ndGgiOiBsZW5ndGh9KQ0KICAgIHJldHVybiB7DQogICAgICAgICJoZWFkZXJfc2l6ZSI6IGhlYWRlcl9zaXplLCAiYnl0ZV9vcmRlciI6IGhleChieXRlX29yZGVyKSwNCiAgICAgICAgInZlcnNpb24iOiBmInt2ZXJfd29yZCA+PiA4fS57dmVyX3dvcmQgJiAweEZGfSIsDQogICAgICAgICJkYXRhX29mZnNldCI6IGRhdGFfb2ZmLCAiZmlsZV9zaXplIjogZmlsZV9zaXplLA0KICAgICAgICAiY291bnQiOiBjb3VudCwgImJ0YWZfY291bnQiOiBidGFmX2NvdW50LCAiZW50cmllcyI6IGVudHJpZXMsICJyYXciOiBkYXRhLA0KICAgIH0NCg0KDQpkZWYgZ2FyY19leHRyYWN0KGc6IGRpY3QsIHNsb3Q6IGludCkgLT4gZGljdDoNCiAgICBlID0gZ1siZW50cmllcyJdW3Nsb3RdDQogICAgaWYgZVsibGVuZ3RoIl0gPT0gMDoNCiAgICAgICAgcmV0dXJuIHsic2xvdCI6IHNsb3QsICJlbXB0eSI6IFRydWUsICJiaXRzIjogZVsiYml0cyJdLCAiZGF0YSI6IGIiIn0NCiAgICByYXcgPSBnWyJyYXciXQ0KICAgIHN0YXJ0ID0gZ1siZGF0YV9vZmZzZXQiXSArIGVbInN0YXJ0Il0NCiAgICBjb21wID0gcmF3W3N0YXJ0OnN0YXJ0ICsgZVsibGVuZ3RoIl1dDQogICAga2luZCA9ICJzdG9yZWQiDQogICAgaWYgY29tcFs6MV0gPT0gYiJceDExIjoNCiAgICAgICAgb3V0ID0gbHoxMV9kZWNvbXByZXNzKGNvbXApDQogICAgICAgIGtpbmQgPSAibHoxMSINCiAgICBlbGlmIGNvbXBbOjFdID09IGIiXHgxMCI6DQogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIkxaMTAgbm90IGhhbmRsZWQgaGVyZSIpDQogICAgZWxzZToNCiAgICAgICAgb3V0ID0gY29tcA0KICAgIHJldHVybiB7InNsb3QiOiBzbG90LCAiZW1wdHkiOiBGYWxzZSwgImJpdHMiOiBlWyJiaXRzIl0sICJzdGFydCI6IGVbInN0YXJ0Il0sICJlbmQiOiBlWyJlbmQiXSwNCiAgICAgICAgICAgICJzdG9yZWRfbGVuIjogZVsiZW5kIl0gLSBlWyJzdGFydCJdLCAiY29tcF9sZW4iOiBsZW4oY29tcCksICJkYXRhIjogb3V0LCAia2luZCI6IGtpbmR9DQoNCg0KZGVmIGFzY2lpX3N0cmluZ3MoZGF0YTogYnl0ZXMsIG1pbl9sZW46IGludCA9IDQpIC0+IGxpc3Rbc3RyXToNCiAgICBvdXQsIGN1ciA9IFtdLCBieXRlYXJyYXkoKQ0KICAgIGZvciBiIGluIGRhdGE6DQogICAgICAgIGlmIDMyIDw9IGIgPCAxMjc6DQogICAgICAgICAgICBjdXIuYXBwZW5kKGIpDQogICAgICAgIGVsc2U6DQogICAgICAgICAgICBpZiBsZW4oY3VyKSA+PSBtaW5fbGVuOg0KICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoY3VyLmRlY29kZSgpKQ0KICAgICAgICAgICAgY3VyID0gYnl0ZWFycmF5KCkNCiAgICBpZiBsZW4oY3VyKSA+PSBtaW5fbGVuOg0KICAgICAgICBvdXQuYXBwZW5kKGN1ci5kZWNvZGUoKSkNCiAgICByZXR1cm4gb3V0DQoNCg0KZGVmIF9wb3Bfb3B0KGFyZ3Y6IGxpc3Rbc3RyXSwgbmFtZTogc3RyKToNCiAgICAiIiLku44gYXJndiDkuK3lj5blh7ogYC0tbmFtZSB2YWx1ZWAgLyBgLS1uYW1lPXZhbHVlYO+8jOi/lOWbniAodmFsdWV8Tm9uZSwg5Ymp5L2ZIGFyZ3Yp44CCIiIiDQogICAgb3V0LCB2YWwsIGkgPSBbXSwgTm9uZSwgMA0KICAgIHdoaWxlIGkgPCBsZW4oYXJndik6DQogICAgICAgIGEgPSBhcmd2W2ldDQogICAgICAgIGlmIGEgPT0gbmFtZSBhbmQgaSArIDEgPCBsZW4oYXJndik6DQogICAgICAgICAgICB2YWwgPSBhcmd2W2kgKyAxXQ0KICAgICAgICAgICAgaSArPSAyDQogICAgICAgICAgICBjb250aW51ZQ0KICAgICAgICBpZiBhLnN0YXJ0c3dpdGgobmFtZSArICI9Iik6DQogICAgICAgICAgICB2YWwgPSBhLnNwbGl0KCI9IiwgMSlbMV0NCiAgICAgICAgICAgIGkgKz0gMQ0KICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgb3V0LmFwcGVuZChhKQ0KICAgICAgICBpICs9IDENCiAgICByZXR1cm4gdmFsLCBvdXQNCg0KDQpkZWYgY2xpKCk6DQogICAgIyDnlKjms5XvvJp3Y19nYXJjLnB5IDxsaXN0fGV4dHJhY3R8ZHVtcD4gPGdhcmNfcGF0aD4gWy4uLl0gWy0tY2NpIDxDQ0k+XSBbLS1pbnZlbnRvcnkgPGpzb24+XQ0KICAgIGFyZ3YgPSBzeXMuYXJndlsxOl0NCiAgICBjY2lfcGF0aCwgYXJndiA9IF9wb3Bfb3B0KGFyZ3YsICItLWNjaSIpDQogICAgaW52X3BhdGgsIGFyZ3YgPSBfcG9wX29wdChhcmd2LCAiLS1pbnZlbnRvcnkiKQ0KICAgIGlmIGxlbihhcmd2KSA8IDI6DQogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoIueUqOazlTogd2NfZ2FyYy5weSA8bGlzdHxleHRyYWN0fGR1bXA+IDxnYXJjX3BhdGg+IFsuLi5dIFstLWNjaSBDQ0not6/lvoRdIFstLWludmVudG9yeSBpbnZlbnRvcnkuanNvbl0iKQ0KICAgIGNtZCA9IGFyZ3ZbMF0NCiAgICBnYXJjX3BhdGggPSBhcmd2WzFdDQogICAgc3lzLmFyZ3YgPSBbc3lzLmFyZ3ZbMF1dICsgYXJndiAgIyDkvpvkuIvmlrkgc3lzLmFyZ3ZbM10vWzRdIOivu+WPlg0KICAgIGNjaSA9IENjaShjY2lfcGF0aCwgaW52X3BhdGgpDQogICAgYmxvYiA9IGNjaS5yZWFkKGdhcmNfcGF0aCkNCiAgICBnID0gcGFyc2VfZ2FyYyhibG9iKQ0KICAgIGlmIGNtZCA9PSAibGlzdCI6DQogICAgICAgIGxvID0gaW50KHN5cy5hcmd2WzNdKSBpZiBsZW4oc3lzLmFyZ3YpID4gMyBlbHNlIDANCiAgICAgICAgaGkgPSBpbnQoc3lzLmFyZ3ZbNF0pIGlmIGxlbihzeXMuYXJndikgPiA0IGVsc2UgZ1siY291bnQiXQ0KICAgICAgICBwcmludChqc29uLmR1bXBzKHtrOiBnW2tdIGZvciBrIGluICgiaGVhZGVyX3NpemUiLCAiYnl0ZV9vcmRlciIsICJ2ZXJzaW9uIiwgImRhdGFfb2Zmc2V0IiwgImZpbGVfc2l6ZSIsICJjb3VudCIsICJidGFmX2NvdW50Iil9KSkNCiAgICAgICAgbm9uZW1wdHkgPSAwDQogICAgICAgIGZvciBlIGluIGdbImVudHJpZXMiXToNCiAgICAgICAgICAgIGlmIGVbImxlbmd0aCJdOg0KICAgICAgICAgICAgICAgIG5vbmVtcHR5ICs9IDENCiAgICAgICAgcHJpbnQoZiJub25lbXB0eT17bm9uZW1wdHl9L3tnWydjb3VudCddfSIpDQogICAgICAgIGZvciBlIGluIGdbImVudHJpZXMiXVtsbzpoaV06DQogICAgICAgICAgICBpZiBub3QgZVsibGVuZ3RoIl06DQogICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgIHIgPSBnYXJjX2V4dHJhY3QoZywgZVsic2xvdCJdKQ0KICAgICAgICAgICAgZCA9IHJbImRhdGEiXQ0KICAgICAgICAgICAgcHJpbnQoZiJzbG90IHtlWydzbG90J106NWR9IHJhdz17clsnY29tcF9sZW4nXTo+OWR9IG91dD17bGVuKGQpOj45ZH0ga2luZD17clsna2luZCddfSBtYWdpYz17ZFs6MTZdLmhleCgpfSBuYW1lcz17YXNjaWlfc3RyaW5ncyhkWzo1MTJdLCA2KVs6NF19IikNCiAgICBlbGlmIGNtZCA9PSAiZXh0cmFjdCI6DQogICAgICAgIHNsb3QgPSBpbnQoc3lzLmFyZ3ZbM10pDQogICAgICAgIG91dHAgPSBQYXRoKHN5cy5hcmd2WzRdKQ0KICAgICAgICByID0gZ2FyY19leHRyYWN0KGcsIHNsb3QpDQogICAgICAgIG91dHAucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkNCiAgICAgICAgb3V0cC53cml0ZV9ieXRlcyhyWyJkYXRhIl0pDQogICAgICAgIHByaW50KGYic2xvdCB7c2xvdH0gLT4ge291dHB9ICh7bGVuKHJbJ2RhdGEnXSl9IEIsIGtpbmQ9e3JbJ2tpbmQnXX0pIikNCiAgICBlbGlmIGNtZCA9PSAiZHVtcCI6DQogICAgICAgIHNsb3QgPSBpbnQoc3lzLmFyZ3ZbM10pDQogICAgICAgIHIgPSBnYXJjX2V4dHJhY3QoZywgc2xvdCkNCiAgICAgICAgZCA9IHJbImRhdGEiXQ0KICAgICAgICBuID0gaW50KHN5cy5hcmd2WzRdKSBpZiBsZW4oc3lzLmFyZ3YpID4gNCBlbHNlIDUxMg0KICAgICAgICBwcmludChmInNsb3Qge3Nsb3R9IG91dD17bGVuKGQpfSBjb21wPXtyWydjb21wX2xlbiddfSBraW5kPXtyWydraW5kJ119IikNCiAgICAgICAgZm9yIG9mZiBpbiByYW5nZSgwLCBtaW4obiwgbGVuKGQpKSwgMTYpOg0KICAgICAgICAgICAgY2h1bmsgPSBkW29mZjpvZmYgKyAxNl0NCiAgICAgICAgICAgIHByaW50KGYie29mZjowOHh9ICB7Y2h1bmsuaGV4KCcgJyk6PDQ4fSAgeycnLmpvaW4oY2hyKGMpIGlmIDMyIDw9IGMgPCAxMjcgZWxzZSAnLicgZm9yIGMgaW4gY2h1bmspfSIpDQogICAgICAgIHByaW50KCJzdHJpbmdzOiIsIGFzY2lpX3N0cmluZ3MoZCwgNSlbOjgwXSkNCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIGNsaSgpDQo=
+"""World-Convert 研究脚本：直接读 CCI 的 GARC v6 / LZ11（不依赖 pyctr）。
+
+用法（CCI 路径：--cci 显式参数优先，其次环境变量 POKEWORLD_USUM_CCI；无硬编码，缺省报错）：
+  set POKEWORLD_USUM_CCI=<CCI 路径>   （或每条命令加 --cci <CCI 路径>）
+  uv run python tools/usum/wc_garc.py list <garc_path> [lo] [hi]   # 列出条目
+  uv run python tools/usum/wc_garc.py extract <garc_path> <slot> <out_file>
+  uv run python tools/usum/wc_garc.py dump <garc_path> <slot> [bytes]
+
+RomFS 文件清单（romfs_data_base + files[]）默认读仓库内
+docs/usum/evidence/usum-inventory.json（可用 --inventory 覆盖）；不依赖 %TEMP%。
+清单缺失时用 tools/usum/usum_probe.py <CCI> <inventory.json> 从 CCI 重新生成。
+
+实测 GARC v6（USUM a/0/8/6）：
+  header 0x24：CRAG | header_size=0x24 | byte_order=FEFF | version=0x0600 | ... |
+               data_offset@0x10 | file_size@0x14 | garc_size@0x18? | ... | OTAF@header_size
+  OTAF：magic,len,count,0xFFFF + count*u32(条目偏移)
+  BTAF：magic,len,count,? + count * 16 字节 [bits,start,end,length]
+        start/end 是数据区（data_offset 起）内的跨度，length 是其中压缩流长度
+  LZ11：首字节 0x11 + 3 字节解压长度；标志位 1=回溯块；3 种长度/位移编码。
+
+CCI 偏移来自 docs/usum/evidence/usum-inventory.json（RomFS 文件基址 0x64E420）。
+只读 ROM；输出只写调用者指定路径（临时目录 / 缓存），绝不写入仓库。
+"""
+from __future__ import annotations
+
+import json
+import os
+import struct
+import sys
+from pathlib import Path
+
+def _find_repo_root(start: Path) -> Path:
+    """向上找仓库根（含 docs/usum/evidence/usum-inventory.json）；兼容 python/tools/usum 与旧 tools/usum 布局。"""
+    for p in (start, *start.parents):
+        if (p / "docs" / "usum" / "evidence" / "usum-inventory.json").is_file():
+            return p
+    return start.parents[3] if len(start.parents) > 3 else start.parents[-1]
+
+
+ROOT = _find_repo_root(Path(__file__).resolve().parent)
+INVENTORY = ROOT / "docs" / "usum" / "evidence" / "usum-inventory.json"
+CCI_ENV = "POKEWORLD_USUM_CCI"
+
+
+def resolve_cci(explicit: str | Path | None = None) -> Path:
+    """定位 USUM CCI：显式参数（--cci / Cci(path)）> 环境变量 POKEWORLD_USUM_CCI。没有硬编码路径。"""
+    cand = explicit or os.environ.get(CCI_ENV)
+    if not cand:
+        raise SystemExit(
+            "未指定 USUM CCI。请用 --cci <路径> 或环境变量 POKEWORLD_USUM_CCI=<路径> 指定只读的 USUM CCI 文件。")
+    p = Path(cand).expanduser()
+    if not p.is_file():
+        raise SystemExit(f"USUM CCI 不存在：{p}（用 --cci 或环境变量 POKEWORLD_USUM_CCI 指定）")
+    return p
+
+
+def load_inventory(path: str | Path | None = None) -> dict:
+    """读取仓库内的 RomFS 文件清单（docs/usum/evidence/usum-inventory.json）。
+
+    不依赖 %TEMP% 或任何其它机器的残留文件。若清单缺失，用 usum_probe.py 从 CCI 重新生成
+    （见报错指引）。清单记录了 RomFS 文件基址与 747 个文件的 offset/size，是定位 GARC 的前提。
+    """
+    p = Path(path) if path else INVENTORY
+    if not p.is_file():
+        raise SystemExit(
+            f"缺少 RomFS 文件清单：{p}\n"
+            f"  · 它由 tools/usum/usum_probe.py 从合法持有的 CCI 生成（不依赖 %TEMP% 残留）：\n"
+            f"    uv run --with pyctr python tools/usum/usum_probe.py <CCI路径> \"{INVENTORY}\"\n"
+            f"  · 或用 --inventory <路径> 指定另一份 usum-inventory.json（需同结构：romfs_data_base + files[]）")
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def lz11_decompress(data: bytes) -> bytes:
+    """LZ11 解压（按社区 lz11.c 实现；3 种回溯编码）。"""
+    if len(data) < 4 or data[0] != 0x11:
+        raise ValueError("not LZ11 (first byte != 0x11)")
+    size = data[1] | (data[2] << 8) | (data[3] << 16)
+    out = bytearray()
+    p = 4
+    while len(out) < size:
+        flags = data[p]
+        p += 1
+        for i in range(8):
+            if len(out) >= size:
+                break
+            if (flags & (0x80 >> i)) == 0:
+                out.append(data[p])
+                p += 1
+                continue
+            b = data[p]
+            hi = b >> 4
+            if hi == 0:  # extended block
+                length = ((b << 4) | (data[p + 1] >> 4)) + 0x11
+                disp = (((data[p + 1] & 0x0F) << 8) | data[p + 2]) + 1
+                p += 3
+            elif hi == 1:  # extra extended block
+                length = (((b & 0x0F) << 12) | (data[p + 1] << 4) | (data[p + 2] >> 4)) + 0x111
+                disp = (((data[p + 2] & 0x0F) << 8) | data[p + 3]) + 1
+                p += 4
+            else:  # normal
+                length = hi + 1
+                disp = (((b & 0x0F) << 8) | data[p + 1]) + 1
+                p += 2
+            if disp > len(out) or disp <= 0:
+                raise ValueError(f"bad LZ11 disp {disp} at out {len(out)}")
+            for _ in range(length):
+                out.append(out[-disp])
+    return bytes(out[:size])
+
+
+class Cci:
+    def __init__(self, path: str | Path | None = None, inventory: str | Path | None = None):
+        self.path = resolve_cci(path)          # 显式参数 > POKEWORLD_USUM_CCI；绝不硬编码
+        inv = load_inventory(inventory)        # 仓库内清单；缺失时给出 usum_probe.py 指引
+        self.inv = inv
+        self.base = inv["romfs_data_base"]
+        self.files = {f["path"]: f for f in inv["files"]}
+        self._fp = None
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        self.close()
+
+    def open(self):
+        if self._fp is None:
+            self._fp = self.path.open("rb")
+        return self._fp
+
+    def read(self, romfs_path: str, offset: int = 0, size: int | None = None) -> bytes:
+        f = self.files.get(romfs_path)
+        if f is None:
+            raise KeyError(f"RomFS 文件 {romfs_path!r} 不在 inventory 中（共 {len(self.files)} 个文件）")
+        if size is None:
+            size = f["size"] - offset
+        fp = self.open()
+        fp.seek(self.base + f["offset"] + offset)
+        return fp.read(size)
+
+    def close(self):
+        if self._fp:
+            self._fp.close()
+            self._fp = None
+
+
+def parse_garc(data: bytes) -> dict:
+    if data[:4] != b"CRAG":
+        raise ValueError("not GARC")
+    header_size = struct.unpack_from("<I", data, 4)[0]
+    byte_order = struct.unpack_from("<H", data, 8)[0]
+    ver_word = struct.unpack_from("<H", data, 0x0A)[0]
+    data_off, file_size = struct.unpack_from("<II", data, 0x10)
+    otaf_pos = header_size
+    if data[otaf_pos:otaf_pos + 4] != b"OTAF":
+        raise ValueError("no OTAF at header_size")
+    otaf_len = struct.unpack_from("<I", data, otaf_pos + 4)[0]
+    count = struct.unpack_from("<H", data, otaf_pos + 8)[0]
+    btaf_pos = otaf_pos + otaf_len
+    if data[btaf_pos:btaf_pos + 4] != b"BTAF":
+        raise ValueError("no BTAF")
+    btaf_len, btaf_count = struct.unpack_from("<IH", data, btaf_pos + 4)
+    entries = []
+    for i in range(count):
+        bits, start, end, length = struct.unpack_from("<IIII", data, btaf_pos + 0x0C + i * 0x10)
+        entries.append({"slot": i, "bits": bits, "start": start, "end": end, "length": length})
+    return {
+        "header_size": header_size, "byte_order": hex(byte_order),
+        "version": f"{ver_word >> 8}.{ver_word & 0xFF}",
+        "data_offset": data_off, "file_size": file_size,
+        "count": count, "btaf_count": btaf_count, "entries": entries, "raw": data,
+    }
+
+
+def garc_extract(g: dict, slot: int) -> dict:
+    e = g["entries"][slot]
+    if e["length"] == 0:
+        return {"slot": slot, "empty": True, "bits": e["bits"], "data": b""}
+    raw = g["raw"]
+    start = g["data_offset"] + e["start"]
+    comp = raw[start:start + e["length"]]
+    kind = "stored"
+    if comp[:1] == b"\x11":
+        out = lz11_decompress(comp)
+        kind = "lz11"
+    elif comp[:1] == b"\x10":
+        raise ValueError("LZ10 not handled here")
+    else:
+        out = comp
+    return {"slot": slot, "empty": False, "bits": e["bits"], "start": e["start"], "end": e["end"],
+            "stored_len": e["end"] - e["start"], "comp_len": len(comp), "data": out, "kind": kind}
+
+
+def ascii_strings(data: bytes, min_len: int = 4) -> list[str]:
+    out, cur = [], bytearray()
+    for b in data:
+        if 32 <= b < 127:
+            cur.append(b)
+        else:
+            if len(cur) >= min_len:
+                out.append(cur.decode())
+            cur = bytearray()
+    if len(cur) >= min_len:
+        out.append(cur.decode())
+    return out
+
+
+def _pop_opt(argv: list[str], name: str):
+    """从 argv 中取出 `--name value` / `--name=value`，返回 (value|None, 剩余 argv)。"""
+    out, val, i = [], None, 0
+    while i < len(argv):
+        a = argv[i]
+        if a == name and i + 1 < len(argv):
+            val = argv[i + 1]
+            i += 2
+            continue
+        if a.startswith(name + "="):
+            val = a.split("=", 1)[1]
+            i += 1
+            continue
+        out.append(a)
+        i += 1
+    return val, out
+
+
+def cli():
+    # 用法：wc_garc.py <list|extract|dump> <garc_path> [...] [--cci <CCI>] [--inventory <json>]
+    argv = sys.argv[1:]
+    cci_path, argv = _pop_opt(argv, "--cci")
+    inv_path, argv = _pop_opt(argv, "--inventory")
+    if len(argv) < 2:
+        raise SystemExit("用法: wc_garc.py <list|extract|dump> <garc_path> [...] [--cci CCI路径] [--inventory inventory.json]")
+    cmd = argv[0]
+    garc_path = argv[1]
+    sys.argv = [sys.argv[0]] + argv  # 供下方 sys.argv[3]/[4] 读取
+    cci = Cci(cci_path, inv_path)
+    blob = cci.read(garc_path)
+    g = parse_garc(blob)
+    if cmd == "list":
+        lo = int(sys.argv[3]) if len(sys.argv) > 3 else 0
+        hi = int(sys.argv[4]) if len(sys.argv) > 4 else g["count"]
+        print(json.dumps({k: g[k] for k in ("header_size", "byte_order", "version", "data_offset", "file_size", "count", "btaf_count")}))
+        nonempty = 0
+        for e in g["entries"]:
+            if e["length"]:
+                nonempty += 1
+        print(f"nonempty={nonempty}/{g['count']}")
+        for e in g["entries"][lo:hi]:
+            if not e["length"]:
+                continue
+            r = garc_extract(g, e["slot"])
+            d = r["data"]
+            print(f"slot {e['slot']:5d} raw={r['comp_len']:>9d} out={len(d):>9d} kind={r['kind']} magic={d[:16].hex()} names={ascii_strings(d[:512], 6)[:4]}")
+    elif cmd == "extract":
+        slot = int(sys.argv[3])
+        outp = Path(sys.argv[4])
+        r = garc_extract(g, slot)
+        outp.parent.mkdir(parents=True, exist_ok=True)
+        outp.write_bytes(r["data"])
+        print(f"slot {slot} -> {outp} ({len(r['data'])} B, kind={r['kind']})")
+    elif cmd == "dump":
+        slot = int(sys.argv[3])
+        r = garc_extract(g, slot)
+        d = r["data"]
+        n = int(sys.argv[4]) if len(sys.argv) > 4 else 512
+        print(f"slot {slot} out={len(d)} comp={r['comp_len']} kind={r['kind']}")
+        for off in range(0, min(n, len(d)), 16):
+            chunk = d[off:off + 16]
+            print(f"{off:08x}  {chunk.hex(' '):<48}  {''.join(chr(c) if 32 <= c < 127 else '.' for c in chunk)}")
+        print("strings:", ascii_strings(d, 5)[:80])
+
+
+if __name__ == "__main__":
+    cli()

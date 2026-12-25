@@ -1,1 +1,21 @@
-IyBzY2VuZXMvdXN1bSDigJQgVVNVTSDmtYvor5XlhaXlj6PkuI7mraPlvI/lhaXlj6PvvIhHMe+8jENsaWVudC1Xb3JsZCDkuLvlhpnvvIkNCg0KRzEg5Lqk5LuY77yaDQoNCi0gYHVzdW1fdGVzdC50c2NuYO+8mjIuNUQg5rWL6K+V5YWl5Y+j77yI5Zu65a6a5L+v6KeG6ZWc5aS044CB6IO25ZuK5Y2g5L2N546p5a6244CB5Z2h5bqmL+WPsOmYtuOAgeawtOWfn+mYu+aMoeOAgTEgTlBDIOWNoOS9jeOAgTEg6Kem5Y+R54K5L+WNoOS9jeWvueivneOAgeWPjOWbvumihOWKoOi9vS/nn63ovazlnLrvvInjgIINCi0g5Y+v5byV55SoIGB1c2VyOi8vdXN1bS9tYXBzLzxtYXBJZD4vc2NlbmUuZ2x0ZnxnbGJgIOeahOa1i+ivleWcsOWbvu+8m+WQjOaXtuaPkOS+m+WGhee9ruWNoOS9jeWcsOWbvu+8jOS9v+aXoCBDQ0kg55qE546v5aKD5Lmf6IO95ZCv5Yqo5bm26LeR5YaS54Of5rWL6K+V44CCDQoNCui/kOihjO+8iOmAmui/hyBHb2RvdCDlt6XlhbfvvIzpnZ4gc2hlbGzvvInvvJoNCg0KLSBgZ29kb3RfcnVuX2hlYWRsZXNzKHByb2plY3RfcGF0aD0iRDpcXENvZGVcXHBva2V3b3JsZCIsIHNjZW5lPSJzY2VuZXMvdXN1bS91c3VtX3Rlc3QudHNjbiIsIHF1aXRfYWZ0ZXI9Li4uKWANCi0gYGdvZG90X3J1bl9wcm9qZWN0KHByb2plY3RfcGF0aD0iRDpcXENvZGVcXHBva2V3b3JsZCIsIHNjZW5lPSJzY2VuZXMvdXN1bS91c3VtX3Rlc3QudHNjbiIpYA0KDQrkuLvlnLrmma8gYHNjZW5lcy9tYWluLnRzY25gIOS/neaMgeS4uiBsZWdhY3kg5pyq55m96ZWH77yMRzEg5LiN5pS55Yqo77yI5YiH5o2i5Li75Zy65pmv55SxIExlYWQg5Zyo6Zi25q616K+E5a6h5ZCO5Yaz5a6a77yJ44CCDQoNCiMjIOWcuuaZr+e7hOijheivtOaYju+8iENsaWVudC1Xb3JsZO+8iQ0KDQotIGB1c3VtX3Rlc3QudHNjbmAg5Y+q5pyJ5LiA5Liq5qC56IqC54K577yIYFVzdW1UZXN0V29ybGRg77yM5oyCIGByZXM6Ly9zY3JpcHRzL3VzdW0vdXN1bV93b3JsZC5nZGDvvInvvIznm7jmnLov546p5a62L+WcsOWbvi9OUEMvVUkg5YWo6YOo55SxIGB1c3VtX3dvcmxkLmdkYCDnmoQgYF9yZWFkeSgpYCDnqIvluo/ljJbmnoTlu7rjgIINCi0g5a+85Ye65bGe5oCn77yI5Y+v5Zyo57yW6L6R5Zmo5oiW5a6e5L6L5LiK6KaG55uW77yJ77yaYHN0YXJ0X21hcF9pZGDvvIjnqbogPSDoh6rliqjlj5HnjrDvvJrmnIkgYHVzZXI6Ly91c3VtL21hbmlmZXN0Lmpzb25gIOS4lOe8k+WtmOWtmOWcqOWImeeUqOWFtuS4u+WcsOWbvu+8jOWQpuWImSBgcGxhY2Vob2xkZXJfYWDvvInjgIFgY29udHJvbF9tb2RlYO+8iGBwaHlzaWNzYCDpu5jorqQgLyBgdGVzdF9zdGVwYO+8ieOAgWBhdXRvX3RyaWdnZXJfZW5hYmxlZGDjgIFgYXV0b19pbnRlcmFjdF9lbmFibGVkYOOAgg0KLSDljaDkvY3lnLDlm77vvJpgcGxhY2Vob2xkZXJfYWDvvIjotbflp4vplYfvvJrlnaHpgZMr5bmz5Y+w44CBMC4yNSBtIOWPsOmYtuOAgeW7uuetkSBBL0LjgIHmsLTln5/jgIHov57mjqXngrkgKDEyLjUsMCwwKSDpgJogQuOAgU5QQyDpmL/mmI7jgIHop6blj5HngrnvvInkuI4gYHBsYWNlaG9sZGVyX2Jg77yI5Lic5bK46ZWH77ya5bu6562R44CB5rC05Z+f44CB6L+e5o6l54K5ICgtMTIuNSwwLDApIOmAmiBB44CBTlBDIOWwj+Wkj+OAgeinpuWPkeeCue+8ieOAgg0KLSDnvJPlrZjlnLDlm77lpZHnuqbvvIhgbWV0YS5qc29uYCAvIGBjb2xsaXNpb24uanNvbmAgLyBgd2Fsa2FibGUuanNvbmAg5a2X5q615LiO5Yir5ZCN77yJ44CB5rWL6K+V6ZKp5a2Q44CB6L2s5Zy65LiO55u45py65bi46YeP6KeBIGBkb2NzL3VzdW0vcWEvZzEtY2xpZW50LXdvcmxkLm1kYOOAgg0KLSDlhpLng5/vvJpgdGVzdHMvdXN1bS91c3VtX3dvcmxkX3Ntb2tlLnRzY25g44CBYHRlc3RzL3VzdW0vdXN1bV90cmFuc2l0aW9uX3Ntb2tlLnRzY25g44CCDQo=
+# scenes/usum — USUM 测试入口与正式入口（G1，Client-World 主写）
+
+G1 交付：
+
+- `usum_test.tscn`：2.5D 测试入口（固定俯视镜头、胶囊占位玩家、坡度/台阶、水域阻挡、1 NPC 占位、1 触发点/占位对话、双图预加载/短转场）。
+- 可引用 `user://usum/maps/<mapId>/scene.gltf|glb` 的测试地图；同时提供内置占位地图，使无 CCI 的环境也能启动并跑冒烟测试。
+
+运行（通过 Godot 工具，非 shell）：
+
+- `godot_run_headless(project_path="D:\\Code\\pokeworld", scene="scenes/usum/usum_test.tscn", quit_after=...)`
+- `godot_run_project(project_path="D:\\Code\\pokeworld", scene="scenes/usum/usum_test.tscn")`
+
+主场景 `scenes/main.tscn` 保持为 legacy 未白镇，G1 不改动（切换主场景由 Lead 在阶段评审后决定）。
+
+## 场景组装说明（Client-World）
+
+- `usum_test.tscn` 只有一个根节点（`UsumTestWorld`，挂 `res://scripts/usum/usum_world.gd`），相机/玩家/地图/NPC/UI 全部由 `usum_world.gd` 的 `_ready()` 程序化构建。
+- 导出属性（可在编辑器或实例上覆盖）：`start_map_id`（空 = 自动发现：有 `user://usum/manifest.json` 且缓存存在则用其主地图，否则 `placeholder_a`）、`control_mode`（`physics` 默认 / `test_step`）、`auto_trigger_enabled`、`auto_interact_enabled`。
+- 占位地图：`placeholder_a`（起始镇：坡道+平台、0.25 m 台阶、建筑 A/B、水域、连接点 (12.5,0,0) 通 B、NPC 阿明、触发点）与 `placeholder_b`（东岸镇：建筑、水域、连接点 (-12.5,0,0) 通 A、NPC 小夏、触发点）。
+- 缓存地图契约（`meta.json` / `collision.json` / `walkable.json` 字段与别名）、测试钩子、转场与相机常量见 `docs/usum/qa/g1-client-world.md`。
+- 冒烟：`tests/usum/usum_world_smoke.tscn`、`tests/usum/usum_transition_smoke.tscn`。

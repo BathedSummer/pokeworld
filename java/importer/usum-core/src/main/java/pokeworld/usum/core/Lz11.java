@@ -1,1 +1,150 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKioNCiAqIExaMTHvvIhOaW50ZW5kbyAzRFMvR0JBIOezuyBMWiDlj5jkvZPvvInop6PljovjgIINCiAqDQogKiA8cD7moLzlvI/vvIjlt7Llr7nnnJ/lrp4gVVNVTSBDQ0kg5pWw5o2u6aqM6K+B77yJ77yaDQogKiA8cHJlPg0KICogICA0IOWtl+iKguWktO+8mjB4MTEgKyAyNCDkvY3lsI/nq6/op6PljovlkI7plb/luqbvvIgwIOihqOekuuepuu+8iQ0KICogICDpmo/lkI7mmK/oi6XlubLnu4TvvJoxIOWtl+iKgiBmbGFn77yI5LuO5pyA6auY5L2NIGJpdDcg6LW36YCQ5L2N5aSE55CG77yJ77yMDQogKiAgICAgYml0PTDvvJrlrZfpnaLph4/vvIzor7sgMSDlrZfoioLljp/moLfovpPlh7oNCiAqICAgICBiaXQ9Me+8muWOi+e8qeWdl++8jOivu+aOp+WItuWtl+iKgiBiMO+8jOaMiSBiMCDpq5ggNCDkvY3liIbkuInnp43liIbmlK/vvJoNCiAqICAgICAgIGIwJmd0OyZndDs0ID09IDDvvJrlho3or7sgYjEsYjLvvJtsZW4gPSAoKChiMCZhbXA7MHhGKSZsdDsmbHQ7NCl8KGIxJmd0OyZndDs0KSkgKyAweDEx77ybZGlzcCA9ICgoKGIxJmFtcDsweEYpJmx0OyZsdDs4KXxiMikgKyAxDQogKiAgICAgICBiMCZndDsmZ3Q7NCA9PSAx77ya5YaN6K+7IGIxLGIyLGIz77ybbGVuID0gKCgoYjAmYW1wOzB4RikmbHQ7Jmx0OzEyKXwoYjEmbHQ7Jmx0OzQpfChiMiZndDsmZ3Q7NCkpICsgMHgxMTHvvJtkaXNwID0gKCgoYjImYW1wOzB4RikmbHQ7Jmx0OzgpfGIzKSArIDENCiAqICAgICAgIOWFtuS7lu+8miAgICAgIOWGjeivuyBiMe+8m2xlbiA9IChiMCZndDsmZ3Q7NCkgKyAx77ybZGlzcCA9ICgoKGIwJmFtcDsweEYpJmx0OyZsdDs4KXxiMSkgKyAxDQogKiAgICAg5LuO6L6T5Ye657yT5Yay5Yy65ZCR5YmNIGRpc3Ag5a2X6IqC5aSN5Yi2IGxlbiDlrZfoioLvvIjlhYHorrjph43lj6DvvIzpgJDlrZfoioLlpI3liLbvvInjgIINCiAqIDwvcHJlPg0KICog6Kej5Y6L5Yiw5aOw5piO55qE6L6T5Ye66ZW/5bqm5Y2z5YGc5q2i77yb5rWB5bC+5YWB6K645pyJ5aGr5YWF5a2X6IqC77yIR0FSQyDnmoQgZW5kIOS4uuWvuem9kOWhq+WFhe+8ieOAgg0KICovDQpwdWJsaWMgZmluYWwgY2xhc3MgTHoxMSB7DQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFHSUMgPSAweDExOw0KICAgIC8qKiAyNCDkvY3plb/luqblrZfmrrXnmoTmnIDlpKflgLwgPSAxNiBNaUIgLSAx44CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFYX0RFQ09NUFJFU1NFRF9TSVpFID0gMHhGRkZGRkY7DQoNCiAgICBwcml2YXRlIEx6MTEoKSB7DQogICAgfQ0KDQogICAgLyoqIOino+eggee7k+aenO+8mmRhdGEg5Li66Kej5Y6L5ZCO55qE5pWw5o2u77yMY29uc3VtZWQg5Li65LuO6L6T5YWl6LW354K55a6e6ZmF5raI6ICX55qE5a2X6IqC5pWw44CCICovDQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjbGFzcyBSZXN1bHQgew0KICAgICAgICBwdWJsaWMgZmluYWwgYnl0ZVtdIGRhdGE7DQogICAgICAgIHB1YmxpYyBmaW5hbCBpbnQgY29uc3VtZWQ7DQoNCiAgICAgICAgUmVzdWx0KGJ5dGVbXSBkYXRhLCBpbnQgY29uc3VtZWQpIHsNCiAgICAgICAgICAgIHRoaXMuZGF0YSA9IGRhdGE7DQogICAgICAgICAgICB0aGlzLmNvbnN1bWVkID0gY29uc3VtZWQ7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKiog6Kej5Y6L5pW05Liq5pWw57uE77yI5LuO5LiL5qCHIDAg5byA5aeL77yJ44CCICovDQogICAgcHVibGljIHN0YXRpYyBieXRlW10gZGVjb21wcmVzcyhieXRlW10gc3JjKSB7DQogICAgICAgIGlmIChzcmMgPT0gbnVsbCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEx6MTFFeGNlcHRpb24oIkxaMTEg6L6T5YWl5Li6IG51bGwiKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZGVjb2RlKHNyYywgMCwgc3JjLmxlbmd0aCkuZGF0YTsNCiAgICB9DQoNCiAgICAvKiog6Kej5Y6LIHNyY1tvZmYuLm9mZitsZW4p44CCICovDQogICAgcHVibGljIHN0YXRpYyBieXRlW10gZGVjb21wcmVzcyhieXRlW10gc3JjLCBpbnQgb2ZmLCBpbnQgbGVuKSB7DQogICAgICAgIHJldHVybiBkZWNvZGUoc3JjLCBvZmYsIGxlbikuZGF0YTsNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDoi6Ugc3JjIOS7jiBvZmYg6LW35pivIExaMTEg5Y6L57yp5rWB55qE5byA5aS05YiZ6L+U5ZueIHRydWXvvJrpppblrZfoioLkuLrprZTmlbAgMHgxMSDkuJToh7PlsJHmnIkgNCDlrZfoioLlpLTvvJsNCiAgICAgKiDotornlYzmiJbmlbDmja7kuI3otrMgNCDlrZfoioLml7bov5Tlm54gZmFsc2XvvIgzIOWtl+iKgueahCAweDExIOW8gOWktOaVsOaNruaMieWOn+agt+WkhOeQhu+8jOS4jeW9k+S9nCBMWjEx77yJ44CCDQogICAgICovDQogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGxvb2tzQ29tcHJlc3NlZChieXRlW10gc3JjLCBpbnQgb2ZmKSB7DQogICAgICAgIHJldHVybiBzcmMgIT0gbnVsbCAmJiBvZmYgPj0gMCAmJiBvZmYgPD0gc3JjLmxlbmd0aCAtIDQgJiYgKHNyY1tvZmZdICYgMHhGRikgPT0gTUFHSUM7DQogICAgfQ0KDQogICAgLyoqIOS7jiBzcmNbb2ZmLi5vZmYrbGVuKSDop6PljovvvJvov5Tlm57op6PnoIHmlbDmja7kuI7mtojogJflrZfoioLmlbDjgILpnZ7ms5XovpPlhaXmipsge0BsaW5rIEx6MTFFeGNlcHRpb25944CCICovDQogICAgcHVibGljIHN0YXRpYyBSZXN1bHQgZGVjb2RlKGJ5dGVbXSBzcmMsIGludCBvZmYsIGludCBsZW4pIHsNCiAgICAgICAgaWYgKHNyYyA9PSBudWxsKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgTHoxMUV4Y2VwdGlvbigiTFoxMSDovpPlhaXkuLogbnVsbCIpOw0KICAgICAgICB9DQogICAgICAgIGlmIChvZmYgPCAwIHx8IGxlbiA8IDAgfHwgb2ZmID4gc3JjLmxlbmd0aCAtIGxlbikgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEx6MTFFeGNlcHRpb24oIkxaMTEg6L6T5YWl6IyD5Zu05peg5pWI77yab2ZmPSIgKyBvZmYgKyAiIGxlbj0iICsgbGVuICsgIiDmlbDnu4Tplb/luqY9IiArIHNyYy5sZW5ndGgpOw0KICAgICAgICB9DQogICAgICAgIGlmIChsZW4gPCA0KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgTHoxMUV4Y2VwdGlvbigiTFoxMSDmlbDmja7ov4fnn63vvJroh7PlsJHpnIDopoEgNCDlrZfoioLlpLTvvIzlrp7pmYXlj6rmnIkgIiArIGxlbiArICIg5a2X6IqCIik7DQogICAgICAgIH0NCiAgICAgICAgaW50IG1hZ2ljID0gc3JjW29mZl0gJiAweEZGOw0KICAgICAgICBpZiAobWFnaWMgIT0gTUFHSUMpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBMejExRXhjZXB0aW9uKFN0cmluZy5mb3JtYXQoIuS4jeaYryBMWjExIOWOi+e8qea1ge+8mummluWtl+iKguW6lOS4uiAweDEx77yM5a6e6ZmF5Li6IDB4JTAyWCIsIG1hZ2ljKSk7DQogICAgICAgIH0NCiAgICAgICAgaW50IHNpemUgPSAoc3JjW29mZiArIDFdICYgMHhGRikgfCAoKHNyY1tvZmYgKyAyXSAmIDB4RkYpIDw8IDgpIHwgKChzcmNbb2ZmICsgM10gJiAweEZGKSA8PCAxNik7DQogICAgICAgIGludCBpbiA9IG9mZiArIDQ7DQogICAgICAgIGludCBlbmQgPSBvZmYgKyBsZW47DQogICAgICAgIGJ5dGVbXSBvdXQgPSBuZXcgYnl0ZVtzaXplXTsNCiAgICAgICAgaW50IG9wID0gMDsNCg0KICAgICAgICB3aGlsZSAob3AgPCBzaXplKSB7DQogICAgICAgICAgICBpZiAoaW4gPj0gZW5kKSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEx6MTFFeGNlcHRpb24oIkxaMTEg5pWw5o2u6KKr5oiq5pat77ya5bey6Kej5Y6LICIgKyBvcCArICIgLyAiICsgc2l6ZSArICIg5a2X6IqC5pe26L6T5YWl6ICX5bC9Iik7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpbnQgZmxhZ3MgPSBzcmNbaW4rK10gJiAweEZGOw0KICAgICAgICAgICAgZm9yIChpbnQgYml0ID0gNzsgYml0ID49IDAgJiYgb3AgPCBzaXplOyBiaXQtLSkgew0KICAgICAgICAgICAgICAgIGlmICgoZmxhZ3MgJiAoMSA8PCBiaXQpKSA9PSAwKSB7DQogICAgICAgICAgICAgICAgICAgIC8vIOWtl+mdoumHjw0KICAgICAgICAgICAgICAgICAgICBpZiAoaW4gPj0gZW5kKSB7DQogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgTHoxMUV4Y2VwdGlvbigiTFoxMSDlrZfpnaLph4/ooqvmiKrmlq3vvJrlt7Lop6PljosgIiArIG9wICsgIiAvICIgKyBzaXplICsgIiDlrZfoioIiKTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBvdXRbb3ArK10gPSBzcmNbaW4rK107DQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgLy8g5Y6L57yp5Z2XDQogICAgICAgICAgICAgICAgICAgIGlmIChpbiA+PSBlbmQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBMejExRXhjZXB0aW9uKCJMWjExIOWOi+e8qeWdl+iiq+aIquaWre+8iOe8uuWwkeaOp+WItuWtl+iKgu+8ie+8muW3suino+WOiyAiICsgb3AgKyAiIC8gIiArIHNpemUgKyAiIOWtl+iKgiIpOw0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIGludCBiMCA9IHNyY1tpbisrXSAmIDB4RkY7DQogICAgICAgICAgICAgICAgICAgIGludCBsZW5ndGg7DQogICAgICAgICAgICAgICAgICAgIGludCBkaXNwOw0KICAgICAgICAgICAgICAgICAgICBpbnQgdG9wID0gYjAgPj4gNDsNCiAgICAgICAgICAgICAgICAgICAgaWYgKHRvcCA9PSAwKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZW5kIC0gaW4gPCAyKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IEx6MTFFeGNlcHRpb24oIkxaMTEg5Y6L57yp5Z2X77yI5YiG5pSvIDHvvInooqvmiKrmlq3vvJrpnIDopoEgMiDkuKrlkI7nu63lrZfoioLvvIzliankvZkgIiArIChlbmQgLSBpbikgKyAiIOWtl+iKgiIpOw0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgaW50IGIxID0gc3JjW2luKytdICYgMHhGRjsNCiAgICAgICAgICAgICAgICAgICAgICAgIGludCBiMiA9IHNyY1tpbisrXSAmIDB4RkY7DQogICAgICAgICAgICAgICAgICAgICAgICBsZW5ndGggPSAoKChiMCAmIDB4MEYpIDw8IDQpIHwgKGIxID4+IDQpKSArIDB4MTE7DQogICAgICAgICAgICAgICAgICAgICAgICBkaXNwID0gKCgoYjEgJiAweDBGKSA8PCA4KSB8IGIyKSArIDE7DQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAodG9wID09IDEpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChlbmQgLSBpbiA8IDMpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgTHoxMUV4Y2VwdGlvbigiTFoxMSDljovnvKnlnZfvvIjliIbmlK8gMu+8ieiiq+aIquaWre+8mumcgOimgSAzIOS4quWQjue7reWtl+iKgu+8jOWJqeS9mSAiICsgKGVuZCAtIGluKSArICIg5a2X6IqCIik7DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICBpbnQgYjEgPSBzcmNbaW4rK10gJiAweEZGOw0KICAgICAgICAgICAgICAgICAgICAgICAgaW50IGIyID0gc3JjW2luKytdICYgMHhGRjsNCiAgICAgICAgICAgICAgICAgICAgICAgIGludCBiMyA9IHNyY1tpbisrXSAmIDB4RkY7DQogICAgICAgICAgICAgICAgICAgICAgICBsZW5ndGggPSAoKChiMCAmIDB4MEYpIDw8IDEyKSB8IChiMSA8PCA0KSB8IChiMiA+PiA0KSkgKyAweDExMTsNCiAgICAgICAgICAgICAgICAgICAgICAgIGRpc3AgPSAoKChiMiAmIDB4MEYpIDw8IDgpIHwgYjMpICsgMTsNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbiA+PSBlbmQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgTHoxMUV4Y2VwdGlvbigiTFoxMSDljovnvKnlnZfvvIjliIbmlK8gM++8ieiiq+aIquaWre+8mumcgOimgSAxIOS4quWQjue7reWtl+iKgiIpOw0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgaW50IGIxID0gc3JjW2luKytdICYgMHhGRjsNCiAgICAgICAgICAgICAgICAgICAgICAgIGxlbmd0aCA9IHRvcCArIDE7DQogICAgICAgICAgICAgICAgICAgICAgICBkaXNwID0gKCgoYjAgJiAweDBGKSA8PCA4KSB8IGIxKSArIDE7DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgaWYgKGRpc3AgPiBvcCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IEx6MTFFeGNlcHRpb24oIkxaMTEg5Zue5rqv5L2N56e76LaK55WM77ya5L2N56e7ICIgKyBkaXNwICsgIiDotoXov4flt7Lop6PljovnmoQgIiArIG9wICsgIiDlrZfoioLvvIjovpPlh7rkvY3nva4gIiArIG9wICsgIu+8iSIpOw0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIC8vIOWuuemUme+8muiLpee8lueggeWZqOe7meWHuueahOWkjeWItumVv+W6pui2heWHuuWjsOaYjui+k+WHuu+8jOaMieWJqeS9memVv+W6puaIquaWreOAgg0KICAgICAgICAgICAgICAgICAgICBpbnQgbiA9IE1hdGgubWluKGxlbmd0aCwgc2l6ZSAtIG9wKTsNCiAgICAgICAgICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBuOyBpKyspIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIG91dFtvcF0gPSBvdXRbb3AgLSBkaXNwXTsNCiAgICAgICAgICAgICAgICAgICAgICAgIG9wKys7DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG5ldyBSZXN1bHQob3V0LCBpbiAtIG9mZik7DQogICAgfQ0KDQogICAgLyoqDQogICAgICog6K+75Y+W5Y6L57yp5rWB5aOw5piO55qE6Kej5Y6L6ZW/5bqm77yI5LiN5qCh6aqM5a6M5pW05rWB77yJ44CC6Iul5pWw5o2u5LiN5pivIExaMTEg5oiW5LiN6LazIDQg5a2X6IqC6L+U5ZueIC0x44CCDQogICAgICovDQogICAgcHVibGljIHN0YXRpYyBpbnQgZGVjbGFyZWRTaXplKGJ5dGVbXSBzcmMsIGludCBvZmYpIHsNCiAgICAgICAgaWYgKHNyYyA9PSBudWxsIHx8IG9mZiA8IDAgfHwgb2ZmICsgNCA+IHNyYy5sZW5ndGggfHwgKHNyY1tvZmZdICYgMHhGRikgIT0gTUFHSUMpIHsNCiAgICAgICAgICAgIHJldHVybiAtMTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gKHNyY1tvZmYgKyAxXSAmIDB4RkYpIHwgKChzcmNbb2ZmICsgMl0gJiAweEZGKSA8PCA4KSB8ICgoc3JjW29mZiArIDNdICYgMHhGRikgPDwgMTYpOw0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+/**
+ * LZ11（Nintendo 3DS/GBA 系 LZ 变体）解压。
+ *
+ * <p>格式（已对真实 USUM CCI 数据验证）：
+ * <pre>
+ *   4 字节头：0x11 + 24 位小端解压后长度（0 表示空）
+ *   随后是若干组：1 字节 flag（从最高位 bit7 起逐位处理），
+ *     bit=0：字面量，读 1 字节原样输出
+ *     bit=1：压缩块，读控制字节 b0，按 b0 高 4 位分三种分支：
+ *       b0&gt;&gt;4 == 0：再读 b1,b2；len = (((b0&amp;0xF)&lt;&lt;4)|(b1&gt;&gt;4)) + 0x11；disp = (((b1&amp;0xF)&lt;&lt;8)|b2) + 1
+ *       b0&gt;&gt;4 == 1：再读 b1,b2,b3；len = (((b0&amp;0xF)&lt;&lt;12)|(b1&lt;&lt;4)|(b2&gt;&gt;4)) + 0x111；disp = (((b2&amp;0xF)&lt;&lt;8)|b3) + 1
+ *       其他：      再读 b1；len = (b0&gt;&gt;4) + 1；disp = (((b0&amp;0xF)&lt;&lt;8)|b1) + 1
+ *     从输出缓冲区向前 disp 字节复制 len 字节（允许重叠，逐字节复制）。
+ * </pre>
+ * 解压到声明的输出长度即停止；流尾允许有填充字节（GARC 的 end 为对齐填充）。
+ */
+public final class Lz11 {
+    public static final int MAGIC = 0x11;
+    /** 24 位长度字段的最大值 = 16 MiB - 1。 */
+    public static final int MAX_DECOMPRESSED_SIZE = 0xFFFFFF;
+
+    private Lz11() {
+    }
+
+    /** 解码结果：data 为解压后的数据，consumed 为从输入起点实际消耗的字节数。 */
+    public static final class Result {
+        public final byte[] data;
+        public final int consumed;
+
+        Result(byte[] data, int consumed) {
+            this.data = data;
+            this.consumed = consumed;
+        }
+    }
+
+    /** 解压整个数组（从下标 0 开始）。 */
+    public static byte[] decompress(byte[] src) {
+        if (src == null) {
+            throw new Lz11Exception("LZ11 输入为 null");
+        }
+        return decode(src, 0, src.length).data;
+    }
+
+    /** 解压 src[off..off+len)。 */
+    public static byte[] decompress(byte[] src, int off, int len) {
+        return decode(src, off, len).data;
+    }
+
+    /**
+     * 若 src 从 off 起是 LZ11 压缩流的开头则返回 true：首字节为魔数 0x11 且至少有 4 字节头；
+     * 越界或数据不足 4 字节时返回 false（3 字节的 0x11 开头数据按原样处理，不当作 LZ11）。
+     */
+    public static boolean looksCompressed(byte[] src, int off) {
+        return src != null && off >= 0 && off <= src.length - 4 && (src[off] & 0xFF) == MAGIC;
+    }
+
+    /** 从 src[off..off+len) 解压；返回解码数据与消耗字节数。非法输入抛 {@link Lz11Exception}。 */
+    public static Result decode(byte[] src, int off, int len) {
+        if (src == null) {
+            throw new Lz11Exception("LZ11 输入为 null");
+        }
+        if (off < 0 || len < 0 || off > src.length - len) {
+            throw new Lz11Exception("LZ11 输入范围无效：off=" + off + " len=" + len + " 数组长度=" + src.length);
+        }
+        if (len < 4) {
+            throw new Lz11Exception("LZ11 数据过短：至少需要 4 字节头，实际只有 " + len + " 字节");
+        }
+        int magic = src[off] & 0xFF;
+        if (magic != MAGIC) {
+            throw new Lz11Exception(String.format("不是 LZ11 压缩流：首字节应为 0x11，实际为 0x%02X", magic));
+        }
+        int size = (src[off + 1] & 0xFF) | ((src[off + 2] & 0xFF) << 8) | ((src[off + 3] & 0xFF) << 16);
+        int in = off + 4;
+        int end = off + len;
+        byte[] out = new byte[size];
+        int op = 0;
+
+        while (op < size) {
+            if (in >= end) {
+                throw new Lz11Exception("LZ11 数据被截断：已解压 " + op + " / " + size + " 字节时输入耗尽");
+            }
+            int flags = src[in++] & 0xFF;
+            for (int bit = 7; bit >= 0 && op < size; bit--) {
+                if ((flags & (1 << bit)) == 0) {
+                    // 字面量
+                    if (in >= end) {
+                        throw new Lz11Exception("LZ11 字面量被截断：已解压 " + op + " / " + size + " 字节");
+                    }
+                    out[op++] = src[in++];
+                } else {
+                    // 压缩块
+                    if (in >= end) {
+                        throw new Lz11Exception("LZ11 压缩块被截断（缺少控制字节）：已解压 " + op + " / " + size + " 字节");
+                    }
+                    int b0 = src[in++] & 0xFF;
+                    int length;
+                    int disp;
+                    int top = b0 >> 4;
+                    if (top == 0) {
+                        if (end - in < 2) {
+                            throw new Lz11Exception("LZ11 压缩块（分支 1）被截断：需要 2 个后续字节，剩余 " + (end - in) + " 字节");
+                        }
+                        int b1 = src[in++] & 0xFF;
+                        int b2 = src[in++] & 0xFF;
+                        length = (((b0 & 0x0F) << 4) | (b1 >> 4)) + 0x11;
+                        disp = (((b1 & 0x0F) << 8) | b2) + 1;
+                    } else if (top == 1) {
+                        if (end - in < 3) {
+                            throw new Lz11Exception("LZ11 压缩块（分支 2）被截断：需要 3 个后续字节，剩余 " + (end - in) + " 字节");
+                        }
+                        int b1 = src[in++] & 0xFF;
+                        int b2 = src[in++] & 0xFF;
+                        int b3 = src[in++] & 0xFF;
+                        length = (((b0 & 0x0F) << 12) | (b1 << 4) | (b2 >> 4)) + 0x111;
+                        disp = (((b2 & 0x0F) << 8) | b3) + 1;
+                    } else {
+                        if (in >= end) {
+                            throw new Lz11Exception("LZ11 压缩块（分支 3）被截断：需要 1 个后续字节");
+                        }
+                        int b1 = src[in++] & 0xFF;
+                        length = top + 1;
+                        disp = (((b0 & 0x0F) << 8) | b1) + 1;
+                    }
+                    if (disp > op) {
+                        throw new Lz11Exception("LZ11 回溯位移越界：位移 " + disp + " 超过已解压的 " + op + " 字节（输出位置 " + op + "）");
+                    }
+                    // 容错：若编码器给出的复制长度超出声明输出，按剩余长度截断。
+                    int n = Math.min(length, size - op);
+                    for (int i = 0; i < n; i++) {
+                        out[op] = out[op - disp];
+                        op++;
+                    }
+                }
+            }
+        }
+        return new Result(out, in - off);
+    }
+
+    /**
+     * 读取压缩流声明的解压长度（不校验完整流）。若数据不是 LZ11 或不足 4 字节返回 -1。
+     */
+    public static int declaredSize(byte[] src, int off) {
+        if (src == null || off < 0 || off + 4 > src.length || (src[off] & 0xFF) != MAGIC) {
+            return -1;
+        }
+        return (src[off + 1] & 0xFF) | ((src[off + 2] & 0xFF) << 8) | ((src[off + 3] & 0xFF) << 16);
+    }
+}

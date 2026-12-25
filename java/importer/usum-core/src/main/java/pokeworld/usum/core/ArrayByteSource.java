@@ -1,1 +1,34 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKiog5YaF5a2Y5a2X6IqC5pWw57uE55qEIEJ5dGVTb3VyY2XvvIznlKjkuo7ljZXmtYvkuI7lkIjmiJDplZzlg4/jgIIgKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBBcnJheUJ5dGVTb3VyY2UgaW1wbGVtZW50cyBCeXRlU291cmNlIHsNCiAgICBwcml2YXRlIGZpbmFsIGJ5dGVbXSBkYXRhOw0KICAgIHByaXZhdGUgZmluYWwgaW50IGJhc2U7DQogICAgcHJpdmF0ZSBmaW5hbCBpbnQgbGVuZ3RoOw0KDQogICAgcHVibGljIEFycmF5Qnl0ZVNvdXJjZShieXRlW10gZGF0YSkgew0KICAgICAgICB0aGlzKGRhdGEsIDAsIGRhdGEubGVuZ3RoKTsNCiAgICB9DQoNCiAgICBwdWJsaWMgQXJyYXlCeXRlU291cmNlKGJ5dGVbXSBkYXRhLCBpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoKSB7DQogICAgICAgIGlmIChvZmZzZXQgPCAwIHx8IGxlbmd0aCA8IDAgfHwgb2Zmc2V0ICsgbGVuZ3RoID4gZGF0YS5sZW5ndGgpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCJBcnJheUJ5dGVTb3VyY2Ug6IyD5Zu05peg5pWI77yab2Zmc2V0PSIgKyBvZmZzZXQgKyAiIGxlbmd0aD0iICsgbGVuZ3RoICsgIiDmlbDnu4Tplb/luqY9IiArIGRhdGEubGVuZ3RoKTsNCiAgICAgICAgfQ0KICAgICAgICB0aGlzLmRhdGEgPSBkYXRhOw0KICAgICAgICB0aGlzLmJhc2UgPSBvZmZzZXQ7DQogICAgICAgIHRoaXMubGVuZ3RoID0gbGVuZ3RoOw0KICAgIH0NCg0KICAgIEBPdmVycmlkZQ0KICAgIHB1YmxpYyBsb25nIHNpemUoKSB7DQogICAgICAgIHJldHVybiBsZW5ndGg7DQogICAgfQ0KDQogICAgQE92ZXJyaWRlDQogICAgcHVibGljIHZvaWQgcmVhZEZ1bGx5KGxvbmcgcG9zaXRpb24sIGJ5dGVbXSBkc3QsIGludCBvZmZzZXQsIGludCBsZW4pIHsNCiAgICAgICAgaWYgKHBvc2l0aW9uIDwgMCB8fCBsZW4gPCAwIHx8IHBvc2l0aW9uID4gbGVuZ3RoIHx8IHBvc2l0aW9uICsgbGVuID4gbGVuZ3RoKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgVXN1bUV4Y2VwdGlvbigi6K+75Y+W6LaK55WM77ya5YGP56e7ICIgKyBwb3NpdGlvbiArICIg6ZW/5bqmICIgKyBsZW4gKyAi77yM5Y+v55So5a2X6IqCICIgKyBsZW5ndGgpOw0KICAgICAgICB9DQogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoZGF0YSwgYmFzZSArIChpbnQpIHBvc2l0aW9uLCBkc3QsIG9mZnNldCwgbGVuKTsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+/** 内存字节数组的 ByteSource，用于单测与合成镜像。 */
+public final class ArrayByteSource implements ByteSource {
+    private final byte[] data;
+    private final int base;
+    private final int length;
+
+    public ArrayByteSource(byte[] data) {
+        this(data, 0, data.length);
+    }
+
+    public ArrayByteSource(byte[] data, int offset, int length) {
+        if (offset < 0 || length < 0 || offset + length > data.length) {
+            throw new UsumException("ArrayByteSource 范围无效：offset=" + offset + " length=" + length + " 数组长度=" + data.length);
+        }
+        this.data = data;
+        this.base = offset;
+        this.length = length;
+    }
+
+    @Override
+    public long size() {
+        return length;
+    }
+
+    @Override
+    public void readFully(long position, byte[] dst, int offset, int len) {
+        if (position < 0 || len < 0 || position > length || position + len > length) {
+            throw new UsumException("读取越界：偏移 " + position + " 长度 " + len + "，可用字节 " + length);
+        }
+        System.arraycopy(data, base + (int) position, dst, offset, len);
+    }
+}

@@ -1,1 +1,67 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKioNCiAqIENDSe+8iE5DU0Qg5a655Zmo77yJ5aS06Kej5p6Q44CCDQogKg0KICogPHA+5biD5bGA77yI5bCP56uv77yJ77yaDQogKiA8dWw+DQogKiAgIDxsaT4weDEwMO+8miJOQ1NEIiDprZTmlbA8L2xpPg0KICogICA8bGk+MHgxMDTvvJrlqpLkvZPlpKflsI/vvIjlqpLkvZPljZXlhYPvvIwxIOWNleWFgyA9IDB4MjAwIOWtl+iKgu+8iTwvbGk+DQogKiAgIDxsaT4weDEyMO+8muWIhuWMuiAwIOeahOWBj+enu++8iOWqkuS9k+WNleWFg++8ieS4juWkp+Wwj++8iOWqkuS9k+WNleWFg++8ie+8m0NDSSDnmoQgTkNDSCDkvY3kuo7liIbljLogMDwvbGk+DQogKiA8L3VsPg0KICovDQpwdWJsaWMgZmluYWwgY2xhc3MgTmNzZCB7DQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgTUFHSUNfT0ZGU0VUID0gMHgxMDA7DQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgUEFSVElUSU9OX1RBQkxFX09GRlNFVCA9IDB4MTIwOw0KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE1FRElBX1VOSVQgPSAweDIwMDsNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgSEVBREVSX0JZVEVTID0gMHg0MDsgLy8gMHgxMDAuLjB4MTQwDQoNCiAgICBwcml2YXRlIGZpbmFsIGxvbmcgbWVkaWFTaXplVW5pdHM7DQogICAgcHJpdmF0ZSBmaW5hbCBsb25nIHBhcnRpdGlvbk9mZnNldFVuaXRzOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBwYXJ0aXRpb25TaXplVW5pdHM7DQoNCiAgICBwcml2YXRlIE5jc2QobG9uZyBtZWRpYVNpemVVbml0cywgbG9uZyBwYXJ0aXRpb25PZmZzZXRVbml0cywgbG9uZyBwYXJ0aXRpb25TaXplVW5pdHMpIHsNCiAgICAgICAgdGhpcy5tZWRpYVNpemVVbml0cyA9IG1lZGlhU2l6ZVVuaXRzOw0KICAgICAgICB0aGlzLnBhcnRpdGlvbk9mZnNldFVuaXRzID0gcGFydGl0aW9uT2Zmc2V0VW5pdHM7DQogICAgICAgIHRoaXMucGFydGl0aW9uU2l6ZVVuaXRzID0gcGFydGl0aW9uU2l6ZVVuaXRzOw0KICAgIH0NCg0KICAgIC8qKiDop6PmnpAgTkNTRCDlpLTjgIJzcmMg5Li65pW05LiqIENDSSDmlofku7bvvIjmiJbnrYnku7fnmoTlrZfoioLmupDvvInjgIIgKi8NCiAgICBwdWJsaWMgc3RhdGljIE5jc2QgcGFyc2UoQnl0ZVNvdXJjZSBzcmMpIHsNCiAgICAgICAgaWYgKHNyYy5zaXplKCkgPCBNQUdJQ19PRkZTRVQgKyBIRUFERVJfQllURVMpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIuaWh+S7tui/h+Wwj++8jOS4jeaYryBOQ1NEL0NDSSDplZzlg4/vvJrku4UgIiArIHNyYy5zaXplKCkgKyAiIOWtl+iKgiIpOw0KICAgICAgICB9DQogICAgICAgIGJ5dGVbXSBoID0gc3JjLnJlYWRGdWxseShNQUdJQ19PRkZTRVQsIEhFQURFUl9CWVRFUyk7DQogICAgICAgIGlmICghKGhbMF0gPT0gJ04nICYmIGhbMV0gPT0gJ0MnICYmIGhbMl0gPT0gJ1MnICYmIGhbM10gPT0gJ0QnKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigi5LiN5pivIE5DU0Qg6ZWc5YOP77yaMHgxMDAg5aSE6a2U5pWw5Li6IFwiIiArIEJ5dGVzLmFzY2lpKGgsIDAsIDQpICsgIlwi77yM5pyf5pybIFwiTkNTRFwiIik7DQogICAgICAgIH0NCiAgICAgICAgbG9uZyBtZWRpYVNpemVVbml0cyA9IEJ5dGVzLnUzMmxlKGgsIDQpOw0KICAgICAgICBsb25nIHBhcnRPZmZzZXRVbml0cyA9IEJ5dGVzLnUzMmxlKGgsIFBBUlRJVElPTl9UQUJMRV9PRkZTRVQgLSBNQUdJQ19PRkZTRVQpOw0KICAgICAgICBsb25nIHBhcnRTaXplVW5pdHMgPSBCeXRlcy51MzJsZShoLCBQQVJUSVRJT05fVEFCTEVfT0ZGU0VUIC0gTUFHSUNfT0ZGU0VUICsgNCk7DQogICAgICAgIGlmIChwYXJ0T2Zmc2V0VW5pdHMgPT0gMCB8fCBwYXJ0U2l6ZVVuaXRzID09IDApIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIk5DU0Qg5YiG5Yy6IDAg5Li656m677yI5YGP56e75Y2V5YWDPSIgKyBwYXJ0T2Zmc2V0VW5pdHMgKyAi77yM5aSn5bCP5Y2V5YWDPSIgKyBwYXJ0U2l6ZVVuaXRzICsgIu+8ie+8jOaXoOazleWumuS9jSBOQ0NIIik7DQogICAgICAgIH0NCiAgICAgICAgbG9uZyBuY2NoT2Zmc2V0ID0gcGFydE9mZnNldFVuaXRzICogTUVESUFfVU5JVDsNCiAgICAgICAgbG9uZyBuY2NoU2l6ZSA9IHBhcnRTaXplVW5pdHMgKiBNRURJQV9VTklUOw0KICAgICAgICBpZiAobmNjaE9mZnNldCArIG5jY2hTaXplID4gc3JjLnNpemUoKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigiTkNTRCDliIbljLogMCDotoXlh7rplZzlg4/ojIPlm7TvvJrlgY/np7sgMHgiICsgTG9uZy50b0hleFN0cmluZyhuY2NoT2Zmc2V0KQ0KICAgICAgICAgICAgICAgICAgICArICLvvIzlpKflsI8gMHgiICsgTG9uZy50b0hleFN0cmluZyhuY2NoU2l6ZSkgKyAi77yM6ZWc5YOP5aSn5bCPICIgKyBzcmMuc2l6ZSgpICsgIiDlrZfoioIiKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gbmV3IE5jc2QobWVkaWFTaXplVW5pdHMsIHBhcnRPZmZzZXRVbml0cywgcGFydFNpemVVbml0cyk7DQogICAgfQ0KDQogICAgLyoqIOWqkuS9k+Wkp+Wwj++8iDB4MjAwIOWtl+iKguWNleWFg+aVsO+8ieOAgiAqLw0KICAgIHB1YmxpYyBsb25nIG1lZGlhU2l6ZVVuaXRzKCkgew0KICAgICAgICByZXR1cm4gbWVkaWFTaXplVW5pdHM7DQogICAgfQ0KDQogICAgLyoqIOWIhuWMuiAw77yITkNDSO+8ieWcqOmVnOWDj+S4reeahOWtl+iKguWBj+enu+OAgiAqLw0KICAgIHB1YmxpYyBsb25nIG5jY2hPZmZzZXQoKSB7DQogICAgICAgIHJldHVybiBwYXJ0aXRpb25PZmZzZXRVbml0cyAqIE1FRElBX1VOSVQ7DQogICAgfQ0KDQogICAgLyoqIOWIhuWMuiAwIOeahOWtl+iKguWkp+Wwj+OAgiAqLw0KICAgIHB1YmxpYyBsb25nIG5jY2hTaXplKCkgew0KICAgICAgICByZXR1cm4gcGFydGl0aW9uU2l6ZVVuaXRzICogTUVESUFfVU5JVDsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+/**
+ * CCI（NCSD 容器）头解析。
+ *
+ * <p>布局（小端）：
+ * <ul>
+ *   <li>0x100："NCSD" 魔数</li>
+ *   <li>0x104：媒体大小（媒体单元，1 单元 = 0x200 字节）</li>
+ *   <li>0x120：分区 0 的偏移（媒体单元）与大小（媒体单元）；CCI 的 NCCH 位于分区 0</li>
+ * </ul>
+ */
+public final class Ncsd {
+    public static final int MAGIC_OFFSET = 0x100;
+    public static final int PARTITION_TABLE_OFFSET = 0x120;
+    public static final int MEDIA_UNIT = 0x200;
+    private static final int HEADER_BYTES = 0x40; // 0x100..0x140
+
+    private final long mediaSizeUnits;
+    private final long partitionOffsetUnits;
+    private final long partitionSizeUnits;
+
+    private Ncsd(long mediaSizeUnits, long partitionOffsetUnits, long partitionSizeUnits) {
+        this.mediaSizeUnits = mediaSizeUnits;
+        this.partitionOffsetUnits = partitionOffsetUnits;
+        this.partitionSizeUnits = partitionSizeUnits;
+    }
+
+    /** 解析 NCSD 头。src 为整个 CCI 文件（或等价的字节源）。 */
+    public static Ncsd parse(ByteSource src) {
+        if (src.size() < MAGIC_OFFSET + HEADER_BYTES) {
+            throw new FormatException("文件过小，不是 NCSD/CCI 镜像：仅 " + src.size() + " 字节");
+        }
+        byte[] h = src.readFully(MAGIC_OFFSET, HEADER_BYTES);
+        if (!(h[0] == 'N' && h[1] == 'C' && h[2] == 'S' && h[3] == 'D')) {
+            throw new FormatException("不是 NCSD 镜像：0x100 处魔数为 \"" + Bytes.ascii(h, 0, 4) + "\"，期望 \"NCSD\"");
+        }
+        long mediaSizeUnits = Bytes.u32le(h, 4);
+        long partOffsetUnits = Bytes.u32le(h, PARTITION_TABLE_OFFSET - MAGIC_OFFSET);
+        long partSizeUnits = Bytes.u32le(h, PARTITION_TABLE_OFFSET - MAGIC_OFFSET + 4);
+        if (partOffsetUnits == 0 || partSizeUnits == 0) {
+            throw new FormatException("NCSD 分区 0 为空（偏移单元=" + partOffsetUnits + "，大小单元=" + partSizeUnits + "），无法定位 NCCH");
+        }
+        long ncchOffset = partOffsetUnits * MEDIA_UNIT;
+        long ncchSize = partSizeUnits * MEDIA_UNIT;
+        if (ncchOffset + ncchSize > src.size()) {
+            throw new FormatException("NCSD 分区 0 超出镜像范围：偏移 0x" + Long.toHexString(ncchOffset)
+                    + "，大小 0x" + Long.toHexString(ncchSize) + "，镜像大小 " + src.size() + " 字节");
+        }
+        return new Ncsd(mediaSizeUnits, partOffsetUnits, partSizeUnits);
+    }
+
+    /** 媒体大小（0x200 字节单元数）。 */
+    public long mediaSizeUnits() {
+        return mediaSizeUnits;
+    }
+
+    /** 分区 0（NCCH）在镜像中的字节偏移。 */
+    public long ncchOffset() {
+        return partitionOffsetUnits * MEDIA_UNIT;
+    }
+
+    /** 分区 0 的字节大小。 */
+    public long ncchSize() {
+        return partitionSizeUnits * MEDIA_UNIT;
+    }
+}

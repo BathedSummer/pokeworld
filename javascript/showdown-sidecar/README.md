@@ -1,1 +1,12 @@
-IyBzaG93ZG93bi1zaWRlY2FyIOKAlCBOb2RlLmpzIFNob3dkb3duIEdlbjcg6KeE5YiZ6YCC6YWN77yIRzPvvIxCYXR0bGUg5Li75YaZ77yJDQoNCkcxL0cyIOS4jeWunueOsO+8iOS/neeVmemqqOaetuS4juacrCBSRUFETUXvvInjgIJHMyDnm67moIfvvIjop4TliJIgwqc244CBwqc5LjXvvInvvJoNCg0KLSDln7rkuo4gUG9rw6ltb24gU2hvd2Rvd27vvIhHZW4377yJ55qE5pys5ZywIHNpZGVjYXLvvJpzdGRpbyBKU09OIOihjOaIliBgMTI3LjAuMC4xYCDlhoXpg6jnq6/lj6PvvIhHMyDlvIDlt6XliY3lrprnqL/lubblhpnlhaXmnKzmlofmoaPvvInjgIINCi0g5LiO5pyN5Yqh56uv55qE5raI5oGv77yaYGJhdHRsZS5zdGFydGAgLyBgYmF0dGxlLmFjdGlvbmAgLyBgYmF0dGxlLmV2ZW50YCAvIGBiYXR0bGUuZW5kYO+8jOaYoOWwhOi/myBgcHJvdG9jb2wvdjEvc2NoZW1hLmpzb25gIOeahCBgcGF5bG9hZGDvvIjlj6rlop7lrZfmrrXvvInjgIINCi0g6aaW54mIIFB2Re+8mjF2MSDph47nlJ/miJjmlpfvvIzmnI3liqHnq6/mnYPlqIHvvJvlrqLmiLfnq6/lj6rlj5EgYG1vdmVgIC8gYHN3aXRjaGAgLyBgaXRlbWAgLyBgcnVuYCDnrYnpgInmi6njgIINCi0g5pWw5o2u5pig5bCE77ya54mp56eNL+aLm+W8jy/nibnmgKcv6YGT5YW377yM6Iez5bCR6aqM6K+B6ZuGIDMwIOWPqu+8iOmYv+e9l+aLieWbvumJtOWJjee6piAzMCDlj6ogKyDlvqHkuInlrrYgKyDluLjop4HpuJ8v6JmrL+m8oO+8ie+8m+aYoOWwhOihqOaUviBgZGF0YS91c3VtL2DvvIjkuI3lkKvlrpjmlrnntKDmnZDvvInjgIINCi0g6KeE5YiZ5rWL6K+V5ZCR6YeP77ya5bGe5oCn5YWL5Yi244CB6bq755e544CB552h55yg44CB5pm05aSpL+mbqOWkqeWQhCAzIOS+i++8m+W3ruW8guiusOW9leWIsCBgZG9jcy91c3VtL2JhdHRsZS9g44CCDQotIOi/kOihjOeOr+Wig++8muW9k+WJjSBOb2RlIHYyNi4xNS4x77yIRzMg5YWI6aqM6K+B77yb5aSx6LSl55SoIG52bSDliIcgMjAgTFRT77yJ44CC5L6d6LWW5LuF5Y+v5p2l6IeqIG5wbSByZWdpc3Ryee+8iOWPr+i+vu+8ieOAgg0KDQrnpoHmraLvvJrmioogUk9NIOWGheeahOWumOaWueaWh+acrC/mqKHlnosv6LS05Zu+5pS+5YWl5pys55uu5b2V77yb5Y+q5YGa6KeE5YiZ5LiO5LqL5Lu26YCC6YWN44CCDQo=
+# showdown-sidecar — Node.js Showdown Gen7 规则适配（G3，Battle 主写）
+
+G1/G2 不实现（保留骨架与本 README）。G3 目标（规划 §6、§9.5）：
+
+- 基于 Pokémon Showdown（Gen7）的本地 sidecar：stdio JSON 行或 `127.0.0.1` 内部端口（G3 开工前定稿并写入本文档）。
+- 与服务端的消息：`battle.start` / `battle.action` / `battle.event` / `battle.end`，映射进 `protocol/v1/schema.json` 的 `payload`（只增字段）。
+- 首版 PvE：1v1 野生战斗，服务端权威；客户端只发 `move` / `switch` / `item` / `run` 等选择。
+- 数据映射：物种/招式/特性/道具，至少验证集 30 只（阿罗拉图鉴前约 30 只 + 御三家 + 常见鸟/虫/鼠）；映射表放 `data/usum/`（不含官方素材）。
+- 规则测试向量：属性克制、麻痹、睡眠、晴天/雨天各 3 例；差异记录到 `docs/usum/battle/`。
+- 运行环境：当前 Node v26.15.1（G3 先验证；失败用 nvm 切 20 LTS）。依赖仅可来自 npm registry（可达）。
+
+禁止：把 ROM 内的官方文本/模型/贴图放入本目录；只做规则与事件适配。

@@ -1,1 +1,87 @@
-IyBHMCAvIFBoYXNlIDAg6aqM5pS25Z+657q/77yIMjAyNi0xMi0yNe+8iQ0KDQotIOmqjOaUtuS6uu+8mkxlYWTvvIhHMCDpmLbmrrXnlLEgTGVhZCDlrozmiJDvvIkNCi0g5L6d5o2u77yaYGRvY3MvcHJvamVjdC1wbGFuLXYzLm1kYCDCpzkuMuOAgcKnNy4z44CBwqc3LjQNCi0g5bel5L2c55uu5b2V77yaYEQ6XENvZGVccG9rZXdvcmxkYA0KDQojIyAxLiBHaXQg5Z+657q/DQoNCnwg6aG5IHwg5YC8IHwNCnwtLS18LS0tfA0KfCDku5PlupPmoLkgfCBgRDpcQ29kZVxwb2tld29ybGRgIHwNCnwg5pen5bel56iL5Ya757uT5o+Q5LqkIHwgYDJmYWM5NjggY2hvcmUobGVnYWN5KTogZnJlZXplIEhvZW5uIHNpbmdsZS1wbGF5ZXIgcHJvdG90eXBlIHYyLjEgYmFzZWxpbmVg77yINTA4IOaWh+S7tu+8iSB8DQp8IOWGu+e7k+WIhuaUryB8IGBsZWdhY3kvaG9lbm4tdjIuMWAgfA0KfCDlhrvnu5MgdGFnIHwgYGxlZ2FjeS1ob2Vubi12Mi4xYO+8iOmZhOazqO+8iSB8DQp8IOS4u+e6v+WIhuaUryB8IGBtYWluYCB8DQp8IEcwIOaPkOS6pCB8IOW+heacrOiKguWGmeWFpe+8iGBmZWF0KGcwKTogLi4uYO+8ieS4jiB0YWcgYHYzLjAuMGAgfA0KfCDov5znqIsgfCBgb3JpZ2luYCDlvoUgYEJhdGhlZFN1bW1lci9wb2tld29ybGRgIOWIm+W7uuWQjua3u+WKoO+8m+W9k+WJjei/nOeoi+S4jeWPr+eUqO+8iDQwNCAvIHRva2VuIDQwM++8iSB8DQoNCumqjOivge+8mmBnaXQgbG9nIC0tb25lbGluZSAtM2DjgIFgZ2l0IGJyYW5jaCAtYWDjgIFgZ2l0IHRhZyAtbGDjgIFgZ2l0IHN0YXR1cyAtLXNob3J0YOOAgg0KDQojIyAyLiDml6cgTTEg5Zue5b2S77yIRzAg6aqM5pS26KaB5rGC77ya5pen5rWL6K+V57u/5oiW6K6w5b2V5Y6f5pyJ5aSx6LSl6aG577yJDQoNCumAmui/hyBgZ29kb3RfcnVuX2hlYWRsZXNzYO+8iHByb2plY3RfcGF0aD1gRDpcQ29kZVxwb2tld29ybGRg77yJ5omn6KGM77yaDQoNCnwg5aWX5Lu2IHwg5ZG95Luk77yIc2NlbmXvvIkgfCDnu5PmnpwgfCDlpIfms6ggfA0KfC0tLXwtLS18LS0tfC0tLXwNCnwg6YCa55So5LiW55WM5bel5YW3IHwgYHRlc3RzL3dvcmxkX3Rvb2xzX3Ntb2tlLnRzY25gIHwgKipQQVNTIDE0LzE0KiogfCDpppbmrKHov5DooYzvvIjml6AgYC5nb2RvdGAg57yT5a2Y77yJIHwNCnwg5pyq55m96ZWH5o6i57SiIHwgYHRlc3RzL2xpdHRsZXJvb3Rfc21va2UudHNjbmAgfCAqKlBBU1MgMzUvMzUqKiB8IOWQjOasoei/kOihjO+8m3N0ZGVyciDmnIkgYC5nb2RvdC9pbXBvcnRlZC8qLmN0ZXhgIOacquaJvuWIsOeahOaKpemUme+8iOmmluasoei/kOihjOaXoOWvvOWFpee8k+WtmO+8iSB8DQp8IE0xIOWfuue6vyArIOmbhuaIkCB8IGB0ZXN0cy9tMV9zbW9rZS50c2NuYCB8ICoqNDgvNDnvvIhGQUlMIDHvvIkqKiB8IOWUr+S4gOWksei0pemhueingeS4i++8m3N0ZGVyciDlkIzkuLrotLTlm77lr7zlhaXnvJPlrZjmiqXplJkgfA0KDQoqKuW3suefpeWksei0pSAxIOmhue+8iOWOn+acie+8jOmdniBHMCDlvJXlhaXvvIkqKu+8mg0KYHQxIOS4tOaXtueBsOebkuW3sua4heeQhu+8muaXoCBHcm91bmQvUGxheUJvdW5kcy9HcmF5Ym94TWFya2VycyDoioLngrnjgIFtMV9ncmF5Ym94IOe7hOS4uuepuuOAgWdyb3VuZF9ncmlkIOi1hOa6kOS4juW8leeUqOW3suenu+mZpCB8IGdyYXlib3hfbm9kZXM9MCBncmF5Ym94X2dyb3VwPTBgDQoNCioq546v5aKD5oCnIHN0ZGVycu+8iOmdnuaWreiogOWksei0pe+8iSoq77yaDQpgRVJST1I6IFVuYWJsZSB0byBvcGVuIGZpbGU6IHJlczovLy5nb2RvdC9pbXBvcnRlZC9saXR0bGVyb290X2dyYXNzX3RpbGUucG5nLWJjZTI0M2UyOWU3MWMzMTc5OTAyNmY4NjYxZTU1Yzg1LmN0ZXguYO+8iOWPiiBgbGl0dGxlcm9vdF9ncm91bmQucG5nYCDnrYnlkIznsbvvvInigJTigJTlm6Dov4Hnp7vml7bmnKrlpI3liLYgYC5nb2RvdC9gIOWvvOWFpee8k+WtmOOAgkcwIOW3suS7jiBgRDpcQ29kZVxwb2tlbXdvcmxkXC5nb2RvdGAg5aSN5Yi257yT5a2Y5Yiw5pys5bel56iLIGAuZ29kb3QvYO+8iGdpdGlnbm9yZWTvvInvvIzkuIvmrKHlpI3ot5HnlKjkuo7noa7orqTmmK/lkKbmtojpmaTor6XmiqXplJnlj4rmmK/lkKblvbHlk40gTTEg5aSx6LSl6aG544CCDQoNCioq57uT6K66KirvvJrml6cgTTEg5qC45b+D5Yqf6IO977yIMTQvMTTjgIEzNS8zNe+8iee7v++8mzEg6aG544CMdDEg54Gw55uS5riF55CG44CN5aSx6LSl5oyJ6KeE5YiSIMKnOS4yIOiusOW9leS4uioq5Y6f5pyJ5aSx6LSl6aG5KirvvIzkuI3pmLvloZ4gRzDvvIzlvZLlhaUgbGVnYWN5IOmBl+eVme+8jOS4jeW9seWTjSBWMy4wIOaWsOi3r+W+hOOAgg0KDQojIyAzLiDnm67lvZXpqqjmnrbvvIg3LjTvvIkNCg0K5bey5bu656uL5LiU5ZCE5bimIGBSRUFETUUubWRg77yaDQoNCmBgYA0Kc2NyaXB0cy97dXN1bSxuZXQsYmF0dGxlLHVpfS8NCnNjZW5lcy97dXN1bSx1aX0vDQpkYXRhL3VzdW0vDQpzaGFkZXJzL3VzdW0vDQppbXBvcnRlci1qYXZhLw0Kc2VydmVyLw0Kc2hvd2Rvd24tc2lkZWNhci8NCnByb3RvY29sLyAgICAgICAgICAgIChSRUFETUUubWQgKyBDSEFOR0VMT0cubWQgKyB2MS97c2NoZW1hLmpzb24sZXhhbXBsZXMuanNvbn0pDQp0b29scy91c3VtLyAgICAgICAgICAodXN1bV9wcm9iZS5weSArIFJFQURNRS5tZCkNCnRlc3RzL3VzdW0vDQpkb2NzL3VzdW0vICAgICAgICAgICAoUkVBRE1FLm1kLCBpbXBsZW1lbnRhdGlvbi1wbGFuLUEubWQsIGV2aWRlbmNlLywgZGVjaXNpb25zLywgcWEvLCBlbnZpcm9ubWVudC5tZCwgdGVhbS5tZCkNCmRvY3MvbGVnYWN5LyAgICAgICAgIChsZWdhY3kg5paH5qGj57Si5byVKQ0KYGBgDQoNCmxlZ2FjeSDljp/kvY3kv53nlZnvvJpgc2NyaXB0cy97Y29tbW9uLHN0YWdlMix3b3JsZH1g44CBYHNjZW5lcy97bGl0dGxlcm9vdCxzdGFnZTJ9YOOAgeaXpyBgdGVzdHMvKmDjgIHml6cgYGRvY3MvKi5tZGDjgIINCg0K6aqM6K+B77yaYEdldC1DaGlsZEl0ZW0gRDpcQ29kZVxwb2tld29ybGQgLURpcmVjdG9yeSAtUmVjdXJzZSAtRGVwdGggMmDvvIjmjpLpmaQgYC5naXRg44CBYC5nb2RvdGDjgIFgYWRkb25zYOOAgWBwb2tld29ybGQtZ29kb3Rg77yJ44CCDQoNCiMjIDQuIOaWh+aho+S4juWlkee6pg0KDQotIGBSRUFETUUubWRg77yIVjMuMCDmoLnlhaXlj6PvvIzlkKvlkK/liqgv5rWL6K+V5ZG95Luk44CB5b2T5YmN6Zi25q615YWl5Y+j44CB5Y+R5biD6IqC5aWP44CB56aB5q2i5o+Q5Lqk77yJDQotIGBDSEFOR0VMT0cubWRg77yIdjMuMC4wIOWkp+eJiOacrOivtOaYju+8iQ0KLSBgZG9jcy91c3VtL1JFQURNRS5tZGDjgIFgZW52aXJvbm1lbnQubWRg44CBYHRlYW0ubWRgDQotIGBkb2NzL3VzdW0vZGVjaXNpb25zL0FEUi0wMDEtc2NvcGUubWRg44CBYEFEUi0wMDItcmVwby1sYXlvdXQubWRg44CBYEFEUi0wMDMtcHJvdG9jb2wtYW5kLWNhY2hlLXZlcnNpb24ubWRgDQotIGBwcm90b2NvbC9SRUFETUUubWRg44CBYHByb3RvY29sL0NIQU5HRUxPRy5tZGDjgIFgcHJvdG9jb2wvdjEvc2NoZW1hLmpzb25g44CBYHByb3RvY29sL3YxL2V4YW1wbGVzLmpzb25gDQotIGBkb2NzL3Byb2plY3QtcGxhbi12My5tZGDjgIFgZG9jcy91c3VtL2ltcGxlbWVudGF0aW9uLXBsYW4tQS5tZGDjgIFgZG9jcy91c3VtL2V2aWRlbmNlL3VzdW0taW52ZW50b3J5Lmpzb25g44CBYHRvb2xzL3VzdW0vdXN1bV9wcm9iZS5weWANCg0K5Y2P6K6u5qC35L6L5qCh6aqM77yITm9kZe+8jE5vZGUgMjYuMTUuMe+8ie+8mjE2IOS4quagt+S+i+Wdh+WMuemFjSBzY2hlbWEg5Lit5a+55bqUIGB0eXBlYC/lv4XloasgcGF5bG9hZCDlrZfmrrXvvIhBTEwgRVhBTVBMRVMgTUFUQ0jvvInvvJvkuKTkuKogSlNPTiDmlofku7YgYEpTT04ucGFyc2VgIOmAmui/h+OAgg0KDQojIyA1LiDnpoHmraLmj5DkuqTmo4Dmn6UNCg0KLSDov5DooYwgYGdpdCBzdGF0dXMgLS1zaG9ydGAgLyBgZ2l0IGxzLWZpbGVzYCDnoa7orqTml6AgYCouY2NpYOOAgWAqLjNkc2DjgIFgKi5jaWFg44CBYCoueGNpYOOAgWAqLmtleXNg44CBYGJvb3Q5LmJpbmDjgIFgKi5iY2hg44CBYCouYmZsaW1g44CBYCoua3R4MmAg562J6L+b5YWl54mI5pys5bqT77yIYC5naXRpZ25vcmVgIOimhueblu+8ieOAgg0KLSDmnKzlnLAgUk9NIOS7heS9jeS6jiBgRDpcUG9rZW1vbi5vbmxcYO+8iOS7k+W6k+Wklu+8jOWPquivu++8ie+8m2ludmVudG9yeSDkuLrnu5/orqEgSlNPTu+8jOS4jeWQq+e0oOadkOOAgg0KLSDlvoXlip7vvJpHMCDmj5DkuqTlkI7miafooYzkuIDmrKEgYGdpdCBscy1maWxlcyB8IFNlbGVjdC1TdHJpbmcgLVBhdHRlcm4gJ1wuKGNjaXwzZHN8Y2lhfHhjaXxrZXlzfGJjaHxiZmxpbXxrdHgyKSQnYCDlupTkuLrnqbrjgIINCg0KIyMgNi4g546v5aKD56Gu6K6k77yIRzAtM++8iQ0KDQrop4EgWy4uL2Vudmlyb25tZW50Lm1kXSguLi9lbnZpcm9ubWVudC5tZCnjgILlhbPplK7nvLrlj6PvvJrml6AgSkRLIDE3LzIx77yI55SoIEpCUiAyNSArIGAtLXJlbGVhc2UgMTdg77yJ44CB5pegIEdyYWRsZSDkuJQgYHNlcnZpY2VzLmdyYWRsZS5vcmdgIOS4jeWPr+i+vu+8iEcxIOeUqCBqYXZhYyDohJrmnKzmnoTlu7rvvInjgIFOb2RlIDI244CB5peg5a+85Ye65qih5p2/L0FWROOAgUdpdEh1YiDku5PlupPkuI3lrZjlnKjjgIINCg0KIyMgNy4g6YGX55WZ5LiO5LiL5LiA5q2lDQoNCi0gRzAg5o+Q5LqkICsgdGFnIGB2My4wLjBg77yb5o6o6YCB6KKrIEdpdEh1YiDlu7rku5PpmLvloZ7vvIzlt7LlpIflpb3mnKzlnLDmj5DkuqTvvIzlu7rku5PlkI7miafooYwgYGdpdCBwdXNoIC11IG9yaWdpbiBtYWluYCDkuI4gYGdpdCBwdXNoIG9yaWdpbiBsZWdhY3kvaG9lbm4tdjIuMSAtLXRhZ3Ng44CCDQotIOaXp+e8lui+keWZqOeql+WPo++8iGBEOi9Db2RlL3Bva2V3b3JsZC9wb2tld29ybGQtZ29kb3Rg77yJ6ZyA5YWz6Zet77yM5pS55byAIGBEOlxDb2RlXHBva2V3b3JsZGDvvJvpmo/lkI7liKDpmaTph43lpI3ohJrmiYvmnrYgYHBva2V3b3JsZC1nb2RvdC9g77yI5beyIGAuZ2l0L2luZm8vZXhjbHVkZWDvvInjgIINCi0gRzEg5Lu75Yqh5Y2h6KeBIFsuLi90ZWFtLm1kXSguLi90ZWFtLm1kKeOAgg0K
+# G0 / Phase 0 验收基线（2026-12-25）
+
+- 验收人：Lead（G0 阶段由 Lead 完成）
+- 依据：`docs/project-plan-v3.md` §9.2、§7.3、§7.4
+- 工作目录：`D:\Code\pokeworld`
+
+## 1. Git 基线
+
+| 项 | 值 |
+|---|---|
+| 仓库根 | `D:\Code\pokeworld` |
+| 旧工程冻结提交 | `2fac968 chore(legacy): freeze Hoenn single-player prototype v2.1 baseline`（508 文件） |
+| 冻结分支 | `legacy/hoenn-v2.1` |
+| 冻结 tag | `legacy-hoenn-v2.1`（附注） |
+| 主线分支 | `main` |
+| G0 提交 | 待本节写入（`feat(g0): ...`）与 tag `v3.0.0` |
+| 远程 | `origin` 待 `BathedSummer/pokeworld` 创建后添加；当前远程不可用（404 / token 403） |
+
+验证：`git log --oneline -3`、`git branch -a`、`git tag -l`、`git status --short`。
+
+## 2. 旧 M1 回归（G0 验收要求：旧测试绿或记录原有失败项）
+
+通过 `godot_run_headless`（project_path=`D:\Code\pokeworld`）执行：
+
+| 套件 | 命令（scene） | 结果 | 备注 |
+|---|---|---|---|
+| 通用世界工具 | `tests/world_tools_smoke.tscn` | **PASS 14/14** | 首次运行（无 `.godot` 缓存） |
+| 未白镇探索 | `tests/littleroot_smoke.tscn` | **PASS 35/35** | 同次运行；stderr 有 `.godot/imported/*.ctex` 未找到的报错（首次运行无导入缓存） |
+| M1 基线 + 集成 | `tests/m1_smoke.tscn` | **48/49（FAIL 1）** | 唯一失败项见下；stderr 同为贴图导入缓存报错 |
+
+**已知失败 1 项（原有，非 G0 引入）**：
+`t1 临时灰盒已清理：无 Ground/PlayBounds/GrayboxMarkers 节点、m1_graybox 组为空、ground_grid 资源与引用已移除 | graybox_nodes=0 graybox_group=0`
+
+**环境性 stderr（非断言失败）**：
+`ERROR: Unable to open file: res://.godot/imported/littleroot_grass_tile.png-bce243e29e71c31799026f8661e55c85.ctex.`（及 `littleroot_ground.png` 等同类）——因迁移时未复制 `.godot/` 导入缓存。G0 已从 `D:\Code\pokemworld\.godot` 复制缓存到本工程 `.godot/`（gitignored），下次复跑用于确认是否消除该报错及是否影响 M1 失败项。
+
+**结论**：旧 M1 核心功能（14/14、35/35）绿；1 项「t1 灰盒清理」失败按规划 §9.2 记录为**原有失败项**，不阻塞 G0，归入 legacy 遗留，不影响 V3.0 新路径。
+
+## 3. 目录骨架（7.4）
+
+已建立且各带 `README.md`：
+
+```
+scripts/{usum,net,battle,ui}/
+scenes/{usum,ui}/
+data/usum/
+shaders/usum/
+importer-java/
+server/
+showdown-sidecar/
+protocol/            (README.md + CHANGELOG.md + v1/{schema.json,examples.json})
+tools/usum/          (usum_probe.py + README.md)
+tests/usum/
+docs/usum/           (README.md, implementation-plan-A.md, evidence/, decisions/, qa/, environment.md, team.md)
+docs/legacy/         (legacy 文档索引)
+```
+
+legacy 原位保留：`scripts/{common,stage2,world}`、`scenes/{littleroot,stage2}`、旧 `tests/*`、旧 `docs/*.md`。
+
+验证：`Get-ChildItem D:\Code\pokeworld -Directory -Recurse -Depth 2`（排除 `.git`、`.godot`、`addons`、`pokeworld-godot`）。
+
+## 4. 文档与契约
+
+- `README.md`（V3.0 根入口，含启动/测试命令、当前阶段入口、发布节奏、禁止提交）
+- `CHANGELOG.md`（v3.0.0 大版本说明）
+- `docs/usum/README.md`、`environment.md`、`team.md`
+- `docs/usum/decisions/ADR-001-scope.md`、`ADR-002-repo-layout.md`、`ADR-003-protocol-and-cache-version.md`
+- `protocol/README.md`、`protocol/CHANGELOG.md`、`protocol/v1/schema.json`、`protocol/v1/examples.json`
+- `docs/project-plan-v3.md`、`docs/usum/implementation-plan-A.md`、`docs/usum/evidence/usum-inventory.json`、`tools/usum/usum_probe.py`
+
+协议样例校验（Node，Node 26.15.1）：16 个样例均匹配 schema 中对应 `type`/必填 payload 字段（ALL EXAMPLES MATCH）；两个 JSON 文件 `JSON.parse` 通过。
+
+## 5. 禁止提交检查
+
+- 运行 `git status --short` / `git ls-files` 确认无 `*.cci`、`*.3ds`、`*.cia`、`*.xci`、`*.keys`、`boot9.bin`、`*.bch`、`*.bflim`、`*.ktx2` 等进入版本库（`.gitignore` 覆盖）。
+- 本地 ROM 仅位于 `D:\Pokemon.onl\`（仓库外，只读）；inventory 为统计 JSON，不含素材。
+- 待办：G0 提交后执行一次 `git ls-files | Select-String -Pattern '\.(cci|3ds|cia|xci|keys|bch|bflim|ktx2)$'` 应为空。
+
+## 6. 环境确认（G0-3）
+
+见 [../environment.md](../environment.md)。关键缺口：无 JDK 17/21（用 JBR 25 + `--release 17`）、无 Gradle 且 `services.gradle.org` 不可达（G1 用 javac 脚本构建）、Node 26、无导出模板/AVD、GitHub 仓库不存在。
+
+## 7. 遗留与下一步
+
+- G0 提交 + tag `v3.0.0`；推送被 GitHub 建仓阻塞，已备好本地提交，建仓后执行 `git push -u origin main` 与 `git push origin legacy/hoenn-v2.1 --tags`。
+- 旧编辑器窗口（`D:/Code/pokeworld/pokeworld-godot`）需关闭，改开 `D:\Code\pokeworld`；随后删除重复脚手架 `pokeworld-godot/`（已 `.git/info/exclude`）。
+- G1 任务卡见 [../team.md](../team.md)。

@@ -1,1 +1,212 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOw0KaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZXM7DQppbXBvcnQgamF2YS5uaW8uZmlsZS5QYXRoOw0KaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdDsNCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlMaXN0Ow0KaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOw0KaW1wb3J0IGphdmEudXRpbC5MaXN0Ow0KaW1wb3J0IGphdmEudXRpbC5NYXA7DQoNCmltcG9ydCBzdGF0aWMgcG9rZXdvcmxkLnVzdW0uY29yZS5UZXN0UnVubmVyLmFzc2VydEFycmF5RXF1YWxzOw0KaW1wb3J0IHN0YXRpYyBwb2tld29ybGQudXN1bS5jb3JlLlRlc3RSdW5uZXIuYXNzZXJ0Q29udGFpbnM7DQppbXBvcnQgc3RhdGljIHBva2V3b3JsZC51c3VtLmNvcmUuVGVzdFJ1bm5lci5hc3NlcnRFcXVhbHM7DQppbXBvcnQgc3RhdGljIHBva2V3b3JsZC51c3VtLmNvcmUuVGVzdFJ1bm5lci5hc3NlcnRGYWxzZTsNCmltcG9ydCBzdGF0aWMgcG9rZXdvcmxkLnVzdW0uY29yZS5UZXN0UnVubmVyLmFzc2VydFRocm93czsNCmltcG9ydCBzdGF0aWMgcG9rZXdvcmxkLnVzdW0uY29yZS5UZXN0UnVubmVyLmFzc2VydFRydWU7DQoNCi8qKiDlkIjmiJDlrozmlbQgQ0NJ77yITkNTROKGkk5DQ0jihpJSb21GU+KGkkdBUkPvvInnmoTnq6/liLDnq6/mtYvor5XvvIzkuI3kvp3otZbnnJ/lrp4gUk9N44CCICovDQpmaW5hbCBjbGFzcyBTeW50aGV0aWNDY2lUZXN0IHsNCiAgICBwcml2YXRlIFN5bnRoZXRpY0NjaVRlc3QoKSB7DQogICAgfQ0KDQogICAgc3RhdGljIGZpbmFsIGNsYXNzIEZpeHR1cmUgew0KICAgICAgICBmaW5hbCBieXRlW10gZ2FyY0J5dGVzOw0KICAgICAgICBmaW5hbCBSb21Gc0J1aWxkZXIgcmIgPSBuZXcgUm9tRnNCdWlsZGVyKCk7DQogICAgICAgIGZpbmFsIGJ5dGVbXSBpbWFnZTsNCiAgICAgICAgZmluYWwgU3RyaW5nIHN1YjAgPSAibHoxMS1jb250ZW50IjsNCiAgICAgICAgZmluYWwgU3RyaW5nIHN1YjEgPSAic2Vjb25kLWx6MTEiOw0KDQogICAgICAgIEZpeHR1cmUoKSB7DQogICAgICAgICAgICBnYXJjQnl0ZXMgPSBHYXJjQnVpbGRlci5idWlsZCgNCiAgICAgICAgICAgICAgICAgICAgR2FyY0J1aWxkZXIuZW50cnkoVGVzdFN1cHBvcnQuYnl0ZXMoMHgxMSwgMHgyMiwgMHgzMykpLA0KICAgICAgICAgICAgICAgICAgICBHYXJjQnVpbGRlci5lbnRyeShUZXN0U3VwcG9ydC5hc2NpaSgiUkFXISIpKSwNCiAgICAgICAgICAgICAgICAgICAgR2FyY0J1aWxkZXIuZW50cnkoVGVzdFN1cHBvcnQubHoxMUxpdGVyYWwoc3ViMC5nZXRCeXRlcyhTdGFuZGFyZENoYXJzZXRzLlVTX0FTQ0lJKSksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGVzdFN1cHBvcnQubHoxMUxpdGVyYWwoc3ViMS5nZXRCeXRlcyhTdGFuZGFyZENoYXJzZXRzLlVTX0FTQ0lJKSkpKTsNCiAgICAgICAgICAgIHJiLnJvb3QuYWRkRmlsZSgiZXhhbXBsZS50eHQiLCAiaGVsbG8gc3ludGhldGljIi5nZXRCeXRlcyhTdGFuZGFyZENoYXJzZXRzLlVTX0FTQ0lJKSk7DQogICAgICAgICAgICByYi5yb290LmFkZEZpbGUoInJlYWRtZS5iaW4iLCBUZXN0U3VwcG9ydC5ieXRlcygxLCAyLCAzKSk7DQogICAgICAgICAgICBSb21Gc0J1aWxkZXIuRGlyIGEwODYgPSByYi5yb290LmFkZERpcigiYSIpLmFkZERpcigiMCIpLmFkZERpcigiOCIpLmFkZERpcigiNiIpOw0KICAgICAgICAgICAgYTA4Ni5hZGRGaWxlKCJtYWluLmdhcmMiLCBnYXJjQnl0ZXMpOw0KICAgICAgICAgICAgUm9tRnNCdWlsZGVyLkRpciBhcmNoaXZlID0gcmIucm9vdC5hZGREaXIoImFyY2hpdmUiKTsNCiAgICAgICAgICAgIGFyY2hpdmUuYWRkRmlsZSgiYi5nYXJjIiwgZ2FyY0J5dGVzKTsNCiAgICAgICAgICAgIGFyY2hpdmUuYWRkRmlsZSgibm90LWEtZ2FyYy50eHQiLCAicGxhaW4iLmdldEJ5dGVzKFN0YW5kYXJkQ2hhcnNldHMuVVNfQVNDSUkpKTsNCiAgICAgICAgICAgIGltYWdlID0gU3ludGhldGljQ2NpLmJ1aWxkKHJiKTsNCiAgICAgICAgfQ0KDQogICAgICAgIHByaXZhdGUgc3RhdGljIGJ5dGVbXSBjb25jYXQoYnl0ZVtdIGEsIGJ5dGVbXSBiKSB7DQogICAgICAgICAgICByZXR1cm4gVGVzdFN1cHBvcnQuY29uY2F0KGEsIGIpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgc3RhdGljIHZvaWQgcnVuKFRlc3RSdW5uZXIgcikgew0KICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIltTeW50aGV0aWNDY2lUZXN0XSIpOw0KDQogICAgICAgIHIudGVzdCgi56uv5Yiw56uv77yaVXN1bUNjaS5vcGVuIOino+aekCBOQ1NEL05DQ0gvUm9tRlMiLCAoKSAtPiB7DQogICAgICAgICAgICBGaXh0dXJlIGYgPSBuZXcgRml4dHVyZSgpOw0KICAgICAgICAgICAgUGF0aCB0bXAgPSBGaWxlcy5jcmVhdGVUZW1wRmlsZSgicG9rZXdvcmxkLXN5bnRoLSIsICIuY2NpIik7DQogICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgIEZpbGVzLndyaXRlKHRtcCwgZi5pbWFnZSk7DQogICAgICAgICAgICAgICAgdHJ5IChVc3VtQ2NpIGNjaSA9IFVzdW1DY2kub3Blbih0bXApKSB7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygobG9uZykgZi5pbWFnZS5sZW5ndGgsIGNjaS5zaXplKCksICJDQ0kg5aSn5bCPIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygiQ1RSLVAtVFNUMSIsIGNjaS5uY2NoKCkucHJvZHVjdENvZGUoKSwgIuS6p+WTgeeggSIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoIjAwMDQwMDAwMDAxQjUwMDAiLCBjY2kubmNjaCgpLnRpdGxlSWQoKSwgIlRpdGxlIElEIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyg1LCBjY2kucm9tZnMoKS5maWxlQ291bnQoKSwgIlJvbUZTIOaWh+S7tuaVsCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoU3ludGhldGljQ2NpLk5DQ0hfQkFTRSArIFN5bnRoZXRpY0NjaS5ST01GU19SRUwsIGNjaS5yb21mcygpLnJvbWZzT2Zmc2V0KCksICJSb21GUyDnu53lr7nlgY/np7siKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShjY2kuaXNHYXJjKGNjaS5yb21mcygpLnJlcXVpcmVGaWxlKCJhLzAvOC82L21haW4uZ2FyYyIpKSwgIm1haW4uZ2FyYyDmmK8gR0FSQyIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRGYWxzZShjY2kuaXNHYXJjKGNjaS5yb21mcygpLnJlcXVpcmVGaWxlKCJleGFtcGxlLnR4dCIpKSwgImV4YW1wbGUudHh0IOS4jeaYryBHQVJDIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEZhbHNlKGNjaS5pc0dhcmMoY2NpLnJvbWZzKCkucmVxdWlyZUZpbGUoImFyY2hpdmUvbm90LWEtZ2FyYy50eHQiKSksICJub3QtYS1nYXJjLnR4dCDkuI3mmK8gR0FSQyIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gZmluYWxseSB7DQogICAgICAgICAgICAgICAgRmlsZXMuZGVsZXRlSWZFeGlzdHModG1wKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSk7DQoNCiAgICAgICAgci50ZXN0KCJpbnZlbnRvcnnvvJrmlofku7bmlbAgLyBHQVJDIOaVsCAvIOmhtuWxguebruW9lee7n+iuoSAvIOaWh+S7tuWtl+iKgiIsICgpIC0+IHsNCiAgICAgICAgICAgIEZpeHR1cmUgZiA9IG5ldyBGaXh0dXJlKCk7DQogICAgICAgICAgICBQYXRoIHRtcCA9IEZpbGVzLmNyZWF0ZVRlbXBGaWxlKCJwb2tld29ybGQtc3ludGgtIiwgIi5jY2kiKTsNCiAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgRmlsZXMud3JpdGUodG1wLCBmLmltYWdlKTsNCiAgICAgICAgICAgICAgICB0cnkgKFVzdW1DY2kgY2NpID0gVXN1bUNjaS5vcGVuKHRtcCkpIHsNCiAgICAgICAgICAgICAgICAgICAgSW52ZW50b3J5IGludiA9IGNjaS5pbnZlbnRvcnkoKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIGludi5maWxlQ291bnQsICLmlofku7bmlbAiKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGludi5nYXJjQ291bnQsICJHQVJDIOaVsCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoIkNUUi1QLVRTVDEiLCBpbnYucHJvZHVjdENvZGUsICLkuqflk4HnoIEiKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCIwMDA0MDAwMDAwMUI1MDAwIiwgaW52LnRpdGxlSWQsICJUaXRsZSBJRCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKGludi5ub0NyeXB0bywgIm5vQ3J5cHRvIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyg2LCBpbnYuZ2FyY0VudHJ5VG90YWwsICJHQVJDIOadoeebruaAu+aVsO+8iDIgw5cgM++8iSIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoNiwgaW52LmdhcmNOb25FbXB0eVRvdGFsLCAiR0FSQyDpnZ7nqbrmnaHnm67vvIgyIOS4qiBHQVJDIMOXIDMg5Liq6YO95pyJ5pWw5o2u77yJIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyg2LCBpbnYuZ2FyY0RhdGFFbnRyeVRvdGFsLCAiR0FSQyDluKbmlbDmja7mnaHnm67vvIjlkIjmiJDlpLnlhbflhajpg6jmnInmlbDmja7vvIkiKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGludi5nYXJjTXVsdGlTdWJUb3RhbCwgIuWQq+WkmuS4quWtkOaWh+S7tueahOadoeebru+8iDIg5LiqIEdBUkMgw5cgMe+8muadoeebriAyIOaciSAyIOS4quWtkOaWh+S7tu+8iSIpOw0KICAgICAgICAgICAgICAgICAgICBNYXA8U3RyaW5nLCBMb25nPiB0b3AgPSBuZXcgSGFzaE1hcDw+KCk7DQogICAgICAgICAgICAgICAgICAgIGZvciAoSW52ZW50b3J5LlRvcERpciB0ZCA6IGludi50b3BEaXJzKSB7DQogICAgICAgICAgICAgICAgICAgICAgICB0b3AucHV0KHRkLm5hbWUsIHRkLmZpbGVzKTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMkwsIChsb25nKSB0b3AuZ2V0KCIocm9vdCkiKSwgIuagueebruW9leebtOaOpeaWh+S7tuaVsCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMUwsIChsb25nKSB0b3AuZ2V0KCJhIiksICJhIOWtkOagkeaWh+S7tuaVsCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMkwsIChsb25nKSB0b3AuZ2V0KCJhcmNoaXZlIiksICJhcmNoaXZlIOaWh+S7tuaVsCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMywgdG9wLnNpemUoKSwgIumhtuWxguebruW9leadoeebruaVsO+8iChyb290KSArIGEgKyBhcmNoaXZl77yJIik7DQogICAgICAgICAgICAgICAgICAgIGxvbmcgZXhwZWN0Qnl0ZXMgPSAwOw0KICAgICAgICAgICAgICAgICAgICBmb3IgKFJvbUZzLkZpbGVFbnRyeSBmZSA6IGNjaS5yb21mcygpLmZpbGVzKCkudmFsdWVzKCkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGV4cGVjdEJ5dGVzICs9IGZlLnNpemUoKTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoZXhwZWN0Qnl0ZXMsIGludi5maWxlQnl0ZXMsICLmiYDmnInmlofku7blrZfoioLmlbAiKTsNCiAgICAgICAgICAgICAgICAgICAgU3RyaW5nIGpzb24gPSBpbnYudG9Kc29uKCk7DQogICAgICAgICAgICAgICAgICAgIE9iamVjdCBwYXJzZWQgPSBKc29uUGFyc2VyLnBhcnNlKGpzb24pOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKHBhcnNlZCBpbnN0YW5jZW9mIE1hcCwgImludmVudG9yeSBKU09OIOWPr+ino+aekCIpOw0KICAgICAgICAgICAgICAgICAgICBTdHJpbmcgdGV4dCA9IGludi50b1N1bW1hcnlUZXh0KCk7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKHRleHQsICJDVFItUC1UU1QxIiwgIuaRmOimgeaWh+acrOWQq+S6p+WTgeeggSIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gZmluYWxseSB7DQogICAgICAgICAgICAgICAgRmlsZXMuZGVsZXRlSWZFeGlzdHModG1wKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSk7DQoNCiAgICAgICAgci50ZXN0KCJleHRyYWN0R2FyY0VudHJ577yaUkFXIOWtkOaWh+S7tuS4jiBMWjExIOWtkOaWh+S7tiIsICgpIC0+IHsNCiAgICAgICAgICAgIEZpeHR1cmUgZiA9IG5ldyBGaXh0dXJlKCk7DQogICAgICAgICAgICBQYXRoIHRtcCA9IEZpbGVzLmNyZWF0ZVRlbXBGaWxlKCJwb2tld29ybGQtc3ludGgtIiwgIi5jY2kiKTsNCiAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgRmlsZXMud3JpdGUodG1wLCBmLmltYWdlKTsNCiAgICAgICAgICAgICAgICB0cnkgKFVzdW1DY2kgY2NpID0gVXN1bUNjaS5vcGVuKHRtcCkpIHsNCiAgICAgICAgICAgICAgICAgICAgUm9tRnMuRmlsZUVudHJ5IGZlID0gY2NpLnJvbWZzKCkucmVxdWlyZUZpbGUoImEvMC84LzYvbWFpbi5nYXJjIik7DQogICAgICAgICAgICAgICAgICAgIEdhcmMuRXh0cmFjdGlvbiByYXcgPSBjY2kuZXh0cmFjdEdhcmNFbnRyeShmZSwgMCwgMCk7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEFycmF5RXF1YWxzKFRlc3RTdXBwb3J0LmJ5dGVzKDB4MTEsIDB4MjIsIDB4MzMpLCByYXcuZGF0YSwgIuadoeebriAwIFJBVyDmlbDmja4iKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RmFsc2UocmF3Lmx6MTEsICLmnaHnm64gMCDpnZ4gTFoxMSIpOw0KICAgICAgICAgICAgICAgICAgICBHYXJjLkV4dHJhY3Rpb24gbHowID0gY2NpLmV4dHJhY3RHYXJjRW50cnkoZmUsIDIsIDApOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoZi5zdWIwLCBuZXcgU3RyaW5nKGx6MC5kYXRhLCBTdGFuZGFyZENoYXJzZXRzLlVTX0FTQ0lJKSwgIuadoeebriAyIOWtkOaWh+S7tiAwIExaMTEg6Kej5Y6LIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydFRydWUobHowLmx6MTEsICLmnaHnm64gMiDlrZDmlofku7YgMCDor4bliKvkuLogTFoxMSIpOw0KICAgICAgICAgICAgICAgICAgICBHYXJjLkV4dHJhY3Rpb24gbHoxID0gY2NpLmV4dHJhY3RHYXJjRW50cnkoZmUsIDIsIDEpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoZi5zdWIxLCBuZXcgU3RyaW5nKGx6MS5kYXRhLCBTdGFuZGFyZENoYXJzZXRzLlVTX0FTQ0lJKSwgIuadoeebriAyIOWtkOaWh+S7tiAxIExaMTEg6Kej5Y6LIik7DQogICAgICAgICAgICAgICAgICAgIEVudHJ5Tm90Rm91bmRFeGNlcHRpb24gZSA9IGFzc2VydFRocm93cyhFbnRyeU5vdEZvdW5kRXhjZXB0aW9uLmNsYXNzLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICgpIC0+IGNjaS5leHRyYWN0R2FyY0VudHJ5KGZlLCA5OSwgMCksICLmnaHnm67ntKLlvJXotornlYwiKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0Q29udGFpbnMoZS5nZXRNZXNzYWdlKCksICLmnaHnm64iLCAi6ZSZ6K+v5L+h5oGvIik7DQogICAgICAgICAgICAgICAgICAgIEZvcm1hdEV4Y2VwdGlvbiBlMiA9IGFzc2VydFRocm93cyhGb3JtYXRFeGNlcHRpb24uY2xhc3MsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKCkgLT4gY2NpLmV4dHJhY3RHYXJjRW50cnkoY2NpLnJvbWZzKCkucmVxdWlyZUZpbGUoImV4YW1wbGUudHh0IiksIDAsIDApLCAi6Z2eIEdBUkMg5paH5Lu2Iik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGUyLmdldE1lc3NhZ2UoKSwgIkdBUkMiLCAi6ZSZ6K+v5L+h5oGvIik7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyh0bXApOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIk1hbmlmZXN0LndyaXRl77ya5a2X5q616b2Q5YWo44CB5YC85q2j56Gu44CB5Y+v6KKrIEpzb25QYXJzZXIg6Kej5p6Q44CBc2hhMjU2IOWvueW6lOa6kOaWh+S7tiIsICgpIC0+IHsNCiAgICAgICAgICAgIEZpeHR1cmUgZiA9IG5ldyBGaXh0dXJlKCk7DQogICAgICAgICAgICBQYXRoIHRtcCA9IEZpbGVzLmNyZWF0ZVRlbXBGaWxlKCJwb2tld29ybGQtc3ludGgtIiwgIi5jY2kiKTsNCiAgICAgICAgICAgIFBhdGggb3V0RGlyID0gRmlsZXMuY3JlYXRlVGVtcERpcmVjdG9yeSgicG9rZXdvcmxkLW1hbmlmZXN0LSIpOw0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBGaWxlcy53cml0ZSh0bXAsIGYuaW1hZ2UpOw0KICAgICAgICAgICAgICAgIHRyeSAoVXN1bUNjaSBjY2kgPSBVc3VtQ2NpLm9wZW4odG1wKSkgew0KICAgICAgICAgICAgICAgICAgICBQYXRoIG1hbmlmZXN0UGF0aCA9IE1hbmlmZXN0LndyaXRlKGNjaSwgb3V0RGlyLCB0cnVlKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKG91dERpci5yZXNvbHZlKCJtYW5pZmVzdC5qc29uIiksIG1hbmlmZXN0UGF0aCwgIm1hbmlmZXN0IOi3r+W+hCIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRGYWxzZShGaWxlcy5leGlzdHMob3V0RGlyLnJlc29sdmUoIm1hbmlmZXN0Lmpzb24udG1wIikpLCAi5Li05pe25paH5Lu25bey5pS55ZCNIik7DQogICAgICAgICAgICAgICAgICAgIFN0cmluZyB0ZXh0ID0gRmlsZXMucmVhZFN0cmluZyhtYW5pZmVzdFBhdGgsIFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpOw0KICAgICAgICAgICAgICAgICAgICBAU3VwcHJlc3NXYXJuaW5ncygidW5jaGVja2VkIikNCiAgICAgICAgICAgICAgICAgICAgTWFwPFN0cmluZywgT2JqZWN0PiBtID0gKE1hcDxTdHJpbmcsIE9iamVjdD4pIEpzb25QYXJzZXIucGFyc2UodGV4dCk7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygxTCwgbS5nZXQoIm1hbmlmZXN0VmVyc2lvbiIpLCAibWFuaWZlc3RWZXJzaW9uIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygiMS4wLjAiLCBtLmdldCgiaW1wb3J0ZXJWZXJzaW9uIiksICJpbXBvcnRlclZlcnNpb24iKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDFMLCBtLmdldCgiY2FjaGVWZXJzaW9uIiksICJjYWNoZVZlcnNpb24iKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJDVFItUC1UU1QxIiwgbS5nZXQoInByb2R1Y3RDb2RlIiksICJwcm9kdWN0Q29kZSIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoIjAwMDQwMDAwMDAxQjUwMDAiLCBtLmdldCgidGl0bGVJZCIpLCAidGl0bGVJZCIpOw0KICAgICAgICAgICAgICAgICAgICBAU3VwcHJlc3NXYXJuaW5ncygidW5jaGVja2VkIikNCiAgICAgICAgICAgICAgICAgICAgTWFwPFN0cmluZywgT2JqZWN0PiBzb3VyY2UgPSAoTWFwPFN0cmluZywgT2JqZWN0PikgbS5nZXQoInNvdXJjZSIpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoKGxvbmcpIGYuaW1hZ2UubGVuZ3RoLCBzb3VyY2UuZ2V0KCJzaXplIiksICJzb3VyY2Uuc2l6ZSIpOw0KICAgICAgICAgICAgICAgICAgICBTdHJpbmcgaGV4U2hhID0gQnl0ZXMuaGV4KE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKS5kaWdlc3QoRmlsZXMucmVhZEFsbEJ5dGVzKHRtcCkpKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGhleFNoYSwgc291cmNlLmdldCgic2hhMjU2IiksICJzb3VyY2Uuc2hhMjU2Iik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydFRydWUobS5nZXQoImltcG9ydGVkQXQiKSBpbnN0YW5jZW9mIFN0cmluZywgImltcG9ydGVkQXQg5Li65a2X56ym5LiyIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydFRydWUoKChTdHJpbmcpIG0uZ2V0KCJpbXBvcnRlZEF0IikpLm1hdGNoZXMoIlxcZHs0fS1cXGR7Mn0tXFxkezJ9VFxcZHsyfTpcXGR7Mn06XFxkezJ9LioiKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiaW1wb3J0ZWRBdCDkuLogSVNPLTg2MDEiKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShtLmdldCgibWFwcyIpIGluc3RhbmNlb2YgTGlzdCwgIm1hcHMg5Li65pWw57uEIik7DQogICAgICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygwLCAoKExpc3Q8Pz4pIG0uZ2V0KCJtYXBzIikpLnNpemUoKSwgIm1hcHMg5Li656m65pWw57uE77yI5pys6Zi25q615Y+q5YaZ6aqo5p6277yJIik7DQoNCiAgICAgICAgICAgICAgICAgICAgLy8g5LiN5bimIHNoYTI1NiDopobnm5blhpnvvJrlrZfmrrXnnIHnlaUNCiAgICAgICAgICAgICAgICAgICAgTWFuaWZlc3Qud3JpdGUoY2NpLCBvdXREaXIsIGZhbHNlKTsNCiAgICAgICAgICAgICAgICAgICAgQFN1cHByZXNzV2FybmluZ3MoInVuY2hlY2tlZCIpDQogICAgICAgICAgICAgICAgICAgIE1hcDxTdHJpbmcsIE9iamVjdD4gbTIgPSAoTWFwPFN0cmluZywgT2JqZWN0PikgSnNvblBhcnNlci5wYXJzZShGaWxlcy5yZWFkU3RyaW5nKG1hbmlmZXN0UGF0aCwgU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCkpOw0KICAgICAgICAgICAgICAgICAgICBhc3NlcnRGYWxzZSgoKE1hcDw/LCA/PikgbTIuZ2V0KCJzb3VyY2UiKSkuY29udGFpbnNLZXkoInNoYTI1NiIpLCAid2l0aFNoYTI1Nj1mYWxzZSDml7bkuI3lkKsgc2hhMjU2Iik7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyh0bXApOw0KICAgICAgICAgICAgICAgIHRyeSAodmFyIHMgPSBGaWxlcy5saXN0KG91dERpcikpIHsNCiAgICAgICAgICAgICAgICAgICAgZm9yIChQYXRoIHAgOiAoSXRlcmFibGU8UGF0aD4pIHM6Oml0ZXJhdG9yKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyhwKTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyhvdXREaXIpOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9KTsNCg0KICAgICAgICByLnRlc3QoIumUmeivr++8mk5vQ3J5cHRvIOacque9ruS9jeeahOWujOaVtOmVnOWDjyDihpIgRW5jcnlwdGVkSW1hZ2VFeGNlcHRpb24iLCAoKSAtPiB7DQogICAgICAgICAgICBGaXh0dXJlIGYgPSBuZXcgRml4dHVyZSgpOw0KICAgICAgICAgICAgYnl0ZVtdIGVuYyA9IFN5bnRoZXRpY0NjaS5idWlsZChmLnJiLCAiQ1RSLVAtVFNUMSIsIFN5bnRoZXRpY0NjaS5QUk9HUkFNX0lELCBmYWxzZSk7DQogICAgICAgICAgICBQYXRoIHRtcCA9IEZpbGVzLmNyZWF0ZVRlbXBGaWxlKCJwb2tld29ybGQtc3ludGgtZW5jLSIsICIuY2NpIik7DQogICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgIEZpbGVzLndyaXRlKHRtcCwgZW5jKTsNCiAgICAgICAgICAgICAgICBFbmNyeXB0ZWRJbWFnZUV4Y2VwdGlvbiBlID0gYXNzZXJ0VGhyb3dzKEVuY3J5cHRlZEltYWdlRXhjZXB0aW9uLmNsYXNzLCAoKSAtPiBVc3VtQ2NpLm9wZW4odG1wKSwgIuWKoOWvhumVnOWDjyIpOw0KICAgICAgICAgICAgICAgIGFzc2VydENvbnRhaW5zKGUuZ2V0TWVzc2FnZSgpLCAiTm9DcnlwdG8iLCAi6ZSZ6K+v5L+h5oGvIik7DQogICAgICAgICAgICB9IGZpbmFsbHkgew0KICAgICAgICAgICAgICAgIEZpbGVzLmRlbGV0ZUlmRXhpc3RzKHRtcCk7DQogICAgICAgICAgICB9DQogICAgICAgIH0pOw0KDQogICAgICAgIHIudGVzdCgi6ZSZ6K+v77ya6Z2eIENDSSDpmo/mnLrmlofku7Yg4oaSIEZvcm1hdEV4Y2VwdGlvbu+8iE5DU0TvvIkiLCAoKSAtPiB7DQogICAgICAgICAgICBQYXRoIHRtcCA9IEZpbGVzLmNyZWF0ZVRlbXBGaWxlKCJwb2tld29ybGQtc3ludGgtanVuay0iLCAiLmNjaSIpOw0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBGaWxlcy53cml0ZSh0bXAsIFRlc3RTdXBwb3J0LnJlcGVhdCgoYnl0ZSkgMHg0MSwgMHg0MDApKTsNCiAgICAgICAgICAgICAgICBGb3JtYXRFeGNlcHRpb24gZSA9IGFzc2VydFRocm93cyhGb3JtYXRFeGNlcHRpb24uY2xhc3MsICgpIC0+IFVzdW1DY2kub3Blbih0bXApLCAi5Z6D5Zy+5paH5Lu2Iik7DQogICAgICAgICAgICAgICAgYXNzZXJ0Q29udGFpbnMoZS5nZXRNZXNzYWdlKCksICJOQ1NEIiwgIumUmeivr+S/oeaBryIpOw0KICAgICAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgICAgICBGaWxlcy5kZWxldGVJZkV4aXN0cyh0bXApOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9KTsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.security.MessageDigest;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import static pokeworld.usum.core.TestRunner.assertArrayEquals;
+import static pokeworld.usum.core.TestRunner.assertContains;
+import static pokeworld.usum.core.TestRunner.assertEquals;
+import static pokeworld.usum.core.TestRunner.assertFalse;
+import static pokeworld.usum.core.TestRunner.assertThrows;
+import static pokeworld.usum.core.TestRunner.assertTrue;
+
+/** 合成完整 CCI（NCSD→NCCH→RomFS→GARC）的端到端测试，不依赖真实 ROM。 */
+final class SyntheticCciTest {
+    private SyntheticCciTest() {
+    }
+
+    static final class Fixture {
+        final byte[] garcBytes;
+        final RomFsBuilder rb = new RomFsBuilder();
+        final byte[] image;
+        final String sub0 = "lz11-content";
+        final String sub1 = "second-lz11";
+
+        Fixture() {
+            garcBytes = GarcBuilder.build(
+                    GarcBuilder.entry(TestSupport.bytes(0x11, 0x22, 0x33)),
+                    GarcBuilder.entry(TestSupport.ascii("RAW!")),
+                    GarcBuilder.entry(TestSupport.lz11Literal(sub0.getBytes(StandardCharsets.US_ASCII)),
+                            TestSupport.lz11Literal(sub1.getBytes(StandardCharsets.US_ASCII))));
+            rb.root.addFile("example.txt", "hello synthetic".getBytes(StandardCharsets.US_ASCII));
+            rb.root.addFile("readme.bin", TestSupport.bytes(1, 2, 3));
+            RomFsBuilder.Dir a086 = rb.root.addDir("a").addDir("0").addDir("8").addDir("6");
+            a086.addFile("main.garc", garcBytes);
+            RomFsBuilder.Dir archive = rb.root.addDir("archive");
+            archive.addFile("b.garc", garcBytes);
+            archive.addFile("not-a-garc.txt", "plain".getBytes(StandardCharsets.US_ASCII));
+            image = SyntheticCci.build(rb);
+        }
+
+        private static byte[] concat(byte[] a, byte[] b) {
+            return TestSupport.concat(a, b);
+        }
+    }
+
+    static void run(TestRunner r) {
+        System.out.println("[SyntheticCciTest]");
+
+        r.test("端到端：UsumCci.open 解析 NCSD/NCCH/RomFS", () -> {
+            Fixture f = new Fixture();
+            Path tmp = Files.createTempFile("pokeworld-synth-", ".cci");
+            try {
+                Files.write(tmp, f.image);
+                try (UsumCci cci = UsumCci.open(tmp)) {
+                    assertEquals((long) f.image.length, cci.size(), "CCI 大小");
+                    assertEquals("CTR-P-TST1", cci.ncch().productCode(), "产品码");
+                    assertEquals("00040000001B5000", cci.ncch().titleId(), "Title ID");
+                    assertEquals(5, cci.romfs().fileCount(), "RomFS 文件数");
+                    assertEquals(SyntheticCci.NCCH_BASE + SyntheticCci.ROMFS_REL, cci.romfs().romfsOffset(), "RomFS 绝对偏移");
+                    assertTrue(cci.isGarc(cci.romfs().requireFile("a/0/8/6/main.garc")), "main.garc 是 GARC");
+                    assertFalse(cci.isGarc(cci.romfs().requireFile("example.txt")), "example.txt 不是 GARC");
+                    assertFalse(cci.isGarc(cci.romfs().requireFile("archive/not-a-garc.txt")), "not-a-garc.txt 不是 GARC");
+                }
+            } finally {
+                Files.deleteIfExists(tmp);
+            }
+        });
+
+        r.test("inventory：文件数 / GARC 数 / 顶层目录统计 / 文件字节", () -> {
+            Fixture f = new Fixture();
+            Path tmp = Files.createTempFile("pokeworld-synth-", ".cci");
+            try {
+                Files.write(tmp, f.image);
+                try (UsumCci cci = UsumCci.open(tmp)) {
+                    Inventory inv = cci.inventory();
+                    assertEquals(5, inv.fileCount, "文件数");
+                    assertEquals(2, inv.garcCount, "GARC 数");
+                    assertEquals("CTR-P-TST1", inv.productCode, "产品码");
+                    assertEquals("00040000001B5000", inv.titleId, "Title ID");
+                    assertTrue(inv.noCrypto, "noCrypto");
+                    assertEquals(6, inv.garcEntryTotal, "GARC 条目总数（2 × 3）");
+                    assertEquals(6, inv.garcNonEmptyTotal, "GARC 非空条目（2 个 GARC × 3 个都有数据）");
+                    assertEquals(6, inv.garcDataEntryTotal, "GARC 带数据条目（合成夹具全部有数据）");
+                    assertEquals(2, inv.garcMultiSubTotal, "含多个子文件的条目（2 个 GARC × 1：条目 2 有 2 个子文件）");
+                    Map<String, Long> top = new HashMap<>();
+                    for (Inventory.TopDir td : inv.topDirs) {
+                        top.put(td.name, td.files);
+                    }
+                    assertEquals(2L, (long) top.get("(root)"), "根目录直接文件数");
+                    assertEquals(1L, (long) top.get("a"), "a 子树文件数");
+                    assertEquals(2L, (long) top.get("archive"), "archive 文件数");
+                    assertEquals(3, top.size(), "顶层目录条目数（(root) + a + archive）");
+                    long expectBytes = 0;
+                    for (RomFs.FileEntry fe : cci.romfs().files().values()) {
+                        expectBytes += fe.size();
+                    }
+                    assertEquals(expectBytes, inv.fileBytes, "所有文件字节数");
+                    String json = inv.toJson();
+                    Object parsed = JsonParser.parse(json);
+                    assertTrue(parsed instanceof Map, "inventory JSON 可解析");
+                    String text = inv.toSummaryText();
+                    assertContains(text, "CTR-P-TST1", "摘要文本含产品码");
+                }
+            } finally {
+                Files.deleteIfExists(tmp);
+            }
+        });
+
+        r.test("extractGarcEntry：RAW 子文件与 LZ11 子文件", () -> {
+            Fixture f = new Fixture();
+            Path tmp = Files.createTempFile("pokeworld-synth-", ".cci");
+            try {
+                Files.write(tmp, f.image);
+                try (UsumCci cci = UsumCci.open(tmp)) {
+                    RomFs.FileEntry fe = cci.romfs().requireFile("a/0/8/6/main.garc");
+                    Garc.Extraction raw = cci.extractGarcEntry(fe, 0, 0);
+                    assertArrayEquals(TestSupport.bytes(0x11, 0x22, 0x33), raw.data, "条目 0 RAW 数据");
+                    assertFalse(raw.lz11, "条目 0 非 LZ11");
+                    Garc.Extraction lz0 = cci.extractGarcEntry(fe, 2, 0);
+                    assertEquals(f.sub0, new String(lz0.data, StandardCharsets.US_ASCII), "条目 2 子文件 0 LZ11 解压");
+                    assertTrue(lz0.lz11, "条目 2 子文件 0 识别为 LZ11");
+                    Garc.Extraction lz1 = cci.extractGarcEntry(fe, 2, 1);
+                    assertEquals(f.sub1, new String(lz1.data, StandardCharsets.US_ASCII), "条目 2 子文件 1 LZ11 解压");
+                    EntryNotFoundException e = assertThrows(EntryNotFoundException.class,
+                            () -> cci.extractGarcEntry(fe, 99, 0), "条目索引越界");
+                    assertContains(e.getMessage(), "条目", "错误信息");
+                    FormatException e2 = assertThrows(FormatException.class,
+                            () -> cci.extractGarcEntry(cci.romfs().requireFile("example.txt"), 0, 0), "非 GARC 文件");
+                    assertContains(e2.getMessage(), "GARC", "错误信息");
+                }
+            } finally {
+                Files.deleteIfExists(tmp);
+            }
+        });
+
+        r.test("Manifest.write：字段齐全、值正确、可被 JsonParser 解析、sha256 对应源文件", () -> {
+            Fixture f = new Fixture();
+            Path tmp = Files.createTempFile("pokeworld-synth-", ".cci");
+            Path outDir = Files.createTempDirectory("pokeworld-manifest-");
+            try {
+                Files.write(tmp, f.image);
+                try (UsumCci cci = UsumCci.open(tmp)) {
+                    Path manifestPath = Manifest.write(cci, outDir, true);
+                    assertEquals(outDir.resolve("manifest.json"), manifestPath, "manifest 路径");
+                    assertFalse(Files.exists(outDir.resolve("manifest.json.tmp")), "临时文件已改名");
+                    String text = Files.readString(manifestPath, StandardCharsets.UTF_8);
+                    @SuppressWarnings("unchecked")
+                    Map<String, Object> m = (Map<String, Object>) JsonParser.parse(text);
+                    assertEquals(1L, m.get("manifestVersion"), "manifestVersion");
+                    assertEquals("1.0.0", m.get("importerVersion"), "importerVersion");
+                    assertEquals(1L, m.get("cacheVersion"), "cacheVersion");
+                    assertEquals("CTR-P-TST1", m.get("productCode"), "productCode");
+                    assertEquals("00040000001B5000", m.get("titleId"), "titleId");
+                    @SuppressWarnings("unchecked")
+                    Map<String, Object> source = (Map<String, Object>) m.get("source");
+                    assertEquals((long) f.image.length, source.get("size"), "source.size");
+                    String hexSha = Bytes.hex(MessageDigest.getInstance("SHA-256").digest(Files.readAllBytes(tmp)));
+                    assertEquals(hexSha, source.get("sha256"), "source.sha256");
+                    assertTrue(m.get("importedAt") instanceof String, "importedAt 为字符串");
+                    assertTrue(((String) m.get("importedAt")).matches("\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.*"),
+                            "importedAt 为 ISO-8601");
+                    assertTrue(m.get("maps") instanceof List, "maps 为数组");
+                    assertEquals(0, ((List<?>) m.get("maps")).size(), "maps 为空数组（本阶段只写骨架）");
+
+                    // 不带 sha256 覆盖写：字段省略
+                    Manifest.write(cci, outDir, false);
+                    @SuppressWarnings("unchecked")
+                    Map<String, Object> m2 = (Map<String, Object>) JsonParser.parse(Files.readString(manifestPath, StandardCharsets.UTF_8));
+                    assertFalse(((Map<?, ?>) m2.get("source")).containsKey("sha256"), "withSha256=false 时不含 sha256");
+                }
+            } finally {
+                Files.deleteIfExists(tmp);
+                try (var s = Files.list(outDir)) {
+                    for (Path p : (Iterable<Path>) s::iterator) {
+                        Files.deleteIfExists(p);
+                    }
+                }
+                Files.deleteIfExists(outDir);
+            }
+        });
+
+        r.test("错误：NoCrypto 未置位的完整镜像 → EncryptedImageException", () -> {
+            Fixture f = new Fixture();
+            byte[] enc = SyntheticCci.build(f.rb, "CTR-P-TST1", SyntheticCci.PROGRAM_ID, false);
+            Path tmp = Files.createTempFile("pokeworld-synth-enc-", ".cci");
+            try {
+                Files.write(tmp, enc);
+                EncryptedImageException e = assertThrows(EncryptedImageException.class, () -> UsumCci.open(tmp), "加密镜像");
+                assertContains(e.getMessage(), "NoCrypto", "错误信息");
+            } finally {
+                Files.deleteIfExists(tmp);
+            }
+        });
+
+        r.test("错误：非 CCI 随机文件 → FormatException（NCSD）", () -> {
+            Path tmp = Files.createTempFile("pokeworld-synth-junk-", ".cci");
+            try {
+                Files.write(tmp, TestSupport.repeat((byte) 0x41, 0x400));
+                FormatException e = assertThrows(FormatException.class, () -> UsumCci.open(tmp), "垃圾文件");
+                assertContains(e.getMessage(), "NCSD", "错误信息");
+            } finally {
+                Files.deleteIfExists(tmp);
+            }
+        });
+    }
+}

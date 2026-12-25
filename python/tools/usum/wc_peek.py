@@ -1,1 +1,48 @@
-IiIiUGVlayBhdCBCRyBwYXJ0czogZHVtcCBtYWdpYy9zdHJpbmdzL2NvbnRhaW5lciBzaWduYXR1cmVzIChyZXNlYXJjaCBoZWxwZXIpLiIiIg0KaW1wb3J0IHN5cw0KaW1wb3J0IHN0cnVjdA0KaW1wb3J0IHJlDQoNCnN5cy5wYXRoLmluc2VydCgwLCAidG9vbHMvdXN1bSIpDQppbXBvcnQgd2NfZ2FyYw0KDQpURVhfU0lHID0gYnl0ZXMuZnJvbWhleCgiMTMxMjA0MTUiKQ0KDQoNCmRlZiBzdHJpbmdzKGRhdGEsIG1pbl9sZW49NCk6DQogICAgcmV0dXJuIFttLmdyb3VwKCkuZGVjb2RlKCJhc2NpaSIsICJyZXBsYWNlIikgZm9yIG0gaW4gcmUuZmluZGl0ZXIocmIiW1x4MjAtXHg3ZV17JWQsfSIgJSBtaW5fbGVuLCBkYXRhKV0NCg0KDQpkZWYgd2Fsa19iZyhkYXRhLCBkZXB0aD0wLCBsYWJlbD0iYmciLCBsaW1pdD1Ob25lKToNCiAgICBpbmQgPSAiICAiICogZGVwdGgNCiAgICBjbnQgPSBzdHJ1Y3QudW5wYWNrX2Zyb20oIjxIIiwgZGF0YSwgMilbMF0gaWYgbGVuKGRhdGEpID49IDQgZWxzZSAwDQogICAgcHJpbnQoZiJ7aW5kfXtsYWJlbH06IGxlbj17bGVuKGRhdGEpfSBoZWFkPXtkYXRhWzoxNl0uaGV4KCcgJyl9IHRhZz17ZGF0YVs6Ml0hcn0gY250PXtjbnR9IikNCiAgICBpZiBkYXRhWzoyXSA9PSBiIkJHIiBhbmQgMCA8IGNudCA8IDMyOg0KICAgICAgICBvZmZzID0gW3N0cnVjdC51bnBhY2tfZnJvbSgiPEkiLCBkYXRhLCA0ICsgNCAqIGspWzBdIGZvciBrIGluIHJhbmdlKGNudCArIDEpXQ0KICAgICAgICBwcmludChmIntpbmR9ICBvZmZzPXtbaGV4KG8pIGZvciBvIGluIG9mZnNdfSIpDQogICAgICAgIGZvciBrIGluIHJhbmdlKGNudCk6DQogICAgICAgICAgICBwID0gZGF0YVtvZmZzW2tdOm9mZnNbayArIDFdXQ0KICAgICAgICAgICAgaWYgbm90IHA6DQogICAgICAgICAgICAgICAgcHJpbnQoZiJ7aW5kfSAgcGFydHtrfTogPGVtcHR5PiIpDQogICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgIHRleHBvcyA9IFttLnN0YXJ0KCkgZm9yIG0gaW4gcmUuZmluZGl0ZXIocmUuZXNjYXBlKFRFWF9TSUcpLCBwKV0NCiAgICAgICAgICAgIHByaW50KGYie2luZH0gIHBhcnR7a306IGxlbj17bGVuKHApfSBoZWFkPXtwWzoxNl0uaGV4KCcgJyl9IHRleHNpZz17dGV4cG9zWzo1XX0gdGdhPXtsZW4ocmUuZmluZGFsbChyYicudGdhJywgcCkpfSBzdHJzPXtzdHJpbmdzKHAsIDYpWzo2XX0iKQ0KICAgICAgICAgICAgaWYgZGVwdGggPCAyIGFuZCBwWzoyXSA9PSBiIkJHIiBhbmQgbm90IHRleHBvczoNCiAgICAgICAgICAgICAgICB3YWxrX2JnKHAsIGRlcHRoICsgMSwgZiJwYXJ0e2t9IiwgbGltaXQpDQogICAgcmV0dXJuDQoNCg0KZGVmIG1haW4oKToNCiAgICBwYXRoID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAiYS8wLzgvNiINCiAgICBzbG90ID0gaW50KHN5cy5hcmd2WzJdKSBpZiBsZW4oc3lzLmFyZ3YpID4gMiBlbHNlIDENCiAgICBjY2kgPSB3Y19nYXJjLkNjaSgpDQogICAgZyA9IHdjX2dhcmMucGFyc2VfZ2FyYyhjY2kucmVhZChwYXRoKSkNCiAgICBleCA9IHdjX2dhcmMuZ2FyY19leHRyYWN0KGcsIHNsb3QpDQogICAgZCA9IGV4WyJkYXRhIl0NCiAgICB3YWxrX2JnKGQsIDAsIGYie3BhdGh9W3tzbG90fV0iKQ0KICAgIHRleHBvcyA9IFttLnN0YXJ0KCkgZm9yIG0gaW4gcmUuZmluZGl0ZXIocmUuZXNjYXBlKFRFWF9TSUcpLCBkKV0NCiAgICBwcmludCgidGV4c2lnIHBvc2l0aW9uczoiLCB0ZXhwb3NbOjIwXSkNCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIG1haW4oKQ0K
+"""Peek at BG parts: dump magic/strings/container signatures (research helper)."""
+import sys
+import struct
+import re
+
+sys.path.insert(0, "tools/usum")
+import wc_garc
+
+TEX_SIG = bytes.fromhex("13120415")
+
+
+def strings(data, min_len=4):
+    return [m.group().decode("ascii", "replace") for m in re.finditer(rb"[\x20-\x7e]{%d,}" % min_len, data)]
+
+
+def walk_bg(data, depth=0, label="bg", limit=None):
+    ind = "  " * depth
+    cnt = struct.unpack_from("<H", data, 2)[0] if len(data) >= 4 else 0
+    print(f"{ind}{label}: len={len(data)} head={data[:16].hex(' ')} tag={data[:2]!r} cnt={cnt}")
+    if data[:2] == b"BG" and 0 < cnt < 32:
+        offs = [struct.unpack_from("<I", data, 4 + 4 * k)[0] for k in range(cnt + 1)]
+        print(f"{ind}  offs={[hex(o) for o in offs]}")
+        for k in range(cnt):
+            p = data[offs[k]:offs[k + 1]]
+            if not p:
+                print(f"{ind}  part{k}: <empty>")
+                continue
+            texpos = [m.start() for m in re.finditer(re.escape(TEX_SIG), p)]
+            print(f"{ind}  part{k}: len={len(p)} head={p[:16].hex(' ')} texsig={texpos[:5]} tga={len(re.findall(rb'.tga', p))} strs={strings(p, 6)[:6]}")
+            if depth < 2 and p[:2] == b"BG" and not texpos:
+                walk_bg(p, depth + 1, f"part{k}", limit)
+    return
+
+
+def main():
+    path = sys.argv[1] if len(sys.argv) > 1 else "a/0/8/6"
+    slot = int(sys.argv[2]) if len(sys.argv) > 2 else 1
+    cci = wc_garc.Cci()
+    g = wc_garc.parse_garc(cci.read(path))
+    ex = wc_garc.garc_extract(g, slot)
+    d = ex["data"]
+    walk_bg(d, 0, f"{path}[{slot}]")
+    texpos = [m.start() for m in re.finditer(re.escape(TEX_SIG), d)]
+    print("texsig positions:", texpos[:20])
+
+
+if __name__ == "__main__":
+    main()

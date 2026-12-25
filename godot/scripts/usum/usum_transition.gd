@@ -1,1 +1,149 @@
-ZXh0ZW5kcyBDYW52YXNMYXllcg0KIyMgVVNVTSBHMS00IHNob3J0LCBub24tYmxhY2sgdHJhbnNpdGlvbi4NCiMjDQojIyBUaW1lbGluZSAodG90YWwgMC43MiBzLCBpbnNpZGUgdGhlIDAuNeKAkzEgcyBidWRnZXQpOg0KIyMgICAwLjAw4oCTMC4zMCAgb3ZlcmxheSBmYWRlcyBpbiB0byBQRUFLX0FMUEhBICgwLjQ1IG9mIGEgZGFyayBibHVlLCBuZXZlciBibGFjaykNCiMjICAgYXQgMC4zMCAgICB0aGUgd29ybGQgc3dhcHMgdGhlIHN0YWdlZCBtYXAgKHN3YXBfY2FsbGJhY2spDQojIyAgIDAuMzLigJMwLjcyICBvdmVybGF5IGZhZGVzIGJhY2sgb3V0IHRvIDANCiMjIFdoaWxlIHRoZSBvdmVybGF5IGlzIHVwIHRoZSBjYW1lcmEgcHVzaGVzIGluIHNsaWdodGx5IChGT1YgLTTCsCkgYW5kIHJlbGF4ZXMNCiMjIGJhY2ssIHNvIHRoZSBzY3JlZW4gcmVhZHMgYXMgYSBjYW1lcmEgbW92ZSByYXRoZXIgdGhhbiBhIGN1dC4NCiMjDQojIyBUaGUgd29ybGQgZHJpdmVzIGFkdmFuY2UoZGVsdGEpIGZyb20gaXRzIHBoeXNpY3Mgc3RlcCAob3IgbWFudWFsbHkgaW4gdGVzdHMpLg0KDQpjb25zdCBGQURFX09VVF9USU1FIDo9IDAuMw0KY29uc3QgSE9MRF9USU1FIDo9IDAuMDINCmNvbnN0IEZBREVfSU5fVElNRSA6PSAwLjQNCmNvbnN0IFRPVEFMX1RJTUUgOj0gRkFERV9PVVRfVElNRSArIEhPTERfVElNRSArIEZBREVfSU5fVElNRQ0KY29uc3QgU1dBUF9BVCA6PSBGQURFX09VVF9USU1FDQpjb25zdCBQRUFLX0FMUEhBIDo9IDAuNDUNCmNvbnN0IEFMUEhBX0xJTUlUIDo9IDAuNg0KY29uc3QgRk9WX1BVU0hfREVHIDo9IDQuMA0KY29uc3QgT1ZFUkxBWV9DT0xPUiA6PSBDb2xvcigwLjA1LCAwLjA3LCAwLjEyKQ0KY29uc3QgT1ZFUkxBWV9MQVlFUiA6PSAyMA0KDQp2YXIgY2FtZXJhOiBDYW1lcmEzRA0KdmFyIGFjdGl2ZSA6PSBmYWxzZQ0KdmFyIGxvY2FsX3RpbWUgOj0gMC4wDQp2YXIgY29tcGxldGVkX2NvdW50IDo9IDANCnZhciBwZWFrX2FscGhhX3JlYWNoZWQgOj0gMC4wDQoNCnZhciBfc3dhcF9kb25lIDo9IGZhbHNlDQp2YXIgX3N3YXBfY2FsbGJhY2s6IENhbGxhYmxlID0gQ2FsbGFibGUoKQ0KdmFyIF9vdmVybGF5OiBDb2xvclJlY3QNCg0KDQpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6DQoJbGF5ZXIgPSBPVkVSTEFZX0xBWUVSDQoJdmlzaWJsZSA9IGZhbHNlDQoJX292ZXJsYXkgPSBDb2xvclJlY3QubmV3KCkNCglfb3ZlcmxheS5uYW1lID0gIk92ZXJsYXkiDQoJX292ZXJsYXkuY29sb3IgPSBDb2xvcihPVkVSTEFZX0NPTE9SLnIsIE9WRVJMQVlfQ09MT1IuZywgT1ZFUkxBWV9DT0xPUi5iLCAwLjApDQoJX292ZXJsYXkubW91c2VfZmlsdGVyID0gQ29udHJvbC5NT1VTRV9GSUxURVJfSUdOT1JFDQoJX292ZXJsYXkuc2V0X2FuY2hvcnNfcHJlc2V0KENvbnRyb2wuUFJFU0VUX0ZVTExfUkVDVCkNCglfb3ZlcmxheS52aXNpYmxlID0gZmFsc2UNCglhZGRfY2hpbGQoX292ZXJsYXkpDQoNCg0KZnVuYyBzdGFydChzd2FwX2NhbGxiYWNrOiBDYWxsYWJsZSkgLT4gYm9vbDoNCglpZiBhY3RpdmU6DQoJCXJldHVybiBmYWxzZQ0KCWFjdGl2ZSA9IHRydWUNCglsb2NhbF90aW1lID0gMC4wDQoJX3N3YXBfZG9uZSA9IGZhbHNlDQoJX3N3YXBfY2FsbGJhY2sgPSBzd2FwX2NhbGxiYWNrDQoJcGVha19hbHBoYV9yZWFjaGVkID0gMC4wDQoJdmlzaWJsZSA9IHRydWUNCglfb3ZlcmxheS52aXNpYmxlID0gdHJ1ZQ0KCV9zZXRfYWxwaGEoMC4wKQ0KCWlmIGNhbWVyYSAhPSBudWxsOg0KCQljYW1lcmEudHJhbnNpdGlvbl9wdXNoID0gRk9WX1BVU0hfREVHICogY29tcHV0ZV9wdXNoKDAuMCkNCglyZXR1cm4gdHJ1ZQ0KDQoNCiMjIEFkdmFuY2UgdGhlIHRpbWVsaW5lLiBSZXR1cm5zIHRydWUgd2hlbiB0aGUgdHJhbnNpdGlvbiBqdXN0IGNvbXBsZXRlZC4NCmZ1bmMgYWR2YW5jZShkZWx0YTogZmxvYXQpIC0+IGJvb2w6DQoJaWYgbm90IGFjdGl2ZToNCgkJcmV0dXJuIGZhbHNlDQoJbG9jYWxfdGltZSArPSBkZWx0YQ0KCWlmIG5vdCBfc3dhcF9kb25lIGFuZCBsb2NhbF90aW1lID49IFNXQVBfQVQ6DQoJCV9zd2FwX2RvbmUgPSB0cnVlDQoJCWlmIF9zd2FwX2NhbGxiYWNrLmlzX3ZhbGlkKCk6DQoJCQlfc3dhcF9jYWxsYmFjay5jYWxsKCkNCgl2YXIgYSA6PSBjb21wdXRlX2FscGhhKGxvY2FsX3RpbWUpDQoJX3NldF9hbHBoYShhKQ0KCXBlYWtfYWxwaGFfcmVhY2hlZCA9IG1heGYocGVha19hbHBoYV9yZWFjaGVkLCBhKQ0KCWlmIGNhbWVyYSAhPSBudWxsOg0KCQljYW1lcmEudHJhbnNpdGlvbl9wdXNoID0gRk9WX1BVU0hfREVHICogY29tcHV0ZV9wdXNoKGxvY2FsX3RpbWUpDQoJaWYgbG9jYWxfdGltZSA+PSBUT1RBTF9USU1FOg0KCQlfZmluaXNoKCkNCgkJcmV0dXJuIHRydWUNCglyZXR1cm4gZmFsc2UNCg0KDQojIyBDYW5jZWwgd2l0aG91dCBjb21wbGV0aW5nIChkZWJ1ZyAvIHRlYXJkb3duKS4NCmZ1bmMgY2FuY2VsKCkgLT4gdm9pZDoNCglpZiBub3QgYWN0aXZlOg0KCQlyZXR1cm4NCglfc3dhcF9kb25lID0gdHJ1ZQ0KCV9zd2FwX2NhbGxiYWNrID0gQ2FsbGFibGUoKQ0KCV9maW5pc2goKQ0KDQoNCmZ1bmMgaXNfYWN0aXZlKCkgLT4gYm9vbDoNCglyZXR1cm4gYWN0aXZlDQoNCg0KZnVuYyBpc19zd2FwX2RvbmUoKSAtPiBib29sOg0KCXJldHVybiBfc3dhcF9kb25lDQoNCg0KZnVuYyBnZXRfcHJvZ3Jlc3MoKSAtPiBmbG9hdDoNCglpZiBub3QgYWN0aXZlOg0KCQlyZXR1cm4gMS4wDQoJcmV0dXJuIGNsYW1wZihsb2NhbF90aW1lIC8gVE9UQUxfVElNRSwgMC4wLCAxLjApDQoNCg0KZnVuYyBnZXRfb3ZlcmxheV9hbHBoYSgpIC0+IGZsb2F0Og0KCWlmIF9vdmVybGF5ID09IG51bGw6DQoJCXJldHVybiAwLjANCglyZXR1cm4gX292ZXJsYXkuY29sb3IuYQ0KDQoNCmZ1bmMgaXNfb3ZlcmxheV92aXNpYmxlKCkgLT4gYm9vbDoNCglyZXR1cm4gX292ZXJsYXkgIT0gbnVsbCBhbmQgX292ZXJsYXkudmlzaWJsZQ0KDQoNCiMjIEFscGhhIGF0IGEgZ2l2ZW4gbG9jYWwgdGltZTogbmV2ZXIgZXhjZWVkcyBQRUFLX0FMUEhBLg0KZnVuYyBjb21wdXRlX2FscGhhKHQ6IGZsb2F0KSAtPiBmbG9hdDoNCglpZiB0IDw9IDAuMDoNCgkJcmV0dXJuIDAuMA0KCWlmIHQgPCBGQURFX09VVF9USU1FOg0KCQlyZXR1cm4gUEVBS19BTFBIQSAqIHNtb290aHN0ZXAoMC4wLCAxLjAsIHQgLyBGQURFX09VVF9USU1FKQ0KCWlmIHQgPCBGQURFX09VVF9USU1FICsgSE9MRF9USU1FOg0KCQlyZXR1cm4gUEVBS19BTFBIQQ0KCXZhciB4IDo9IGNsYW1wZigodCAtIEZBREVfT1VUX1RJTUUgLSBIT0xEX1RJTUUpIC8gRkFERV9JTl9USU1FLCAwLjAsIDEuMCkNCglyZXR1cm4gUEVBS19BTFBIQSAqICgxLjAgLSBzbW9vdGhzdGVwKDAuMCwgMS4wLCB4KSkNCg0KDQojIyAwIOKGkiAxIOKGkiAwIG92ZXIgdGhlIHdob2xlIHRpbWVsaW5lICh1c2VkIGZvciB0aGUgY2FtZXJhIHB1c2gpLg0KZnVuYyBjb21wdXRlX3B1c2godDogZmxvYXQpIC0+IGZsb2F0Og0KCXJldHVybiBzaW4oUEkgKiBjbGFtcGYodCAvIFRPVEFMX1RJTUUsIDAuMCwgMS4wKSkNCg0KDQpmdW5jIF9zZXRfYWxwaGEoYTogZmxvYXQpIC0+IHZvaWQ6DQoJdmFyIGMgOj0gX292ZXJsYXkuY29sb3INCgljLmEgPSBjbGFtcGYoYSwgMC4wLCBQRUFLX0FMUEhBKQ0KCV9vdmVybGF5LmNvbG9yID0gYw0KDQoNCmZ1bmMgX2ZpbmlzaCgpIC0+IHZvaWQ6DQoJYWN0aXZlID0gZmFsc2UNCglfc3dhcF9kb25lID0gZmFsc2UNCglfc3dhcF9jYWxsYmFjayA9IENhbGxhYmxlKCkNCgl2aXNpYmxlID0gZmFsc2UNCglpZiBfb3ZlcmxheSAhPSBudWxsOg0KCQlfb3ZlcmxheS5jb2xvci5hID0gMC4wDQoJCV9vdmVybGF5LnZpc2libGUgPSBmYWxzZQ0KCWlmIGNhbWVyYSAhPSBudWxsOg0KCQljYW1lcmEudHJhbnNpdGlvbl9wdXNoID0gMC4wDQoJY29tcGxldGVkX2NvdW50ICs9IDENCg==
+extends CanvasLayer
+## USUM G1-4 short, non-black transition.
+##
+## Timeline (total 0.72 s, inside the 0.5–1 s budget):
+##   0.00–0.30  overlay fades in to PEAK_ALPHA (0.45 of a dark blue, never black)
+##   at 0.30    the world swaps the staged map (swap_callback)
+##   0.32–0.72  overlay fades back out to 0
+## While the overlay is up the camera pushes in slightly (FOV -4°) and relaxes
+## back, so the screen reads as a camera move rather than a cut.
+##
+## The world drives advance(delta) from its physics step (or manually in tests).
+
+const FADE_OUT_TIME := 0.3
+const HOLD_TIME := 0.02
+const FADE_IN_TIME := 0.4
+const TOTAL_TIME := FADE_OUT_TIME + HOLD_TIME + FADE_IN_TIME
+const SWAP_AT := FADE_OUT_TIME
+const PEAK_ALPHA := 0.45
+const ALPHA_LIMIT := 0.6
+const FOV_PUSH_DEG := 4.0
+const OVERLAY_COLOR := Color(0.05, 0.07, 0.12)
+const OVERLAY_LAYER := 20
+
+var camera: Camera3D
+var active := false
+var local_time := 0.0
+var completed_count := 0
+var peak_alpha_reached := 0.0
+
+var _swap_done := false
+var _swap_callback: Callable = Callable()
+var _overlay: ColorRect
+
+
+func _ready() -> void:
+	layer = OVERLAY_LAYER
+	visible = false
+	_overlay = ColorRect.new()
+	_overlay.name = "Overlay"
+	_overlay.color = Color(OVERLAY_COLOR.r, OVERLAY_COLOR.g, OVERLAY_COLOR.b, 0.0)
+	_overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_overlay.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_overlay.visible = false
+	add_child(_overlay)
+
+
+func start(swap_callback: Callable) -> bool:
+	if active:
+		return false
+	active = true
+	local_time = 0.0
+	_swap_done = false
+	_swap_callback = swap_callback
+	peak_alpha_reached = 0.0
+	visible = true
+	_overlay.visible = true
+	_set_alpha(0.0)
+	if camera != null:
+		camera.transition_push = FOV_PUSH_DEG * compute_push(0.0)
+	return true
+
+
+## Advance the timeline. Returns true when the transition just completed.
+func advance(delta: float) -> bool:
+	if not active:
+		return false
+	local_time += delta
+	if not _swap_done and local_time >= SWAP_AT:
+		_swap_done = true
+		if _swap_callback.is_valid():
+			_swap_callback.call()
+	var a := compute_alpha(local_time)
+	_set_alpha(a)
+	peak_alpha_reached = maxf(peak_alpha_reached, a)
+	if camera != null:
+		camera.transition_push = FOV_PUSH_DEG * compute_push(local_time)
+	if local_time >= TOTAL_TIME:
+		_finish()
+		return true
+	return false
+
+
+## Cancel without completing (debug / teardown).
+func cancel() -> void:
+	if not active:
+		return
+	_swap_done = true
+	_swap_callback = Callable()
+	_finish()
+
+
+func is_active() -> bool:
+	return active
+
+
+func is_swap_done() -> bool:
+	return _swap_done
+
+
+func get_progress() -> float:
+	if not active:
+		return 1.0
+	return clampf(local_time / TOTAL_TIME, 0.0, 1.0)
+
+
+func get_overlay_alpha() -> float:
+	if _overlay == null:
+		return 0.0
+	return _overlay.color.a
+
+
+func is_overlay_visible() -> bool:
+	return _overlay != null and _overlay.visible
+
+
+## Alpha at a given local time: never exceeds PEAK_ALPHA.
+func compute_alpha(t: float) -> float:
+	if t <= 0.0:
+		return 0.0
+	if t < FADE_OUT_TIME:
+		return PEAK_ALPHA * smoothstep(0.0, 1.0, t / FADE_OUT_TIME)
+	if t < FADE_OUT_TIME + HOLD_TIME:
+		return PEAK_ALPHA
+	var x := clampf((t - FADE_OUT_TIME - HOLD_TIME) / FADE_IN_TIME, 0.0, 1.0)
+	return PEAK_ALPHA * (1.0 - smoothstep(0.0, 1.0, x))
+
+
+## 0 → 1 → 0 over the whole timeline (used for the camera push).
+func compute_push(t: float) -> float:
+	return sin(PI * clampf(t / TOTAL_TIME, 0.0, 1.0))
+
+
+func _set_alpha(a: float) -> void:
+	var c := _overlay.color
+	c.a = clampf(a, 0.0, PEAK_ALPHA)
+	_overlay.color = c
+
+
+func _finish() -> void:
+	active = false
+	_swap_done = false
+	_swap_callback = Callable()
+	visible = false
+	if _overlay != null:
+		_overlay.color.a = 0.0
+		_overlay.visible = false
+	if camera != null:
+		camera.transition_push = 0.0
+	completed_count += 1

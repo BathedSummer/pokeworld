@@ -1,1 +1,474 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jbGk7DQoNCmltcG9ydCBqYXZhLmlvLkZpbGVEZXNjcmlwdG9yOw0KaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbTsNCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOw0KaW1wb3J0IGphdmEuaW8uT3V0cHV0U3RyZWFtOw0KaW1wb3J0IGphdmEuaW8uUHJpbnRTdHJlYW07DQppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOw0KaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZXM7DQppbXBvcnQgamF2YS5uaW8uZmlsZS5QYXRoOw0KaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOw0KaW1wb3J0IGphdmEudXRpbC5IYXNoU2V0Ow0KaW1wb3J0IGphdmEudXRpbC5NYXA7DQppbXBvcnQgamF2YS51dGlsLlNldDsNCg0KaW1wb3J0IHBva2V3b3JsZC51c3VtLmNvcmUuRW50cnlOb3RGb3VuZEV4Y2VwdGlvbjsNCmltcG9ydCBwb2tld29ybGQudXN1bS5jb3JlLkZvcm1hdEV4Y2VwdGlvbjsNCmltcG9ydCBwb2tld29ybGQudXN1bS5jb3JlLkdhcmM7DQppbXBvcnQgcG9rZXdvcmxkLnVzdW0uY29yZS5JbnZlbnRvcnk7DQppbXBvcnQgcG9rZXdvcmxkLnVzdW0uY29yZS5Kc29uUGFyc2VyOw0KaW1wb3J0IHBva2V3b3JsZC51c3VtLmNvcmUuTWFuaWZlc3Q7DQppbXBvcnQgcG9rZXdvcmxkLnVzdW0uY29yZS5Sb21GczsNCmltcG9ydCBwb2tld29ybGQudXN1bS5jb3JlLlVzdW1DY2k7DQppbXBvcnQgcG9rZXdvcmxkLnVzdW0uY29yZS5Vc3VtRXhjZXB0aW9uOw0KDQovKiogVVNVTSBDQ0kg5a+85YWl5ZmoIENMSe+8iEcxLTHvvInjgILlrZDlkb3ku6TvvJppbnZlbnRvcnkgLyBleHRyYWN0IC8gY2FjaGUgLyBjYWNoZS1pbmZvIC8gdmVyc2lvbiAvIGhlbHDjgIIgKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBNYWluIHsNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgVVNBR0UgPSBTdHJpbmcuam9pbigiXG4iLA0KICAgICAgICAgICAgInVzdW0taW1wb3J0ZXIgIiArIFVzdW1DY2kuSU1QT1JURVJfVkVSU0lPTiArICIg4oCUIFVTVU0gQ0NJIOWPquivu+WvvOWFpeWZqO+8iEcxLTHvvIkiLA0KICAgICAgICAgICAgIiIsDQogICAgICAgICAgICAi55So5rOVOiIsDQogICAgICAgICAgICAiICBpbnZlbnRvcnkgLS1jY2kgPHBhdGg+IFstLWpzb24gPG91dD5dIiwNCiAgICAgICAgICAgICIgICAgICDnm5jngrnmlofku7bmlbAgLyBHQVJDIOaVsCAvIOS6p+WTgeeggSAvIFRpdGxlIElEIC8g6aG25bGC55uu5b2V77ybLS1qc29uIOWGmeWHuuWujOaVtCBKU09O44CCIiwNCiAgICAgICAgICAgICIgIGV4dHJhY3QgLS1jY2kgPHBhdGg+IC0tcGF0aCA8cm9tZnMg6Lev5b6EPiBbLS1lbnRyeSA8bj5dIFstLXN1YiA8bj5dIFstLWxpc3RdIFstLWxpbWl0IDxuPl0gWy0tb3V0IDxmaWxlPiB8IC0tc3Rkb3V0XSIsDQogICAgICAgICAgICAiICAgICAg6Z2eIEdBUkMg5paH5Lu277ya5Y6f5qC35YaZ5Ye677yILS1vdXQgLyAtLXN0ZG91dO+8ie+8jOWQpuWImeWPquaJk+WNsOaWh+S7tuS/oeaBr+OAgiIsDQogICAgICAgICAgICAiICAgICAgR0FSQyDlrrnlmajvvJrml6AgLS1lbnRyeSDml7bmiZPljbDmkZjopoHvvJstLWxpc3Qg5YiX5Ye65p2h55uu6KGo77ybLS1lbnRyeSA8bj4g6Kej5Ye65p2h55uu77yI5a2Q5paH5Lu26buY6K6kIDDvvIwiLA0KICAgICAgICAgICAgIiAgICAgIOaVsOaNruS7pSAweDExIOW8gOWktOWImeaMiSBMWjExIOino+WOi++8ie+8m+ino+WHuumcgOimgSAtLW91dCA8ZmlsZT4g5oiWIC0tc3Rkb3V044CCIiwNCiAgICAgICAgICAgICIgIGNhY2hlIC0tY2NpIDxwYXRoPiAtLW91dCA8ZGlyPiBbLS1zaGEyNTZdIiwNCiAgICAgICAgICAgICIgICAgICDlhpnlh7rmnIDlsI8gbWFuaWZlc3QuanNvbu+8iG1hbmlmZXN0VmVyc2lvbj0x44CBY2FjaGVWZXJzaW9uPTHjgIFtYXBzPVtd77yJ44CCIiwNCiAgICAgICAgICAgICIgIGNhY2hlLWluZm8gLS1kaXIgPGRpcj4iLA0KICAgICAgICAgICAgIiAgICAgIOivu+WPluW5tuagoemqjCA8ZGlyPi9tYW5pZmVzdC5qc29uIOeahOeJiOacrOWtl+auteS4juWfuuacrOS/oeaBr+OAgiIsDQogICAgICAgICAgICAiICB2ZXJzaW9uIHwgaGVscCIsDQogICAgICAgICAgICAiIiwNCiAgICAgICAgICAgICLmnKrnu5kgLS1jY2kg5pe26K+75Y+W546v5aKD5Y+Y6YePIFBPS0VXT1JMRF9VU1VNX0NDSeOAgiIsDQogICAgICAgICAgICAi6YCA5Ye656CB77yaMCDmiJDlip/vvJsxIOi/kOihjC/moLzlvI/plJnor6/vvJsyIOeUqOazlemUmeivr+OAgiIpOw0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUHJpbnRTdHJlYW0gVEVYVF9PVVQgPQ0KICAgICAgICAgICAgbmV3IFByaW50U3RyZWFtKG5ldyBGaWxlT3V0cHV0U3RyZWFtKEZpbGVEZXNjcmlwdG9yLm91dCksIHRydWUsIFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpOw0KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFByaW50U3RyZWFtIFRFWFRfRVJSID0NCiAgICAgICAgICAgIG5ldyBQcmludFN0cmVhbShuZXcgRmlsZU91dHB1dFN0cmVhbShGaWxlRGVzY3JpcHRvci5lcnIpLCB0cnVlLCBTdGFuZGFyZENoYXJzZXRzLlVURl84KTsNCg0KICAgIHByaXZhdGUgTWFpbigpIHsNCiAgICB9DQoNCiAgICAvKiog55So5rOV6ZSZ6K+v77yI6YCA5Ye656CBIDLvvInjgIIgKi8NCiAgICBzdGF0aWMgZmluYWwgY2xhc3MgVXNhZ2VFeGNlcHRpb24gZXh0ZW5kcyBSdW50aW1lRXhjZXB0aW9uIHsNCiAgICAgICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gMUw7DQoNCiAgICAgICAgVXNhZ2VFeGNlcHRpb24oU3RyaW5nIG1lc3NhZ2UpIHsNCiAgICAgICAgICAgIHN1cGVyKG1lc3NhZ2UpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyB2b2lkIG1haW4oU3RyaW5nW10gYXJncykgew0KICAgICAgICBpbnQgY29kZSA9IHJ1bihhcmdzKTsNCiAgICAgICAgU3lzdGVtLmV4aXQoY29kZSk7DQogICAgfQ0KDQogICAgLyoqIOS+m+a1i+ivleebtOaOpeiwg+eUqO+8iOS4jeiwg+eUqCBTeXN0ZW0uZXhpdO+8ieOAgui/lOWbnumAgOWHuueggeOAgiAqLw0KICAgIHB1YmxpYyBzdGF0aWMgaW50IHJ1bihTdHJpbmdbXSBhcmdzKSB7DQogICAgICAgIGlmIChhcmdzID09IG51bGwgfHwgYXJncy5sZW5ndGggPT0gMCkgew0KICAgICAgICAgICAgZXJyKCLnvLrlsJHlrZDlkb3ku6TvvIjkvb/nlKggaGVscCDmn6XnnIvnlKjms5XvvIkiKTsNCiAgICAgICAgICAgIHByaW50KFVTQUdFKTsNCiAgICAgICAgICAgIHJldHVybiAyOw0KICAgICAgICB9DQogICAgICAgIFN0cmluZyBjbWQgPSBhcmdzWzBdOw0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgc3dpdGNoIChjbWQpIHsNCiAgICAgICAgICAgICAgICBjYXNlICJoZWxwIjoNCiAgICAgICAgICAgICAgICBjYXNlICItLWhlbHAiOg0KICAgICAgICAgICAgICAgIGNhc2UgIi1oIjoNCiAgICAgICAgICAgICAgICAgICAgcHJpbnQoVVNBR0UpOw0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gMDsNCiAgICAgICAgICAgICAgICBjYXNlICJ2ZXJzaW9uIjoNCiAgICAgICAgICAgICAgICAgICAgcHJpbnQoInVzdW0taW1wb3J0ZXIgIiArIFVzdW1DY2kuSU1QT1JURVJfVkVSU0lPTik7DQogICAgICAgICAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICAgICAgICAgIGNhc2UgImludmVudG9yeSI6DQogICAgICAgICAgICAgICAgICAgIHJldHVybiBjbWRJbnZlbnRvcnkocGFyc2VPcHRpb25zKGFyZ3MsIDEpKTsNCiAgICAgICAgICAgICAgICBjYXNlICJleHRyYWN0IjoNCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGNtZEV4dHJhY3QocGFyc2VPcHRpb25zKGFyZ3MsIDEpKTsNCiAgICAgICAgICAgICAgICBjYXNlICJjYWNoZSI6DQogICAgICAgICAgICAgICAgICAgIHJldHVybiBjbWRDYWNoZShwYXJzZU9wdGlvbnMoYXJncywgMSkpOw0KICAgICAgICAgICAgICAgIGNhc2UgImNhY2hlLWluZm8iOg0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gY21kQ2FjaGVJbmZvKHBhcnNlT3B0aW9ucyhhcmdzLCAxKSk7DQogICAgICAgICAgICAgICAgZGVmYXVsdDoNCiAgICAgICAgICAgICAgICAgICAgZXJyKCLmnKrnn6XlrZDlkb3ku6TvvJoiICsgY21kKTsNCiAgICAgICAgICAgICAgICAgICAgcHJpbnQoVVNBR0UpOw0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gMjsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSBjYXRjaCAoVXNhZ2VFeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgZXJyKCLnlKjms5XplJnor6/vvJoiICsgZS5nZXRNZXNzYWdlKCkpOw0KICAgICAgICAgICAgcmV0dXJuIDI7DQogICAgICAgIH0gY2F0Y2ggKFVzdW1FeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgZXJyKCLplJnor6/vvJoiICsgZS5nZXRNZXNzYWdlKCkpOw0KICAgICAgICAgICAgcmV0dXJuIDE7DQogICAgICAgIH0gY2F0Y2ggKElPRXhjZXB0aW9uIGUpIHsNCiAgICAgICAgICAgIGVycigiSS9PIOmUmeivr++8miIgKyBlLmdldE1lc3NhZ2UoKSk7DQogICAgICAgICAgICByZXR1cm4gMTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIHZvaWQgcHJpbnQoU3RyaW5nIHMpIHsNCiAgICAgICAgVEVYVF9PVVQucHJpbnRsbihzKTsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIGVycihTdHJpbmcgcykgew0KICAgICAgICBURVhUX0VSUi5wcmludGxuKHMpOw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFNldDxTdHJpbmc+IFZBTFVFX09QVElPTlMgPSBTZXQub2YoImNjaSIsICJqc29uIiwgInBhdGgiLCAiZW50cnkiLCAic3ViIiwgIm91dCIsICJkaXIiLCAibGltaXQiKTsNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTZXQ8U3RyaW5nPiBGTEFHX09QVElPTlMgPSBTZXQub2YoInN0ZG91dCIsICJsaXN0IiwgInNoYTI1NiIpOw0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgY2xhc3MgT3B0aW9ucyB7DQogICAgICAgIGZpbmFsIE1hcDxTdHJpbmcsIFN0cmluZz4gdmFsdWVzID0gbmV3IEhhc2hNYXA8PigpOw0KICAgICAgICBmaW5hbCBTZXQ8U3RyaW5nPiBmbGFncyA9IG5ldyBIYXNoU2V0PD4oKTsNCg0KICAgICAgICBib29sZWFuIGhhcyhTdHJpbmcgbmFtZSkgew0KICAgICAgICAgICAgcmV0dXJuIHZhbHVlcy5jb250YWluc0tleShuYW1lKTsNCiAgICAgICAgfQ0KDQogICAgICAgIFN0cmluZyBnZXQoU3RyaW5nIG5hbWUpIHsNCiAgICAgICAgICAgIHJldHVybiB2YWx1ZXMuZ2V0KG5hbWUpOw0KICAgICAgICB9DQoNCiAgICAgICAgYm9vbGVhbiBmbGFnKFN0cmluZyBuYW1lKSB7DQogICAgICAgICAgICByZXR1cm4gZmxhZ3MuY29udGFpbnMobmFtZSk7DQogICAgICAgIH0NCg0KICAgICAgICBTdHJpbmcgcmVxdWlyZShTdHJpbmcgbmFtZSkgew0KICAgICAgICAgICAgU3RyaW5nIHYgPSB2YWx1ZXMuZ2V0KG5hbWUpOw0KICAgICAgICAgICAgaWYgKHYgPT0gbnVsbCB8fCB2LmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBVc2FnZUV4Y2VwdGlvbigi57y65bCR5b+F6ZyA6YCJ6aG5IC0tIiArIG5hbWUpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuIHY7DQogICAgICAgIH0NCg0KICAgICAgICBJbnRlZ2VyIGdldEludChTdHJpbmcgbmFtZSkgew0KICAgICAgICAgICAgU3RyaW5nIHYgPSB2YWx1ZXMuZ2V0KG5hbWUpOw0KICAgICAgICAgICAgaWYgKHYgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIHJldHVybiBudWxsOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBpbnQgbiA9IEludGVnZXIucGFyc2VJbnQodik7DQogICAgICAgICAgICAgICAgaWYgKG4gPCAwKSB7DQogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBVc2FnZUV4Y2VwdGlvbigi6YCJ6aG5IC0tIiArIG5hbWUgKyAiIOW/hemhu+aYr+mdnui0n+aVtOaVsO+8jOWunumZheS4uu+8miIgKyB2KTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgcmV0dXJuIG47DQogICAgICAgICAgICB9IGNhdGNoIChOdW1iZXJGb3JtYXRFeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBVc2FnZUV4Y2VwdGlvbigi6YCJ6aG5IC0tIiArIG5hbWUgKyAiIOmcgOimgemdnui0n+aVtOaVsO+8jOWunumZheS4uu+8miIgKyB2KTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIE9wdGlvbnMgcGFyc2VPcHRpb25zKFN0cmluZ1tdIGFyZ3MsIGludCBmcm9tKSB7DQogICAgICAgIE9wdGlvbnMgbyA9IG5ldyBPcHRpb25zKCk7DQogICAgICAgIGZvciAoaW50IGkgPSBmcm9tOyBpIDwgYXJncy5sZW5ndGg7IGkrKykgew0KICAgICAgICAgICAgU3RyaW5nIGEgPSBhcmdzW2ldOw0KICAgICAgICAgICAgaWYgKCFhLnN0YXJ0c1dpdGgoIi0tIikgfHwgYS5sZW5ndGgoKSA9PSAyKSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IFVzYWdlRXhjZXB0aW9uKCLml6Dms5Xor4bliKvnmoTlj4LmlbDvvJoiICsgYSk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBTdHJpbmcgbmFtZSA9IGEuc3Vic3RyaW5nKDIpOw0KICAgICAgICAgICAgU3RyaW5nIHZhbCA9IG51bGw7DQogICAgICAgICAgICBpbnQgZXEgPSBuYW1lLmluZGV4T2YoJz0nKTsNCiAgICAgICAgICAgIGlmIChlcSA+PSAwKSB7DQogICAgICAgICAgICAgICAgdmFsID0gbmFtZS5zdWJzdHJpbmcoZXEgKyAxKTsNCiAgICAgICAgICAgICAgICBuYW1lID0gbmFtZS5zdWJzdHJpbmcoMCwgZXEpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgKEZMQUdfT1BUSU9OUy5jb250YWlucyhuYW1lKSkgew0KICAgICAgICAgICAgICAgIGlmICh2YWwgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgVXNhZ2VFeGNlcHRpb24oIuW8gOWFs+mAiemhuSAtLSIgKyBuYW1lICsgIiDkuI3mjqXlj5flj4LmlbDlgLwiKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgby5mbGFncy5hZGQobmFtZSk7DQogICAgICAgICAgICAgICAgY29udGludWU7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAoIVZBTFVFX09QVElPTlMuY29udGFpbnMobmFtZSkpIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgVXNhZ2VFeGNlcHRpb24oIuacquefpemAiemhue+8mi0tIiArIG5hbWUpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgKHZhbCA9PSBudWxsKSB7DQogICAgICAgICAgICAgICAgaWYgKGkgKyAxID49IGFyZ3MubGVuZ3RoIHx8IGFyZ3NbaSArIDFdLnN0YXJ0c1dpdGgoIi0tIikpIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IFVzYWdlRXhjZXB0aW9uKCLpgInpobkgLS0iICsgbmFtZSArICIg57y65bCR5Y+C5pWw5YC8Iik7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHZhbCA9IGFyZ3NbKytpXTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChvLnZhbHVlcy5wdXQobmFtZSwgdmFsKSAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IFVzYWdlRXhjZXB0aW9uKCLpgInpobkgLS0iICsgbmFtZSArICIg6YeN5aSN5Ye6546wIik7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG87DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgUGF0aCByZXF1aXJlQ2NpKE9wdGlvbnMgbykgew0KICAgICAgICBTdHJpbmcgY2NpID0gby5nZXQoImNjaSIpOw0KICAgICAgICBpZiAoY2NpID09IG51bGwpIHsNCiAgICAgICAgICAgIFN0cmluZyBlbnYgPSBTeXN0ZW0uZ2V0ZW52KCJQT0tFV09STERfVVNVTV9DQ0kiKTsNCiAgICAgICAgICAgIGlmIChlbnYgIT0gbnVsbCAmJiAhZW52LmlzQmxhbmsoKSkgew0KICAgICAgICAgICAgICAgIGNjaSA9IGVudjsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBpZiAoY2NpID09IG51bGwgfHwgY2NpLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzYWdlRXhjZXB0aW9uKCLnvLrlsJEgLS1jY2kgPHBhdGg+77yI5oiW6K6+572u546v5aKD5Y+Y6YePIFBPS0VXT1JMRF9VU1VNX0NDSe+8iSIpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBQYXRoLm9mKGNjaSk7DQogICAgfQ0KDQogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBpbnZlbnRvcnkNCg0KICAgIHByaXZhdGUgc3RhdGljIGludCBjbWRJbnZlbnRvcnkoT3B0aW9ucyBvKSB0aHJvd3MgSU9FeGNlcHRpb24gew0KICAgICAgICBQYXRoIGNjaSA9IHJlcXVpcmVDY2kobyk7DQogICAgICAgIHRyeSAoVXN1bUNjaSBpbWcgPSBVc3VtQ2NpLm9wZW4oY2NpKSkgew0KICAgICAgICAgICAgSW52ZW50b3J5IGludiA9IGltZy5pbnZlbnRvcnkoKTsNCiAgICAgICAgICAgIHByaW50KGludi50b1N1bW1hcnlUZXh0KCkpOw0KICAgICAgICAgICAgaWYgKG8uaGFzKCJqc29uIikpIHsNCiAgICAgICAgICAgICAgICBQYXRoIG91dCA9IFBhdGgub2Yoby5yZXF1aXJlKCJqc29uIikpOw0KICAgICAgICAgICAgICAgIGlmIChvdXQuZ2V0UGFyZW50KCkgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICBGaWxlcy5jcmVhdGVEaXJlY3RvcmllcyhvdXQuZ2V0UGFyZW50KCkpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBGaWxlcy53cml0ZVN0cmluZyhvdXQsIGludi50b0pzb24oKSwgU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCk7DQogICAgICAgICAgICAgICAgcHJpbnQoIuW3suWGmeWHuiBpbnZlbnRvcnkgSlNPTjogIiArIG91dCArICLvvIgiICsgaW52LmZpbGVDb3VudCArICIg5paH5Lu277yMIiArIGludi5nYXJjQ291bnQgKyAiIEdBUkPvvIkiKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gMDsNCiAgICB9DQoNCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGV4dHJhY3QNCg0KICAgIHByaXZhdGUgc3RhdGljIGludCBjbWRFeHRyYWN0KE9wdGlvbnMgbykgdGhyb3dzIElPRXhjZXB0aW9uIHsNCiAgICAgICAgUGF0aCBjY2kgPSByZXF1aXJlQ2NpKG8pOw0KICAgICAgICBTdHJpbmcgcGF0aCA9IG8ucmVxdWlyZSgicGF0aCIpOw0KICAgICAgICBJbnRlZ2VyIGVudHJ5ID0gby5nZXRJbnQoImVudHJ5Iik7DQogICAgICAgIEludGVnZXIgc3ViID0gby5nZXRJbnQoInN1YiIpOw0KICAgICAgICBJbnRlZ2VyIGxpbWl0ID0gby5nZXRJbnQoImxpbWl0Iik7DQogICAgICAgIGJvb2xlYW4gbGlzdCA9IG8uZmxhZygibGlzdCIpOw0KICAgICAgICBib29sZWFuIHRvU3Rkb3V0ID0gby5mbGFnKCJzdGRvdXQiKTsNCiAgICAgICAgU3RyaW5nIG91dEZpbGUgPSBvLmdldCgib3V0Iik7DQogICAgICAgIGJvb2xlYW4gaGFzT3V0ID0gb3V0RmlsZSAhPSBudWxsOw0KDQogICAgICAgIGlmIChzdWIgIT0gbnVsbCAmJiBlbnRyeSA9PSBudWxsKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgVXNhZ2VFeGNlcHRpb24oIi0tc3ViIOW/hemhu+S4jiAtLWVudHJ5IOS4gOi1t+S9v+eUqCIpOw0KICAgICAgICB9DQogICAgICAgIGlmICh0b1N0ZG91dCAmJiBoYXNPdXQpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc2FnZUV4Y2VwdGlvbigiLS1zdGRvdXQg5LiOIC0tb3V0IOS4jeiDveWQjOaXtuS9v+eUqCIpOw0KICAgICAgICB9DQogICAgICAgIGlmIChlbnRyeSAhPSBudWxsICYmIGxpc3QpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc2FnZUV4Y2VwdGlvbigiLS1lbnRyeSDkuI4gLS1saXN0IOS4jeiDveWQjOaXtuS9v+eUqCIpOw0KICAgICAgICB9DQogICAgICAgIGlmICh0b1N0ZG91dCAmJiBsaXN0KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgVXNhZ2VFeGNlcHRpb24oIi0tc3Rkb3V0IOS4jiAtLWxpc3Qg5LiN6IO95ZCM5pe25L2/55SoIik7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGxpbWl0ICE9IG51bGwgJiYgIWxpc3QgJiYgZW50cnkgPT0gbnVsbCkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzYWdlRXhjZXB0aW9uKCItLWxpbWl0IOWPquiDveS4jiAtLWxpc3Qg5LiA6LW35L2/55SoIik7DQogICAgICAgIH0NCg0KICAgICAgICB0cnkgKFVzdW1DY2kgaW1nID0gVXN1bUNjaS5vcGVuKGNjaSkpIHsNCiAgICAgICAgICAgIFJvbUZzLkZpbGVFbnRyeSBmZSA9IGltZy5yb21mcygpLnJlcXVpcmVGaWxlKHBhdGgpOw0KICAgICAgICAgICAgYm9vbGVhbiBnYXJjID0gaW1nLmlzR2FyYyhmZSk7DQoNCiAgICAgICAgICAgIGlmIChnYXJjKSB7DQogICAgICAgICAgICAgICAgR2FyYyBnID0gaW1nLm9wZW5HYXJjKGZlKTsNCiAgICAgICAgICAgICAgICBpZiAoZW50cnkgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICBpbnQgcyA9IHN1YiA9PSBudWxsID8gMCA6IHN1YjsNCiAgICAgICAgICAgICAgICAgICAgR2FyYy5FeHRyYWN0aW9uIHggPSBpbWcuZXh0cmFjdEdhcmNFbnRyeShmZSwgZW50cnksIHMpOw0KICAgICAgICAgICAgICAgICAgICBTdHJpbmcgbm90ZSA9IHgubHoxMQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgID8gIkxaMTEg6Kej5Y6L5ZCOICIgKyB4LmRhdGEubGVuZ3RoICsgIiDlrZfoioLvvIjljp/lp4sgIiArIHgucmF3U2l6ZSArICIg5a2X6IqC77yJIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDogIuWOn+WniyAiICsgeC5kYXRhLmxlbmd0aCArICIg5a2X6IqC77yI5pyq5Y6L57yp77yJIjsNCiAgICAgICAgICAgICAgICAgICAgaWYgKHRvU3Rkb3V0KSB7DQogICAgICAgICAgICAgICAgICAgICAgICB3cml0ZUJpbmFyeSh4LmRhdGEpOw0KICAgICAgICAgICAgICAgICAgICAgICAgZXJyKCLlt7Lop6Plh7ogIiArIGZlLnBhdGgoKSArICIg5p2h55uuICIgKyBlbnRyeSArICIg5a2Q5paH5Lu2ICIgKyBzICsgIu+8miIgKyBub3RlICsgIiDihpIgc3Rkb3V0Iik7DQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gMDsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBpZiAoaGFzT3V0KSB7DQogICAgICAgICAgICAgICAgICAgICAgICBQYXRoIG91dCA9IFBhdGgub2Yob3V0RmlsZSk7DQogICAgICAgICAgICAgICAgICAgICAgICBpZiAob3V0LmdldFBhcmVudCgpICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxlcy5jcmVhdGVEaXJlY3RvcmllcyhvdXQuZ2V0UGFyZW50KCkpOw0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgRmlsZXMud3JpdGUob3V0LCB4LmRhdGEpOw0KICAgICAgICAgICAgICAgICAgICAgICAgcHJpbnQoIuW3suino+WHuiAiICsgZmUucGF0aCgpICsgIiDmnaHnm64gIiArIGVudHJ5ICsgIiDlrZDmlofku7YgIiArIHMgKyAi77yaIiArIG5vdGUgKyAiIOKGkiAiICsgb3V0KTsNCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBVc2FnZUV4Y2VwdGlvbigi6Kej5Ye6IEdBUkMg5p2h55uu6ZyA6KaBIC0tb3V0IDxmaWxlPiDmiJYgLS1zdGRvdXQiKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaWYgKGxpc3QpIHsNCiAgICAgICAgICAgICAgICAgICAgcHJpbnRHYXJjTGlzdChnLCBsaW1pdCk7DQogICAgICAgICAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBwcmludChkZXNjcmliZUZpbGUoZmUsIHRydWUpKTsNCiAgICAgICAgICAgICAgICBwcmludChkZXNjcmliZUdhcmMoZykpOw0KICAgICAgICAgICAgICAgIHByaW50KCLmj5DnpLrvvJotLWxpc3Qg5p+l55yL5p2h55uu6KGo77ybLS1lbnRyeSA8bj4gWy0tc3ViIDxuPl0gLS1vdXQgPGZpbGU+fC0tc3Rkb3V0IOino+WHuuadoeebruOAgiIpOw0KICAgICAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAvLyDpnZ4gR0FSQyDmlofku7YNCiAgICAgICAgICAgIGlmIChlbnRyeSAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEZvcm1hdEV4Y2VwdGlvbigi5paH5Lu25LiN5pivIEdBUkPvvIhDUkFH77yJ5a655Zmo77yM5LiN6IO95oyJ5p2h55uu6Kej5Ye677yaIiArIGZlLnBhdGgoKSk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAobGlzdCkgew0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBGb3JtYXRFeGNlcHRpb24oIuaWh+S7tuS4jeaYryBHQVJD77yIQ1JBR++8ieWuueWZqO+8jOS4jeiDveS9v+eUqCAtLWxpc3TvvJoiICsgZmUucGF0aCgpKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmICh0b1N0ZG91dCkgew0KICAgICAgICAgICAgICAgIE91dHB1dFN0cmVhbSBvdXQgPSBuZXcgRmlsZU91dHB1dFN0cmVhbShGaWxlRGVzY3JpcHRvci5vdXQpOw0KICAgICAgICAgICAgICAgIGltZy5yb21mcygpLmNvcHlUbyhmZSwgb3V0KTsNCiAgICAgICAgICAgICAgICBvdXQuZmx1c2goKTsNCiAgICAgICAgICAgICAgICBlcnIoIuW3suWGmeWHuiAiICsgZmUucGF0aCgpICsgIu+8iCIgKyBmZS5zaXplKCkgKyAiIOWtl+iKgu+8ieKGkiBzdGRvdXQiKTsNCiAgICAgICAgICAgICAgICByZXR1cm4gMDsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChoYXNPdXQpIHsNCiAgICAgICAgICAgICAgICBQYXRoIG91dCA9IFBhdGgub2Yob3V0RmlsZSk7DQogICAgICAgICAgICAgICAgaWYgKG91dC5nZXRQYXJlbnQoKSAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgICAgIEZpbGVzLmNyZWF0ZURpcmVjdG9yaWVzKG91dC5nZXRQYXJlbnQoKSk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHRyeSAoT3V0cHV0U3RyZWFtIG9zID0gRmlsZXMubmV3T3V0cHV0U3RyZWFtKG91dCkpIHsNCiAgICAgICAgICAgICAgICAgICAgaW1nLnJvbWZzKCkuY29weVRvKGZlLCBvcyk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHByaW50KCLlt7Llhpnlh7ogIiArIGZlLnBhdGgoKSArICLvvIgiICsgZmUuc2l6ZSgpICsgIiDlrZfoioLvvInihpIgIiArIG91dCk7DQogICAgICAgICAgICAgICAgcmV0dXJuIDA7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBwcmludChkZXNjcmliZUZpbGUoZmUsIGZhbHNlKSk7DQogICAgICAgICAgICByZXR1cm4gMDsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIHZvaWQgd3JpdGVCaW5hcnkoYnl0ZVtdIGRhdGEpIHRocm93cyBJT0V4Y2VwdGlvbiB7DQogICAgICAgIE91dHB1dFN0cmVhbSBvdXQgPSBuZXcgRmlsZU91dHB1dFN0cmVhbShGaWxlRGVzY3JpcHRvci5vdXQpOw0KICAgICAgICBvdXQud3JpdGUoZGF0YSk7DQogICAgICAgIG91dC5mbHVzaCgpOw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyBkZXNjcmliZUZpbGUoUm9tRnMuRmlsZUVudHJ5IGZlLCBib29sZWFuIGdhcmMpIHsNCiAgICAgICAgcmV0dXJuICLmlofku7Y6ICIgKyBmZS5wYXRoKCkgKyAiXG4iDQogICAgICAgICAgICAgICAgKyAiICDlpKflsI86ICIgKyBmZS5zaXplKCkgKyAiIOWtl+iKglxuIg0KICAgICAgICAgICAgICAgICsgIiAgUm9tRlMg5pWw5o2u5YGP56e7OiAiICsgZmUub2Zmc2V0KCkgKyAiXG4iDQogICAgICAgICAgICAgICAgKyAiICDnsbvlnos6ICIgKyAoZ2FyYyA/ICJHQVJDIChDUkFHKSIgOiAi6Z2eIEdBUkPvvIjljp/lp4vmlofku7bvvIkiKTsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBTdHJpbmcgZGVzY3JpYmVHYXJjKEdhcmMgZykgew0KICAgICAgICByZXR1cm4gIkdBUkM6IHYiICsgZy52ZXJzaW9uKCkgKyAi77yM5p2h55uuICIgKyBnLmVudHJ5Q291bnQoKQ0KICAgICAgICAgICAgICAgICsgIu+8iOacieaVsOaNriAiICsgZy5ub25FbXB0eUVudHJ5Q291bnQoKSArICLvvIzlkKvlpJrkuKrlrZDmlofku7bnmoTmnaHnm64gIiArIGcubXVsdGlTdWJGaWxlRW50cnlDb3VudCgpICsgIu+8iVxuIg0KICAgICAgICAgICAgICAgICsgIiAg6KGo5Yy6OiDlpLQgIiArIGcuaGVhZGVyU2l6ZSgpICsgIiArIE9UQUYgIiArIGcub3RhZkxlbmd0aCgpICsgIiArIEJUQUYgIiArIGcuYnRhZkxlbmd0aCgpDQogICAgICAgICAgICAgICAgKyAi77yM5pWw5o2u5q615YGP56e7ICIgKyBnLmRhdGFPZmZzZXQoKSArICLvvIzmlofku7blpKflsI/lrZfmrrUgIiArIGcuZGVjbGFyZWRGaWxlU2l6ZSgpDQogICAgICAgICAgICAgICAgKyAi77yM5pWw5o2u5q615aSn5bCPICIgKyBnLmRhdGFTaXplKCkgKyAi77yM5Y6f5aeL5a2Q5paH5Lu25a2X6IqC5ZCI6K6hICIgKyBnLnRvdGFsUmF3Qnl0ZXMoKTsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIHByaW50R2FyY0xpc3QoR2FyYyBnLCBJbnRlZ2VyIGxpbWl0KSB7DQogICAgICAgIHByaW50KCLmnaHnm67mlbA6ICIgKyBnLmVudHJ5Q291bnQoKSArICLvvIjmnInmlbDmja4gIiArIGcubm9uRW1wdHlFbnRyeUNvdW50KCkgKyAi77yM5ZCr5aSa5Liq5a2Q5paH5Lu255qE5p2h55uuICINCiAgICAgICAgICAgICAgICArIGcubXVsdGlTdWJGaWxlRW50cnlDb3VudCgpICsgIu+8ie+8jEdBUkMgdiIgKyBnLnZlcnNpb24oKSArICLvvIzmlbDmja7mrrXlgY/np7sgIiArIGcuZGF0YU9mZnNldCgpKTsNCiAgICAgICAgcHJpbnQoImVudHJ5XHRzdWJcdHN0YXJ0XHRlbmRcdHJhd1x0a2luZFx0ZGVjb21wcmVzc2VkIik7DQogICAgICAgIGludCBwcmludGVkID0gMDsNCiAgICAgICAgZm9yIChHYXJjLkVudHJ5IGUgOiBnLmVudHJpZXMoKSkgew0KICAgICAgICAgICAgaWYgKGxpbWl0ICE9IG51bGwgJiYgcHJpbnRlZCA+PSBsaW1pdCkgew0KICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgKGUuc3ViRmlsZXMoKS5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICBwcmludChlLmluZGV4KCkgKyAiXHQtXHQwXHQwXHQwXHRlbXB0eVx0MCIpOw0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBmb3IgKEdhcmMuU3ViRmlsZSBzIDogZS5zdWJGaWxlcygpKSB7DQogICAgICAgICAgICAgICAgICAgIGludCBrID0gZy5raW5kKGUuaW5kZXgoKSwgcy5pbmRleCgpKTsNCiAgICAgICAgICAgICAgICAgICAgU3RyaW5nIGtpbmQgPSBrID09IEdhcmMuS0lORF9FTVBUWSA/ICJlbXB0eSINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA6IGsgPT0gR2FyYy5LSU5EX0xaMTEgPyAibHoxMSINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA6IGsgPT0gR2FyYy5LSU5EX1JBVyA/ICJyYXciIDogIm90aGVyIjsNCiAgICAgICAgICAgICAgICAgICAgbG9uZyBkZWMgPSBnLmRlY29tcHJlc3NlZFNpemVIaW50KGUuaW5kZXgoKSwgcy5pbmRleCgpKTsNCiAgICAgICAgICAgICAgICAgICAgcHJpbnQoZS5pbmRleCgpICsgIlx0IiArIHMuaW5kZXgoKSArICJcdCIgKyBzLnN0YXJ0KCkgKyAiXHQiICsgcy5lbmQoKSArICJcdCIgKyBzLnJhd1NpemUoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICsgIlx0IiArIGtpbmQgKyAiXHQiICsgZGVjKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBwcmludGVkKys7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGxpbWl0ICE9IG51bGwgJiYgcHJpbnRlZCA8IGcuZW50cnlDb3VudCgpKSB7DQogICAgICAgICAgICBwcmludCgi77yILS1saW1pdCAiICsgbGltaXQgKyAi77yM5YW25L2ZICIgKyAoZy5lbnRyeUNvdW50KCkgLSBwcmludGVkKSArICIg5Liq5p2h55uu5pyq5YiX5Ye677yJIik7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGNhY2hlDQoNCiAgICBwcml2YXRlIHN0YXRpYyBpbnQgY21kQ2FjaGUoT3B0aW9ucyBvKSB0aHJvd3MgSU9FeGNlcHRpb24gew0KICAgICAgICBQYXRoIGNjaSA9IHJlcXVpcmVDY2kobyk7DQogICAgICAgIFBhdGggZGlyID0gUGF0aC5vZihvLnJlcXVpcmUoIm91dCIpKTsNCiAgICAgICAgdHJ5IChVc3VtQ2NpIGltZyA9IFVzdW1DY2kub3BlbihjY2kpKSB7DQogICAgICAgICAgICBQYXRoIG1mID0gTWFuaWZlc3Qud3JpdGUoaW1nLCBkaXIsIG8uZmxhZygic2hhMjU2IikpOw0KICAgICAgICAgICAgcHJpbnQoIuW3suWGmeWHuiBtYW5pZmVzdDogIiArIG1mKTsNCiAgICAgICAgICAgIHByaW50KEZpbGVzLnJlYWRTdHJpbmcobWYsIFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpLnN0cmlwVHJhaWxpbmcoKSk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIDA7DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgaW50IGNtZENhY2hlSW5mbyhPcHRpb25zIG8pIHRocm93cyBJT0V4Y2VwdGlvbiB7DQogICAgICAgIFBhdGggZGlyID0gUGF0aC5vZihvLnJlcXVpcmUoImRpciIpKTsNCiAgICAgICAgUGF0aCBtZiA9IGRpci5yZXNvbHZlKCJtYW5pZmVzdC5qc29uIik7DQogICAgICAgIGlmICghRmlsZXMuaXNSZWd1bGFyRmlsZShtZikpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCLnvLrlsJEgbWFuaWZlc3QuanNvbu+8miIgKyBtZiArICLvvIjor7flhYjmiafooYwgY2FjaGUg6YeN5paw5a+85YWl77yJIik7DQogICAgICAgIH0NCiAgICAgICAgT2JqZWN0IHBhcnNlZDsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIHBhcnNlZCA9IEpzb25QYXJzZXIucGFyc2UoRmlsZXMucmVhZFN0cmluZyhtZiwgU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCkpOw0KICAgICAgICB9IGNhdGNoIChGb3JtYXRFeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIm1hbmlmZXN0Lmpzb24g5o2f5Z2P77yaIiArIG1mICsgIu+8miIgKyBlLmdldE1lc3NhZ2UoKSwgZSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKCEocGFyc2VkIGluc3RhbmNlb2YgTWFwKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIm1hbmlmZXN0Lmpzb24g6aG25bGC5LiN5pivIEpTT04g5a+56LGh77yaIiArIG1mKTsNCiAgICAgICAgfQ0KICAgICAgICBAU3VwcHJlc3NXYXJuaW5ncygidW5jaGVja2VkIikNCiAgICAgICAgTWFwPFN0cmluZywgT2JqZWN0PiBtID0gKE1hcDxTdHJpbmcsIE9iamVjdD4pIHBhcnNlZDsNCiAgICAgICAgbG9uZyBtYW5pZmVzdFZlcnNpb24gPSByZXF1aXJlTG9uZyhtLCAibWFuaWZlc3RWZXJzaW9uIiwgbWYpOw0KICAgICAgICBpZiAobWFuaWZlc3RWZXJzaW9uICE9IFVzdW1DY2kuTUFOSUZFU1RfVkVSU0lPTikgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIuS4jeivhuWIqyBtYW5pZmVzdFZlcnNpb249IiArIG1hbmlmZXN0VmVyc2lvbiArICLvvIjmnKzlr7zlhaXlmajmlK/mjIEgIg0KICAgICAgICAgICAgICAgICAgICArIFVzdW1DY2kuTUFOSUZFU1RfVkVSU0lPTiArICLvvInvvJvor7fliKDpmaTnvJPlrZjlubbph43mlrDlr7zlhaXvvJoiICsgbWYpOw0KICAgICAgICB9DQogICAgICAgIGxvbmcgY2FjaGVWZXJzaW9uID0gcmVxdWlyZUxvbmcobSwgImNhY2hlVmVyc2lvbiIsIG1mKTsNCiAgICAgICAgaWYgKGNhY2hlVmVyc2lvbiAhPSBVc3VtQ2NpLkNBQ0hFX1ZFUlNJT04pIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCLkuI3or4bliKsgY2FjaGVWZXJzaW9uPSIgKyBjYWNoZVZlcnNpb24gKyAi77yI5pys5a+85YWl5Zmo5pSv5oyBICINCiAgICAgICAgICAgICAgICAgICAgKyBVc3VtQ2NpLkNBQ0hFX1ZFUlNJT04gKyAi77yJ77yb6K+35Yig6Zmk57yT5a2Y5bm26YeN5paw5a+85YWl77yaIiArIG1mKTsNCiAgICAgICAgfQ0KICAgICAgICBTdHJpbmcgcHJvZHVjdENvZGUgPSByZXF1aXJlU3RyaW5nKG0sICJwcm9kdWN0Q29kZSIsIG1mKTsNCiAgICAgICAgU3RyaW5nIHRpdGxlSWQgPSByZXF1aXJlU3RyaW5nKG0sICJ0aXRsZUlkIiwgbWYpOw0KICAgICAgICBTdHJpbmcgaW1wb3J0ZXJWZXJzaW9uID0gb3B0U3RyaW5nKG0sICJpbXBvcnRlclZlcnNpb24iKTsNCiAgICAgICAgU3RyaW5nIGltcG9ydGVkQXQgPSBvcHRTdHJpbmcobSwgImltcG9ydGVkQXQiKTsNCiAgICAgICAgbG9uZyBzb3VyY2VTaXplID0gLTE7DQogICAgICAgIE9iamVjdCBzcmMgPSBtLmdldCgic291cmNlIik7DQogICAgICAgIGlmICghKHNyYyBpbnN0YW5jZW9mIE1hcCkpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCJtYW5pZmVzdC5qc29uIOe8uuWwkSBzb3VyY2Ug5a+56LGh77yaIiArIG1mKTsNCiAgICAgICAgfQ0KICAgICAgICBPYmplY3Qgc2l6ZSA9ICgoTWFwPD8sID8+KSBzcmMpLmdldCgic2l6ZSIpOw0KICAgICAgICBpZiAoIShzaXplIGluc3RhbmNlb2YgTnVtYmVyKSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIm1hbmlmZXN0Lmpzb24g57y65bCRIHNvdXJjZS5zaXpl77yaIiArIG1mKTsNCiAgICAgICAgfQ0KICAgICAgICBzb3VyY2VTaXplID0gKChOdW1iZXIpIHNpemUpLmxvbmdWYWx1ZSgpOw0KICAgICAgICBpbnQgbWFwQ291bnQgPSAtMTsNCiAgICAgICAgT2JqZWN0IG1hcHMgPSBtLmdldCgibWFwcyIpOw0KICAgICAgICBpZiAobWFwcyBpbnN0YW5jZW9mIGphdmEudXRpbC5MaXN0KSB7DQogICAgICAgICAgICBtYXBDb3VudCA9ICgoamF2YS51dGlsLkxpc3Q8Pz4pIG1hcHMpLnNpemUoKTsNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCJtYW5pZmVzdC5qc29uIOe8uuWwkSBtYXBzIOaVsOe7hO+8miIgKyBtZik7DQogICAgICAgIH0NCiAgICAgICAgcHJpbnQoIm1hbmlmZXN0OiAiICsgbWYpOw0KICAgICAgICBwcmludCgiICBtYW5pZmVzdFZlcnNpb246ICIgKyBtYW5pZmVzdFZlcnNpb24gKyAi77yI5pSv5oyB77yJIik7DQogICAgICAgIHByaW50KCIgIGNhY2hlVmVyc2lvbjogIiArIGNhY2hlVmVyc2lvbiArICLvvIjmlK/mjIHvvIkiKTsNCiAgICAgICAgcHJpbnQoIiAgaW1wb3J0ZXJWZXJzaW9uOiAiICsgKGltcG9ydGVyVmVyc2lvbiA9PSBudWxsID8gIijmnKrlhpkpIiA6IGltcG9ydGVyVmVyc2lvbikpOw0KICAgICAgICBwcmludCgiICBwcm9kdWN0Q29kZTogIiArIHByb2R1Y3RDb2RlKTsNCiAgICAgICAgcHJpbnQoIiAgdGl0bGVJZDogIiArIHRpdGxlSWQpOw0KICAgICAgICBwcmludCgiICBzb3VyY2Uuc2l6ZTogIiArIHNvdXJjZVNpemUgKyAiIOWtl+iKgiIpOw0KICAgICAgICBwcmludCgiICBpbXBvcnRlZEF0OiAiICsgKGltcG9ydGVkQXQgPT0gbnVsbCA/ICIo5pyq5YaZKSIgOiBpbXBvcnRlZEF0KSk7DQogICAgICAgIHByaW50KCIgIG1hcHM6ICIgKyBtYXBDb3VudCArICIg6aG5Iik7DQogICAgICAgIHJldHVybiAwOw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGxvbmcgcmVxdWlyZUxvbmcoTWFwPFN0cmluZywgT2JqZWN0PiBtLCBTdHJpbmcga2V5LCBQYXRoIG1mKSB7DQogICAgICAgIE9iamVjdCB2ID0gbS5nZXQoa2V5KTsNCiAgICAgICAgaWYgKCEodiBpbnN0YW5jZW9mIE51bWJlcikpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCJtYW5pZmVzdC5qc29uIOe8uuWwkeaVsOWAvOWtl+autSBcIiIgKyBrZXkgKyAiXCLvvJoiICsgbWYpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiAoKE51bWJlcikgdikubG9uZ1ZhbHVlKCk7DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIHJlcXVpcmVTdHJpbmcoTWFwPFN0cmluZywgT2JqZWN0PiBtLCBTdHJpbmcga2V5LCBQYXRoIG1mKSB7DQogICAgICAgIE9iamVjdCB2ID0gbS5nZXQoa2V5KTsNCiAgICAgICAgaWYgKCEodiBpbnN0YW5jZW9mIFN0cmluZykpIHsNCiAgICAgICAgICAgIHRocm93IG5ldyBVc3VtRXhjZXB0aW9uKCJtYW5pZmVzdC5qc29uIOe8uuWwkeWtl+espuS4suWtl+autSBcIiIgKyBrZXkgKyAiXCLvvJoiICsgbWYpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiAoU3RyaW5nKSB2Ow0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyBvcHRTdHJpbmcoTWFwPFN0cmluZywgT2JqZWN0PiBtLCBTdHJpbmcga2V5KSB7DQogICAgICAgIE9iamVjdCB2ID0gbS5nZXQoa2V5KTsNCiAgICAgICAgcmV0dXJuIHYgaW5zdGFuY2VvZiBTdHJpbmcgPyAoU3RyaW5nKSB2IDogbnVsbDsNCiAgICB9DQp9DQo=
+package pokeworld.usum.cli;
+
+import java.io.FileDescriptor;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.OutputStream;
+import java.io.PrintStream;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+
+import pokeworld.usum.core.EntryNotFoundException;
+import pokeworld.usum.core.FormatException;
+import pokeworld.usum.core.Garc;
+import pokeworld.usum.core.Inventory;
+import pokeworld.usum.core.JsonParser;
+import pokeworld.usum.core.Manifest;
+import pokeworld.usum.core.RomFs;
+import pokeworld.usum.core.UsumCci;
+import pokeworld.usum.core.UsumException;
+
+/** USUM CCI 导入器 CLI（G1-1）。子命令：inventory / extract / cache / cache-info / version / help。 */
+public final class Main {
+    private static final String USAGE = String.join("\n",
+            "usum-importer " + UsumCci.IMPORTER_VERSION + " — USUM CCI 只读导入器（G1-1）",
+            "",
+            "用法:",
+            "  inventory --cci <path> [--json <out>]",
+            "      盘点文件数 / GARC 数 / 产品码 / Title ID / 顶层目录；--json 写出完整 JSON。",
+            "  extract --cci <path> --path <romfs 路径> [--entry <n>] [--sub <n>] [--list] [--limit <n>] [--out <file> | --stdout]",
+            "      非 GARC 文件：原样写出（--out / --stdout），否则只打印文件信息。",
+            "      GARC 容器：无 --entry 时打印摘要；--list 列出条目表；--entry <n> 解出条目（子文件默认 0，",
+            "      数据以 0x11 开头则按 LZ11 解压）；解出需要 --out <file> 或 --stdout。",
+            "  cache --cci <path> --out <dir> [--sha256]",
+            "      写出最小 manifest.json（manifestVersion=1、cacheVersion=1、maps=[]）。",
+            "  cache-info --dir <dir>",
+            "      读取并校验 <dir>/manifest.json 的版本字段与基本信息。",
+            "  version | help",
+            "",
+            "未给 --cci 时读取环境变量 POKEWORLD_USUM_CCI。",
+            "退出码：0 成功；1 运行/格式错误；2 用法错误。");
+
+    private static final PrintStream TEXT_OUT =
+            new PrintStream(new FileOutputStream(FileDescriptor.out), true, StandardCharsets.UTF_8);
+    private static final PrintStream TEXT_ERR =
+            new PrintStream(new FileOutputStream(FileDescriptor.err), true, StandardCharsets.UTF_8);
+
+    private Main() {
+    }
+
+    /** 用法错误（退出码 2）。 */
+    static final class UsageException extends RuntimeException {
+        private static final long serialVersionUID = 1L;
+
+        UsageException(String message) {
+            super(message);
+        }
+    }
+
+    public static void main(String[] args) {
+        int code = run(args);
+        System.exit(code);
+    }
+
+    /** 供测试直接调用（不调用 System.exit）。返回退出码。 */
+    public static int run(String[] args) {
+        if (args == null || args.length == 0) {
+            err("缺少子命令（使用 help 查看用法）");
+            print(USAGE);
+            return 2;
+        }
+        String cmd = args[0];
+        try {
+            switch (cmd) {
+                case "help":
+                case "--help":
+                case "-h":
+                    print(USAGE);
+                    return 0;
+                case "version":
+                    print("usum-importer " + UsumCci.IMPORTER_VERSION);
+                    return 0;
+                case "inventory":
+                    return cmdInventory(parseOptions(args, 1));
+                case "extract":
+                    return cmdExtract(parseOptions(args, 1));
+                case "cache":
+                    return cmdCache(parseOptions(args, 1));
+                case "cache-info":
+                    return cmdCacheInfo(parseOptions(args, 1));
+                default:
+                    err("未知子命令：" + cmd);
+                    print(USAGE);
+                    return 2;
+            }
+        } catch (UsageException e) {
+            err("用法错误：" + e.getMessage());
+            return 2;
+        } catch (UsumException e) {
+            err("错误：" + e.getMessage());
+            return 1;
+        } catch (IOException e) {
+            err("I/O 错误：" + e.getMessage());
+            return 1;
+        }
+    }
+
+    private static void print(String s) {
+        TEXT_OUT.println(s);
+    }
+
+    private static void err(String s) {
+        TEXT_ERR.println(s);
+    }
+
+    private static final Set<String> VALUE_OPTIONS = Set.of("cci", "json", "path", "entry", "sub", "out", "dir", "limit");
+    private static final Set<String> FLAG_OPTIONS = Set.of("stdout", "list", "sha256");
+
+    private static final class Options {
+        final Map<String, String> values = new HashMap<>();
+        final Set<String> flags = new HashSet<>();
+
+        boolean has(String name) {
+            return values.containsKey(name);
+        }
+
+        String get(String name) {
+            return values.get(name);
+        }
+
+        boolean flag(String name) {
+            return flags.contains(name);
+        }
+
+        String require(String name) {
+            String v = values.get(name);
+            if (v == null || v.isEmpty()) {
+                throw new UsageException("缺少必需选项 --" + name);
+            }
+            return v;
+        }
+
+        Integer getInt(String name) {
+            String v = values.get(name);
+            if (v == null) {
+                return null;
+            }
+            try {
+                int n = Integer.parseInt(v);
+                if (n < 0) {
+                    throw new UsageException("选项 --" + name + " 必须是非负整数，实际为：" + v);
+                }
+                return n;
+            } catch (NumberFormatException e) {
+                throw new UsageException("选项 --" + name + " 需要非负整数，实际为：" + v);
+            }
+        }
+    }
+
+    private static Options parseOptions(String[] args, int from) {
+        Options o = new Options();
+        for (int i = from; i < args.length; i++) {
+            String a = args[i];
+            if (!a.startsWith("--") || a.length() == 2) {
+                throw new UsageException("无法识别的参数：" + a);
+            }
+            String name = a.substring(2);
+            String val = null;
+            int eq = name.indexOf('=');
+            if (eq >= 0) {
+                val = name.substring(eq + 1);
+                name = name.substring(0, eq);
+            }
+            if (FLAG_OPTIONS.contains(name)) {
+                if (val != null) {
+                    throw new UsageException("开关选项 --" + name + " 不接受参数值");
+                }
+                o.flags.add(name);
+                continue;
+            }
+            if (!VALUE_OPTIONS.contains(name)) {
+                throw new UsageException("未知选项：--" + name);
+            }
+            if (val == null) {
+                if (i + 1 >= args.length || args[i + 1].startsWith("--")) {
+                    throw new UsageException("选项 --" + name + " 缺少参数值");
+                }
+                val = args[++i];
+            }
+            if (o.values.put(name, val) != null) {
+                throw new UsageException("选项 --" + name + " 重复出现");
+            }
+        }
+        return o;
+    }
+
+    private static Path requireCci(Options o) {
+        String cci = o.get("cci");
+        if (cci == null) {
+            String env = System.getenv("POKEWORLD_USUM_CCI");
+            if (env != null && !env.isBlank()) {
+                cci = env;
+            }
+        }
+        if (cci == null || cci.isEmpty()) {
+            throw new UsageException("缺少 --cci <path>（或设置环境变量 POKEWORLD_USUM_CCI）");
+        }
+        return Path.of(cci);
+    }
+
+    // ---------------------------------------------------------------- inventory
+
+    private static int cmdInventory(Options o) throws IOException {
+        Path cci = requireCci(o);
+        try (UsumCci img = UsumCci.open(cci)) {
+            Inventory inv = img.inventory();
+            print(inv.toSummaryText());
+            if (o.has("json")) {
+                Path out = Path.of(o.require("json"));
+                if (out.getParent() != null) {
+                    Files.createDirectories(out.getParent());
+                }
+                Files.writeString(out, inv.toJson(), StandardCharsets.UTF_8);
+                print("已写出 inventory JSON: " + out + "（" + inv.fileCount + " 文件，" + inv.garcCount + " GARC）");
+            }
+        }
+        return 0;
+    }
+
+    // ---------------------------------------------------------------- extract
+
+    private static int cmdExtract(Options o) throws IOException {
+        Path cci = requireCci(o);
+        String path = o.require("path");
+        Integer entry = o.getInt("entry");
+        Integer sub = o.getInt("sub");
+        Integer limit = o.getInt("limit");
+        boolean list = o.flag("list");
+        boolean toStdout = o.flag("stdout");
+        String outFile = o.get("out");
+        boolean hasOut = outFile != null;
+
+        if (sub != null && entry == null) {
+            throw new UsageException("--sub 必须与 --entry 一起使用");
+        }
+        if (toStdout && hasOut) {
+            throw new UsageException("--stdout 与 --out 不能同时使用");
+        }
+        if (entry != null && list) {
+            throw new UsageException("--entry 与 --list 不能同时使用");
+        }
+        if (toStdout && list) {
+            throw new UsageException("--stdout 与 --list 不能同时使用");
+        }
+        if (limit != null && !list && entry == null) {
+            throw new UsageException("--limit 只能与 --list 一起使用");
+        }
+
+        try (UsumCci img = UsumCci.open(cci)) {
+            RomFs.FileEntry fe = img.romfs().requireFile(path);
+            boolean garc = img.isGarc(fe);
+
+            if (garc) {
+                Garc g = img.openGarc(fe);
+                if (entry != null) {
+                    int s = sub == null ? 0 : sub;
+                    Garc.Extraction x = img.extractGarcEntry(fe, entry, s);
+                    String note = x.lz11
+                            ? "LZ11 解压后 " + x.data.length + " 字节（原始 " + x.rawSize + " 字节）"
+                            : "原始 " + x.data.length + " 字节（未压缩）";
+                    if (toStdout) {
+                        writeBinary(x.data);
+                        err("已解出 " + fe.path() + " 条目 " + entry + " 子文件 " + s + "：" + note + " → stdout");
+                        return 0;
+                    }
+                    if (hasOut) {
+                        Path out = Path.of(outFile);
+                        if (out.getParent() != null) {
+                            Files.createDirectories(out.getParent());
+                        }
+                        Files.write(out, x.data);
+                        print("已解出 " + fe.path() + " 条目 " + entry + " 子文件 " + s + "：" + note + " → " + out);
+                        return 0;
+                    }
+                    throw new UsageException("解出 GARC 条目需要 --out <file> 或 --stdout");
+                }
+                if (list) {
+                    printGarcList(g, limit);
+                    return 0;
+                }
+                print(describeFile(fe, true));
+                print(describeGarc(g));
+                print("提示：--list 查看条目表；--entry <n> [--sub <n>] --out <file>|--stdout 解出条目。");
+                return 0;
+            }
+
+            // 非 GARC 文件
+            if (entry != null) {
+                throw new FormatException("文件不是 GARC（CRAG）容器，不能按条目解出：" + fe.path());
+            }
+            if (list) {
+                throw new FormatException("文件不是 GARC（CRAG）容器，不能使用 --list：" + fe.path());
+            }
+            if (toStdout) {
+                OutputStream out = new FileOutputStream(FileDescriptor.out);
+                img.romfs().copyTo(fe, out);
+                out.flush();
+                err("已写出 " + fe.path() + "（" + fe.size() + " 字节）→ stdout");
+                return 0;
+            }
+            if (hasOut) {
+                Path out = Path.of(outFile);
+                if (out.getParent() != null) {
+                    Files.createDirectories(out.getParent());
+                }
+                try (OutputStream os = Files.newOutputStream(out)) {
+                    img.romfs().copyTo(fe, os);
+                }
+                print("已写出 " + fe.path() + "（" + fe.size() + " 字节）→ " + out);
+                return 0;
+            }
+            print(describeFile(fe, false));
+            return 0;
+        }
+    }
+
+    private static void writeBinary(byte[] data) throws IOException {
+        OutputStream out = new FileOutputStream(FileDescriptor.out);
+        out.write(data);
+        out.flush();
+    }
+
+    private static String describeFile(RomFs.FileEntry fe, boolean garc) {
+        return "文件: " + fe.path() + "\n"
+                + "  大小: " + fe.size() + " 字节\n"
+                + "  RomFS 数据偏移: " + fe.offset() + "\n"
+                + "  类型: " + (garc ? "GARC (CRAG)" : "非 GARC（原始文件）");
+    }
+
+    private static String describeGarc(Garc g) {
+        return "GARC: v" + g.version() + "，条目 " + g.entryCount()
+                + "（有数据 " + g.nonEmptyEntryCount() + "，含多个子文件的条目 " + g.multiSubFileEntryCount() + "）\n"
+                + "  表区: 头 " + g.headerSize() + " + OTAF " + g.otafLength() + " + BTAF " + g.btafLength()
+                + "，数据段偏移 " + g.dataOffset() + "，文件大小字段 " + g.declaredFileSize()
+                + "，数据段大小 " + g.dataSize() + "，原始子文件字节合计 " + g.totalRawBytes();
+    }
+
+    private static void printGarcList(Garc g, Integer limit) {
+        print("条目数: " + g.entryCount() + "（有数据 " + g.nonEmptyEntryCount() + "，含多个子文件的条目 "
+                + g.multiSubFileEntryCount() + "），GARC v" + g.version() + "，数据段偏移 " + g.dataOffset());
+        print("entry\tsub\tstart\tend\traw\tkind\tdecompressed");
+        int printed = 0;
+        for (Garc.Entry e : g.entries()) {
+            if (limit != null && printed >= limit) {
+                break;
+            }
+            if (e.subFiles().isEmpty()) {
+                print(e.index() + "\t-\t0\t0\t0\tempty\t0");
+            } else {
+                for (Garc.SubFile s : e.subFiles()) {
+                    int k = g.kind(e.index(), s.index());
+                    String kind = k == Garc.KIND_EMPTY ? "empty"
+                            : k == Garc.KIND_LZ11 ? "lz11"
+                            : k == Garc.KIND_RAW ? "raw" : "other";
+                    long dec = g.decompressedSizeHint(e.index(), s.index());
+                    print(e.index() + "\t" + s.index() + "\t" + s.start() + "\t" + s.end() + "\t" + s.rawSize()
+                            + "\t" + kind + "\t" + dec);
+                }
+            }
+            printed++;
+        }
+        if (limit != null && printed < g.entryCount()) {
+            print("（--limit " + limit + "，其余 " + (g.entryCount() - printed) + " 个条目未列出）");
+        }
+    }
+
+    // ---------------------------------------------------------------- cache
+
+    private static int cmdCache(Options o) throws IOException {
+        Path cci = requireCci(o);
+        Path dir = Path.of(o.require("out"));
+        try (UsumCci img = UsumCci.open(cci)) {
+            Path mf = Manifest.write(img, dir, o.flag("sha256"));
+            print("已写出 manifest: " + mf);
+            print(Files.readString(mf, StandardCharsets.UTF_8).stripTrailing());
+        }
+        return 0;
+    }
+
+    private static int cmdCacheInfo(Options o) throws IOException {
+        Path dir = Path.of(o.require("dir"));
+        Path mf = dir.resolve("manifest.json");
+        if (!Files.isRegularFile(mf)) {
+            throw new UsumException("缺少 manifest.json：" + mf + "（请先执行 cache 重新导入）");
+        }
+        Object parsed;
+        try {
+            parsed = JsonParser.parse(Files.readString(mf, StandardCharsets.UTF_8));
+        } catch (FormatException e) {
+            throw new UsumException("manifest.json 损坏：" + mf + "：" + e.getMessage(), e);
+        }
+        if (!(parsed instanceof Map)) {
+            throw new UsumException("manifest.json 顶层不是 JSON 对象：" + mf);
+        }
+        @SuppressWarnings("unchecked")
+        Map<String, Object> m = (Map<String, Object>) parsed;
+        long manifestVersion = requireLong(m, "manifestVersion", mf);
+        if (manifestVersion != UsumCci.MANIFEST_VERSION) {
+            throw new UsumException("不识别 manifestVersion=" + manifestVersion + "（本导入器支持 "
+                    + UsumCci.MANIFEST_VERSION + "）；请删除缓存并重新导入：" + mf);
+        }
+        long cacheVersion = requireLong(m, "cacheVersion", mf);
+        if (cacheVersion != UsumCci.CACHE_VERSION) {
+            throw new UsumException("不识别 cacheVersion=" + cacheVersion + "（本导入器支持 "
+                    + UsumCci.CACHE_VERSION + "）；请删除缓存并重新导入：" + mf);
+        }
+        String productCode = requireString(m, "productCode", mf);
+        String titleId = requireString(m, "titleId", mf);
+        String importerVersion = optString(m, "importerVersion");
+        String importedAt = optString(m, "importedAt");
+        long sourceSize = -1;
+        Object src = m.get("source");
+        if (!(src instanceof Map)) {
+            throw new UsumException("manifest.json 缺少 source 对象：" + mf);
+        }
+        Object size = ((Map<?, ?>) src).get("size");
+        if (!(size instanceof Number)) {
+            throw new UsumException("manifest.json 缺少 source.size：" + mf);
+        }
+        sourceSize = ((Number) size).longValue();
+        int mapCount = -1;
+        Object maps = m.get("maps");
+        if (maps instanceof java.util.List) {
+            mapCount = ((java.util.List<?>) maps).size();
+        } else {
+            throw new UsumException("manifest.json 缺少 maps 数组：" + mf);
+        }
+        print("manifest: " + mf);
+        print("  manifestVersion: " + manifestVersion + "（支持）");
+        print("  cacheVersion: " + cacheVersion + "（支持）");
+        print("  importerVersion: " + (importerVersion == null ? "(未写)" : importerVersion));
+        print("  productCode: " + productCode);
+        print("  titleId: " + titleId);
+        print("  source.size: " + sourceSize + " 字节");
+        print("  importedAt: " + (importedAt == null ? "(未写)" : importedAt));
+        print("  maps: " + mapCount + " 项");
+        return 0;
+    }
+
+    private static long requireLong(Map<String, Object> m, String key, Path mf) {
+        Object v = m.get(key);
+        if (!(v instanceof Number)) {
+            throw new UsumException("manifest.json 缺少数值字段 \"" + key + "\"：" + mf);
+        }
+        return ((Number) v).longValue();
+    }
+
+    private static String requireString(Map<String, Object> m, String key, Path mf) {
+        Object v = m.get(key);
+        if (!(v instanceof String)) {
+            throw new UsumException("manifest.json 缺少字符串字段 \"" + key + "\"：" + mf);
+        }
+        return (String) v;
+    }
+
+    private static String optString(Map<String, Object> m, String key) {
+        Object v = m.get(key);
+        return v instanceof String ? (String) v : null;
+    }
+}

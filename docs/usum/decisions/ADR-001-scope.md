@@ -1,1 +1,39 @@
-IyBBRFItMDAxIOmmlueJiOiMg+WbtOS4jumdnuebruaghw0KDQotIOeKtuaAge+8muW3suaOpeWPl++8iEFjY2VwdGVk77yJDQotIOaXpeacn++8mjIwMjYtMTItMjUNCi0g5Yaz562W6ICF77yaTGVhZCAvIOaetuaehO+8iOS+neaNriBgZG9jcy9wcm9qZWN0LXBsYW4tdjMubWRgIFYzLjAgwqcx44CBwqcy44CBwqc577yJDQoNCiMjIOiDjOaZrw0KDQrml6flt6XnqIvmmK/jgIzkuLDnvJjljZXmnLogM0Qg5Y6f5Z6L44CN77yIVjIuMe+8jE0xIOacqueZvemVhyAvIFN0YWdlIDIg5Yy65Z2X5rWB5byP77yJ77yM5LiOIFYzLjDjgIxVU1VNIC8g6Zi/572X5ouJIDIuNUQg5a6d5Y+v5qKm572R5ri477yI5pa55qGIIEHvvInjgI3lnKjlkIzkuIDku5PlupPmvJTov5vkvJrkuqfnlJ/nm67lvZXjgIHotYTmupDkuI7pooTmnJ/lhrLnqoHjgIINCumcgOimgeS4gOS4quaYjuehrueahOmmlueJiOi+ueeVjO+8jOiuqeWboumYn+aMiemYtuautemqjOaUtu+8jOiAjOS4jeaYr+iMg+WbtOiUk+W7tuOAgg0KDQojIyDlhrPnrZYNCg0KIyMjIOmmlueJiOiMg+WbtO+8iOaMiemYtuaute+8iQ0KDQotICoqRzEgLyBQaGFzZSAx77yIUEMg5Y2V5Zyw5Zu+IDIuNUQg5Y6f5Z6L77yJKirvvJpDQ0kg4oaSIEphdmEg5a+85YWl5Zmo5qC45b+D77yITkNTRC9OQ0NIL1JvbUZTL0dBUkMvTFoxMe+8ieKGkiAxIOW8oCBVU1VNIOWcsOWbvu+8iEJHL0JDSO+8iei9rCBnbFRGICsg6LS05Zu+ICsgY29udmVyc2lvbi1yZXBvcnQg4oaSIEdvZG90IDIuNUQg5Zy65pmv77yI5Zu65a6a5L+v6KeG6ZWc5aS044CB6IO25ZuK5Y2g5L2N546p5a6244CB6KGM6LWw44CB5Z2h5bqmL+WPsOmYtuOAgeawtOWfn+mYu+aMoeOAgTEg5LiqIE5QQyDljaDkvY3jgIExIOS4quinpuWPkeeCuS/ljaDkvY3lr7nor53jgIHlj4zlm77pooTliqDovb0v55+t6L2s5Zy6IOKJpDFzIOS4jem7keWxj++8ieOAgg0KLSAqKkcyIC8gUGhhc2UgMu+8iEFuZHJvaWQgKyDlsYDln5/nvZHvvIkqKu+8mkFuZHJvaWQgQUFS77yIU0FGIOmAiSBDQ0njgIHov5vluqbjgIHnvJPlrZjlhpnlhaUgYHVzZXI6Ly91c3VtL2DvvInjgIFKYXZhIOacjeWKoeerr++8iOeZu+W9lS/op5LoibLjgIHkuJbnlYzlhaXlj6Mv5YiH5Zu+44CB546p5a625ZCM5q2l44CB6IGK5aSp44CBU1FMaXRlIOWtmOaho++8ieOAgUdvZG90IOe9kee7nOWuouaIt+err+S4juaWree6v+mHjei/nuOAgg0KLSAqKkczIC8gUGhhc2UgM++8iFB2RSDmiJjmlpfvvIkqKu+8mlNob3dkb3duIEdlbjcgc2lkZWNhcu+8iGBiYXR0bGUuc3RhcnQvYWN0aW9uL2V2ZW50L2VuZGDvvInjgIHmnI3liqHnq6/miJjmlpfnirbmgIHmnLrkuI7mlq3nur/mgaLlpI3jgIHmiJjmlpcgVUnjgIHnuqYgMzAg5Y+q5a6d5Y+v5qKm5pWw5o2u5pig5bCE5LiO6KeE5YiZ5ZCR6YeP44CCDQoNCiMjIyDpppbniYjmmI7noa7kuI3lgZoNCg0KLSDkuI3lgZrmlbTkuKrpmL/nvZfmi4nkuIDplZzliLDlupUgLyDlhajotYTmupDluLjpqbsgLyDlhajph48gMy40R2lCIOWvvOWFpe+8m+WPquWvvOWFpeW9k+WJjei3r+e6v+eUqOWIsOeahOWcsOWbviArIOe6piAzMCDlj6rlrp3lj6/moqbmqKHlnosgKyDmiYDpnIAgTlBD44CCDQotIOS4jeWBmuiHqueUseaXi+i9rOmVnOWktOOAgei3s+i3gy/mlIDniKwv5ri45rOz44CB5aSN5p2C56uL5L2T5Zyw5b2i5a+76Lev44CCDQotIOS4jeWBmiBQdlDjgIHorq3nu4Plrrblr7nmiJjjgIFaIOaLm+W8jy9NZWdh44CB5YWs572R6YOo572y77yb5LiN5om/6K+65aSa5Lq65LmL5aSW55qE56S+5Lqk57O757uf44CCDQotIOS4jeaJqeWxleaXp+S4sOe8mOWGheWuue+8iOS4jeaWsOWinuacqueZvemVhy9TdGFnZSAyIOWKn+iDve+8ieOAgg0KLSDkuI3lnKjku5PlupPmj5DkuqQgUk9N44CBa2V5cyDmiJblrpjmlrnmj5Dlj5bntKDmnZDvvJvkuI3lhoXnva4ga2V5c+OAgeS4jeWunueOsOWvhumSpei+k+WFpeOAgeS4jeiHquWKqOiBlOe9keWPliBrZXnvvJvliqDlr4YgQ0NJIOWPquaPkOekuuOAjOivt+WFiOiHquihjOino+WvhuOAjeOAgg0KLSDpppbniYjlhoXlrrnmupDku4UgVVNVTSBg56m25p6B5LmL5pelYO+8m2DnqbbmnoHkuYvmnIhgIOS4jeWcqOmqjOaUtuiMg+WbtOOAgg0KDQojIyDlkI7mnpwNCg0KLSDml6fkuLDnvJjku6PnoIHlhrvnu5PlnKggYGxlZ2FjeS9ob2Vubi12Mi4xYO+8iHRhZyBgbGVnYWN5LWhvZW5uLXYyLjFg77yM5Z+657q/IGAyZmFjOTY4YO+8ie+8jOWOn+S9jeS/neeVmeS9nOWbnuW9kuS4juWkjeeUqOadpea6kO+8iOWmgiBgc2NyaXB0cy9jb21tb24vd29ybGQvYO+8ieOAgg0KLSDmlrDku6PnoIHlj6rlnKggVjMuMCDnm67lvZXpqqjmnrbnmoTmlrDot6/lvoTkuK3lop7plb/vvJvot6jpmLbmrrXku7vliqHkuI3lvpfmj5DliY3mt7flhaXjgIINCi0g5Lu75L2V6buY6K6k5YC877yI6LW354K55aW95aWl5LmQ5biC44CB5YWB6K646IO25ZuK5Y2g5L2N5Li76KeS44CBUEMg5pys5py65pyN5Yqh56uv44CBUEMg6aKE55Sf5oiQ57yT5a2Y5Yiw5omL5py677yJ5Y+Y5pu06ZyA5paw5aKeIEFEUiDmiJblnKjmnKzmlofmnKzkv67orqLorrDlvZXjgIINCg0KIyMg5L+u6K6i6K6w5b2VDQoNCnwg5pel5pyfIHwg5Y+Y5pu0IHwNCnwtLS18LS0tfA0KfCAyMDI2LTEyLTI1IHwg5Yid5aeL54mI5pys77yIRzDvvIkgfA0K
+# ADR-001 首版范围与非目标
+
+- 状态：已接受（Accepted）
+- 日期：2026-12-25
+- 决策者：Lead / 架构（依据 `docs/project-plan-v3.md` V3.0 §1、§2、§9）
+
+## 背景
+
+旧工程是「丰缘单机 3D 原型」（V2.1，M1 未白镇 / Stage 2 区块流式），与 V3.0「USUM / 阿罗拉 2.5D 宝可梦网游（方案 A）」在同一仓库演进会产生目录、资源与预期冲突。
+需要一个明确的首版边界，让团队按阶段验收，而不是范围蔓延。
+
+## 决策
+
+### 首版范围（按阶段）
+
+- **G1 / Phase 1（PC 单地图 2.5D 原型）**：CCI → Java 导入器核心（NCSD/NCCH/RomFS/GARC/LZ11）→ 1 张 USUM 地图（BG/BCH）转 glTF + 贴图 + conversion-report → Godot 2.5D 场景（固定俯视镜头、胶囊占位玩家、行走、坡度/台阶、水域阻挡、1 个 NPC 占位、1 个触发点/占位对话、双图预加载/短转场 ≤1s 不黑屏）。
+- **G2 / Phase 2（Android + 局域网）**：Android AAR（SAF 选 CCI、进度、缓存写入 `user://usum/`）、Java 服务端（登录/角色、世界入口/切图、玩家同步、聊天、SQLite 存档）、Godot 网络客户端与断线重连。
+- **G3 / Phase 3（PvE 战斗）**：Showdown Gen7 sidecar（`battle.start/action/event/end`）、服务端战斗状态机与断线恢复、战斗 UI、约 30 只宝可梦数据映射与规则向量。
+
+### 首版明确不做
+
+- 不做整个阿罗拉一镜到底 / 全资源常驻 / 全量 3.4GiB 导入；只导入当前路线用到的地图 + 约 30 只宝可梦模型 + 所需 NPC。
+- 不做自由旋转镜头、跳跃/攀爬/游泳、复杂立体地形寻路。
+- 不做 PvP、训练家对战、Z 招式/Mega、公网部署；不承诺多人之外的社交系统。
+- 不扩展旧丰缘内容（不新增未白镇/Stage 2 功能）。
+- 不在仓库提交 ROM、keys 或官方提取素材；不内置 keys、不实现密钥输入、不自动联网取 key；加密 CCI 只提示「请先自行解密」。
+- 首版内容源仅 USUM `究极之日`；`究极之月` 不在验收范围。
+
+## 后果
+
+- 旧丰缘代码冻结在 `legacy/hoenn-v2.1`（tag `legacy-hoenn-v2.1`，基线 `2fac968`），原位保留作回归与复用来源（如 `scripts/common/world/`）。
+- 新代码只在 V3.0 目录骨架的新路径中增长；跨阶段任务不得提前混入。
+- 任何默认值（起点好奥乐市、允许胶囊占位主角、PC 本机服务端、PC 预生成缓存到手机）变更需新增 ADR 或在本文本修订记录。
+
+## 修订记录
+
+| 日期 | 变更 |
+|---|---|
+| 2026-12-25 | 初始版本（G0） |

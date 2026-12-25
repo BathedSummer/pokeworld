@@ -1,1 +1,211 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOw0KaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7DQppbXBvcnQgamF2YS51dGlsLkxpc3Q7DQoNCi8qKg0KICog5ZCI5oiQIFJvbUZTIOaehOW7uuWZqO+8iOWNlea1i+eUqO+8ie+8mklWRkMg5aS0ICsgTGV2ZWwgMyDlpLQgKyDnm67lvZUv5paH5Lu25YWD5pWw5o2u6KGoICsg5paH5Lu25pWw5o2u44CCDQogKiDnm67lvZUv5paH5Lu25YWD5pWw5o2u6KGo5oyJ5a6e6ZmF5qC85byP77yIVVRGLTE2TEUg5ZCN5a2X44CBNCDlrZfoioLlr7npvZDvvInlhpnlh7rvvJvlk4jluIzooajku4XljaDkvY3vvIjop6PmnpDlmajkuI3moKHpqozlk4jluIzvvInjgIINCiAqLw0KZmluYWwgY2xhc3MgUm9tRnNCdWlsZGVyIHsNCiAgICBzdGF0aWMgZmluYWwgbG9uZyBOT05FID0gMHhGRkZGRkZGRkw7DQoNCiAgICBzdGF0aWMgZmluYWwgY2xhc3MgRGlyIHsNCiAgICAgICAgZmluYWwgU3RyaW5nIG5hbWU7DQogICAgICAgIGZpbmFsIERpciBwYXJlbnQ7DQogICAgICAgIGZpbmFsIExpc3Q8RGlyPiBkaXJzID0gbmV3IEFycmF5TGlzdDw+KCk7DQogICAgICAgIGZpbmFsIExpc3Q8RmlsZT4gZmlsZXMgPSBuZXcgQXJyYXlMaXN0PD4oKTsNCiAgICAgICAgaW50IGVudHJ5T2Zmc2V0ID0gLTE7DQoNCiAgICAgICAgRGlyKFN0cmluZyBuYW1lLCBEaXIgcGFyZW50KSB7DQogICAgICAgICAgICB0aGlzLm5hbWUgPSBuYW1lOw0KICAgICAgICAgICAgdGhpcy5wYXJlbnQgPSBwYXJlbnQ7DQogICAgICAgIH0NCg0KICAgICAgICBEaXIgYWRkRGlyKFN0cmluZyBuYW1lKSB7DQogICAgICAgICAgICBEaXIgZCA9IG5ldyBEaXIobmFtZSwgdGhpcyk7DQogICAgICAgICAgICBkaXJzLmFkZChkKTsNCiAgICAgICAgICAgIHJldHVybiBkOw0KICAgICAgICB9DQoNCiAgICAgICAgRmlsZSBhZGRGaWxlKFN0cmluZyBuYW1lLCBieXRlW10gZGF0YSkgew0KICAgICAgICAgICAgRmlsZSBmID0gbmV3IEZpbGUobmFtZSwgZGF0YSwgdGhpcyk7DQogICAgICAgICAgICBmaWxlcy5hZGQoZik7DQogICAgICAgICAgICByZXR1cm4gZjsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmaW5hbCBjbGFzcyBGaWxlIHsNCiAgICAgICAgZmluYWwgU3RyaW5nIG5hbWU7DQogICAgICAgIGZpbmFsIGJ5dGVbXSBkYXRhOw0KICAgICAgICBmaW5hbCBEaXIgZGlyOw0KICAgICAgICBpbnQgZW50cnlPZmZzZXQgPSAtMTsNCiAgICAgICAgaW50IGVudHJ5SW5kZXggPSAtMTsNCiAgICAgICAgbG9uZyBkYXRhT2Zmc2V0ID0gLTE7DQoNCiAgICAgICAgRmlsZShTdHJpbmcgbmFtZSwgYnl0ZVtdIGRhdGEsIERpciBkaXIpIHsNCiAgICAgICAgICAgIHRoaXMubmFtZSA9IG5hbWU7DQogICAgICAgICAgICB0aGlzLmRhdGEgPSBkYXRhOw0KICAgICAgICAgICAgdGhpcy5kaXIgPSBkaXI7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmaW5hbCBEaXIgcm9vdCA9IG5ldyBEaXIoIiIsIG51bGwpOw0KICAgIGludCBsZXZlbDNPZmZzZXQgPSAweDEwMDA7DQogICAgaW50IGxldmVsM0xlbmd0aCA9IC0xOw0KICAgIGludCBkaXJNZXRhT2Zmc2V0ID0gLTE7DQogICAgaW50IGRpck1ldGFMZW5ndGggPSAtMTsNCiAgICBpbnQgZmlsZU1ldGFPZmZzZXQgPSAtMTsNCiAgICBpbnQgZmlsZU1ldGFMZW5ndGggPSAtMTsNCiAgICBpbnQgZmlsZURhdGFPZmZzZXQgPSAtMTsNCg0KICAgIHByaXZhdGUgc3RhdGljIGludCBuYW1lQnl0ZXMoU3RyaW5nIG5hbWUpIHsNCiAgICAgICAgcmV0dXJuIG5hbWUuZ2V0Qnl0ZXMoU3RhbmRhcmRDaGFyc2V0cy5VVEZfMTZMRSkubGVuZ3RoOw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGludCBhbGlnbjQoaW50IG4pIHsNCiAgICAgICAgcmV0dXJuIChuICsgMykgJiB+MzsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBpbnQgZGlyRW50cnlTaXplKERpciBkKSB7DQogICAgICAgIHJldHVybiAweDE4ICsgYWxpZ240KG5hbWVCeXRlcyhkLm5hbWUpKTsNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBpbnQgZmlsZUVudHJ5U2l6ZShGaWxlIGYpIHsNCiAgICAgICAgcmV0dXJuIDB4MjAgKyBhbGlnbjQobmFtZUJ5dGVzKGYubmFtZSkpOw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIHZvaWQgY29sbGVjdERpcnMoRGlyIGQsIExpc3Q8RGlyPiBvdXQpIHsNCiAgICAgICAgb3V0LmFkZChkKTsNCiAgICAgICAgZm9yIChEaXIgYyA6IGQuZGlycykgew0KICAgICAgICAgICAgY29sbGVjdERpcnMoYywgb3V0KTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIHZvaWQgd3JpdGVOYW1lKGJ5dGVbXSB0YWJsZSwgaW50IGVudHJ5T2ZmLCBpbnQgaGVhZGVyU2l6ZSwgU3RyaW5nIG5hbWUpIHsNCiAgICAgICAgYnl0ZVtdIG5iID0gbmFtZS5nZXRCeXRlcyhTdGFuZGFyZENoYXJzZXRzLlVURl8xNkxFKTsNCiAgICAgICAgU3lzdGVtLmFycmF5Y29weShuYiwgMCwgdGFibGUsIGVudHJ5T2ZmICsgaGVhZGVyU2l6ZSwgbmIubGVuZ3RoKTsNCiAgICB9DQoNCiAgICBieXRlW10gYnVpbGQoKSB7DQogICAgICAgIExpc3Q8RGlyPiBkaXJPcmRlciA9IG5ldyBBcnJheUxpc3Q8PigpOw0KICAgICAgICBjb2xsZWN0RGlycyhyb290LCBkaXJPcmRlcik7DQogICAgICAgIExpc3Q8RmlsZT4gZmlsZU9yZGVyID0gbmV3IEFycmF5TGlzdDw+KCk7DQogICAgICAgIGZvciAoRGlyIGQgOiBkaXJPcmRlcikgew0KICAgICAgICAgICAgZmlsZU9yZGVyLmFkZEFsbChkLmZpbGVzKTsNCiAgICAgICAgfQ0KDQogICAgICAgIGludCBkaXJNZXRhTGVuID0gMDsNCiAgICAgICAgZm9yIChEaXIgZCA6IGRpck9yZGVyKSB7DQogICAgICAgICAgICBkLmVudHJ5T2Zmc2V0ID0gZGlyTWV0YUxlbjsNCiAgICAgICAgICAgIGRpck1ldGFMZW4gKz0gZGlyRW50cnlTaXplKGQpOw0KICAgICAgICB9DQogICAgICAgIGludCBmaWxlTWV0YUxlbiA9IDA7DQogICAgICAgIGZvciAoRmlsZSBmIDogZmlsZU9yZGVyKSB7DQogICAgICAgICAgICBmLmVudHJ5SW5kZXggPSBmaWxlT3JkZXIuaW5kZXhPZihmKTsNCiAgICAgICAgICAgIGYuZW50cnlPZmZzZXQgPSBmaWxlTWV0YUxlbjsNCiAgICAgICAgICAgIGZpbGVNZXRhTGVuICs9IGZpbGVFbnRyeVNpemUoZik7DQogICAgICAgIH0NCiAgICAgICAgaWYgKGRpck1ldGFMZW4gPCAweDE4KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCLnm67lvZXlhYPmlbDmja7ooajov4fnn60iKTsNCiAgICAgICAgfQ0KICAgICAgICBsb25nIGRhdGFMZW4gPSAwOw0KICAgICAgICBmb3IgKEZpbGUgZiA6IGZpbGVPcmRlcikgew0KICAgICAgICAgICAgZi5kYXRhT2Zmc2V0ID0gZGF0YUxlbjsNCiAgICAgICAgICAgIGRhdGFMZW4gKz0gZi5kYXRhLmxlbmd0aDsNCiAgICAgICAgfQ0KDQogICAgICAgIGludCBkaXJIYXNoTGVuID0gMHgwQzsNCiAgICAgICAgaW50IGZpbGVIYXNoTGVuID0gMHgwQzsNCiAgICAgICAgZGlyTWV0YU9mZnNldCA9IDB4MjggKyBkaXJIYXNoTGVuOw0KICAgICAgICBpbnQgZmlsZUhhc2hPZmZzZXQgPSBkaXJNZXRhT2Zmc2V0ICsgZGlyTWV0YUxlbjsNCiAgICAgICAgZmlsZU1ldGFPZmZzZXQgPSBmaWxlSGFzaE9mZnNldCArIGZpbGVIYXNoTGVuOw0KICAgICAgICBmaWxlRGF0YU9mZnNldCA9IChpbnQpIEJ5dGVzLmFsaWduVXAoZmlsZU1ldGFPZmZzZXQgKyBmaWxlTWV0YUxlbiwgMTYpOw0KICAgICAgICBsZXZlbDNMZW5ndGggPSBmaWxlRGF0YU9mZnNldCArIChpbnQpIGRhdGFMZW47DQoNCiAgICAgICAgYnl0ZVtdIGwzID0gbmV3IGJ5dGVbbGV2ZWwzTGVuZ3RoXTsNCiAgICAgICAgLy8gTGV2ZWwgMyDlpLQNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MDAsIDB4MjgpOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShsMywgMHgwNCwgMHgyOCk7ICAgICAgICAgICAgICAgICAvLyBkaXIgaGFzaCBvZmZzZXQNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MDgsIGRpckhhc2hMZW4pOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShsMywgMHgwQywgZGlyTWV0YU9mZnNldCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKGwzLCAweDEwLCBkaXJNZXRhTGVuKTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MTQsIGZpbGVIYXNoT2Zmc2V0KTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MTgsIGZpbGVIYXNoTGVuKTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MUMsIGZpbGVNZXRhT2Zmc2V0KTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MjAsIGZpbGVNZXRhTGVuKTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIDB4MjQsIGZpbGVEYXRhT2Zmc2V0KTsNCiAgICAgICAgLy8g5ZOI5biM6KGo5Y2g5L2N77yIMHhGRu+8iQ0KICAgICAgICBmb3IgKGludCBpID0gMHgyODsgaSA8IDB4MjggKyBkaXJIYXNoTGVuOyBpKyspIHsNCiAgICAgICAgICAgIGwzW2ldID0gKGJ5dGUpIDB4RkY7DQogICAgICAgIH0NCiAgICAgICAgZm9yIChpbnQgaSA9IGZpbGVIYXNoT2Zmc2V0OyBpIDwgZmlsZUhhc2hPZmZzZXQgKyBmaWxlSGFzaExlbjsgaSsrKSB7DQogICAgICAgICAgICBsM1tpXSA9IChieXRlKSAweEZGOw0KICAgICAgICB9DQoNCiAgICAgICAgLy8g55uu5b2V5YWD5pWw5o2uDQogICAgICAgIGZvciAoRGlyIGQgOiBkaXJPcmRlcikgew0KICAgICAgICAgICAgaW50IHAgPSBkaXJNZXRhT2Zmc2V0ICsgZC5lbnRyeU9mZnNldDsNCiAgICAgICAgICAgIGludCBwYXJlbnRPZmYgPSBkLnBhcmVudCA9PSBudWxsID8gMCA6IGQucGFyZW50LmVudHJ5T2Zmc2V0Ow0KICAgICAgICAgICAgaW50IG5leHRTaWJsaW5nID0gTk9ORV9JTlQoZCk7DQogICAgICAgICAgICBpbnQgZmlyc3RDaGlsZCA9IGQuZGlycy5pc0VtcHR5KCkgPyAoaW50KSBOT05FIDogZC5kaXJzLmdldCgwKS5lbnRyeU9mZnNldDsNCiAgICAgICAgICAgIGludCBmaXJzdEZpbGUgPSBkLmZpbGVzLmlzRW1wdHkoKSA/IChpbnQpIE5PTkUgOiBkLmZpbGVzLmdldCgwKS5lbnRyeU9mZnNldDsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKGwzLCBwICsgMHgwMCwgcGFyZW50T2ZmKTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKGwzLCBwICsgMHgwNCwgbmV4dFNpYmxpbmcpOw0KICAgICAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIHAgKyAweDA4LCBmaXJzdENoaWxkKTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKGwzLCBwICsgMHgwQywgZmlyc3RGaWxlKTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFUzMmxlKGwzLCBwICsgMHgxMCwgTk9ORSk7IC8vIG5leHRIYXNoDQogICAgICAgICAgICBCeXRlcy5wdXRVMzJsZShsMywgcCArIDB4MTQsIG5hbWVCeXRlcyhkLm5hbWUpKTsNCiAgICAgICAgICAgIHdyaXRlTmFtZShsMywgcCwgMHgxOCwgZC5uYW1lKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIOaWh+S7tuWFg+aVsOaNrg0KICAgICAgICBmb3IgKEZpbGUgZiA6IGZpbGVPcmRlcikgew0KICAgICAgICAgICAgaW50IHAgPSBmaWxlTWV0YU9mZnNldCArIGYuZW50cnlPZmZzZXQ7DQogICAgICAgICAgICBMaXN0PEZpbGU+IHNpYmxpbmdzID0gZi5kaXIuZmlsZXM7DQogICAgICAgICAgICBpbnQgaWR4ID0gc2libGluZ3MuaW5kZXhPZihmKTsNCiAgICAgICAgICAgIGludCBuZXh0U2libGluZyA9IGlkeCArIDEgPCBzaWJsaW5ncy5zaXplKCkgPyBzaWJsaW5ncy5nZXQoaWR4ICsgMSkuZW50cnlPZmZzZXQgOiAoaW50KSBOT05FOw0KICAgICAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIHAgKyAweDAwLCBmLmRpci5lbnRyeU9mZnNldCk7DQogICAgICAgICAgICBCeXRlcy5wdXRVMzJsZShsMywgcCArIDB4MDQsIG5leHRTaWJsaW5nKTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFU2NGxlKGwzLCBwICsgMHgwOCwgZi5kYXRhT2Zmc2V0KTsNCiAgICAgICAgICAgIEJ5dGVzLnB1dFU2NGxlKGwzLCBwICsgMHgxMCwgZi5kYXRhLmxlbmd0aCk7DQogICAgICAgICAgICBCeXRlcy5wdXRVMzJsZShsMywgcCArIDB4MTgsIE5PTkUpOyAvLyBuZXh0SGFzaA0KICAgICAgICAgICAgQnl0ZXMucHV0VTMybGUobDMsIHAgKyAweDFDLCBuYW1lQnl0ZXMoZi5uYW1lKSk7DQogICAgICAgICAgICB3cml0ZU5hbWUobDMsIHAsIDB4MjAsIGYubmFtZSk7DQogICAgICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KGYuZGF0YSwgMCwgbDMsIGZpbGVEYXRhT2Zmc2V0ICsgKGludCkgZi5kYXRhT2Zmc2V0LCBmLmRhdGEubGVuZ3RoKTsNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIFJvbUZTIOeJqeeQhuW4g+WxgO+8mklWRkMg5aS0ICsgbWFzdGVyIGhhc2gg5Y2g5L2NIOKGkiBMZXZlbCAzIOWcqCBsZXZlbDNPZmZzZXQNCiAgICAgICAgYnl0ZVtdIHJvbWZzID0gbmV3IGJ5dGVbbGV2ZWwzT2Zmc2V0ICsgbGV2ZWwzTGVuZ3RoXTsNCiAgICAgICAgYnl0ZVtdIG1hZ2ljID0gVGVzdFN1cHBvcnQuYXNjaWkoIklWRkMiKTsNCiAgICAgICAgU3lzdGVtLmFycmF5Y29weShtYWdpYywgMCwgcm9tZnMsIDAsIDQpOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShyb21mcywgMHgwNCwgMHgxMDAwMEwpOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShyb21mcywgMHgwOCwgMHgyMEwpOyAgICAgICAgICAgIC8vIG1hc3RlciBoYXNoIHNpemUg4oaSIGxldmVsMyBAIGFsaWduVXAoMHg4MCwgMHgxMDAwKSA9IDB4MTAwMA0KICAgICAgICBCeXRlcy5wdXRVNjRsZShyb21mcywgMHgwQywgMCk7ICAgICAgICAgICAgICAgIC8vIEwxIGxvZ2ljYWwgb2Zmc2V0DQogICAgICAgIEJ5dGVzLnB1dFU2NGxlKHJvbWZzLCAweDE0LCAweDIwTCk7ICAgICAgICAgICAgLy8gTDEgaGFzaGRhdGEgc2l6ZQ0KICAgICAgICBCeXRlcy5wdXRVMzJsZShyb21mcywgMHgxQywgMTIpOyAgICAgICAgICAgICAgIC8vIEwxIGJsb2NrIGxvZzINCiAgICAgICAgQnl0ZXMucHV0VTMybGUocm9tZnMsIDB4MjAsIDApOw0KICAgICAgICBCeXRlcy5wdXRVNjRsZShyb21mcywgMHgyNCwgMHgxMDAwTCk7ICAgICAgICAgIC8vIEwyIGxvZ2ljYWwgb2Zmc2V0DQogICAgICAgIEJ5dGVzLnB1dFU2NGxlKHJvbWZzLCAweDJDLCAweDIwTCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKHJvbWZzLCAweDM0LCAxMik7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKHJvbWZzLCAweDM4LCAwKTsNCiAgICAgICAgQnl0ZXMucHV0VTY0bGUocm9tZnMsIDB4M0MsIDB4MjAwMEwpOyAgICAgICAgICAvLyBMMyBsb2dpY2FsIG9mZnNldA0KICAgICAgICBCeXRlcy5wdXRVNjRsZShyb21mcywgMHg0NCwgbGV2ZWwzTGVuZ3RoKTsgICAgIC8vIEwzIGhhc2hkYXRhIHNpemUNCiAgICAgICAgQnl0ZXMucHV0VTMybGUocm9tZnMsIDB4NEMsIDEyKTsNCiAgICAgICAgQnl0ZXMucHV0VTMybGUocm9tZnMsIDB4NTAsIDApOw0KICAgICAgICBCeXRlcy5wdXRVMzJsZShyb21mcywgMHg1NCwgMCk7DQogICAgICAgIEJ5dGVzLnB1dFUzMmxlKHJvbWZzLCAweDU4LCAwKTsNCiAgICAgICAgU3lzdGVtLmFycmF5Y29weShsMywgMCwgcm9tZnMsIGxldmVsM09mZnNldCwgbDMubGVuZ3RoKTsNCiAgICAgICAgcmV0dXJuIHJvbWZzOw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGludCBOT05FX0lOVChEaXIgZCkgew0KICAgICAgICBpZiAoZC5wYXJlbnQgPT0gbnVsbCkgew0KICAgICAgICAgICAgcmV0dXJuIChpbnQpIE5PTkU7DQogICAgICAgIH0NCiAgICAgICAgTGlzdDxEaXI+IHNpYnMgPSBkLnBhcmVudC5kaXJzOw0KICAgICAgICBpbnQgaWR4ID0gc2licy5pbmRleE9mKGQpOw0KICAgICAgICByZXR1cm4gaWR4ICsgMSA8IHNpYnMuc2l6ZSgpID8gc2licy5nZXQoaWR4ICsgMSkuZW50cnlPZmZzZXQgOiAoaW50KSBOT05FOw0KICAgIH0NCn0NCg==
+package pokeworld.usum.core;
+
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * 合成 RomFS 构建器（单测用）：IVFC 头 + Level 3 头 + 目录/文件元数据表 + 文件数据。
+ * 目录/文件元数据表按实际格式（UTF-16LE 名字、4 字节对齐）写出；哈希表仅占位（解析器不校验哈希）。
+ */
+final class RomFsBuilder {
+    static final long NONE = 0xFFFFFFFFL;
+
+    static final class Dir {
+        final String name;
+        final Dir parent;
+        final List<Dir> dirs = new ArrayList<>();
+        final List<File> files = new ArrayList<>();
+        int entryOffset = -1;
+
+        Dir(String name, Dir parent) {
+            this.name = name;
+            this.parent = parent;
+        }
+
+        Dir addDir(String name) {
+            Dir d = new Dir(name, this);
+            dirs.add(d);
+            return d;
+        }
+
+        File addFile(String name, byte[] data) {
+            File f = new File(name, data, this);
+            files.add(f);
+            return f;
+        }
+    }
+
+    static final class File {
+        final String name;
+        final byte[] data;
+        final Dir dir;
+        int entryOffset = -1;
+        int entryIndex = -1;
+        long dataOffset = -1;
+
+        File(String name, byte[] data, Dir dir) {
+            this.name = name;
+            this.data = data;
+            this.dir = dir;
+        }
+    }
+
+    final Dir root = new Dir("", null);
+    int level3Offset = 0x1000;
+    int level3Length = -1;
+    int dirMetaOffset = -1;
+    int dirMetaLength = -1;
+    int fileMetaOffset = -1;
+    int fileMetaLength = -1;
+    int fileDataOffset = -1;
+
+    private static int nameBytes(String name) {
+        return name.getBytes(StandardCharsets.UTF_16LE).length;
+    }
+
+    private static int align4(int n) {
+        return (n + 3) & ~3;
+    }
+
+    private static int dirEntrySize(Dir d) {
+        return 0x18 + align4(nameBytes(d.name));
+    }
+
+    private static int fileEntrySize(File f) {
+        return 0x20 + align4(nameBytes(f.name));
+    }
+
+    private static void collectDirs(Dir d, List<Dir> out) {
+        out.add(d);
+        for (Dir c : d.dirs) {
+            collectDirs(c, out);
+        }
+    }
+
+    private static void writeName(byte[] table, int entryOff, int headerSize, String name) {
+        byte[] nb = name.getBytes(StandardCharsets.UTF_16LE);
+        System.arraycopy(nb, 0, table, entryOff + headerSize, nb.length);
+    }
+
+    byte[] build() {
+        List<Dir> dirOrder = new ArrayList<>();
+        collectDirs(root, dirOrder);
+        List<File> fileOrder = new ArrayList<>();
+        for (Dir d : dirOrder) {
+            fileOrder.addAll(d.files);
+        }
+
+        int dirMetaLen = 0;
+        for (Dir d : dirOrder) {
+            d.entryOffset = dirMetaLen;
+            dirMetaLen += dirEntrySize(d);
+        }
+        int fileMetaLen = 0;
+        for (File f : fileOrder) {
+            f.entryIndex = fileOrder.indexOf(f);
+            f.entryOffset = fileMetaLen;
+            fileMetaLen += fileEntrySize(f);
+        }
+        if (dirMetaLen < 0x18) {
+            throw new IllegalStateException("目录元数据表过短");
+        }
+        long dataLen = 0;
+        for (File f : fileOrder) {
+            f.dataOffset = dataLen;
+            dataLen += f.data.length;
+        }
+
+        int dirHashLen = 0x0C;
+        int fileHashLen = 0x0C;
+        dirMetaOffset = 0x28 + dirHashLen;
+        int fileHashOffset = dirMetaOffset + dirMetaLen;
+        fileMetaOffset = fileHashOffset + fileHashLen;
+        fileDataOffset = (int) Bytes.alignUp(fileMetaOffset + fileMetaLen, 16);
+        level3Length = fileDataOffset + (int) dataLen;
+
+        byte[] l3 = new byte[level3Length];
+        // Level 3 头
+        Bytes.putU32le(l3, 0x00, 0x28);
+        Bytes.putU32le(l3, 0x04, 0x28);                 // dir hash offset
+        Bytes.putU32le(l3, 0x08, dirHashLen);
+        Bytes.putU32le(l3, 0x0C, dirMetaOffset);
+        Bytes.putU32le(l3, 0x10, dirMetaLen);
+        Bytes.putU32le(l3, 0x14, fileHashOffset);
+        Bytes.putU32le(l3, 0x18, fileHashLen);
+        Bytes.putU32le(l3, 0x1C, fileMetaOffset);
+        Bytes.putU32le(l3, 0x20, fileMetaLen);
+        Bytes.putU32le(l3, 0x24, fileDataOffset);
+        // 哈希表占位（0xFF）
+        for (int i = 0x28; i < 0x28 + dirHashLen; i++) {
+            l3[i] = (byte) 0xFF;
+        }
+        for (int i = fileHashOffset; i < fileHashOffset + fileHashLen; i++) {
+            l3[i] = (byte) 0xFF;
+        }
+
+        // 目录元数据
+        for (Dir d : dirOrder) {
+            int p = dirMetaOffset + d.entryOffset;
+            int parentOff = d.parent == null ? 0 : d.parent.entryOffset;
+            int nextSibling = NONE_INT(d);
+            int firstChild = d.dirs.isEmpty() ? (int) NONE : d.dirs.get(0).entryOffset;
+            int firstFile = d.files.isEmpty() ? (int) NONE : d.files.get(0).entryOffset;
+            Bytes.putU32le(l3, p + 0x00, parentOff);
+            Bytes.putU32le(l3, p + 0x04, nextSibling);
+            Bytes.putU32le(l3, p + 0x08, firstChild);
+            Bytes.putU32le(l3, p + 0x0C, firstFile);
+            Bytes.putU32le(l3, p + 0x10, NONE); // nextHash
+            Bytes.putU32le(l3, p + 0x14, nameBytes(d.name));
+            writeName(l3, p, 0x18, d.name);
+        }
+
+        // 文件元数据
+        for (File f : fileOrder) {
+            int p = fileMetaOffset + f.entryOffset;
+            List<File> siblings = f.dir.files;
+            int idx = siblings.indexOf(f);
+            int nextSibling = idx + 1 < siblings.size() ? siblings.get(idx + 1).entryOffset : (int) NONE;
+            Bytes.putU32le(l3, p + 0x00, f.dir.entryOffset);
+            Bytes.putU32le(l3, p + 0x04, nextSibling);
+            Bytes.putU64le(l3, p + 0x08, f.dataOffset);
+            Bytes.putU64le(l3, p + 0x10, f.data.length);
+            Bytes.putU32le(l3, p + 0x18, NONE); // nextHash
+            Bytes.putU32le(l3, p + 0x1C, nameBytes(f.name));
+            writeName(l3, p, 0x20, f.name);
+            System.arraycopy(f.data, 0, l3, fileDataOffset + (int) f.dataOffset, f.data.length);
+        }
+
+        // RomFS 物理布局：IVFC 头 + master hash 占位 → Level 3 在 level3Offset
+        byte[] romfs = new byte[level3Offset + level3Length];
+        byte[] magic = TestSupport.ascii("IVFC");
+        System.arraycopy(magic, 0, romfs, 0, 4);
+        Bytes.putU32le(romfs, 0x04, 0x10000L);
+        Bytes.putU32le(romfs, 0x08, 0x20L);            // master hash size → level3 @ alignUp(0x80, 0x1000) = 0x1000
+        Bytes.putU64le(romfs, 0x0C, 0);                // L1 logical offset
+        Bytes.putU64le(romfs, 0x14, 0x20L);            // L1 hashdata size
+        Bytes.putU32le(romfs, 0x1C, 12);               // L1 block log2
+        Bytes.putU32le(romfs, 0x20, 0);
+        Bytes.putU64le(romfs, 0x24, 0x1000L);          // L2 logical offset
+        Bytes.putU64le(romfs, 0x2C, 0x20L);
+        Bytes.putU32le(romfs, 0x34, 12);
+        Bytes.putU32le(romfs, 0x38, 0);
+        Bytes.putU64le(romfs, 0x3C, 0x2000L);          // L3 logical offset
+        Bytes.putU64le(romfs, 0x44, level3Length);     // L3 hashdata size
+        Bytes.putU32le(romfs, 0x4C, 12);
+        Bytes.putU32le(romfs, 0x50, 0);
+        Bytes.putU32le(romfs, 0x54, 0);
+        Bytes.putU32le(romfs, 0x58, 0);
+        System.arraycopy(l3, 0, romfs, level3Offset, l3.length);
+        return romfs;
+    }
+
+    private static int NONE_INT(Dir d) {
+        if (d.parent == null) {
+            return (int) NONE;
+        }
+        List<Dir> sibs = d.parent.dirs;
+        int idx = sibs.indexOf(d);
+        return idx + 1 < sibs.size() ? sibs.get(idx + 1).entryOffset : (int) NONE;
+    }
+}

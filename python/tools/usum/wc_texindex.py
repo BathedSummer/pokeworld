@@ -1,1 +1,86 @@
-IiIiUmVzZWFyY2ggaGVscGVyOiBidWlsZCBhIG5hbWUgLT4gR0FSQyBzbG90IGluZGV4IGZvciBmaWVsZCB0ZXh0dXJlIGFyY2hpdmUgYS8wLzgvNy4NCg0KRmllbGQgdGV4dHVyZSBjb250YWluZXIgKDB4MTUwNDEyMTMpOiB1MzIgc2lnLCB1MzIgMSwgInRleHR1cmVcMCIsIHRoZW4gaGVhZGVyOw0KbmFtZSBhdCBvZmZzZXQgNDAgKDY0IGJ5dGVzLCBlLmcuICdsYW5kMDFfcGxhbnRfc2hhZG93LnRnYScpLCB3aWR0aCB1MTYgQDEwNCwNCmhlaWdodCB1MTYgQDEwNiwgZm9ybWF0IHUxNiBAMTA4LCBsZXZlbHMgdTE2IEAxMTAsIHBpeGVsIHBheWxvYWQgYXQgMTI4Lg0KDQpUaGUgaW5kZXggaXMgY2FjaGVkIHVuZGVyICVURU1QJVxccG9rZXdvcmxkLXdjXFwgKG5ldmVyIGluIHRoZSByZXBvKS4NCiIiIg0KaW1wb3J0IGpzb24NCmltcG9ydCBvcw0KaW1wb3J0IHN0cnVjdA0KaW1wb3J0IHN5cw0KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoDQoNCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudCkpDQppbXBvcnQgd2NfZ2FyYw0KDQpDQUNIRSA9IFBhdGgob3MuZW52aXJvbi5nZXQoIlRFTVAiLCAiLiIpKSAvICJwb2tld29ybGQtd2MiIC8gImEwODdfaW5kZXguanNvbiINCg0KDQpkZWYgdTE2KGIsIG8pOg0KICAgIHJldHVybiBzdHJ1Y3QudW5wYWNrX2Zyb20oIjxIIiwgYiwgbylbMF0NCg0KDQpkZWYgdTMyKGIsIG8pOg0KICAgIHJldHVybiBzdHJ1Y3QudW5wYWNrX2Zyb20oIjxJIiwgYiwgbylbMF0NCg0KDQpkZWYgY3RleHQoYiwgbywgbik6DQogICAgcmF3ID0gYltvOm8gKyBuXQ0KICAgIHJldHVybiByYXcuc3BsaXQoYiJcMCIsIDEpWzBdLmRlY29kZSgiYXNjaWkiLCAicmVwbGFjZSIpDQoNCg0KZGVmIGdhcmNfcGF0aF9yYXcoY2NpLCBwYXRoKToNCiAgICAiIiJSZWFkIEdBUkMgd2l0aG91dCB0aGUgZnVsbC1maWxlIGludmVudG9yeSAobGFyZ2UgYXJjaGl2ZSkuIiIiDQogICAgZiA9IGNjaS5maWxlc1twYXRoXQ0KICAgIGZwID0gY2NpLm9wZW4oKQ0KICAgIGZwLnNlZWsoY2NpLmJhc2UgKyBmWyJvZmZzZXQiXSkNCiAgICByZXR1cm4gZnAucmVhZChmWyJzaXplIl0pDQoNCg0KZGVmIGJ1aWxkKGZvcmNlPUZhbHNlKToNCiAgICBpZiBDQUNIRS5leGlzdHMoKSBhbmQgbm90IGZvcmNlOg0KICAgICAgICByZXR1cm4ganNvbi5sb2FkcyhDQUNIRS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpDQogICAgY2NpID0gd2NfZ2FyYy5DY2koKQ0KICAgIHJhdyA9IGdhcmNfcGF0aF9yYXcoY2NpLCAiYS8wLzgvNyIpDQogICAgZyA9IHdjX2dhcmMucGFyc2VfZ2FyYyhyYXcpDQogICAgaWR4ID0geyJnYXJjIjogImEvMC84LzciLCAidmVyc2lvbiI6IGdbInZlcnNpb24iXSwgImNvdW50IjogZ1siY291bnQiXSwgImVudHJpZXMiOiB7fX0NCiAgICBtYWdpY3MgPSB7fQ0KICAgIG5hbWVzID0ge30NCiAgICBmb3IgaSwgZSBpbiBlbnVtZXJhdGUoZ1siZW50cmllcyJdKToNCiAgICAgICAgaWYgbm90IGVbImxlbmd0aCJdOg0KICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgc3RhcnQgPSBnWyJkYXRhX29mZnNldCJdICsgZVsic3RhcnQiXQ0KICAgICAgICBjb21wID0gcmF3W3N0YXJ0OnN0YXJ0ICsgZVsibGVuZ3RoIl1dDQogICAgICAgIGlmIGNvbXBbOjFdID09IGIiXHgxMSI6DQogICAgICAgICAgICBkID0gd2NfZ2FyYy5sejExX2RlY29tcHJlc3MoY29tcCkNCiAgICAgICAgZWxzZToNCiAgICAgICAgICAgIGQgPSBjb21wDQogICAgICAgIG1hZ2ljID0gZFs6NF0uaGV4KCkNCiAgICAgICAgbWFnaWNzW21hZ2ljXSA9IG1hZ2ljcy5nZXQobWFnaWMsIDApICsgMQ0KICAgICAgICBpZiBsZW4oZCkgPj0gMTI4IGFuZCB1MzIoZCwgMCkgPT0gMHgxNTA0MTIxMzoNCiAgICAgICAgICAgIG5hbWUgPSBjdGV4dChkLCA0MCwgNjQpDQogICAgICAgICAgICBuYW1lc1tuYW1lXSA9IHsNCiAgICAgICAgICAgICAgICAic2xvdCI6IGksICJ3aWR0aCI6IHUxNihkLCAxMDQpLCAiaGVpZ2h0IjogdTE2KGQsIDEwNiksDQogICAgICAgICAgICAgICAgImZvcm1hdCI6IHUxNihkLCAxMDgpLCAibGV2ZWxzIjogdTE2KGQsIDExMCksDQogICAgICAgICAgICAgICAgImRlY2xhcmVkIjogbGVuKGQpLCAicGF5bG9hZCI6IHUzMihkLCAyNCksDQogICAgICAgICAgICB9DQogICAgaWR4WyJlbnRyaWVzIl0gPSBuYW1lcw0KICAgIGlkeFsibWFnaWNzIl0gPSBtYWdpY3MNCiAgICBDQUNIRS5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQ0KICAgIENBQ0hFLndyaXRlX3RleHQoanNvbi5kdW1wcyhpZHgpLCBlbmNvZGluZz0idXRmLTgiKQ0KICAgIHJldHVybiBpZHgNCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIGlkeCA9IGJ1aWxkKCItLWZvcmNlIiBpbiBzeXMuYXJndikNCiAgICBwcmludCgiZW50cmllcyIsIGxlbihpZHhbImVudHJpZXMiXSkpDQogICAgcHJpbnQoIm1hZ2ljcyIsIGlkeFsibWFnaWNzIl0pDQogICAgZm9yIHEgaW4gc3lzLmFyZ3ZbMTpdOg0KICAgICAgICBpZiBxID09ICItLWZvcmNlIjoNCiAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgIGhpdHMgPSB7azogdiBmb3IgaywgdiBpbiBpZHhbImVudHJpZXMiXS5pdGVtcygpIGlmIHEubG93ZXIoKSBpbiBrLmxvd2VyKCl9DQogICAgICAgIHByaW50KHEsICItPiIsIGxlbihoaXRzKSkNCiAgICAgICAgZm9yIGssIHYgaW4gbGlzdChoaXRzLml0ZW1zKCkpWzoyMF06DQogICAgICAgICAgICBwcmludCgiICAiLCBrLCB2KQ0K
+"""Research helper: build a name -> GARC slot index for field texture archive a/0/8/7.
+
+Field texture container (0x15041213): u32 sig, u32 1, "texture\0", then header;
+name at offset 40 (64 bytes, e.g. 'land01_plant_shadow.tga'), width u16 @104,
+height u16 @106, format u16 @108, levels u16 @110, pixel payload at 128.
+
+The index is cached under %TEMP%\\pokeworld-wc\\ (never in the repo).
+"""
+import json
+import os
+import struct
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import wc_garc
+
+CACHE = Path(os.environ.get("TEMP", ".")) / "pokeworld-wc" / "a087_index.json"
+
+
+def u16(b, o):
+    return struct.unpack_from("<H", b, o)[0]
+
+
+def u32(b, o):
+    return struct.unpack_from("<I", b, o)[0]
+
+
+def ctext(b, o, n):
+    raw = b[o:o + n]
+    return raw.split(b"\0", 1)[0].decode("ascii", "replace")
+
+
+def garc_path_raw(cci, path):
+    """Read GARC without the full-file inventory (large archive)."""
+    f = cci.files[path]
+    fp = cci.open()
+    fp.seek(cci.base + f["offset"])
+    return fp.read(f["size"])
+
+
+def build(force=False):
+    if CACHE.exists() and not force:
+        return json.loads(CACHE.read_text(encoding="utf-8"))
+    cci = wc_garc.Cci()
+    raw = garc_path_raw(cci, "a/0/8/7")
+    g = wc_garc.parse_garc(raw)
+    idx = {"garc": "a/0/8/7", "version": g["version"], "count": g["count"], "entries": {}}
+    magics = {}
+    names = {}
+    for i, e in enumerate(g["entries"]):
+        if not e["length"]:
+            continue
+        start = g["data_offset"] + e["start"]
+        comp = raw[start:start + e["length"]]
+        if comp[:1] == b"\x11":
+            d = wc_garc.lz11_decompress(comp)
+        else:
+            d = comp
+        magic = d[:4].hex()
+        magics[magic] = magics.get(magic, 0) + 1
+        if len(d) >= 128 and u32(d, 0) == 0x15041213:
+            name = ctext(d, 40, 64)
+            names[name] = {
+                "slot": i, "width": u16(d, 104), "height": u16(d, 106),
+                "format": u16(d, 108), "levels": u16(d, 110),
+                "declared": len(d), "payload": u32(d, 24),
+            }
+    idx["entries"] = names
+    idx["magics"] = magics
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
+    CACHE.write_text(json.dumps(idx), encoding="utf-8")
+    return idx
+
+
+if __name__ == "__main__":
+    idx = build("--force" in sys.argv)
+    print("entries", len(idx["entries"]))
+    print("magics", idx["magics"])
+    for q in sys.argv[1:]:
+        if q == "--force":
+            continue
+        hits = {k: v for k, v in idx["entries"].items() if q.lower() in k.lower()}
+        print(q, "->", len(hits))
+        for k, v in list(hits.items())[:20]:
+            print("  ", k, v)

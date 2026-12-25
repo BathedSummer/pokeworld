@@ -1,1 +1,9 @@
-IyB0b29scy91c3VtIOKAlCDmjqLpkojjgIHmoLzlvI/noJTnqbbkuI7kuIDmrKHmgKfovazmjaIgc3Bpa2UNCg0KLSBgdXN1bV9wcm9iZS5weWDvvJoyMDI2LTEyLTI1IOeahCBVU1VNIENDSSDnoJTnqbbmjqLpkojvvIjkvp3otZYgcHljdHLvvJvnoJTnqbbnlKjvvIzkuI3mmK/nlJ/kuqflr7zlhaXlmajvvInjgIINCiAg55So5rOV77yaYHV2IHJ1biAtLXdpdGggcHljdHIgcHl0aG9uIHRvb2xzL3VzdW0vdXN1bV9wcm9iZS5weSAiPENDSSDot6/lvoQ+IiAiPOi+k+WHuiBKU09OIOi3r+W+hD4iYOOAgg0KICAqKui+k+WHuuaWh+S7tuS4jeWFpeW6kyoq77yIYHRvb2xzL3VzdW0vb3V0L2Ag5beyIGdpdGlnbm9yZe+8ie+8m+WPquivuyBDQ0nvvIzkuI3op6Plr4bjgIHkuI3lpITnkIbliqDlr4bplZzlg4/jgIINCi0gRzEg6LW3IFdvcmxkLUNvbnZlcnQgLyBJbXBvcnRlciDlj6/lnKjmraTmlL7kuIDmrKHmgKfnoJTnqbbohJrmnKzvvIhgYmdfKmDjgIFgYmNoXypgIOetie+8ie+8jOS9hueUn+S6p+S7o+eggeWcqCBgaW1wb3J0ZXItamF2YS9g44CCDQotIOemgeatou+8muaKiiBDQ0njgIFrZXlz44CB5o+Q5Y+W55qE5a6Y5pa557Sg5p2Q77yI5qih5Z6LL+i0tOWbvi/mlofmnKwv6Z+z6aKR77yJ5YaZ5YWl5pys55uu5b2V5oiW5Lu75L2V5LuT5bqT6Lev5b6E44CCDQoNCkcxLTIg5Lqk5LuY77yIQkcvQkNIIOKGkiBnbFRG77yJ55qE5oql5ZGK5qih5p2/77yaYGRvY3MvdXN1bS9xYS9gIOaIliBgZG9jcy91c3VtL2V2aWRlbmNlL2DvvIzpnIDlkKvmnaXmupDmnaHnm67jgIHlt6XlhbfniYjmnKzjgIHlkb3ku6TjgIHpnaLmlbDjgIHotLTlm77mlbDjgIHlnZDmoIfojIPlm7TjgIHlpLHotKXpobnjgIINCg==
+# tools/usum — 探针、格式研究与一次性转换 spike
+
+- `usum_probe.py`：2026-12-25 的 USUM CCI 研究探针（依赖 pyctr；研究用，不是生产导入器）。
+  用法：`uv run --with pyctr python tools/usum/usum_probe.py "<CCI 路径>" "<输出 JSON 路径>"`。
+  **输出文件不入库**（`tools/usum/out/` 已 gitignore）；只读 CCI，不解密、不处理加密镜像。
+- G1 起 World-Convert / Importer 可在此放一次性研究脚本（`bg_*`、`bch_*` 等），但生产代码在 `importer-java/`。
+- 禁止：把 CCI、keys、提取的官方素材（模型/贴图/文本/音频）写入本目录或任何仓库路径。
+
+G1-2 交付（BG/BCH → glTF）的报告模板：`docs/usum/qa/` 或 `docs/usum/evidence/`，需含来源条目、工具版本、命令、面数、贴图数、坐标范围、失败项。

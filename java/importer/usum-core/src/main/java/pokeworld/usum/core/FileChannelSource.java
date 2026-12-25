@@ -1,1 +1,66 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQppbXBvcnQgamF2YS5pby5DbG9zZWFibGU7DQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsNCmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyOw0KaW1wb3J0IGphdmEubmlvLmNoYW5uZWxzLkZpbGVDaGFubmVsOw0KaW1wb3J0IGphdmEubmlvLmZpbGUuUGF0aDsNCmltcG9ydCBqYXZhLm5pby5maWxlLlN0YW5kYXJkT3Blbk9wdGlvbjsNCg0KLyoqIOS7peWPquivuyBGaWxlQ2hhbm5lbCDlrprkvY3or7vlj5blpKfmlofku7bvvIhDQ0nvvInjgIIgKi8NCnB1YmxpYyBmaW5hbCBjbGFzcyBGaWxlQ2hhbm5lbFNvdXJjZSBpbXBsZW1lbnRzIEJ5dGVTb3VyY2UsIENsb3NlYWJsZSB7DQogICAgcHJpdmF0ZSBmaW5hbCBQYXRoIHBhdGg7DQogICAgcHJpdmF0ZSBmaW5hbCBGaWxlQ2hhbm5lbCBjaGFubmVsOw0KICAgIHByaXZhdGUgZmluYWwgbG9uZyBzaXplOw0KDQogICAgcHVibGljIEZpbGVDaGFubmVsU291cmNlKFBhdGggcGF0aCkgew0KICAgICAgICB0aGlzLnBhdGggPSBwYXRoOw0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgdGhpcy5jaGFubmVsID0gRmlsZUNoYW5uZWwub3BlbihwYXRoLCBTdGFuZGFyZE9wZW5PcHRpb24uUkVBRCk7DQogICAgICAgICAgICB0aGlzLnNpemUgPSBjaGFubmVsLnNpemUoKTsNCiAgICAgICAgfSBjYXRjaCAoSU9FeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIuaXoOazleaJk+W8gOaWh+S7tu+8miIgKyBwYXRoICsgIu+8miIgKyBlLmdldE1lc3NhZ2UoKSwgZSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwdWJsaWMgUGF0aCBwYXRoKCkgew0KICAgICAgICByZXR1cm4gcGF0aDsNCiAgICB9DQoNCiAgICBAT3ZlcnJpZGUNCiAgICBwdWJsaWMgbG9uZyBzaXplKCkgew0KICAgICAgICByZXR1cm4gc2l6ZTsNCiAgICB9DQoNCiAgICBAT3ZlcnJpZGUNCiAgICBwdWJsaWMgdm9pZCByZWFkRnVsbHkobG9uZyBwb3NpdGlvbiwgYnl0ZVtdIGRzdCwgaW50IG9mZnNldCwgaW50IGxlbmd0aCkgew0KICAgICAgICBpZiAocG9zaXRpb24gPCAwIHx8IGxlbmd0aCA8IDAgfHwgb2Zmc2V0IDwgMCB8fCBsZW5ndGggPiBkc3QubGVuZ3RoIC0gb2Zmc2V0KSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgVXN1bUV4Y2VwdGlvbigi6K+75Y+W5Y+C5pWw5peg5pWI77ya5YGP56e7ICIgKyBwb3NpdGlvbiArICIg6ZW/5bqmICIgKyBsZW5ndGgpOw0KICAgICAgICB9DQogICAgICAgIGlmIChwb3NpdGlvbiA+IHNpemUgfHwgcG9zaXRpb24gKyBsZW5ndGggPiBzaXplKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgVXN1bUV4Y2VwdGlvbigi6K+75Y+W6LaK55WM77ya5YGP56e7ICIgKyBwb3NpdGlvbiArICIg6ZW/5bqmICIgKyBsZW5ndGggKyAi77yM5paH5Lu25aSn5bCPICIgKyBzaXplICsgIu+8iCIgKyBwYXRoICsgIu+8iSIpOw0KICAgICAgICB9DQogICAgICAgIEJ5dGVCdWZmZXIgYmIgPSBCeXRlQnVmZmVyLndyYXAoZHN0LCBvZmZzZXQsIGxlbmd0aCk7DQogICAgICAgIGxvbmcgcG9zID0gcG9zaXRpb247DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICB3aGlsZSAoYmIuaGFzUmVtYWluaW5nKCkpIHsNCiAgICAgICAgICAgICAgICBpbnQgbiA9IGNoYW5uZWwucmVhZChiYiwgcG9zKTsNCiAgICAgICAgICAgICAgICBpZiAobiA8IDApIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIuivu+WPluaEj+WkluWIsOi+vuaWh+S7tuacq+Wwvu+8muWBj+enuyAiICsgcG9zICsgIu+8iCIgKyBwYXRoICsgIu+8iSIpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBwb3MgKz0gbjsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSBjYXRjaCAoSU9FeGNlcHRpb24gZSkgew0KICAgICAgICAgICAgdGhyb3cgbmV3IFVzdW1FeGNlcHRpb24oIuivu+WPluWksei0pe+8miIgKyBwYXRoICsgIu+8miIgKyBlLmdldE1lc3NhZ2UoKSwgZSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBAT3ZlcnJpZGUNCiAgICBwdWJsaWMgdm9pZCBjbG9zZSgpIHsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGNoYW5uZWwuY2xvc2UoKTsNCiAgICAgICAgfSBjYXRjaCAoSU9FeGNlcHRpb24gaWdub3JlZCkgew0KICAgICAgICAgICAgLy8g5YWz6Zet5aSx6LSl5peg5Y+v5oy95Zue77yM5LiN6KaG55uW5Li75rWB56iL5byC5bi4DQogICAgICAgIH0NCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+import java.io.Closeable;
+import java.io.IOException;
+import java.nio.ByteBuffer;
+import java.nio.channels.FileChannel;
+import java.nio.file.Path;
+import java.nio.file.StandardOpenOption;
+
+/** 以只读 FileChannel 定位读取大文件（CCI）。 */
+public final class FileChannelSource implements ByteSource, Closeable {
+    private final Path path;
+    private final FileChannel channel;
+    private final long size;
+
+    public FileChannelSource(Path path) {
+        this.path = path;
+        try {
+            this.channel = FileChannel.open(path, StandardOpenOption.READ);
+            this.size = channel.size();
+        } catch (IOException e) {
+            throw new UsumException("无法打开文件：" + path + "：" + e.getMessage(), e);
+        }
+    }
+
+    public Path path() {
+        return path;
+    }
+
+    @Override
+    public long size() {
+        return size;
+    }
+
+    @Override
+    public void readFully(long position, byte[] dst, int offset, int length) {
+        if (position < 0 || length < 0 || offset < 0 || length > dst.length - offset) {
+            throw new UsumException("读取参数无效：偏移 " + position + " 长度 " + length);
+        }
+        if (position > size || position + length > size) {
+            throw new UsumException("读取越界：偏移 " + position + " 长度 " + length + "，文件大小 " + size + "（" + path + "）");
+        }
+        ByteBuffer bb = ByteBuffer.wrap(dst, offset, length);
+        long pos = position;
+        try {
+            while (bb.hasRemaining()) {
+                int n = channel.read(bb, pos);
+                if (n < 0) {
+                    throw new UsumException("读取意外到达文件末尾：偏移 " + pos + "（" + path + "）");
+                }
+                pos += n;
+            }
+        } catch (IOException e) {
+            throw new UsumException("读取失败：" + path + "：" + e.getMessage(), e);
+        }
+    }
+
+    @Override
+    public void close() {
+        try {
+            channel.close();
+        } catch (IOException ignored) {
+            // 关闭失败无可挽回，不覆盖主流程异常
+        }
+    }
+}

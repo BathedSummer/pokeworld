@@ -1,1 +1,66 @@
-IyBBRFItMDAzIOWNj+iurueJiOacrOS4jue8k+WtmCBtYW5pZmVzdCDnuqblrpoNCg0KLSDnirbmgIHvvJrlt7LmjqXlj5fvvIhBY2NlcHRlZO+8iQ0KLSDml6XmnJ/vvJoyMDI2LTEyLTI1DQotIOWGs+etluiAhe+8mkxlYWQgLyDmnrbmnoTvvIjkvp3mja7op4TliJIgVjMuMCDCpzQuM+OAgcKnNC4144CBwqc1LjLvvIkNCg0KIyMg6IOM5pmvDQoNCkcy77yI6IGU5py677yJ5LiOIEcz77yI5oiY5paX77yJ6YO95L6d6LWW5ZCM5LiA5aWX5raI5oGv5L+h5bCB77ybRzEg55qE5a+85YWl57yT5a2Y5Lya6KKrIEcyL0czIOe7p+e7reivu+WPlu+8jOW5tuWPr+iDveiiq+WQjue7reeJiOacrOmHjeW7uuOAgg0K5b+F6aG75ZyoIEcwIOWGu+e7k+eJiOacrOWPt+S4juWFvOWuueinhOWIme+8jOmBv+WFjeWIsCBHMiDmiY3lj5HnjrDlrqLmiLfnq68v5pyN5Yqh56uvL+e8k+WtmOS4jeWMuemFjeOAgg0KDQojIyDlhrPnrZYNCg0KIyMjIDEuIOWNj+iurueJiOacrA0KDQotIOe7n+S4gCBKU09OIOS/oeWwge+8mmB7InYiOjEsImlkIjoiYy0wMDAxMjMiLCJ0eXBlIjoiY2hhdC5zZW5kIiwicGF5bG9hZCI6eyJ0ZXh0Ijoi5L2g5aW9In19YOOAgg0KICAtIGB2YO+8muWNj+iuruS4u+eJiOacrO+8iOaVtOaVsO+8ie+8m2BpZGDvvJrlj5HpgIHmlrnllK/kuIDmtojmga8gaWTvvIhgYy1gIOWJjee8gOWuouaIt+err++8jGBzLWAg5YmN57yA5pyN5Yqh56uv77yJ77ybYHR5cGVg77ya5raI5oGv57G75Z6L77ybYHBheWxvYWRg77ya5a+56LGh44CCDQotIOmmlueJiCBgdiA9IDFg77yM5a6e546w5Ya757uT5ZyoIGBwcm90b2NvbC92MS9zY2hlbWEuanNvbmDvvIzmoLfkvovlnKggYHByb3RvY29sL3YxL2V4YW1wbGVzLmpzb25g44CCDQotIOa2iOaBr+exu+Wei++8mmBhdXRoLmxvZ2luYCAvIGBhdXRoLm9rYCAvIGB3b3JsZC5lbnRlcmAgLyBgd29ybGQuc25hcHNob3RgIC8gYHBsYXllci5tb3ZlYCAvIGB3b3JsZC5tYXBfY2hhbmdlYCAvIGB3b3JsZC5tYXBfY2hhbmdlZGAgLyBgY2hhdC5zZW5kYCAvIGBjaGF0Lm1lc3NhZ2VgIC8gYGJhdHRsZS5hY3Rpb25gIC8gYGJhdHRsZS5zdGFydGAgLyBgYmF0dGxlLmV2ZW50YCAvIGBiYXR0bGUuZW5kYCAvIGBwaW5nYCAvIGBwb25nYCAvIGBlcnJvcmDjgIINCi0g5YW85a656KeE5YiZ77yaDQogIC0gKirlkIzkuIAgYHZgIOWGheWPr+WKoOWtl+autSoq77yI5paw5aKe5Y+v6YCJ5a2X5q615LiN5b2x5ZON5pen56uv77yb6Kej5p6Q56uv5b+955Wl5pyq55+l5a2X5q6177yJ44CC5paw5raI5oGv57G75Z6L5Lmf6KeG5Li65Yqg5a2X5q6144CCDQogIC0g5Yig6Zmk5a2X5q6144CB5pS56K+t5LmJ44CB5pS557G75Z6L44CB5pS55b+F5aGrIOKGkiAqKuWNhyBgdmAqKu+8iGB2PTJg77yJ77yM5pen56uv5b+F6aG76KKr5piO56Gu5ouS57ud77yIYGVycm9yLmNvZGUgPSBQUk9UT0NPTF9WRVJTSU9OX1VOU1VQUE9SVEVEYO+8ie+8jOS4jeW+l+mdmem7mOmUmemFjeOAgg0KICAtIOacjeWKoeerr+WvueacquefpSBgdHlwZWAg6L+U5ZueIGBlcnJvcmDvvIhgVU5LTk9XTl9NRVNTQUdFX1RZUEVg77yJ77yM5LiN5pat5byA6L+e5o6l77yb5a+56Z2e5rOVIEpTT04v57y65a2X5q616L+U5ZueIGBCQURfTUVTU0FHRWDjgIINCiAgLSDmiYDmnInmtojmga/lv4XluKYgYHZg44CBYHR5cGVg77yb5pyN5Yqh56uv5oyJ5Lya6K+d5YGa6YCf546H6ZmQ5Yi277yI6aaW54mI6ZiI5YC85Zyo5pyN5Yqh56uv5a6e546w5pe25YaZ5YWlIGBzZXJ2ZXIvUkVBRE1FLm1kYO+8jOS9humZkOmAn+acuuWItuW/hemhu+WcqCBHMiDliY3lkK/nlKjvvInjgIINCi0g5Y+Y5pu06K6w5b2V77ya5pS5IGBwcm90b2NvbC92MS9zY2hlbWEuanNvbmAg5YmN5YWI5ZyoIGBwcm90b2NvbC9DSEFOR0VMT0cubWRgIOWGmeS4gOadoe+8iOaXpeacnyArIOexu+WeiyArIOivtOaYju+8ieOAgg0KDQojIyMgMi4g57yT5a2YIG1hbmlmZXN0IOS4jueJiOacrA0KDQrnvJPlrZjmoLnvvJpgdXNlcjovL3VzdW0vYO+8iEFuZHJvaWQg5Li6IEFwcCDnp4HmnInlrZjlgqjvvJvlv4XopoHml7blj6/mmKDlsITliLAgR29kb3Qg5a+85Ye66Lev5b6E77yM5L2G5LiN5b6X5aSN5Yi2IENDSe+8ieOAgg0KDQpgYGANCnVzZXI6Ly91c3VtLw0KICBtYW5pZmVzdC5qc29uDQogIG1hcHMvPG1hcElkPi97c2NlbmUuZ2x0ZnxzY2VuZS5nbGIsIHRleHR1cmVzLyosIGNvbGxpc2lvbi5qc29ufGNvbGxpc2lvbi5iaW4sIHdhbGthYmxlLmpzb24sIG1ldGEuanNvbiwgY29udmVyc2lvbi1yZXBvcnQuanNvbn0NCiAgc3BlY2llcy88aWQ+L3ttb2RlbC5nbGIsIHRleHR1cmVzLyp9DQogIG5wY3MvPGlkPi8qDQogIHRleHQvemgtaGFucy5qc29uDQogIGF1ZGlvLyoNCmBgYA0KDQotIGBtYW5pZmVzdC5qc29uYCDpobblsYLlrZfmrrXvvIhgbWFuaWZlc3RWZXJzaW9uID0gMWDvvInvvJoNCiAgYG1hbmlmZXN0VmVyc2lvbmDjgIFgaW1wb3J0ZXJWZXJzaW9uYOOAgWBjYWNoZVZlcnNpb25g44CBYHByb2R1Y3RDb2RlYOOAgWB0aXRsZUlkYOOAgWBzb3VyY2V7fWDvvIhgc2l6ZWDjgIHlj6/pgIkgYHNoYTI1NmDvvInjgIFgaW1wb3J0ZWRBdGDjgIFgbWFwc1tdYO+8iOW3suWvvOWFpSBtYXBJZCDliJfooajvvInnrYnjgIINCi0gYG1ldGEuanNvbmDvvIhgc2NoZW1hVmVyc2lvbiA9IDFg77yJ6Iez5bCR77yaYG1hcElkYOOAgWBkaXNwbGF5TmFtZWDjgIFgbmVpZ2hib3JzW11g44CBYGVudHJhbmNlc1tdYOOAgWBzcGF3bmDjgIFgYmdtYOOAgWBlbmNvdW50ZXJUYWJsZWDjgIINCi0gYGNvbnZlcnNpb24tcmVwb3J0Lmpzb25gIOiHs+Wwke+8mua6kCBHQVJDIOi3r+W+hC/mnaHnm67lj7fjgIHljp/lp4vlrZfoioLjgIHop6PljovlkI7lrZfoioLjgIHkuInop5LpnaLmlbDjgIHmnZDotKjmlbDjgIHotLTlm77mlbDjgIHlnZDmoIfojIPlm7TjgIHovazmjaLlt6Xlhbflj4rniYjmnKzjgIHlpLHotKXpobnjgIINCi0g5YW85a656KeE5YiZ77yaDQogIC0gYG1hbmlmZXN0VmVyc2lvbmAg5Y+Y5YyWIOKGkiDml6flrqLmiLfnq68v5a+85YWl5Zmo5ouS57ud6K+75Y+W77yM5o+Q56S66YeN5bu657yT5a2Y77ybYGNhY2hlVmVyc2lvbmAg5Y+Y5YyW77yI5ZCM5LiAIG1hbmlmZXN0IOeJiOacrOS4i+eahOWGheWuueW4g+WxgOWPmOWMlu+8ieKGkiDlr7zlhaXlmajph43lu7rlr7nlupTmnaHnm67vvIzlrqLmiLfnq6/mi5Lnu53ml6fmnaHnm67lubbmj5DnpLrph43mlrDlr7zlhaXjgIINCiAgLSDnvLogYG1hbmlmZXN0Lmpzb25g44CB5Lqn5ZOB56CBL1RpdGxlIElEIOS4jeWMuemFjeOAgWBjYWNoZVZlcnNpb25gIOS4jeivhuWIqyDihpIg5piO56Gu5oql6ZSZ5bm26LWw44CM5Yig6Zmk57yT5a2YICsg6YeN5paw5a+85YWl44CN77yM5LiN5b6X6K+75Y2K5oiQ5ZOB44CCDQogIC0g57yT5a2Y5Y+v6ZqP5pe25Yig6Zmk77yb5Yig6Zmk5ZCO5b+F6aG76IO95LuO5ZCM5LiAIENDSSDph43lu7rjgILnvJPlrZjkuI4gQ0NJIOWPquivu++8jOS4jeWGmeWbniBDQ0njgIINCiAgLSDlnLDlm77mmL7npLrlkI3kuI3noaznvJbnoIHlnKggR0RTY3JpcHTvvIznu5/kuIDlj5YgYG1ldGEuanNvbmAg5oiW5pyN5Yqh56uv5YaF5a656KGo44CCDQoNCiMjIyAzLiDlrZjmoaPooajvvIjmnI3liqHnq6/vvIzor63kuYnlhrvnu5PvvIkNCg0KYGFjY291bnRzKGlkLCB1c2VybmFtZSwgcGFzc3dvcmRfaGFzaCwgY3JlYXRlZF9hdClg44CBYGNoYXJhY3RlcnMoaWQsIGFjY291bnRfaWQsIG5hbWUsIGNyZWF0ZWRfYXQpYOOAgWBwbGF5ZXJfc3RhdGUoY2hhcmFjdGVyX2lkLCBtYXBfaWQsIHgsIHksIHosIHlhdywgdXBkYXRlZF9hdClg44CBYHBhcnR5KGNoYXJhY3Rlcl9pZCwgc2xvdCwgc3BlY2llc19pZCwgbGV2ZWwsIG1vdmVzX2pzb24sIGhwLCBzdGF0dXMsIC4uLilg44CBYGludmVudG9yeShjaGFyYWN0ZXJfaWQsIGl0ZW1faWQsIGNvdW50KWDjgIFgZmxhZ3MoY2hhcmFjdGVyX2lkLCBrZXksIHZhbHVlKWDjgIFgYmF0dGxlX3Nlc3Npb25zKGlkLCBjaGFyYWN0ZXJfaWQsIHN0YXRlX2pzb24sIHVwZGF0ZWRfYXQpYOOAgg0K5a+G56CB5LiN5a2Y5piO5paH77yb5a6i5oi356uv5pys5Zyw5Y+q5L+d5a2YIHRva2VuIOS4juiuvue9ru+8jOS4jeS/neWtmOadg+WogeWtmOaho+OAgg0KDQojIyDlkI7mnpwNCg0KLSBHMSDlr7zlhaXlmajlv4Xpobvlhpnlh7ogYG1hbmlmZXN0Lmpzb25g77yI5ZOq5oCV5Y+q5a+85YWl5LqGIDEg5byg5Zu+77yJ5LiO5q+P5Zu+IGBtZXRhLmpzb25gIC8gYGNvbnZlcnNpb24tcmVwb3J0Lmpzb25g44CCDQotIEcyIOeahOWuouaIt+erry/mnI3liqHnq6/lv4XpobvlvJXnlKggYHByb3RvY29sL3YxL3NjaGVtYS5qc29uYO+8m+aUueWtl+autemBteW+quS4iui/sOinhOWImeOAgg0KLSDku7vkvZXniYjmnKzop4TliJnlj5jmm7TpnIDmlrAgQURSIOWPluS7o+acrCBBRFLjgIINCg0KIyMg5L+u6K6i6K6w5b2VDQoNCnwg5pel5pyfIHwg5Y+Y5pu0IHwNCnwtLS18LS0tfA0KfCAyMDI2LTEyLTI1IHwg5Yid5aeL54mI5pys77yIRzDvvIkgfA0K
+# ADR-003 协议版本与缓存 manifest 约定
+
+- 状态：已接受（Accepted）
+- 日期：2026-12-25
+- 决策者：Lead / 架构（依据规划 V3.0 §4.3、§4.5、§5.2）
+
+## 背景
+
+G2（联机）与 G3（战斗）都依赖同一套消息信封；G1 的导入缓存会被 G2/G3 继续读取，并可能被后续版本重建。
+必须在 G0 冻结版本号与兼容规则，避免到 G2 才发现客户端/服务端/缓存不匹配。
+
+## 决策
+
+### 1. 协议版本
+
+- 统一 JSON 信封：`{"v":1,"id":"c-000123","type":"chat.send","payload":{"text":"你好"}}`。
+  - `v`：协议主版本（整数）；`id`：发送方唯一消息 id（`c-` 前缀客户端，`s-` 前缀服务端）；`type`：消息类型；`payload`：对象。
+- 首版 `v = 1`，实现冻结在 `protocol/v1/schema.json`，样例在 `protocol/v1/examples.json`。
+- 消息类型：`auth.login` / `auth.ok` / `world.enter` / `world.snapshot` / `player.move` / `world.map_change` / `world.map_changed` / `chat.send` / `chat.message` / `battle.action` / `battle.start` / `battle.event` / `battle.end` / `ping` / `pong` / `error`。
+- 兼容规则：
+  - **同一 `v` 内可加字段**（新增可选字段不影响旧端；解析端忽略未知字段）。新消息类型也视为加字段。
+  - 删除字段、改语义、改类型、改必填 → **升 `v`**（`v=2`），旧端必须被明确拒绝（`error.code = PROTOCOL_VERSION_UNSUPPORTED`），不得静默错配。
+  - 服务端对未知 `type` 返回 `error`（`UNKNOWN_MESSAGE_TYPE`），不断开连接；对非法 JSON/缺字段返回 `BAD_MESSAGE`。
+  - 所有消息必带 `v`、`type`；服务端按会话做速率限制（首版阈值在服务端实现时写入 `server/README.md`，但限速机制必须在 G2 前启用）。
+- 变更记录：改 `protocol/v1/schema.json` 前先在 `protocol/CHANGELOG.md` 写一条（日期 + 类型 + 说明）。
+
+### 2. 缓存 manifest 与版本
+
+缓存根：`user://usum/`（Android 为 App 私有存储；必要时可映射到 Godot 导出路径，但不得复制 CCI）。
+
+```
+user://usum/
+  manifest.json
+  maps/<mapId>/{scene.gltf|scene.glb, textures/*, collision.json|collision.bin, walkable.json, meta.json, conversion-report.json}
+  species/<id>/{model.glb, textures/*}
+  npcs/<id>/*
+  text/zh-hans.json
+  audio/*
+```
+
+- `manifest.json` 顶层字段（`manifestVersion = 1`）：
+  `manifestVersion`、`importerVersion`、`cacheVersion`、`productCode`、`titleId`、`source{}`（`size`、可选 `sha256`）、`importedAt`、`maps[]`（已导入 mapId 列表）等。
+- `meta.json`（`schemaVersion = 1`）至少：`mapId`、`displayName`、`neighbors[]`、`entrances[]`、`spawn`、`bgm`、`encounterTable`。
+- `conversion-report.json` 至少：源 GARC 路径/条目号、原始字节、解压后字节、三角面数、材质数、贴图数、坐标范围、转换工具及版本、失败项。
+- 兼容规则：
+  - `manifestVersion` 变化 → 旧客户端/导入器拒绝读取，提示重建缓存；`cacheVersion` 变化（同一 manifest 版本下的内容布局变化）→ 导入器重建对应条目，客户端拒绝旧条目并提示重新导入。
+  - 缺 `manifest.json`、产品码/Title ID 不匹配、`cacheVersion` 不识别 → 明确报错并走「删除缓存 + 重新导入」，不得读半成品。
+  - 缓存可随时删除；删除后必须能从同一 CCI 重建。缓存与 CCI 只读，不写回 CCI。
+  - 地图显示名不硬编码在 GDScript，统一取 `meta.json` 或服务端内容表。
+
+### 3. 存档表（服务端，语义冻结）
+
+`accounts(id, username, password_hash, created_at)`、`characters(id, account_id, name, created_at)`、`player_state(character_id, map_id, x, y, z, yaw, updated_at)`、`party(character_id, slot, species_id, level, moves_json, hp, status, ...)`、`inventory(character_id, item_id, count)`、`flags(character_id, key, value)`、`battle_sessions(id, character_id, state_json, updated_at)`。
+密码不存明文；客户端本地只保存 token 与设置，不保存权威存档。
+
+## 后果
+
+- G1 导入器必须写出 `manifest.json`（哪怕只导入了 1 张图）与每图 `meta.json` / `conversion-report.json`。
+- G2 的客户端/服务端必须引用 `protocol/v1/schema.json`；改字段遵循上述规则。
+- 任何版本规则变更需新 ADR 取代本 ADR。
+
+## 修订记录
+
+| 日期 | 变更 |
+|---|---|
+| 2026-12-25 | 初始版本（G0） |

@@ -1,1 +1,197 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uDQoiIiJXb3JsZC1Db252ZXJ0IEcxLTI6IHNjZW5lLmdsYiDnu5PmnoTmoKHpqozlmajvvIhzdGRsaWLvvInjgIINCg0K55So5rOV77yacHl0aG9uIHRvb2xzL3VzdW0vd2NfdmVyaWZ5LnB5IDxjYWNoZV9kaXI+ICAgICAjIOS+i+WmgiAuLi4vdXN1bS9tYXBzL2FyZWFfMzA3MA0K5qCh6aqM77yaR0xCIOWktC/liIblnZfjgIFKU09OIOWQiOazleaAp+OAgWJ1ZmZlclZpZXcvYWNjZXNzb3Ig6L6555WM44CB57Si5byV6IyD5Zu044CBUE9TSVRJT04gbWluL21heOOAgQ0KICAgICAgUE5HIOWbvueJh+etvuWQjeS4juWwuuWvuOOAgeS4jiBjb252ZXJzaW9uLXJlcG9ydC5qc29uIOeahOaVsOWtl+S4gOiHtOaAp+OAgumAgOWHuueggSAwPemAmui/h+OAgg0KIiIiDQpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zDQoNCmltcG9ydCBqc29uDQppbXBvcnQgc3RydWN0DQppbXBvcnQgc3lzDQppbXBvcnQgemxpYg0KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoDQoNCkNPTVBfU0laRSA9IHs1MTIwOiAxLCA1MTIxOiAxLCA1MTIyOiAyLCA1MTIzOiAyLCA1MTI1OiA0LCA1MTI2OiA0fQ0KVFlQRV9OID0geyJTQ0FMQVIiOiAxLCAiVkVDMiI6IDIsICJWRUMzIjogMywgIlZFQzQiOiA0LCAiTUFUNCI6IDE2fQ0KRk1UID0gezUxMjA6ICJiIiwgNTEyMTogIkIiLCA1MTIyOiAiaCIsIDUxMjM6ICJIIiwgNTEyNTogIkkiLCA1MTI2OiAiZiJ9DQoNCg0KZGVmIGxvYWRfZ2xiKHBhdGg6IFBhdGgpOg0KICAgIHJhdyA9IHBhdGgucmVhZF9ieXRlcygpDQogICAgbWFnaWMsIHZlcnNpb24sIGxlbmd0aCA9IHN0cnVjdC51bnBhY2tfZnJvbSgiPDRzSUkiLCByYXcsIDApDQogICAgYXNzZXJ0IG1hZ2ljID09IGIiZ2xURiIgYW5kIHZlcnNpb24gPT0gMiwgImJhZCBHTEIgaGVhZGVyIg0KICAgIGFzc2VydCBsZW5ndGggPT0gbGVuKHJhdyksICJHTEIgbGVuZ3RoIG1pc21hdGNoIg0KICAgIHAgPSAxMg0KICAgIGpzID0gTm9uZQ0KICAgIGJpbmMgPSBiIiINCiAgICB3aGlsZSBwIDwgbGVuKHJhdyk6DQogICAgICAgIG4sIHR5cCA9IHN0cnVjdC51bnBhY2tfZnJvbSgiPEk0cyIsIHJhdywgcCkNCiAgICAgICAgZGF0YSA9IHJhd1twICsgODpwICsgOCArIG5dDQogICAgICAgIGlmIHR5cCA9PSBiIkpTT04iOg0KICAgICAgICAgICAganMgPSBqc29uLmxvYWRzKGRhdGEuZGVjb2RlKCJ1dGYtOCIpKQ0KICAgICAgICBlbGlmIHR5cCA9PSBiIkJJTlx4MDAiOg0KICAgICAgICAgICAgYmluYyA9IGRhdGENCiAgICAgICAgYXNzZXJ0IHAgKyA4ICsgbiA8PSBsZW4ocmF3KSwgImNodW5rIG92ZXJydW5zIGZpbGUiDQogICAgICAgIHAgKz0gOCArIG4NCiAgICBhc3NlcnQganMgaXMgbm90IE5vbmUsICJubyBKU09OIGNodW5rIg0KICAgIHJldHVybiBqcywgYmluYw0KDQoNCmRlZiBhY2Nlc3Nvcl92YWx1ZXMoZywgYmluYywgaWR4KToNCiAgICBhID0gZ1siYWNjZXNzb3JzIl1baWR4XQ0KICAgIGJ2ID0gZ1siYnVmZmVyVmlld3MiXVthWyJidWZmZXJWaWV3Il1dDQogICAgbiA9IGFbImNvdW50Il0gKiBUWVBFX05bYVsidHlwZSJdXQ0KICAgIGNvbXAgPSBDT01QX1NJWkVbYVsiY29tcG9uZW50VHlwZSJdXQ0KICAgIG9mZiA9IGJ2LmdldCgiYnl0ZU9mZnNldCIsIDApICsgYS5nZXQoImJ5dGVPZmZzZXQiLCAwKQ0KICAgIGFzc2VydCBvZmYgKyBuICogY29tcCA8PSBidi5nZXQoImJ5dGVPZmZzZXQiLCAwKSArIGJ2WyJieXRlTGVuZ3RoIl0sICJhY2Nlc3NvciBvdmVycnVucyBidWZmZXJWaWV3Ig0KICAgIGFzc2VydCBidi5nZXQoImJ5dGVPZmZzZXQiLCAwKSArIGJ2WyJieXRlTGVuZ3RoIl0gPD0gbGVuKGJpbmMpLCAiYnVmZmVyVmlldyBvdmVycnVucyBidWZmZXIiDQogICAgcmV0dXJuIHN0cnVjdC51bnBhY2tfZnJvbSgiPCVkJXMiICUgKG4sIEZNVFthWyJjb21wb25lbnRUeXBlIl1dKSwgYmluYywgb2ZmKQ0KDQoNCmRlZiBwbmdfZGltcyhkYXRhOiBieXRlcyk6DQogICAgYXNzZXJ0IGRhdGFbOjhdID09IGIiXHg4OVBOR1xyXG5ceDFhXG4iLCAiYmFkIFBORyBzaWduYXR1cmUiDQogICAgdywgaCwgZGVwdGgsIGN0eXBlID0gc3RydWN0LnVucGFja19mcm9tKCI+SUlCQiIsIGRhdGEsIDE2KQ0KICAgICMg5qCh6aqMIElEQVQg5Y+v6Kej5Y6L5LiUIHNpemUg5q2j56GuDQogICAgcCA9IDgNCiAgICBpZGF0ID0gYiIiDQogICAgd2hpbGUgcCA8IGxlbihkYXRhKToNCiAgICAgICAgbiwgdGFnID0gc3RydWN0LnVucGFja19mcm9tKCI+STRzIiwgZGF0YSwgcCkNCiAgICAgICAgYm9keSA9IGRhdGFbcCArIDg6cCArIDggKyBuXQ0KICAgICAgICBpZiB0YWcgPT0gYiJJREFUIjoNCiAgICAgICAgICAgIGlkYXQgKz0gYm9keQ0KICAgICAgICBwICs9IDEyICsgbg0KICAgIHJhdyA9IHpsaWIuZGVjb21wcmVzcyhpZGF0KQ0KICAgIGFzc2VydCBsZW4ocmF3KSA9PSBoICogKDEgKyB3ICogNCksICJQTkcgcmF3IHNpemUgbWlzbWF0Y2giDQogICAgcmV0dXJuIHcsIGgNCg0KDQpkZWYgbWFpbihhcmd2KToNCiAgICBjYWNoZSA9IFBhdGgoYXJndlsxXSkNCiAgICBnLCBiaW5jID0gbG9hZF9nbGIoY2FjaGUgLyAic2NlbmUuZ2xiIikNCiAgICBhc3NlcnQgZ1siYXNzZXQiXVsidmVyc2lvbiJdID09ICIyLjAiDQogICAgcmVwb3J0ID0ganNvbi5sb2FkcygoY2FjaGUgLyAiY29udmVyc2lvbi1yZXBvcnQuanNvbiIpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkNCiAgICB0cmlzID0gdmVydHMgPSAwDQogICAgZ21pbiA9IFtmbG9hdCgiaW5mIildICogMw0KICAgIGdtYXggPSBbZmxvYXQoIi1pbmYiKV0gKiAzDQogICAgdXNlZF9hY2Nlc3NvcnMgPSBzZXQoKQ0KICAgIHVzZWRfdmlld3MgPSBzZXQoKQ0KICAgIGZvciBtZXNoIGluIGdbIm1lc2hlcyJdOg0KICAgICAgICBmb3IgcHJpbSBpbiBtZXNoWyJwcmltaXRpdmVzIl06DQogICAgICAgICAgICBhdHRyID0gcHJpbVsiYXR0cmlidXRlcyJdDQogICAgICAgICAgICBwb3MgPSBhY2Nlc3Nvcl92YWx1ZXMoZywgYmluYywgYXR0clsiUE9TSVRJT04iXSkNCiAgICAgICAgICAgIHZjID0gZ1siYWNjZXNzb3JzIl1bYXR0clsiUE9TSVRJT04iXV1bImNvdW50Il0NCiAgICAgICAgICAgIGZvciBrIGluIHJhbmdlKDMpOg0KICAgICAgICAgICAgICAgIGNvbCA9IHBvc1trOjozXQ0KICAgICAgICAgICAgICAgIGdtaW5ba10gPSBtaW4oZ21pbltrXSwgbWluKGNvbCkpDQogICAgICAgICAgICAgICAgZ21heFtrXSA9IG1heChnbWF4W2tdLCBtYXgoY29sKSkNCiAgICAgICAgICAgICAgICBhID0gZ1siYWNjZXNzb3JzIl1bYXR0clsiUE9TSVRJT04iXV0NCiAgICAgICAgICAgICAgICBhc3NlcnQgYWJzKG1pbihjb2wpIC0gYVsibWluIl1ba10pIDwgMWUtMywgIlBPU0lUSU9OIG1pbiBtaXNtYXRjaCAlcyIgJSBtZXNoWyJuYW1lIl0NCiAgICAgICAgICAgICAgICBhc3NlcnQgYWJzKG1heChjb2wpIC0gYVsibWF4Il1ba10pIDwgMWUtMywgIlBPU0lUSU9OIG1heCBtaXNtYXRjaCAlcyIgJSBtZXNoWyJuYW1lIl0NCiAgICAgICAgICAgIG5ybSA9IGFjY2Vzc29yX3ZhbHVlcyhnLCBiaW5jLCBhdHRyWyJOT1JNQUwiXSkNCiAgICAgICAgICAgIGZvciBpIGluIHJhbmdlKHZjKToNCiAgICAgICAgICAgICAgICBsbiA9IG5ybVszICogaV0gKiogMiArIG5ybVszICogaSArIDFdICoqIDIgKyBucm1bMyAqIGkgKyAyXSAqKiAyDQogICAgICAgICAgICAgICAgYXNzZXJ0IDAuOTggPCBsbiA8IDEuMDIsICJub24tdW5pdCBub3JtYWwgaW4gJXMiICUgbWVzaFsibmFtZSJdDQogICAgICAgICAgICBpZiAiVEVYQ09PUkRfMCIgaW4gYXR0cjoNCiAgICAgICAgICAgICAgICBhc3NlcnQgZ1siYWNjZXNzb3JzIl1bYXR0clsiVEVYQ09PUkRfMCJdXVsiY291bnQiXSA9PSB2Yw0KICAgICAgICAgICAgaWR4ID0gYWNjZXNzb3JfdmFsdWVzKGcsIGJpbmMsIHByaW1bImluZGljZXMiXSkNCiAgICAgICAgICAgIGFzc2VydCBsZW4oaWR4KSAlIDMgPT0gMCwgImluZGV4IGNvdW50IG5vdCBtdWx0aXBsZSBvZiAzIg0KICAgICAgICAgICAgYXNzZXJ0IG1heChpZHgpIDwgdmMsICJpbmRleCBvdXQgb2YgcmFuZ2UgaW4gJXMiICUgbWVzaFsibmFtZSJdDQogICAgICAgICAgICBhc3NlcnQgcHJpbS5nZXQoIm1hdGVyaWFsIikgaXMgbm90IE5vbmUgYW5kIHByaW1bIm1hdGVyaWFsIl0gPCBsZW4oZ1sibWF0ZXJpYWxzIl0pDQogICAgICAgICAgICB0cmlzICs9IGxlbihpZHgpIC8vIDMNCiAgICAgICAgICAgIHZlcnRzICs9IHZjDQogICAgICAgICAgICB1c2VkX2FjY2Vzc29ycy51cGRhdGUoYXR0ci52YWx1ZXMoKSkNCiAgICAgICAgICAgIHVzZWRfYWNjZXNzb3JzLmFkZChwcmltWyJpbmRpY2VzIl0pDQogICAgZm9yIG1pLCBtIGluIGVudW1lcmF0ZShnWyJtYXRlcmlhbHMiXSk6DQogICAgICAgIHBiciA9IG1bInBick1ldGFsbGljUm91Z2huZXNzIl0NCiAgICAgICAgaWYgImJhc2VDb2xvclRleHR1cmUiIGluIHBicjoNCiAgICAgICAgICAgIHRpID0gcGJyWyJiYXNlQ29sb3JUZXh0dXJlIl1bImluZGV4Il0NCiAgICAgICAgICAgIGFzc2VydCAwIDw9IHRpIDwgbGVuKGcuZ2V0KCJ0ZXh0dXJlcyIsIFtdKSksICJiYWQgdGV4dHVyZSBpbmRleCINCiAgICAgICAgICAgIHNyYyA9IGdbInRleHR1cmVzIl1bdGldWyJzb3VyY2UiXQ0KICAgICAgICAgICAgaW0gPSBnWyJpbWFnZXMiXVtzcmNdDQogICAgICAgICAgICBidiA9IGdbImJ1ZmZlclZpZXdzIl1baW1bImJ1ZmZlclZpZXciXV0NCiAgICAgICAgICAgIGFzc2VydCBidi5nZXQoImJ5dGVPZmZzZXQiLCAwKSArIGJ2WyJieXRlTGVuZ3RoIl0gPD0gbGVuKGJpbmMpDQogICAgaW1nX2RpbXMgPSBbXQ0KICAgIGZvciBpbSBpbiBnLmdldCgiaW1hZ2VzIiwgW10pOg0KICAgICAgICBidiA9IGdbImJ1ZmZlclZpZXdzIl1baW1bImJ1ZmZlclZpZXciXV0NCiAgICAgICAgZGF0YSA9IGJpbmNbYnYuZ2V0KCJieXRlT2Zmc2V0IiwgMCk6YnYuZ2V0KCJieXRlT2Zmc2V0IiwgMCkgKyBidlsiYnl0ZUxlbmd0aCJdXQ0KICAgICAgICBpbWdfZGltcy5hcHBlbmQocG5nX2RpbXMoZGF0YSkpDQogICAgIyDmlbDlrZfkuIDoh7TmgKcNCiAgICBhc3NlcnQgdHJpcyA9PSByZXBvcnRbInRyaWFuZ2xlQ291bnQiXSwgKHRyaXMsIHJlcG9ydFsidHJpYW5nbGVDb3VudCJdKQ0KICAgIGFzc2VydCB2ZXJ0cyA9PSByZXBvcnRbInZlcnRleENvdW50Il0sICh2ZXJ0cywgcmVwb3J0WyJ2ZXJ0ZXhDb3VudCJdKQ0KICAgIGFzc2VydCBsZW4oZ1sibWVzaGVzIl0pID09IHJlcG9ydFsibWVzaENvdW50Il0sIChsZW4oZ1sibWVzaGVzIl0pLCByZXBvcnRbIm1lc2hDb3VudCJdKQ0KICAgIGFzc2VydCBsZW4oZ1sibWF0ZXJpYWxzIl0pID09IHJlcG9ydFsibWF0ZXJpYWxDb3VudCJdLCAobGVuKGdbIm1hdGVyaWFscyJdKSwgcmVwb3J0WyJtYXRlcmlhbENvdW50Il0pDQogICAgYXNzZXJ0IGxlbihnLmdldCgidGV4dHVyZXMiLCBbXSkpID09IHJlcG9ydFsidGV4dHVyZUNvdW50Il0sIChsZW4oZy5nZXQoInRleHR1cmVzIiwgW10pKSwgcmVwb3J0WyJ0ZXh0dXJlQ291bnQiXSkNCiAgICAjIOi0tOWbvuaWh+S7tuWtmOWcqA0KICAgIGZvciB0IGluIHJlcG9ydFsidGV4dHVyZXMiXToNCiAgICAgICAgcCA9IGNhY2hlIC8gdFsiZmlsZSJdDQogICAgICAgIGFzc2VydCBwLmlzX2ZpbGUoKSwgIm1pc3NpbmcgdGV4dHVyZSBmaWxlICIgKyBzdHIocCkNCiAgICAgICAgdywgaCA9IHBuZ19kaW1zKHAucmVhZF9ieXRlcygpKQ0KICAgICAgICBhc3NlcnQgKHcsIGgpID09ICh0WyJ3aWR0aCJdLCB0WyJoZWlnaHQiXSksICJ0ZXh0dXJlIGRpbXMgbWlzbWF0Y2ggIiArIHRbImZpbGUiXQ0KICAgIG1ldGEgPSBqc29uLmxvYWRzKChjYWNoZSAvICJtZXRhLmpzb24iKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpDQogICAgY29sbGlzaW9uID0ganNvbi5sb2FkcygoY2FjaGUgLyAiY29sbGlzaW9uLmpzb24iKS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpDQogICAgd2Fsa2FibGUgPSBqc29uLmxvYWRzKChjYWNoZSAvICJ3YWxrYWJsZS5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQ0KDQogICAgIyAtLS0tIOWxleekuuepuumXtO+8iOexs++8ieS4jiBsb2FkZXIg5YW85a655oCn77yIc2NyaXB0cy91c3VtL3VzdW1fbWFwX2xvYWRlci5nZO+8iQ0KICAgIGZvciBrIGluICgibWFwSWQiLCAiZGlzcGxheU5hbWUiLCAibmVpZ2hib3JzIiwgImVudHJhbmNlcyIsICJzcGF3biIsICJiZ20iLCAiZW5jb3VudGVyVGFibGUiKToNCiAgICAgICAgYXNzZXJ0IGsgaW4gbWV0YSwgIm1ldGEuanNvbiBtaXNzaW5nIEFEUi0wMDMgZmllbGQgIiArIGsNCiAgICBhc3NlcnQgbWV0YS5nZXQoInVuaXRzIikgPT0gIm1ldGVycyIsICJtZXRhLnVuaXRzICE9IG1ldGVycyINCiAgICB0ciA9IG1ldGEuZ2V0KCJ0cmFuc2Zvcm0iKSBvciB7fQ0KICAgIHNjYWxlID0gZmxvYXQodHIuZ2V0KCJzY2FsZSIsIDAuMCkpDQogICAgb2Zmc2V0ID0gdHIuZ2V0KCJvZmZzZXQiKSBvciBbXQ0KICAgIGFzc2VydCBzY2FsZSA+IDAgYW5kIGxlbihvZmZzZXQpID09IDMsICJtZXRhLnRyYW5zZm9ybSBpbnZhbGlkIg0KICAgIGFzc2VydCByZXBvcnQuZ2V0KCJ1bml0cyIpID09ICJtZXRlcnMiLCAicmVwb3J0LnVuaXRzICE9IG1ldGVycyINCiAgICBhc3NlcnQgcmVwb3J0WyJ0cmFuc2Zvcm0iXVsic2NhbGUiXSA9PSBzY2FsZSBhbmQgcmVwb3J0WyJ0cmFuc2Zvcm0iXVsib2Zmc2V0Il0gPT0gb2Zmc2V0LCAicmVwb3J0L21ldGEgdHJhbnNmb3JtIG1pc21hdGNoIg0KICAgIGZvciBrIGluICgibWluIiwgIm1heCIpOg0KICAgICAgICBhc3NlcnQgYWxsKGFicyhhIC0gYikgPCAxZS0zIGZvciBhLCBiIGluIHppcChtZXRhWyJib3VuZHMiXVtrXSwgcmVwb3J0WyJib3VuZHMiXVtrXSkpLCAibWV0YS9yZXBvcnQgYm91bmRzIG1pc21hdGNoIg0KICAgIGZvciBrIGluIHJhbmdlKDMpOg0KICAgICAgICBhc3NlcnQgYWJzKGdtaW5ba10gLSByZXBvcnRbImJvdW5kcyJdWyJtaW4iXVtrXSkgPCAxZS0zLCAiZ2xiIG1pbiAhPSByZXBvcnQuYm91bmRzLm1pbiINCiAgICAgICAgYXNzZXJ0IGFicyhnbWF4W2tdIC0gcmVwb3J0WyJib3VuZHMiXVsibWF4Il1ba10pIDwgMWUtMywgImdsYiBtYXggIT0gcmVwb3J0LmJvdW5kcy5tYXgiDQoNCiAgICBib3hlcyA9IGNvbGxpc2lvbi5nZXQoImJveGVzIikNCiAgICBhc3NlcnQgaXNpbnN0YW5jZShib3hlcywgbGlzdCkgYW5kIGxlbihib3hlcykgPj0gMSwgImNvbGxpc2lvbi5qc29uIGhhcyBubyBib3hlcyINCiAgICBmb3IgYiBpbiBib3hlczoNCiAgICAgICAgYXNzZXJ0IGxlbihiLmdldCgiY2VudGVyIiwgW10pKSA9PSAzIGFuZCBsZW4oYi5nZXQoInNpemUiLCBbXSkpID09IDMsICJjb2xsaXNpb24gYm94IG5lZWRzIGNlbnRlci9zaXplWzNdIg0KICAgICAgICBhc3NlcnQgYWxsKGZsb2F0KHMpID4gMCBmb3IgcyBpbiBiWyJzaXplIl0pLCAiY29sbGlzaW9uIGJveCBzaXplIG11c3QgYmUgPiAwIGZvciB0aGUgbG9hZGVyIg0KICAgICAgICBmb3IgaSBpbiByYW5nZSgzKToNCiAgICAgICAgICAgIGFzc2VydCBhYnMoYlsiY2VudGVyIl1baV0gLSAoYlsibWluIl1baV0gKyBiWyJtYXgiXVtpXSkgLyAyKSA8IDFlLTYNCiAgICAgICAgICAgIGFzc2VydCBhYnMoYlsic2l6ZSJdW2ldIC0gKGJbIm1heCJdW2ldIC0gYlsibWluIl1baV0pKSA8IDFlLTYNCg0KICAgIHdiID0gd2Fsa2FibGUuZ2V0KCJib3VuZHMiKQ0KICAgIGlmIGlzaW5zdGFuY2Uod2IsIGRpY3QpOg0KICAgICAgICBieCwgYnogPSBmbG9hdCh3YlsibWluIl1bMF0pLCBmbG9hdCh3YlsibWluIl1bMV0pDQogICAgICAgIGJ3LCBiaCA9IGZsb2F0KHdiWyJtYXgiXVswXSkgLSBieCwgZmxvYXQod2JbIm1heCJdWzFdKSAtIGJ6DQogICAgZWxzZToNCiAgICAgICAgYXNzZXJ0IGlzaW5zdGFuY2Uod2IsIGxpc3QpIGFuZCBsZW4od2IpID49IDQsICJ3YWxrYWJsZS5ib3VuZHMgbXVzdCBiZSBbeCx6LHcsaF0iDQogICAgICAgIGJ4LCBieiwgYncsIGJoID0gKGZsb2F0KHYpIGZvciB2IGluIHdiWzo0XSkNCiAgICBhc3NlcnQgYncgPiAwIGFuZCBiaCA+IDAsICJ3YWxrYWJsZS5ib3VuZHMgZW1wdHkiDQogICAgc3AgPSBtZXRhWyJzcGF3biJdDQogICAgc3gsIHN5LCBzeiA9IGZsb2F0KHNwWyJ4Il0pLCBmbG9hdChzcFsieSJdKSwgZmxvYXQoc3BbInoiXSkNCiAgICBhc3NlcnQgYnggLSAxZS02IDw9IHN4IDw9IGJ4ICsgYncgKyAxZS02IGFuZCBieiAtIDFlLTYgPD0gc3ogPD0gYnogKyBiaCArIDFlLTYsICJzcGF3biBvdXRzaWRlIHdhbGthYmxlIGJvdW5kcyINCiAgICBhc3NlcnQgZ21pblswXSAtIDFlLTMgPD0gc3ggPD0gZ21heFswXSArIDFlLTMgYW5kIGdtaW5bMl0gLSAxZS0zIDw9IHN6IDw9IGdtYXhbMl0gKyAxZS0zLCAic3Bhd24gb3V0c2lkZSBnZW9tZXRyeSINCg0KICAgIGRlZiBpbl9yZWN0KHIsIHgsIHopOg0KICAgICAgICBpZiBpc2luc3RhbmNlKHIsIGRpY3QpOg0KICAgICAgICAgICAgcmV0dXJuIChyWyJtaW4iXVswXSA8PSB4IDw9IHJbIm1heCJdWzBdIGFuZCByWyJtaW4iXVsxXSA8PSB6IDw9IHJbIm1heCJdWzFdKQ0KICAgICAgICByZXR1cm4gKHJbMF0gPD0geCA8PSByWzBdICsgclsyXSBhbmQgclsxXSA8PSB6IDw9IHJbMV0gKyByWzNdKQ0KDQogICAgZm9yIHIgaW4gd2Fsa2FibGUuZ2V0KCJibG9ja2VkIiwgW10pIG9yIFtdOg0KICAgICAgICBhc3NlcnQgbm90IGluX3JlY3Qociwgc3gsIHN6KSwgInNwYXduIGxpZXMgaW5zaWRlIGEgYmxvY2tlZCByZWN0Ig0KICAgIGZvciByIGluIHdhbGthYmxlLmdldCgid2F0ZXIiLCBbXSkgb3IgW106DQogICAgICAgIGFzc2VydCBpc2luc3RhbmNlKHIsIGxpc3QpIGFuZCBsZW4ocikgPj0gNCwgIndhdGVyIHJlY3QgbWFsZm9ybWVkIg0KDQogICAgcHJpbnQoanNvbi5kdW1wcyh7DQogICAgICAgICJvayI6IFRydWUsICJnbGJCeXRlcyI6IChjYWNoZSAvICJzY2VuZS5nbGIiKS5zdGF0KCkuc3Rfc2l6ZSwNCiAgICAgICAgInRyaWFuZ2xlcyI6IHRyaXMsICJ2ZXJ0aWNlcyI6IHZlcnRzLCAibWVzaGVzIjogbGVuKGdbIm1lc2hlcyJdKSwNCiAgICAgICAgIm1hdGVyaWFscyI6IGxlbihnWyJtYXRlcmlhbHMiXSksICJ0ZXh0dXJlcyI6IGxlbihnLmdldCgidGV4dHVyZXMiLCBbXSkpLA0KICAgICAgICAiaW1hZ2VEaW1zIjogaW1nX2RpbXMsICJqc29uQ2h1bmsiOiAidmFsaWQiLCAiYWNjZXNzb3JCb3VuZHMiOiAib2siLA0KICAgICAgICAicmVwb3J0Q29uc2lzdGVuY3kiOiAib2siLCAidW5pdHMiOiAibWV0ZXJzIiwgImxvYWRlckNvbXBhdCI6ICJvayIsDQogICAgICAgICJib3VuZHMiOiB7Im1pbiI6IGdtaW4sICJtYXgiOiBnbWF4fSwgInNwYXduIjogW3N4LCBzeSwgc3pdLA0KICAgICAgICAiY29sbGlzaW9uQm94ZXMiOiBsZW4oYm94ZXMpLCAid2Fsa2FibGVCb3VuZHMiOiBbYngsIGJ6LCBidywgYmhdLA0KICAgIH0sIGVuc3VyZV9hc2NpaT1GYWxzZSkpDQogICAgcmV0dXJuIDANCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbihzeXMuYXJndikpDQo=
+#!/usr/bin/env python
+"""World-Convert G1-2: scene.glb 结构校验器（stdlib）。
+
+用法：python tools/usum/wc_verify.py <cache_dir>     # 例如 .../usum/maps/area_3070
+校验：GLB 头/分块、JSON 合法性、bufferView/accessor 边界、索引范围、POSITION min/max、
+      PNG 图片签名与尺寸、与 conversion-report.json 的数字一致性。退出码 0=通过。
+"""
+from __future__ import annotations
+
+import json
+import struct
+import sys
+import zlib
+from pathlib import Path
+
+COMP_SIZE = {5120: 1, 5121: 1, 5122: 2, 5123: 2, 5125: 4, 5126: 4}
+TYPE_N = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4, "MAT4": 16}
+FMT = {5120: "b", 5121: "B", 5122: "h", 5123: "H", 5125: "I", 5126: "f"}
+
+
+def load_glb(path: Path):
+    raw = path.read_bytes()
+    magic, version, length = struct.unpack_from("<4sII", raw, 0)
+    assert magic == b"glTF" and version == 2, "bad GLB header"
+    assert length == len(raw), "GLB length mismatch"
+    p = 12
+    js = None
+    binc = b""
+    while p < len(raw):
+        n, typ = struct.unpack_from("<I4s", raw, p)
+        data = raw[p + 8:p + 8 + n]
+        if typ == b"JSON":
+            js = json.loads(data.decode("utf-8"))
+        elif typ == b"BIN\x00":
+            binc = data
+        assert p + 8 + n <= len(raw), "chunk overruns file"
+        p += 8 + n
+    assert js is not None, "no JSON chunk"
+    return js, binc
+
+
+def accessor_values(g, binc, idx):
+    a = g["accessors"][idx]
+    bv = g["bufferViews"][a["bufferView"]]
+    n = a["count"] * TYPE_N[a["type"]]
+    comp = COMP_SIZE[a["componentType"]]
+    off = bv.get("byteOffset", 0) + a.get("byteOffset", 0)
+    assert off + n * comp <= bv.get("byteOffset", 0) + bv["byteLength"], "accessor overruns bufferView"
+    assert bv.get("byteOffset", 0) + bv["byteLength"] <= len(binc), "bufferView overruns buffer"
+    return struct.unpack_from("<%d%s" % (n, FMT[a["componentType"]]), binc, off)
+
+
+def png_dims(data: bytes):
+    assert data[:8] == b"\x89PNG\r\n\x1a\n", "bad PNG signature"
+    w, h, depth, ctype = struct.unpack_from(">IIBB", data, 16)
+    # 校验 IDAT 可解压且 size 正确
+    p = 8
+    idat = b""
+    while p < len(data):
+        n, tag = struct.unpack_from(">I4s", data, p)
+        body = data[p + 8:p + 8 + n]
+        if tag == b"IDAT":
+            idat += body
+        p += 12 + n
+    raw = zlib.decompress(idat)
+    assert len(raw) == h * (1 + w * 4), "PNG raw size mismatch"
+    return w, h
+
+
+def main(argv):
+    cache = Path(argv[1])
+    g, binc = load_glb(cache / "scene.glb")
+    assert g["asset"]["version"] == "2.0"
+    report = json.loads((cache / "conversion-report.json").read_text(encoding="utf-8"))
+    tris = verts = 0
+    gmin = [float("inf")] * 3
+    gmax = [float("-inf")] * 3
+    used_accessors = set()
+    used_views = set()
+    for mesh in g["meshes"]:
+        for prim in mesh["primitives"]:
+            attr = prim["attributes"]
+            pos = accessor_values(g, binc, attr["POSITION"])
+            vc = g["accessors"][attr["POSITION"]]["count"]
+            for k in range(3):
+                col = pos[k::3]
+                gmin[k] = min(gmin[k], min(col))
+                gmax[k] = max(gmax[k], max(col))
+                a = g["accessors"][attr["POSITION"]]
+                assert abs(min(col) - a["min"][k]) < 1e-3, "POSITION min mismatch %s" % mesh["name"]
+                assert abs(max(col) - a["max"][k]) < 1e-3, "POSITION max mismatch %s" % mesh["name"]
+            nrm = accessor_values(g, binc, attr["NORMAL"])
+            for i in range(vc):
+                ln = nrm[3 * i] ** 2 + nrm[3 * i + 1] ** 2 + nrm[3 * i + 2] ** 2
+                assert 0.98 < ln < 1.02, "non-unit normal in %s" % mesh["name"]
+            if "TEXCOORD_0" in attr:
+                assert g["accessors"][attr["TEXCOORD_0"]]["count"] == vc
+            idx = accessor_values(g, binc, prim["indices"])
+            assert len(idx) % 3 == 0, "index count not multiple of 3"
+            assert max(idx) < vc, "index out of range in %s" % mesh["name"]
+            assert prim.get("material") is not None and prim["material"] < len(g["materials"])
+            tris += len(idx) // 3
+            verts += vc
+            used_accessors.update(attr.values())
+            used_accessors.add(prim["indices"])
+    for mi, m in enumerate(g["materials"]):
+        pbr = m["pbrMetallicRoughness"]
+        if "baseColorTexture" in pbr:
+            ti = pbr["baseColorTexture"]["index"]
+            assert 0 <= ti < len(g.get("textures", [])), "bad texture index"
+            src = g["textures"][ti]["source"]
+            im = g["images"][src]
+            bv = g["bufferViews"][im["bufferView"]]
+            assert bv.get("byteOffset", 0) + bv["byteLength"] <= len(binc)
+    img_dims = []
+    for im in g.get("images", []):
+        bv = g["bufferViews"][im["bufferView"]]
+        data = binc[bv.get("byteOffset", 0):bv.get("byteOffset", 0) + bv["byteLength"]]
+        img_dims.append(png_dims(data))
+    # 数字一致性
+    assert tris == report["triangleCount"], (tris, report["triangleCount"])
+    assert verts == report["vertexCount"], (verts, report["vertexCount"])
+    assert len(g["meshes"]) == report["meshCount"], (len(g["meshes"]), report["meshCount"])
+    assert len(g["materials"]) == report["materialCount"], (len(g["materials"]), report["materialCount"])
+    assert len(g.get("textures", [])) == report["textureCount"], (len(g.get("textures", [])), report["textureCount"])
+    # 贴图文件存在
+    for t in report["textures"]:
+        p = cache / t["file"]
+        assert p.is_file(), "missing texture file " + str(p)
+        w, h = png_dims(p.read_bytes())
+        assert (w, h) == (t["width"], t["height"]), "texture dims mismatch " + t["file"]
+    meta = json.loads((cache / "meta.json").read_text(encoding="utf-8"))
+    collision = json.loads((cache / "collision.json").read_text(encoding="utf-8"))
+    walkable = json.loads((cache / "walkable.json").read_text(encoding="utf-8"))
+
+    # ---- 展示空间（米）与 loader 兼容性（scripts/usum/usum_map_loader.gd）
+    for k in ("mapId", "displayName", "neighbors", "entrances", "spawn", "bgm", "encounterTable"):
+        assert k in meta, "meta.json missing ADR-003 field " + k
+    assert meta.get("units") == "meters", "meta.units != meters"
+    tr = meta.get("transform") or {}
+    scale = float(tr.get("scale", 0.0))
+    offset = tr.get("offset") or []
+    assert scale > 0 and len(offset) == 3, "meta.transform invalid"
+    assert report.get("units") == "meters", "report.units != meters"
+    assert report["transform"]["scale"] == scale and report["transform"]["offset"] == offset, "report/meta transform mismatch"
+    for k in ("min", "max"):
+        assert all(abs(a - b) < 1e-3 for a, b in zip(meta["bounds"][k], report["bounds"][k])), "meta/report bounds mismatch"
+    for k in range(3):
+        assert abs(gmin[k] - report["bounds"]["min"][k]) < 1e-3, "glb min != report.bounds.min"
+        assert abs(gmax[k] - report["bounds"]["max"][k]) < 1e-3, "glb max != report.bounds.max"
+
+    boxes = collision.get("boxes")
+    assert isinstance(boxes, list) and len(boxes) >= 1, "collision.json has no boxes"
+    for b in boxes:
+        assert len(b.get("center", [])) == 3 and len(b.get("size", [])) == 3, "collision box needs center/size[3]"
+        assert all(float(s) > 0 for s in b["size"]), "collision box size must be > 0 for the loader"
+        for i in range(3):
+            assert abs(b["center"][i] - (b["min"][i] + b["max"][i]) / 2) < 1e-6
+            assert abs(b["size"][i] - (b["max"][i] - b["min"][i])) < 1e-6
+
+    wb = walkable.get("bounds")
+    if isinstance(wb, dict):
+        bx, bz = float(wb["min"][0]), float(wb["min"][1])
+        bw, bh = float(wb["max"][0]) - bx, float(wb["max"][1]) - bz
+    else:
+        assert isinstance(wb, list) and len(wb) >= 4, "walkable.bounds must be [x,z,w,h]"
+        bx, bz, bw, bh = (float(v) for v in wb[:4])
+    assert bw > 0 and bh > 0, "walkable.bounds empty"
+    sp = meta["spawn"]
+    sx, sy, sz = float(sp["x"]), float(sp["y"]), float(sp["z"])
+    assert bx - 1e-6 <= sx <= bx + bw + 1e-6 and bz - 1e-6 <= sz <= bz + bh + 1e-6, "spawn outside walkable bounds"
+    assert gmin[0] - 1e-3 <= sx <= gmax[0] + 1e-3 and gmin[2] - 1e-3 <= sz <= gmax[2] + 1e-3, "spawn outside geometry"
+
+    def in_rect(r, x, z):
+        if isinstance(r, dict):
+            return (r["min"][0] <= x <= r["max"][0] and r["min"][1] <= z <= r["max"][1])
+        return (r[0] <= x <= r[0] + r[2] and r[1] <= z <= r[1] + r[3])
+
+    for r in walkable.get("blocked", []) or []:
+        assert not in_rect(r, sx, sz), "spawn lies inside a blocked rect"
+    for r in walkable.get("water", []) or []:
+        assert isinstance(r, list) and len(r) >= 4, "water rect malformed"
+
+    print(json.dumps({
+        "ok": True, "glbBytes": (cache / "scene.glb").stat().st_size,
+        "triangles": tris, "vertices": verts, "meshes": len(g["meshes"]),
+        "materials": len(g["materials"]), "textures": len(g.get("textures", [])),
+        "imageDims": img_dims, "jsonChunk": "valid", "accessorBounds": "ok",
+        "reportConsistency": "ok", "units": "meters", "loaderCompat": "ok",
+        "bounds": {"min": gmin, "max": gmax}, "spawn": [sx, sy, sz],
+        "collisionBoxes": len(boxes), "walkableBounds": [bx, bz, bw, bh],
+    }, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))

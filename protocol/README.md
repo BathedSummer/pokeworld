@@ -1,1 +1,74 @@
-IyDljY/orq4gdjHvvIjljY/orq7lpZHnuqbvvIkNCg0KPiDnirbmgIHvvJoqKuWGu+e7kyoq77yIRzDvvIwyMDI2LTEyLTI177yJ44CCRzIg5pyN5Yqh56uv5LiO5a6i5oi356uv5oyJ5q2k5a6e546w77ybRzMg55qEIGJhdHRsZSDmtojmga/lkIzmoLfotbDmnKzkv6HlsIHjgIINCg0KIyMg5L+h5bCBDQoNCuaJgOaciea2iOaBr+mDveaYryBVVEYtOCBKU09OIOaWh+acrOW4p++8mg0KDQpgYGBqc29uDQp7InYiOjEsImlkIjoiYy0wMDAxMjMiLCJ0eXBlIjoiY2hhdC5zZW5kIiwicGF5bG9hZCI6eyJ0ZXh0Ijoi5L2g5aW9In19DQpgYGANCg0KfCDlrZfmrrUgfCDnsbvlnosgfCDor7TmmI4gfA0KfC0tLXwtLS18LS0tfA0KfCBgdmAgfCBpbnQgfCDljY/orq7kuLvniYjmnKzvvIzlvZPliY0gYDFg77yb5LiN5Yy56YWN5Y2z5ouS57udIHwNCnwgYGlkYCB8IHN0cmluZyB8IOWPkemAgeaWueWUr+S4gOa2iOaBryBpZO+8m+WuouaIt+erryBgYy1gIOWJjee8gOOAgeacjeWKoeerryBgcy1gIOWJjee8gCB8DQp8IGB0eXBlYCB8IHN0cmluZyB8IOa2iOaBr+exu+Wei++8iOingeS4i+ihqO+8iSB8DQp8IGBwYXlsb2FkYCB8IG9iamVjdCB8IOi9veiNt++8m+WQjOS4gCBgdmAg5YaF5Y+v5aKe5Yqg5Y+v6YCJ5a2X5q6177yM5pyq55+l5a2X5q615b+955WlIHwNCg0KLSDmnI3liqHnq6/lr7nnvLogYHZgL2B0eXBlYOOAgemdnuazlSBKU09OIOi/lOWbniBgZXJyb3Jg77yIYEJBRF9NRVNTQUdFYO+8ie+8m+acquefpSBgdHlwZWAg6L+U5ZueIGBlcnJvcmDvvIhgVU5LTk9XTl9NRVNTQUdFX1RZUEVg77yJ5LiU5LiN5pat5byA44CCDQotIOmmlueJiOaWh+acrCBKU09OIOS+v+S6juiwg+ivle+8m+S6i+S7tuaWh+acrOS4jeW+l+W9k+S9nCBIVE1MIOa4suafk+OAgg0KLSDpmZDpgJ/vvJrmnI3liqHnq6/mjInov57mjqXkvJror53pmZDpgJ/vvIhHMiDlrp7njrDlubblnKggYHNlcnZlci9SRUFETUUubWRgIOWGmeaYjumYiOWAvO+8ieOAgg0KDQojIyDmtojmga/nsbvlnosNCg0KfCDmlrnlkJEgfCB0eXBlIHwg55So6YCUIHwg5YWz6ZSuIHBheWxvYWQg5a2X5q61IHwNCnwtLS18LS0tfC0tLXwtLS18DQp8IEPihpJTIHwgYGF1dGgubG9naW5gIHwg5pys5Zyw6LSm5Y+355m75b2VIHwgYHVzZXJuYW1lYCwgYHBhc3N3b3JkYCB8DQp8IFPihpJDIHwgYGF1dGgub2tgIHwg6L+U5ZueIHRva2Vu44CB6KeS6Imy5pGY6KaBIHwgYHRva2VuYCwgYGNoYXJhY3RlcntpZCxuYW1lLG1hcElkfWAsIGBleHBpcmVzQXQ/YCB8DQp8IEPihpJTIHwgYHdvcmxkLmVudGVyYCB8IOivt+axgui/m+WFpeWcsOWbvi/lhaXlj6MgfCBgbWFwSWRgLCBgZW50cmFuY2VJZD9gIHwNCnwgU+KGkkMgfCBgd29ybGQuc25hcHNob3RgIHwg5b2T5YmN5Zyw5Zu+44CB5Z2Q5qCH44CB546p5a625YiX6KGoIHwgYG1hcElkYCwgYHNlbGZ7fWAsIGBwbGF5ZXJzW11gLCBgc2VydmVyVGltZWAgfA0KfCBD4oaUUyB8IGBwbGF5ZXIubW92ZWAgfCBD4oaSUyDnp7vliqjmhI/lm74v5L2N572u5LiK5oql77ybU+KGkkMg5bm/5pKt5LuW5Lq65L2N572uIHwgYHBvc3t4LHksen1gLCBgeWF3YCwgYHNlcT9gIC8gYGNoYXJhY3RlcklkYCwgYG5hbWU/YCwgYHNlcnZlclRpbWVgIHwNCnwgQ+KGklMgfCBgd29ybGQubWFwX2NoYW5nZWAgfCDor7fmsYLpgJrov4fov57mjqXngrnliIflm74gfCBgdG9NYXBJZGAsIGBlbnRyYW5jZUlkYCB8DQp8IFPihpJDIHwgYHdvcmxkLm1hcF9jaGFuZ2VkYCB8IOehruiupOWIh+WbvuW5tue7meWHuueUn+eCuSB8IGBtYXBJZGAsIGBlbnRyYW5jZUlkYCwgYHNwYXdue3gseSx6LHlhd31gIHwNCnwgQ+KGklMgfCBgY2hhdC5zZW5kYCB8IOWcsOWbvuiBiuWkqSB8IGB0ZXh0YO+8iDHigJMyMDAg5a2X56ym77yJIHwNCnwgU+KGkkMgfCBgY2hhdC5tZXNzYWdlYCB8IOW5v+aSreiBiuWkqSB8IGBjaGFubmVsYCwgYGZyb217Y2hhcmFjdGVySWQsbmFtZX1gLCBgdGV4dGAsIGBzZXJ2ZXJUaW1lYCB8DQp8IEPihpJTIHwgYGJhdHRsZS5hY3Rpb25gIHwg6YCJ5oup5oqA6IO9L+eyvueBteeQgy/pgIPot5EgfCBgYmF0dGxlSWRgLCBgYWN0aW9uYCwgYG1vdmVJZD9gLCBgdGFyZ2V0P2AgfA0KfCBT4oaSQyB8IGBiYXR0bGUuc3RhcnRgIHwg5oiY5paX5byA5aeLIHwgYGJhdHRsZUlkYCwgYGtpbmRgLCBgc2VsZnt9YCwgYG9wcG9uZW50e31gLCBgdHVybmAgfA0KfCBT4oaSQyB8IGBiYXR0bGUuZXZlbnRgIHwg5oiY5paX5LqL5Lu25rWBIHwgYGJhdHRsZUlkYCwgYHNlcWAsIGBldmVudHt9YCB8DQp8IFPihpJDIHwgYGJhdHRsZS5lbmRgIHwg57uT566XIHwgYGJhdHRsZUlkYCwgYHJlc3VsdGAsIGBzdGF0ZXt9YCB8DQp8IEPihpJTIC8gU+KGkkMgfCBgcGluZ2AgLyBgcG9uZ2AgfCDlv4Pot7MgfCBgbm9uY2U/YCB8DQp8IFPihpJDIHwgYGVycm9yYCB8IOWPr+WxleekuumUmeivryB8IGBjb2RlYCwgYG1lc3NhZ2VgLCBgcmVmSWQ/YCB8DQoNCuWujOaVtOWtl+auteS4juagoemqjO+8miBbYHYxL3NjaGVtYS5qc29uYF0odjEvc2NoZW1hLmpzb24p77yISlNPTiBTY2hlbWEgMjAyMC0xMu+8ieOAgg0K5qC35L6L77yaIFtgdjEvZXhhbXBsZXMuanNvbmBdKHYxL2V4YW1wbGVzLmpzb24p44CCDQoNCiMjIOmUmeivr+eggQ0KDQp8IGNvZGUgfCDlkKvkuYkgfA0KfC0tLXwtLS18DQp8IGBCQURfTUVTU0FHRWAgfCBKU09OIOmdnuazlSAvIOe8uuWwkeW/heWhq+Wtl+autSB8DQp8IGBVTktOT1dOX01FU1NBR0VfVFlQRWAgfCDmnKrnn6UgYHR5cGVgIHwNCnwgYFBST1RPQ09MX1ZFUlNJT05fVU5TVVBQT1JURURgIHwgYHZgIOmdnuW9k+WJjeaUr+aMgeeJiOacrCB8DQp8IGBBVVRIX1JFUVVJUkVEYCAvIGBBVVRIX0ZBSUxFRGAgfCDmnKrnmbvlvZUgLyDlh63or4HplJnor68gfA0KfCBgUkFURV9MSU1JVEVEYCB8IOi2hei/h+S8muivnemZkOmAnyB8DQp8IGBNQVBfTk9UX0ZPVU5EYCAvIGBNQVBfQ0hBTkdFX1JFSkVDVEVEYCB8IOWcsOWbvuS4jeWtmOWcqCAvIOWIh+WbvumdnuazlSB8DQp8IGBNT1ZFX1JFSkVDVEVEYCB8IOenu+WKqOi2hemAny/otornlYwgfA0KfCBgQkFUVExFX05PVF9GT1VORGAgLyBgQkFUVExFX0FDVElPTl9JTlZBTElEYCB8IOaImOaWl+S4jeWtmOWcqCAvIOmdnuazleihjOWKqCB8DQp8IGBJTlRFUk5BTGAgfCDmnI3liqHnq6/lhoXpg6jplJnor68gfA0KDQojIyDniYjmnKzkuI7lhbzlrrnop4TliJkNCg0KMS4g5ZCM5LiAIGB2YCDlhoUqKuWPquWinuS4jeaUuSoq77ya5paw5aKe5Y+v6YCJ5a2X5q615oiW5paw5raI5oGv57G75Z6L77yb6Kej5p6Q56uv5b+955Wl5pyq55+l5a2X5q6144CCDQoyLiDliKDlrZfmrrXjgIHmlLnor63kuYkv57G75Z6L44CB5pS55b+F5aGrIOKGkiDljYcgYHZg77yM5bm25Zyo5pys55uu5b2V5o+Q5L6bIGB2Mi9g44CCDQozLiDmr4/mrKHmlLkgc2NoZW1hIOWFiOWcqCBbYENIQU5HRUxPRy5tZGBdKENIQU5HRUxPRy5tZCkg5YaZ5p2h55uu77yI5pel5pyfICsg5Y+Y5pu057G75Z6LICsg6K+05piO77yJ44CCDQo0LiDnvJPlrZggbWFuaWZlc3QgLyDlnLDlm74gbWV0YSDnmoTniYjmnKzop4TliJnop4EgYGRvY3MvdXN1bS9kZWNpc2lvbnMvQURSLTAwMy1wcm90b2NvbC1hbmQtY2FjaGUtdmVyc2lvbi5tZGDjgIINCg0KIyMg5paH5Lu2DQoNCnwg6Lev5b6EIHwg5YaF5a65IHwNCnwtLS18LS0tfA0KfCBgdjEvc2NoZW1hLmpzb25gIHwg5L+h5bCB5LiOIDE2IOenjea2iOaBr+eahCBKU09OIFNjaGVtYe+8iDIwMjAtMTLvvIkgfA0KfCBgdjEvZXhhbXBsZXMuanNvbmAgfCDku6PooajmgKfmtojmga/moLfkvosgfA0KfCBgQ0hBTkdFTE9HLm1kYCB8IOWNj+iuruWPmOabtOiusOW9lSB8DQo=
+# 协议 v1（协议契约）
+
+> 状态：**冻结**（G0，2026-12-25）。G2 服务端与客户端按此实现；G3 的 battle 消息同样走本信封。
+
+## 信封
+
+所有消息都是 UTF-8 JSON 文本帧：
+
+```json
+{"v":1,"id":"c-000123","type":"chat.send","payload":{"text":"你好"}}
+```
+
+| 字段 | 类型 | 说明 |
+|---|---|---|
+| `v` | int | 协议主版本，当前 `1`；不匹配即拒绝 |
+| `id` | string | 发送方唯一消息 id；客户端 `c-` 前缀、服务端 `s-` 前缀 |
+| `type` | string | 消息类型（见下表） |
+| `payload` | object | 载荷；同一 `v` 内可增加可选字段，未知字段忽略 |
+
+- 服务端对缺 `v`/`type`、非法 JSON 返回 `error`（`BAD_MESSAGE`）；未知 `type` 返回 `error`（`UNKNOWN_MESSAGE_TYPE`）且不断开。
+- 首版文本 JSON 便于调试；事件文本不得当作 HTML 渲染。
+- 限速：服务端按连接会话限速（G2 实现并在 `server/README.md` 写明阈值）。
+
+## 消息类型
+
+| 方向 | type | 用途 | 关键 payload 字段 |
+|---|---|---|---|
+| C→S | `auth.login` | 本地账号登录 | `username`, `password` |
+| S→C | `auth.ok` | 返回 token、角色摘要 | `token`, `character{id,name,mapId}`, `expiresAt?` |
+| C→S | `world.enter` | 请求进入地图/入口 | `mapId`, `entranceId?` |
+| S→C | `world.snapshot` | 当前地图、坐标、玩家列表 | `mapId`, `self{}`, `players[]`, `serverTime` |
+| C↔S | `player.move` | C→S 移动意图/位置上报；S→C 广播他人位置 | `pos{x,y,z}`, `yaw`, `seq?` / `characterId`, `name?`, `serverTime` |
+| C→S | `world.map_change` | 请求通过连接点切图 | `toMapId`, `entranceId` |
+| S→C | `world.map_changed` | 确认切图并给出生点 | `mapId`, `entranceId`, `spawn{x,y,z,yaw}` |
+| C→S | `chat.send` | 地图聊天 | `text`（1–200 字符） |
+| S→C | `chat.message` | 广播聊天 | `channel`, `from{characterId,name}`, `text`, `serverTime` |
+| C→S | `battle.action` | 选择技能/精灵球/逃跑 | `battleId`, `action`, `moveId?`, `target?` |
+| S→C | `battle.start` | 战斗开始 | `battleId`, `kind`, `self{}`, `opponent{}`, `turn` |
+| S→C | `battle.event` | 战斗事件流 | `battleId`, `seq`, `event{}` |
+| S→C | `battle.end` | 结算 | `battleId`, `result`, `state{}` |
+| C→S / S→C | `ping` / `pong` | 心跳 | `nonce?` |
+| S→C | `error` | 可展示错误 | `code`, `message`, `refId?` |
+
+完整字段与校验： [`v1/schema.json`](v1/schema.json)（JSON Schema 2020-12）。
+样例： [`v1/examples.json`](v1/examples.json)。
+
+## 错误码
+
+| code | 含义 |
+|---|---|
+| `BAD_MESSAGE` | JSON 非法 / 缺少必填字段 |
+| `UNKNOWN_MESSAGE_TYPE` | 未知 `type` |
+| `PROTOCOL_VERSION_UNSUPPORTED` | `v` 非当前支持版本 |
+| `AUTH_REQUIRED` / `AUTH_FAILED` | 未登录 / 凭证错误 |
+| `RATE_LIMITED` | 超过会话限速 |
+| `MAP_NOT_FOUND` / `MAP_CHANGE_REJECTED` | 地图不存在 / 切图非法 |
+| `MOVE_REJECTED` | 移动超速/越界 |
+| `BATTLE_NOT_FOUND` / `BATTLE_ACTION_INVALID` | 战斗不存在 / 非法行动 |
+| `INTERNAL` | 服务端内部错误 |
+
+## 版本与兼容规则
+
+1. 同一 `v` 内**只增不改**：新增可选字段或新消息类型；解析端忽略未知字段。
+2. 删字段、改语义/类型、改必填 → 升 `v`，并在本目录提供 `v2/`。
+3. 每次改 schema 先在 [`CHANGELOG.md`](CHANGELOG.md) 写条目（日期 + 变更类型 + 说明）。
+4. 缓存 manifest / 地图 meta 的版本规则见 `docs/usum/decisions/ADR-003-protocol-and-cache-version.md`。
+
+## 文件
+
+| 路径 | 内容 |
+|---|---|
+| `v1/schema.json` | 信封与 16 种消息的 JSON Schema（2020-12） |
+| `v1/examples.json` | 代表性消息样例 |
+| `CHANGELOG.md` | 协议变更记录 |

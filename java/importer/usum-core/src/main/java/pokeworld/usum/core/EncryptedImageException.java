@@ -1,1 +1,13 @@
-cGFja2FnZSBwb2tld29ybGQudXN1bS5jb3JlOw0KDQovKioNCiAqIENDSSDnmoQgTkNDSCDmnKrnva7kvY0gTm9DcnlwdG/vvIjplZzlg4/ku43lpITkuo7liqDlr4bnirbmgIHvvInjgIINCiAqIOacrOWvvOWFpeWZqOS4jeWunueOsOino+WvhuS4juWvhumSpea0vueUn++8jOmBh+WIsOatpOaDheWGteebtOaOpeWksei0peW5tue7meWHuuivtOaYjuOAgg0KICovDQpwdWJsaWMgZmluYWwgY2xhc3MgRW5jcnlwdGVkSW1hZ2VFeGNlcHRpb24gZXh0ZW5kcyBVc3VtRXhjZXB0aW9uIHsNCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSAxTDsNCg0KICAgIHB1YmxpYyBFbmNyeXB0ZWRJbWFnZUV4Y2VwdGlvbihTdHJpbmcgbWVzc2FnZSkgew0KICAgICAgICBzdXBlcihtZXNzYWdlKTsNCiAgICB9DQp9DQo=
+package pokeworld.usum.core;
+
+/**
+ * CCI 的 NCCH 未置位 NoCrypto（镜像仍处于加密状态）。
+ * 本导入器不实现解密与密钥派生，遇到此情况直接失败并给出说明。
+ */
+public final class EncryptedImageException extends UsumException {
+    private static final long serialVersionUID = 1L;
+
+    public EncryptedImageException(String message) {
+        super(message);
+    }
+}

@@ -1,1 +1,29 @@
-IyBVU1VNIC8g6Zi/572X5ouJIDIuNUQg5paH5qGj57Si5byVDQoNCuWUr+S4gOaJp+ihjOinhOWIku+8mlsuLi9wcm9qZWN0LXBsYW4vUG9rZW9uV29ybGRf6aG555uu6KeE5YiSLm1kXSguLi9wcm9qZWN0LXBsYW4vUG9rZW9uV29ybGRf6aG555uu6KeE5YiSLm1kKe+8iFYzLjDvvIkNCuaXp+inhOWIkuWJr+acrO+8mlsuLi9wcm9qZWN0LXBsYW4vcHJvamVjdC1wbGFuLXYzLm1kXSguLi9wcm9qZWN0LXBsYW4vcHJvamVjdC1wbGFuLXYzLm1kKQ0K5LuT5bqT57uT5p6E77yIdjMuMS4wIOi1t+aMieivreiogOWIhuebruW9le+8ie+8muingeaguSBbUkVBRE1FLm1kXSguLi8uLi9SRUFETUUubWQpDQrkuLvmlrnmoYjvvJpbaW1wbGVtZW50YXRpb24tcGxhbi1BLm1kXShpbXBsZW1lbnRhdGlvbi1wbGFuLUEubWQpDQoNCiMjIOacrOebruW9lQ0KDQp8IOaWh+S7tiB8IOWGheWuuSB8DQp8LS0tfC0tLXwNCnwgW2RlY2lzaW9ucy9BRFItMDAxLXNjb3BlLm1kXShkZWNpc2lvbnMvQURSLTAwMS1zY29wZS5tZCkgfCDpppbniYjojIPlm7TkuI7pnZ7nm67moIfvvIhHMOKAk0czIC8g5LiN5YGa5LuA5LmI77yJIHwNCnwgW2RlY2lzaW9ucy9BRFItMDAyLXJlcG8tbGF5b3V0Lm1kXShkZWNpc2lvbnMvQURSLTAwMi1yZXBvLWxheW91dC5tZCkgfCDku5PlupPnm67lvZXjgIFHb2RvdCDnlZnmoLnjgIFsZWdhY3kg5aSE55CGIHwNCnwgW2RlY2lzaW9ucy9BRFItMDAzLXByb3RvY29sLWFuZC1jYWNoZS12ZXJzaW9uLm1kXShkZWNpc2lvbnMvQURSLTAwMy1wcm90b2NvbC1hbmQtY2FjaGUtdmVyc2lvbi5tZCkgfCDljY/orq7niYjmnKzjgIHnvJPlrZggbWFuaWZlc3Qg5LiO5YW85a656KeE5YiZIHwNCnwgW2Vudmlyb25tZW50Lm1kXShlbnZpcm9ubWVudC5tZCkgfCDmnKzmnLrnjq/looPln7rnur/vvIjlt7Lnoa7orqQgLyDnvLrlj6MgLyDlpITnva7vvIkgfA0KfCBbdGVhbS5tZF0odGVhbS5tZCkgfCDop5LoibLjgIHmiYDmnInmnYPjgIFHMSDliIblt6XjgIHlt6XkvZzop4TliJnkuI4gRG9EIHwNCnwgW3FhL2cwLWJhc2VsaW5lLm1kXShxYS9nMC1iYXNlbGluZS5tZCkgfCBHMCDpqozmlLbor4Hmja7vvIhnaXTjgIHmtYvor5XjgIHnm67lvZXvvIkgfA0KfCBbZXZpZGVuY2UvdXN1bS1pbnZlbnRvcnkuanNvbl0oZXZpZGVuY2UvdXN1bS1pbnZlbnRvcnkuanNvbikgfCAyMDI2LTEyLTI1IOWvueacrOWcsCBDQ0kg55qE5a6e5rWL5riF5Y2V77yINzQ3IOaWh+S7tiAvIDMzMyBHQVJD77yJIHwNCg0KIyMg5Y2P6K6u5LiO57yT5a2Y5aWR57qmDQoNCi0g5Y2P6K6uIHYx77yaWy4uLy4uL3Byb3RvY29sL1JFQURNRS5tZF0oLi4vLi4vcHJvdG9jb2wvUkVBRE1FLm1kKeOAgVsuLi8uLi9wcm90b2NvbC92MS9zY2hlbWEuanNvbl0oLi4vLi4vcHJvdG9jb2wvdjEvc2NoZW1hLmpzb24p44CBWy4uLy4uL3Byb3RvY29sL3YxL2V4YW1wbGVzLmpzb25dKC4uLy4uL3Byb3RvY29sL3YxL2V4YW1wbGVzLmpzb24pDQotIOe8k+WtmOW4g+WxgO+8mmB1c2VyOi8vdXN1bS9g77yM6KeBIEFEUi0wMDMg5LiO6KeE5YiSIMKnNC4144CBwqc1LjLjgIINCg0KIyMg5Y+Y5pu05rWB56iLDQoNCi0g6IyD5Zu0L+aetuaehOWPmOabtO+8muWcqCBgZGVjaXNpb25zL2Ag5paw5aKeIGBBRFItMDBYLTxzbHVnPi5tZGDvvIzlubblnKjmnKzmlofmoaPntKLlvJXov73liqDkuIDooYzjgIINCi0g5Y2P6K6u5Y+Y5pu077ya5pS5IGBwcm90b2NvbC92MS9zY2hlbWEuanNvbmAg5YmN5YWI5YaZIGBwcm90b2NvbC9DSEFOR0VMT0cubWRgIOadoeebru+8iOingSBwcm90b2NvbC9SRUFETUUubWTvvInjgIINCi0g6aqM5pS26K+B5o2u77ya5pS+IGBkb2NzL3VzdW0vcWEvYO+8m+aXpeW/l+aUviBgZG9jcy91c3VtL3FhL2Ag5oiWIGBkb2NzL3VzdW0vZXZpZGVuY2UvYOOAgg0K
+# USUM / 阿罗拉 2.5D 文档索引
+
+唯一执行规划：[../project-plan/PokeonWorld_项目规划.md](../project-plan/PokeonWorld_项目规划.md)（V3.0）
+旧规划副本：[../project-plan/project-plan-v3.md](../project-plan/project-plan-v3.md)
+仓库结构（v3.1.0 起按语言分目录）：见根 [README.md](../../README.md)
+主方案：[implementation-plan-A.md](implementation-plan-A.md)
+
+## 本目录
+
+| 文件 | 内容 |
+|---|---|
+| [decisions/ADR-001-scope.md](decisions/ADR-001-scope.md) | 首版范围与非目标（G0–G3 / 不做什么） |
+| [decisions/ADR-002-repo-layout.md](decisions/ADR-002-repo-layout.md) | 仓库目录、Godot 留根、legacy 处理 |
+| [decisions/ADR-003-protocol-and-cache-version.md](decisions/ADR-003-protocol-and-cache-version.md) | 协议版本、缓存 manifest 与兼容规则 |
+| [environment.md](environment.md) | 本机环境基线（已确认 / 缺口 / 处置） |
+| [team.md](team.md) | 角色、所有权、G1 分工、工作规则与 DoD |
+| [qa/g0-baseline.md](qa/g0-baseline.md) | G0 验收证据（git、测试、目录） |
+| [evidence/usum-inventory.json](evidence/usum-inventory.json) | 2026-12-25 对本地 CCI 的实测清单（747 文件 / 333 GARC） |
+
+## 协议与缓存契约
+
+- 协议 v1：[../../protocol/README.md](../../protocol/README.md)、[../../protocol/v1/schema.json](../../protocol/v1/schema.json)、[../../protocol/v1/examples.json](../../protocol/v1/examples.json)
+- 缓存布局：`user://usum/`，见 ADR-003 与规划 §4.5、§5.2。
+
+## 变更流程
+
+- 范围/架构变更：在 `decisions/` 新增 `ADR-00X-<slug>.md`，并在本文档索引追加一行。
+- 协议变更：改 `protocol/v1/schema.json` 前先写 `protocol/CHANGELOG.md` 条目（见 protocol/README.md）。
+- 验收证据：放 `docs/usum/qa/`；日志放 `docs/usum/qa/` 或 `docs/usum/evidence/`。

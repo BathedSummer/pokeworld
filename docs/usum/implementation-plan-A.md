@@ -1,1 +1,349 @@
-IyDlronljZMgLyBVU1VNwrfpmL/nvZfmi4kgMi41RCDlrp3lj6/moqbnvZHmuLjlrp7mlr3mlrnmoYjvvIjmlrnmoYggQe+8iQ0KDQo+IOeJiOacrO+8mjIwMjYtMTItMjUgIA0KPiDnirbmgIHvvJrmjInkvaDpgInlrprnmoTigJzmlrnmoYggQeKAneaUueWGmeOAguacrOaWhyoq5Y+W5LujKirmraTliY3nmoQgW+WuieWNky1HZW41LeWQiOS8l+WunuaWveaWueahiC5tZF0o5a6J5Y2TLUdlbjUt5ZCI5LyX5a6e5pa95pa55qGILm1kKe+8m+WQiOS8ly9HZW41IOWGheWuueS4jeWGjeS9nOS4uummlueJiOS4u+e6v++8jOS9hiBORFMg566h57q/5LuN5Y+v5L+d55WZ5Li65ZCO57ut4oCc5ZCI5LyX6LWE5paZ54mH4oCd55qE5YWl5Y+j44CCICANCj4g6aaW54mI5Z+657q/77yaYEQ6XFBva2Vtb24ub25sXOeyvueBteWuneWPr+aipu+8mueptuaegeS5i+aXpS5jY2lg77yIMyw2OTUsNTkxLDQyNCDlrZfoioLvvIzkuqflk4HnoIEgYENUUi1QLUEyQUFg77yMVGl0bGUgSUQgYDAwMDQwMDAwMDAxQjUwMDBg77yJ44CCICANCj4g5bey56Gu6K6k57qm5p2f77yaQW5kcm9pZCBBcHDvvJvlrqLmiLfnq68gR0RTY3JpcHTvvJvmioDmnK/moIggSmF2Ye+8m+acrOWcsOWvvOWFpSBST00g5bm255Sf5oiQ57yT5a2Y77ybQXBwIOS4jeWGhee9riBrZXlz77yb5bGA5Z+f572R6aaW54mI5o6l5Y+XIFBDIOW8gOacje+8m+mmlueJiOaImOaWl+WFiOWBmiBQdkXjgIIgIA0KPiDmgKfotKjvvJrkuKrkurrjgIHpnZ7lhazlvIDliIblj5HnmoTlkIzkurrpobnnm67vvJvkuI3pmo/ljIXliIblj5EgUk9N44CB5a6Y5pa557Sg5p2Q5oiWIGtleXPjgIINCg0KLS0tDQoNCiMjIDAuIOWFiOagoeato+S6lOS7tuS6iw0KDQoxLiAqKlVTVU0g5piv6Zi/572X5ouJ77yM5LiN5piv5ZCI5LyX44CCKiogYOWuneWPr+aipiDnqbbmnoHkuYvml6Uv56m25p6B5LmL5pyIYCDmmK/nrKzkuIPkuJbku6PjgIHpmL/nvZfmi4nlnLDljLrvvJvlkIjkvJfmmK/nrKzkupTkuJbku6MgTkRTIOeahCBg6buRL+eZvS/pu5EyL+eZvTJg44CC5omA5Lul6aaW54mI5Zyw5Yy65LuO4oCc5ZCI5LyX4oCd5pS55Li64oCc6Zi/572X5ouJ4oCd77yM5Y6f5pa55qGI6YeM55qE4oCc6bm/5a2Q6ZWH4oCd5Lmf6KaB5o2i5oiQ6Zi/572X5ouJ6LW354K544CCDQoyLiAqKummlueJiOS4jeS8muWGjeimgeaxguS9oOWFiOacieWQiOS8lyBST03jgIIqKiDmlrnmoYggQSDnmoTlr7zlhaXlmajlj6rop6PmnpAgYOeptuaegeS5i+aXpS5jY2lg77ybTkRTIOWvvOWFpeWZqOS4jei/m+WFpemmlueJiOiMg+WbtOOAgg0KMy4gKirpmL/nvZfmi4nnmoTigJwyLjVEIOaXoOe8neWcsOWbviArIOmrmOS9juWcsOW9ouKAneacieeOsOaIkOWfuuehgO+8jOS9huS4jeaYryAyRCDnk6bniYfjgIIqKiDlnLDlm77mmK8gM0Qg55qEIEJHL0JDSCDmqKHlnovvvIzlkKvnnJ/lrp7lnaHluqbjgIHlj7DpmLbjgIHmoaXjgIHlu7rnrZHjgILlm7rlrpogNDXCsCDkv6/op4bplZzlpLQgKyDlj6/nvKnmlL7vvIzlsLHmmK/mnKzpobnnm67nmoQgMi41RCDop4bop5LvvJvov5nmr5TnlKggR2VuNSDpq5jluqblnLrph43lu7rmm7TnnIHlt6XjgIINCjQuICoq4oCc5peg57yd4oCd6KaB6ZmQ5a6a6IyD5Zu044CCKiogM0RTIOWOn+eJiOS7jeS7peWMuuWfny/lnLDlm77kuLrljZXkvY3liqDovb3jgILpppbniYjlgZrigJzljZXljLrln5/lhoXpg6jml6DnvJ0gKyDnm7jpgrvljLrln5/pooTliqDovb0v55+t6L2s5Zy64oCd77yM5LiN5om/6K+65pW05Liq6Zi/572X5ouJ5LiA6ZSu5peg6K+755uY44CC5a6M5pW05Zub5bKb5piv5ZCO57ut55uu5qCH44CCDQo1LiAqKui/meS7vSBDQ0kg5piv5bey6Kej5a+G55qE44CCKiog5a6e5rWLIE5DQ0gg55qEIE5vQ3J5cHRvIOagh+W/l+W3sue9ruS9je+8jOacrOacuuS4jemcgOimgSBrZXlzIOWwseiDveivu+WHuiBgUm9tRlNg44CC5omA5Lul4oCcQXBwIOS4jeWGhee9riBrZXlz4oCd5LiO4oCc6aaW54mI6IO955u05o6l5a+85YWl6L+Z5Liq5paH5Lu24oCd5LiN5Yay56qB77yb5Lul5ZCO5a+85YWl5YW25a6D5Yqg5a+GIENDSSDml7bvvIxBcHAg5Lya5o+Q56S64oCc6ZyA6KaB5YWI6Ieq6KGM6Kej5a+G4oCd77yM5LiN5Lya6KaB5rGC5YaF572uIGtleXPjgIINCg0K5Y+m5aSW77yMKirov5nkuKogQ0NJIOS4jeiDveS7o+ihqOKAnDNEUy9Td2l0Y2gg5a6Y5pa557Sg5p2Q6YO96IO955u05o6l55So4oCdKirvvJpVU1VNIOeahOaooeWeiy/lnLDlm77mmK/mnKzkvZzkuJPnlKjnmoQgM0RTIOi1hOa6kO+8m1N3aXRjaCDnmoQgYExldCdzIEdvYC9g5YmRL+ebvmAvYOacsS/ntKtgIOaYr+WPpuS4gOWll+agvOW8j+WSjOWPpuS4gOWll+WcsOWMuu+8jOS4jeiDveebtOaOpeihpemYv+e9l+aLieOAgummlueJiOWFiOaKiiBVU1VNIOWQg+mAj+OAgg0KDQotLS0NCg0KIyMgMS4g6aaW54mI5Yiw5bqV5YGa5oiQ5LuA5LmIDQoNCnwg5L2g5pyA5Yid55qE55uu5qCHIHwg5pa55qGIIEEg55qE6aaW54mI5Y+j5b6EIHwNCnwtLS18LS0tfA0KfCAyLjVEIOinhuinkiB8IDNEIOWcsOWbviArIOWbuuWumuS/r+inhuinku+8iOm7mOiupCB5YXcgNDXCsOOAgXBpdGNoIDQwwrDjgIFGT1YgMzDCsO+8m+WPr+e8qeaUvu+8jOS4jeiHqueUseaXi+i9rO+8iSB8DQp8IOexu+S8vCBwb2tlbW9ubCDnmoTml6DnvJ3lnLDlm77kuI7pq5jkvY7lnLDlvaIgfCDpmL/nvZfmi4nljZXlspvlsb/lhoXov57nu63ooYzotbDvvJvpq5jkvY7lt67mnaXoh6ogM0Qg5Zyw5b2i56Kw5pKe77yb55u46YK75Zyw5Zu+6aKE5Yqg6L2977yb5LiN5om/6K+65YWo5Zyw5Yy65LiA5qyh6L295YWlIHwNCnwg57G75Ly8IFBva2VNTU8g55qE5oiY5paX57O757ufIHwg5Zue5ZCI5Yi244CB5bGe5oCn5YWL5Yi244CB6IO95Yqb5Y+Y5YyW44CB54q25oCB44CB5aSp5rCU44CBWiDmi5vlvI/nrYnmjInnrKzkuIPkuJbku6Pop4TliJnvvJvpppbniYjlj6rlgZogUHZFIHwNCnwg55SoIFJPTSDlh4/lsJHlnLDlvaIv5bu6562R5bel5L2c6YePIHwg5Zyw5Zu+IGBhLzAvOC82YOOAgU5QQyBgYS8yLzAvMGDjgIHlrp3lj6/moqYgYGEvMC85LzRgIOetieeUseacrOacuiBST00g5a+85YWl5bm26L2s5o2i77yb5LiN6Ieq5Yi26Zi/572X5ouJ5YWo5Zu+IHwNCnwg6Ieq5bex546p55qE5a6d5Y+v5qKm572R5ri4IHwgUEMg5byA5pyNICsgQW5kcm9pZCDlrqLmiLfnq6/lsYDln5/nvZHvvJvkuYvlkI7lho3lgZrlhaznvZHlkowgUHZQIHwNCnwgQW5kcm9pZCBBcHAgLyBHRFNjcmlwdCAvIEphdmEgfCBHb2RvdCA0LjggQW5kcm9pZCArIEdEU2NyaXB0IOWuouaIt+err++8m0phdmEg5Y6f55Sf5a+85YWl5o+S5Lu2ICsgSmF2YSDmnI3liqHnq68gfA0KfCDmnKzlnLDlr7zlhaUgUk9N44CB5LiN5YaF572uIGtleXMgfCDnlKjmiLfnlKjns7vnu5/mlofku7bpgInmi6nlmajpgIkgQ0NJ77yb5a+85YWl5Zmo5Y+q5Zyo5pys5py66K+75Y+W5bm255Sf5oiQ57yT5a2Y77yb5LiN6IGU572R5LiK5LygIFJPTSB8DQp8IDNEUy9Td2l0Y2gg57Sg5p2Q5YGaIDNEIOWcuuaZryB8IOmmlueJiOWPquS9v+eUqCBVU1VNIOi1hOa6kO+8m1N3aXRjaCDntKDmnZDmmoLkuI3ogIPomZEgfA0KDQoqKummlueJiOi1t+eCuSoq77ya6buY6K6k4oCc576O5LmQ576O5LmQ5bKbIMK3IOWlveWlpeS5kOW4guKAneS4gOW4pu+8iOWlveWlpeS5kOW4guWcqOa4uOaIj+WGheWcsOeCuee8luWPt+S4uiBgMHgxMmDvvIzop4EgW+WcsOeCuee8luWPt++8iOesrOS4g+S4luS7o++8iV0oaHR0cHM6Ly93aWtpLjUycG9rZS5jb20vd2lraS8lRTUlOUMlQjAlRTclODIlQjklRTclQkMlOTYlRTUlOEYlQjclRUYlQkMlODglRTclQUMlQUMlRTQlQjglODMlRTQlQjglOTYlRTQlQkIlQTMlRUYlQkMlODkp77yJ44CCKirms6jmhI8qKu+8mui/meaYr+KAnOWcsOeCuee8luWPt+KAne+8jOS4jeiDveebtOaOpeW9k+S9nCBgYS8wLzgvNmAg55qE6LWE5rqQ5qe95L2N77ybUGhhc2UgQSDopoHnlKjlrp7pmYXlnLDlm77ooagv5riy5p+T57uT5p6c5a+56b2Q44CC6Iul5L2g5pu05Zac5qyi5LuO4oCc5Yip5Yip5bCP6ZWH4oCd5byA5aeL77yM5Y+v5ZyoIFBoYXNlIEEg5byA5aeL5pe25pS577yM5LiN5b2x5ZON5p625p6E44CCDQoNCi0tLQ0KDQojIyAyLiBVU1VNIENDSSDlrp7mtYvnu5PmnpwNCg0K6L+Z5Lu95paH5Lu255qE57uT5p6E5ZKM5YWz6ZSu57uf6K6h5bey57uP5a6e5rWL77yM5LiN5piv54Wn5pCs56S+5Yy65YiX6KGo77yaDQoNCnwg6aG555uuIHwg5a6e5rWLIHwNCnwtLS18LS0tfA0KfCBDQ0kg5aSn5bCPIHwgMyw2OTUsNTkxLDQyNCDlrZfoioLvvIjnuqYgMy40NCBHaULvvIkgfA0KfCBOQ1NEIHwg5aS05ZyoIGAweDEwMGDvvJvliIbljLrooajlnKggYDB4MTIwYO+8m+WIhuWMuiAwIOWBj+enuyBgMHg0MDAwYCB8DQp8IE5DQ0ggfCDln7rlnYAgYDB4NDAwMGDvvJttYWdpYyDlnKjln7rlnYAgKzB4MTAw77yb5Lqn5ZOB56CBIGBDVFItUC1BMkFBYO+8m2BOb0NyeXB0b2Ag5bey572u5L2NIHwNCnwgUm9tRlMgfCDnu53lr7nlgY/np7sgYDB4NjQxMDAwYO+8m+Wkp+WwjyAzLDY4Niw5MjQsMjg4IOWtl+iKgu+8m+aWh+S7tuaVsOaNruWfuuWdgCBgMHg2NEU0MjBgIHwNCnwg5paH5Lu25pWwIHwgNzQ3IOS4qu+8iFJvbUZTIOWGhe+8ie+8jOWQiOiuoSAzLDY1OCwwNjAsODI0IOWtl+iKgiB8DQp8IEdBUkMgfCA3NDcg5Liq5paH5Lu25Lit5pyJIDMzMyDkuKogYENSQUdg77yIR0FSQyB2Nu+8iSB8DQp8IOmhtuWxguebruW9lSB8IGBhL2AgMzMzIOaWh+S7tiAvIDI3OTAuOSBNaULvvJtgZGF0YS9gIDI3MSAvIDUxNS45IE1pQu+8m2BtL2AgOSAvIDE3Mi4xIE1pQu+8m+agueebruW9lSAxMzMgLyA5LjYgTWlCIHwNCg0KIyMjIDIuMSDlt7Lnoa7orqTnmoTotYTmupDnm67lvZUNCg0K5p2h55uu5pWw5Li64oCc5oC75qe95L2NIC8g6Z2e56m65qe95L2N4oCd77yaDQoNCnwgUm9tRlMg6Lev5b6EIHwg5a6e5rWL5p2h55uuIHwg5aSn5bCPIHwg55So6YCU77yI57uT5ZCI6a2U5pWwL+Wtl+espuS4su+8iSB8DQp8LS0tfC0tLTp8LS0tOnwtLS18DQp8IGBhLzAvOC82YCB8IDE1MDAgLyAxMTE4IHwgNzcsNTA1LDAxNiBCIHwgKirlnLDlm74qKiBCRyDmqKHlnovlrrnlmajvvIzlkKsgYGdmbW9kZWxg44CBYE1hcDAxX2dyb3VuZDAxR1JFRmAg562JIHwNCnwgYGEvMC84LzJgIHwgMzY5NiAvIDI3NTIgfCA0ODMsMDk2LDU4NCBCIHwg5Zyw5Zu+54mp5Lu2L+WcuuaZr+i1hOa6kOa3t+WQiO+8mmBCR2DjgIFgVFJg44CBYEFDYOOAgWBFRGAg562JIHwNCnwgYGEvMC84LzdgIHwgNjkxNyAvIDU0MzggfCAxNzgsNzYzLDA5NiBCIHwgWiDmi5vlvI8v5oiY5paX54m55pWIL+WFpeWcuui1hOa6kO+8jOmDqOWIhuWFpeWPo+mtlOaVsCBgU1BCRGAgfA0KfCBgYS8wLzkvNGAgfCAxMDU0OSAvIDc5MDYgfCAxLDMzNCw4NzEsMzE2IEIgfCAqKuWuneWPr+aipuaooeWeiyoq77yMUEMgdjUg5a655Zmo77yM5aaCIGBwbTAwMDFfMDBfQm9keUExLnRnYWAgfA0KfCBgYS8wLzkvOGAgfCAxMjIyIC8gOTE2IHwgNTUsMDkwLDQ4MCBCIHwg6Zi05b2xL+eJueaViOadkOi0qCB8DQp8IGBhLzEvNy80YCB8IDMxNiAvIDIzMyB8IDExNCw1MDAsNjAwIEIgfCDmiJjmlpcv6L+H5Zy655SoIE5QQyDkuI7pgZPlhbfmqKHlnovvvIhDTe+8iSB8DQp8IGBhLzIvMC8wYCB8IDYwNCAvIDQ0NCB8IDc0LDQ2MCw0MDggQiB8IOWkp+WcsOWbviBOUEMg5qih5Z6L77yIQ03vvIkgfA0KfCBgYS8wLzkvOWAgfCAzMyAvIDE1IHwgMTQ2LDI5NiwyODQgQiB8IOW4g+WxgC9VSSDotYTmupDvvIhgQUxZVGAg562J77yJIHwNCnwgYGEvMC84LzFgIHwgMTY4IC8gMTI2IHwgMTQsNjE5LDUxNiBCIHwg5oiY5paX6IOM5pmv77yI5aaCIGBidGxfR19rYXphYO+8iSB8DQp8IGBhLzAvMy8wYCB8IDEyNyAvIDk1IHwgMiw5NzIsNDk2IEIgfCAweDEwIOWtl+iKguiHquWumuS5ieWktO+8jOW+heivhuWIqyB8DQoNCmBhLzAvOC8zYCDlnKjov5nku70gVVNVTSDkuK3kuLogMCDlrZfoioLvvJvnvZHkuIogR2VuNyDotYTmupDooajph4wgYGEvMC84LzJg44CBYGEvMC84LzNgIOS8muWboOeJiOacrOS6kuaNou+8jOaJgOS7pSoq5LiN6KaB55So5Zu65a6a6Lev5b6E6KGo5YaZ5q27KirvvIzlv4Xpobvku6XmnKzmnLogYHVzdW0taW52ZW50b3J5Lmpzb25gIOeahOWunua1i+S4uuWHhuOAgg0KDQojIyMgMi4yIOW3suehruiupOeahOaWh+S7tuagvOW8jw0KDQotICoqR0FSQyDlpJblsYIqKu+8mmBDUkFHYO+8jOWktOmVvyBgaGVhZGVyX3NpemVgIOWcqCArMHgwNO+8m+aWh+S7tuaVsOaNruWBj+enu+WcqCArMHgxMO+8m09UQUYg5ZyoIGDlpLQraGVhZGVyX3NpemVg77yM5p2h55uu5pWw5ZyoIE9UQUYgKzjvvIh1MTbvvInvvJtCVEFGIOWcqCBPVEFGIOS5i+WQju+8m+avj+S4quadoeebrueahCBCVEFGIOS9jee9riA9IGBCVEFG6LW3ICsgcmVsICsgMHhDYO+8jOWFiOivuyB1MzIgYGJpdHNg77yM5YaN6K+76Iul5bmyIGAoc3RhcnQsIGVuZCwgbGVuZ3RoKWDjgIINCi0gKipMWjExKirvvJrpppblrZfoioIgYDB4MTFg77yM6ZqP5ZCOIDMg5a2X6IqC6Kej5Y6L6ZW/5bqm77yb5qCH5b+X5L2NICoqMT3ljovnvKnlnZfjgIEwPeWtl+mdoumHjyoq77yb5LiJ56eN6ZW/5bqmL+S9jeenu+e8lueggeimgeWIhuWIq+WunueOsOOAguWunua1i+WcsOWbvi9CRy9QQyDmnaHnm67lpJrmlbDnu48gTFoxMSDljovnvKnjgIINCi0gKipSb21GUyDlgY/np7sqKu+8mmBSb21GU1JlYWRlci5kYXRhX29mZnNldCA9IDB4RDQyMGDvvJvmlofku7blrp7pmYXkvY3nva4gPSBgMHg2NDEwMDAgKyAweEQ0MjAgKyDmnaHnm67nm7jlr7nlgY/np7tg44CC5pep5pyf5oyJIGAweDY0MTAwMCArIOadoeebriBvZmZzZXRgIOivu+WHuuadpeeahOKAnOS5seeggS/pnZ4gR0FSQ+KAnemDveaYr+a8j+WKoOS6hiBgZGF0YV9vZmZzZXRg44CCDQotICoq5Zyw5Zu+KirvvJpgYS8wLzgvNmAg5p2h55uu6Kej5Y6L5ZCO5pivIGBCR2Ag57G75a655Zmo77yM5YaF6YOo5piv5qih5Z6LL+e6ueeQhi/mnZDotKjlvJXnlKjvvJvkuI3mmK/pq5jluqblm77vvIzkuZ/msqHmnInigJwyRCDlnLDlnZfigJ3lj6/nm7TmjqXmir3jgILlnLDlm77ovazmjaLot6/nur/vvJpCRy9CQ0gg4oaSIGdsVEYvT0JKICsg6LS05Zu+77ybKipQaGFzZSBBIOWFiOmqjOivgeKAnOiDvei9rOWHuuS4gOW8oOWbvuKAne+8jOWGjeiwiOWFqOWcsOWMuioq44CCDQotICoq5qih5Z6LKirvvJpgUENgIOezu+WIl+WuueWZqO+8iOWmgiBgUENceDA1XHgwMGDjgIFgUENceDBiXHgwMGDvvInph4zlj6/luKbnurnnkIblkI3vvJvlrp3lj6/moqbmqKHlnovlkozlnLrmma/mqKHlnovpg73otbDov5nlpZfjgILnpL7ljLrotYTmlpnnp7AgVVNVTSDotLTlm77kuLogUEMgdjXvvJvlsJrmnKrnlKjnnJ/mnLrpgJDmnaHpqozor4HvvIxQaGFzZSBBIOmcgOimgeWBmuS6pOWPiemqjOivgeOAgg0KDQotLS0NCg0KIyMgMy4g5oC75L2T5p625p6EDQoNCmBgYA0K4pSM4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSAIEFuZHJvaWQg5omL5py6IOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUkA0K4pSCIEdvZG90IDQuOCAoR0RTY3JpcHQpICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKUgg0K4pSCICDilJzilIAgMi41RCDnm7jmnLogLyDovpPlhaUgLyDlr7vot68gLyDnorDmkp4gLyDop5LoibLooajnjrAgICAgICAgICAgICAgICAgICAgICAgICDilIINCuKUgiAg4pSc4pSAIOaImOaWl+a8lOWHuu+8iOa2iOi0uSBTaG93ZG93biDkuovku7bmtYHvvIzkuI3lnKjmiYvmnLrlhoXot5Hop4TliJnlvJXmk47vvIkgICAgICAgICAg4pSCDQrilIIgIOKUnOKUgCDkuJbnlYwv6KeS6Imy5riy5p+T77yaZ2xURiArIOi0tOWbviArIOWKqOeUuyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg4pSCDQrilIIgIOKUlOKUgCBKYXZhIOWOn+eUn+aPkuS7tu+8iEFBUu+8iSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKUgg0K4pSCICAgICAgICDilJzilIAgU0FGIOmAiSBDQ0kgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDilIINCuKUgiAgICAgICAg4pSc4pSAIE5DU0QvTkNDSC9Sb21GUyDop6PmnpDvvIjku4Xop6Plr4bplZzlg4/vvIzml6Aga2V5c++8iSAgICAgICAgICAgICAgICAg4pSCDQrilIIgICAgICAgIOKUnOKUgCBDUkFHIC8gTFoxMSAvIFBDIC8gQkcgLyBCQ0ggLyBBTFlUIC8gQkZMSU0g6K+75Y+WICAgICAgICAgICAg4pSCDQrilIIgICAgICAgIOKUlOKUgCDlr7zlhaXnvJPlrZjvvIjnlKjmiLfmnKzlnLDvvIkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICDilIINCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUrOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKUgiBXZWJTb2NrZXQgLyBUQ1DvvIjlsYDln5/nvZHvvJvlkI7nu60gVExT77yJDQrilIzilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilrzilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilJANCuKUgiDlsYDln5/nvZEgUEMg5pyN5Yqh56uv77yISmF2Ye+8iSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIOKUgg0K4pSCICDilJzilIAg6LSm5Y+3L+inkuiJsi/lrZjmoaPvvIhTUUxpdGUg5oiW5pys5Zyw5paH5Lu277yJICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg4pSCDQrilIIgIOKUnOKUgCDkuJbnlYznirbmgIHvvJrnjqnlrrbkvY3nva7jgIHlj6/op4HmgKfjgIHogYrlpKnjgIHlhaXlj6Mv5Zyw5Zu+5YiH5o2iICAgICAgICAgICAgICAgICAg4pSCDQrilIIgIOKUnOKUgCDmiJjmlpfkvJror53vvJpQdkUg57yW5o6S77yM5qCh6aqM546p5a625oyH5Luk77yM5bm/5pKt5LqL5Lu2ICAgICAgICAgICAgICAgICAgICAgICDilIINCuKUgiAg4pSU4pSAIFNob3dkb3duIOesrOS4g+S4luS7o+inhOWImSBzaWRlY2Fy77yI5pys5py6IE5vZGUg6L+b56iL77yM55SxIEphdmEg5pyN5Yqh56uv566h55CG77yJ4pSCDQrilIIgICAgICAgIOKUlOKUgCDlj6rlgZrop4TliJnliKTlrprvvJrkvKTlrrMv5ZG95LitL+eKtuaAgS/lpKnmsJQv6IO95YqbL1og5oub5byPICAgICAgICAgICAgICDilIINCuKUlOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUmA0KYGBgDQoNCuWFs+mUrumAieaLqe+8mg0KDQotICoq6KGo546w5LiO5pyN5Yqh56uv5YiG56a7KirvvJpHb2RvdCDkuI3otJ/otKPmnYPlqIHmiJjmlpfnu5PmnpzvvJvlroPlj6rlj5HpgIHmjIfku6TjgIHmkq3mlL7kuovku7bjgIINCi0gKipTaG93ZG93biDlj6rlnKjmnI3liqHnq68qKu+8mkFuZHJvaWQg56uv5LiN6ZuG5oiQIFNob3dkb3du77yM5Lmf5LiN5Zyo5a6i5oi356uv566X5Lyk5a6z77ybUFZQIOS7peWQjuS7jeeUqOWQjOS4gOacjeWKoeerr+OAgg0KLSAqKkphdmEg5Y6f55Sf5a+85YWl5bGCKirvvJrlkLjmlLYgQ0NJL0dBUkMg55qE5a2X6IqC5aSE55CG77ybR0RTY3JpcHQg5Y+q5ou/4oCc5bey6Kej5Y6L44CB5bey6L2s5o2i5oiW5bey57Si5byV4oCd55qE6LWE5rqQ44CC6L+Z5qC3IEFuZHJvaWQg5LiOIFBDIOW8gOWPkeeJiOiDveWFseeUqOWQjOS4gOS4quWvvOWFpeWZqOOAgg0KLSAqKui1hOa6kOi9rOaNouWwvemHj+emu+e6vy/pppbmrKHlr7zlhaUqKu+8muWcsOWbvuS4juaooeWei+WcqOWvvOWFpeaXtui9rOaNou+8m+i/kOihjOaXtuWPquivu+i9rOaNouWQjueahOe8k+WtmOOAgummlueJiOS4jei/veaxgue6r+i/kOihjOaXtuS7jiBDQ0kg5a6e5pe25riy5p+T5YWo6YOo6LWE5rqQ44CCDQoNCi0tLQ0KDQojIyA0LiDlr7zlhaXkuI7nvJPlrZjnrqHnur8NCg0KIyMjIDQuMSDovpPlhaXlsYINCg0KMS4gQW5kcm9pZCDnlKggU0FGIOmAieaLqSBDQ0nvvIhgYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtYO+8ie+8jOWPquaLv+aWh+S7tuaPj+i/sOespu+8jOS4jeimgeaxguaKiiAzLjQ0IEdpQiDlpI3liLbov5sgQXBwIOebruW9leOAgg0KMi4gSmF2YSDor7sgTkNTRCBgMHgxMDBg44CBTkNDSCBgMHg0MDAwYO+8m+agoemqjCBgTkNDSGDjgIHkuqflk4HnoIHjgIFOb0NyeXB0b+OAgg0KMy4g6IulIE5vQ3J5cHRvIOacque9ruS9je+8muebtOaOpeaPkOekuuKAnOivpSBDQ0kg5bey5Yqg5a+G77yM6K+35YWI6Ieq6KGM6Kej5a+G4oCd77ybKirkuI3lrp7njrDlr4bpkqXovpPlhaXvvIzkuI3lhoXnva4ga2V5c++8jOS4jeiBlOe9keWPliBrZXkqKuOAgg0KNC4g6Kej5p6QIFJvbUZTIOebruW9leagke+8iOmmlueJiOWPqumcgOivu+WPlu+8jOS4jeW/heino+WHuuWFqOmDqCAzLjY2IEdC77yJ44CC5bu656uLIDc0NyDmnaHot6/lvoTntKLlvJXlkowgR0FSQyDnm67lvZXooajvvJvovpPlh7rlj6/nvJPlrZjnmoTmuIXljZXjgIINCg0KIyMjIDQuMiDmoLzlvI/lsYLvvIhKYXZh77yJDQoNCnwg5bGCIHwg6aaW54mI5b+F6aG7IHwg6K+05piOIHwNCnwtLS18LS0tfC0tLXwNCnwgTkNTRC9OQ0NIIHwg5pivIHwg5qCh6aqM44CB5YiG5Yy644CBUm9tRlMg5YGP56e7IHwNCnwgUm9tRlMgfCDmmK8gfCDnm67lvZXmoJEgKyDmlofku7blrprkvY0gfA0KfCBDUkFHL0dBUkMgdjYgfCDmmK8gfCDor7vmnaHnm67ooajjgIHmjInpnIDop6PljosgfA0KfCBMWjExIHwg5pivIHwg5Y6L57yp5p2h55uu6Kej5a+GIHwNCnwgUEMg5a655ZmoIC8gQkZMSU0gfCDmmK8gfCDotLTlm77kuI7mqKHlnovlpJblo7MgfA0KfCBCRyAvIEJDSCAvIENNIHwgUGhhc2UgQSDpqozor4EgfCDlnLDlm77kuI7op5LoibLmqKHlnovvvJvlhYjovazkuIDlvKDlm74gfA0KfCBBTFlUIC8gU1BCRCAvIDB4MTAg5aS05paH5Lu2IHwg5ZCm77yI6aaW54mI6Lez6L+H77yJIHwgVUnjgIHnibnmlYjnrYnlkI7nu63lho3or7QgfA0KfCBHQU1FIFRFWFQgLyDlnLDngrnooaggfCDmmK/vvIjlsJHph4/vvIkgfCDlr7nor53jgIHlnLDlkI3jgIHlrp3lj6/moqblkI3vvJvpppbniYjlj6/lj6rlj5bmiYDpnIDmlofmnKwgfA0KDQoqKuWPjeS+iyoq77ya5LiN6KaB55So5pys5py6IGBweWN0cmAg5L2c5Li655Sf5Lqn5L6d6LWW77yb5a6D5Y+q55So5LqO56CU56m244CC55Sf5Lqn54mI5pivIEphdmHvvIzpgb/lhY3miorigJznoJTnqbbohJrmnKzog73ot5HigJ3or6/orqTkuLrigJxBbmRyb2lkIOiDvei3keKAneOAgg0KDQojIyMgNC4zIOe8k+WtmOW4g+WxgO+8iOW7uuiuru+8iQ0KDQpgYGANCmZpbGVzL2NhY2hlL3VzdW0vDQogIG1hbmlmZXN0Lmpzb24gICAgICAgICAgICAjIOS6p+WTgeeggeOAgeagh+mimCBJROOAgVJPTSDmjIfnurnjgIHlt7Llr7zlhaXniYjmnKwNCiAgbWFwcy88bWFwSWQ+Lw0KICAgIHNjZW5lLmdsdGZ8LmdsYg0KICAgIHRleHR1cmVzLyoucG5nfGt0eA0KICAgIGNvbGxpc2lvbi5iaW58Lmpzb24NCiAgICBtZXRhLmpzb24gICAgICAgICAgICAgICMg5YWl5Y+j44CBTlBDIOeCueOAgeS8oOmAgeeCueOAgUJHTeOAgemBh+aVjOihqA0KICBzcGVjaWVzLzxpZD4vDQogICAgbW9kZWwuZ2xiDQogICAgdGV4dHVyZXMvKg0KICBucGNzLzxpZD4vKg0KICB0ZXh0L3poLWhhbnMuanNvbg0KICBhdWRpby8qDQpgYGANCg0KLSDpppbniYjlj6rlr7zlhaXigJznvo7kuZDnvo7kuZDlspvnlKjliLDnmoTlnLDlm74gKyDnuqYgMzAg5Liq5a6d5Y+v5qKm5qih5Z6LICsg6K6t57uD5a62L05QQyDmqKHlnovigJ3vvIzkuI3lgZrlhajph48gMy40NCBHaUIg5aSN5Yi244CCDQotIOavj+S4qiBgbWFuaWZlc3QuanNvbmAg6K6w5b2V5Y6fIENDSSDnmoQgU0hBLTI1NiDmiJboh7PlsJEgc2l6ZS/moIfpopggSUQv5Lqn5ZOB56CB77yM6YG/5YWN57yT5a2Y5LiOIFJPTSDplJnphY3jgIINCi0g57yT5a2Y5Y+v5Yig6Zmk6YeN5bu677yb5Y6f5aeLIENDSSDmsLjov5zlj6ror7vjgIINCi0g5a+85YWl6L+b5bqm5oyJ4oCc5paH5Lu25pWwL+Wtl+iKguaVsOKAnee7mSBVSe+8m+iAl+aXtuaTjeS9nOaUviBKYXZhIOe6v+eoi++8jOS4jeimgeWNoSBHb2RvdCDkuLvnur/nqIvjgIINCg0KLS0tDQoNCiMjIDUuIDIuNUQg5LiW55WM5LiO4oCc5peg57yd4oCdDQoNCiMjIyA1LjEg6KeG6KeJDQoNCi0g5Zyw5Zu+5L2/55SoIFVTVU0g5Y6f5aeLIDNEIOaooeWei++8m+mVnOWktOWbuuWumuS/r+inhu+8jOS/neeVmee6tea3seWSjOmBruaMoeOAgg0KLSDop5LoibLnlKggYGEvMi8wLzBgIOWkp+WcsOWbviBOUEMg5qih5Z6L77yb546p5a626KeS6Imy5LyY5YWI55So5ri45oiP5YaF5qih5Z6L77yI6ZyA56Gu6K6k5YW35L2T5qe95L2N77yJ77yM5rKh5pyJ5bCx5YWI5YGa5Li05pe26IO25ZuK5L2T77yM6YG/5YWN5Y2h5Zyo4oCc562J5Li76KeS5qih5Z6L4oCd44CCDQotIOWbuuWumuinhuinkuS4i++8jOmBruaMoeeUqOKAnOebuOacuuWwhOe6vyArIOmAj+aYji/pmpDol4/mnIDov5HnmoTpga7mjKHnianigJ3op6PlhrPvvIzkuI3lgZroh6rnlLHml4vovazjgIINCi0g5LiN5Y+rIEhELTJE77yM5Lmf5LiN5YGa5YOP57Sg5YyW5ruk6ZWc77yb5bCx5piv4oCcM0Qg5L2O5qihICsg5Zu65a6a6ZWc5aS04oCd44CCDQoNCiMjIyA1LjIg5Zyw5b2i5LiO56Kw5pKeDQoNCi0g6auY5L2O5beu5p2l6IeqIEJHL0JDSCDnvZHmoLzmnKzouqvvvIzkuI3lho3lgZogR2VuNSDpgqPnp40gMkQg6auY5bqm5Zu+44CCDQotIOeisOaSnuWPr+S7peWFiOeUqOKAnOWPr+ihjOi1sOS4ieinkumdoiArIOmrmOW6pumHh+agt+KAneeUn+aIkOeugOWMlueisOaSnu+8m+eIrOWdoeOAgeWPsOmYtueUqOWdoeW6pumYiOWAvO+8jOS4jemcgOimgeWujOaVtOeJqeeQhuW8leaTjuOAgg0KLSDlr7vot6/nlKjnvZHmoLwv5a+86Iiq572R5qC877yMTlBDIOS4jueOqeWutuWFseeUqO+8m+mmlueJiOWPquWBmuKAnOeCueWIsOeCuei1sOKAne+8jOS4jeWBmuWkjeadgui3s+i3gy/mlIDniKzjgIINCi0g5Zyw5b2i6L6555WM5ZKM5bu6562R5YWl5Y+j5YWI55So5Lq65bel5qCH5rOo55qEIGB3YWxrYWJsZWAg5Yy65Z+f5L+u5q2j77yb6Ieq5Yqo5YyW5o+Q5Y+W5YGa5LiN5YiwIDEwMCUg5Y+v55So77yM5LiN6KaB5oyH5pyb4oCc5LiA6ZSu5a6M576O4oCd44CCDQoNCiMjIyA1LjMg5peg57yd55qE6IyD5Zu0DQoNCi0gKirljZXljLrml6DnvJ0qKu+8muWlveWlpeS5kOW4guWGhemDqOOAgTEg5Y+36YGT6Lev5YaF6YOo5LiN5YiH5Zu+77yb546p5a626Leo4oCc5Zyw5Zu+6L+e5o6l54K54oCd5pe255SoIDAuNeKAkzEg56eS55qE5reh5YWlL+mVnOWktOaOqOenu+mBruS9j+WKoOi9veOAgg0KLSAqKumihOWKoOi9vSoq77ya56uZ5Zyo6L+e5o6l54K56ZmE6L+R5pe277yM5ZCO5Y+w5Yqg6L296YK75Yy677yb6YK75Yy66LWE5rqQ5pyq5bCx57uq5YiZ5o6S6Zif562J5b6F77yM5LiN6buR5bGP44CCDQotICoq5Yy65Z+f5Zu+KirvvJrmr4/kuKrlnLDlm77mnIkgYG5laWdoYm9yc1tdYOOAgWBlbnRyYW5jZXNbXWDvvJvnlLEgYG1ldGEuanNvbmAg5o+P6L+w77yM5LiN5LuO56Gs57yW56CB6YeM5YaZ5Zyw5Zu+IElE44CCDQotICoq5ZCO57ut5omp5bGVKirvvJrlvZPlm5vlspvpg73og73ot5HpgJrvvIzlho3lgZrigJzlkIzlspvov57nu63lpKfkuJbnlYzigJ3vvJvot6jlspvnlKjoiLkv6aOe6KGM77yM5bGe5LqO5q2j5bi45Yqg6L2944CCDQoNCiMjIyA1LjQgUGhhc2UgQSDnmoTlnLDlm77nm67moIcNCg0KLSDnm67moIflhYjlrprkuLrlpb3lpaXkuZDluILkuIDluKbvvIjlnLDngrnnvJblj7cgYDB4MTJg77yJ77yM5L2G5a6e6ZmFIGBhLzAvOC82YCDmp73kvY3pnIDopoHlr7npvZDvvJsqKlBoYXNlIEEg55qE6aqM5pS25LiN5piv4oCc5bey6L+Y5Y6f5aW95aWl5LmQ5biC4oCd77yM6ICM5piv4oCc5Lu75oSP5LiA5byg6Zi/572X5ouJ5Zyw5Zu+6IO956iz5a6a6L2s5Ye644CB5Yqg6L2944CB6KGM6LWw44CB55yL6ZWc5aS04oCdKirjgIINCi0g5a+56b2Q5pa55rOV77ya55So5ri45oiP5YaF5Zyw54K56KGo5oiW6Ieq5bimIG1hcCBpbmZvIOihqOS6pOWPieajgOafpe+8jOWGjeeUqOa4suafk+WHuueahOWcsOagh++8iOaLm+eJjOOAgeW7uuetkeOAgemBk+i3r++8ieS6uuW3peehruiupO+8m+S4jeimgeebtOaOpeaKiuWcsOeCuee8luWPt+W9k+i1hOa6kOe0ouW8leOAgg0KDQotLS0NCg0KIyMgNi4g5oiY5paX77yaUHZFIOWFiOihjOeahOeos+Wmpei+ueeVjA0KDQojIyMgNi4xIOS4uuS7gOS5iOeUqCBTaG93ZG93bg0KDQotIOesrOS4g+S4luS7o+eahOWxnuaAp+OAgeeKtuaAgeOAgeWkqeawlOOAgVog5oub5byP44CB6IO95Yqb562J57qn44CB5ZG95LitL+mXqumBv+OAgeW8guW4uOOAgemBk+WFt+etieinhOWImee7hOWQiOW+iOWkmu+8jOiHquW3seWGmeS8mumVv+acn+KAnOW3ruS4gOeCueKAneOAgg0KLSBTaG93ZG93biDnmoQgR2VuIDcg6KeE5YiZ5bey57uP6L+H5aSn6YeP5a+55oiY6aqM6K+B77yb5oqK5a6D5b2TKirmnI3liqHnq6/op4TliJnlvJXmk44qKuavlOiHqueglOabtOeos+OAgg0KLSBQdkUg5LiOIFB2UCDlhbHnlKjlkIzkuIDlpZfop4TliJnvvIzlkI7nu63lvIAgUHZQIOS4jemcgOimgemHjeWGmeaImOaWl+OAgg0KDQojIyMgNi4yIOmmlueJiCBQdkUg6Zet546v77yI5Y+q5YGa5LiA5p2h77yJDQoNCmBgYA0K6YeO5aSW5Zyw5Zu+IOKGkiDop6blj5HkuIDlj6rph47nlJ/lrp3lj6/moqbvvIjlm7rlrprooajvvIkNCuKGkiDmnI3liqHnq6/liJvlu7ogU2hvd2Rvd24g5Y2V5omT5Lya6K+d77yIMXYx77yJDQrihpIg5a6i5oi356uv5pi+56S65oiY5paX5Zy65pmv44CB6KGA5p2h44CB5oqA6IO95oyJ6ZKuDQrihpIg546p5a626YCJ5oqA6IO9L+eyvueBteeQgy/pgIPot5Eg4oaSIOacjeWKoeerr+agoemqjOW5tuaOqOi/mw0K4oaSIOS6i+S7tua1gei/lOWbniDihpIg5a6i5oi356uv5pKt5pS+DQrihpIg5Ye76LSlL+aNleiOty/pgIPot5Eg4oaSIOWbnuWIsOWcsOWbvu+8jOWGmeWtmOahow0KYGBgDQoNCi0g6aaW54mI5Y+q5YGa4oCcMXYxIOmHjueUn+OAgeaXoOiuree7g+WutuOAgeaXoOWkqeawlOOAgeaXoCBaIOaLm+W8j+OAgeaXoCBNZWdh4oCd77yb6KeE5YiZ5byV5pOO5LuN5Y+v5pSv5oyB77yM5L2GIFVJIOWFiOS4jeaatOmcsuOAgg0KLSDpgZPlhbflhYjlj6rlgZrnsr7ngbXnkIPvvJvnu4/pqowv5Y2H57qnL+WtpuS5oOaKgOiDveaUvuesrOS6jOmYtuauteOAgg0KLSDorq3nu4PlrrYgQUkg55So5pyN5Yqh56uv566A5Y2V562W55Wl77yI5pyA6auY5Lyk5a6z44CB5LyY5YWI5YWL5Yi244CB6KGA6YeP5L2O5pe25o2iL+WbnuWkje+8ie+8jOS4jeS8quijheaIkOWkjeadgiBBSeOAgg0KLSDmiJjmlpfkuovku7bnlKjnu5PmnoTljJbkuovku7bvvIjogIzkuI3mmK/op6PmnpDoh6rnhLbor63oqIDml6Xlv5fvvInvvJtTaG93ZG93biDnmoQgYHwuLi58YCDljY/orq7lj6/ku6XovazmiJDkuovku7bmnprkuL7jgIINCg0KIyMjIDYuMyDmlbDmja7kuIDoh7TmgKcNCg0KLSDlrp3lj6/moqblkI3jgIHmi5vlvI/lkI3jgIHnibnmgKfjgIHpgZPlhbfmlofmnKzku44gUk9NIOaWh+acrOihqOWvvOWFpe+8m+S4jiBTaG93ZG93biDnmoToi7HmlocgSUQg5bu656uL5pig5bCE44CCDQotIOmmlueJiOeUqOa4uOaIj+WGheKAnOmYv+e9l+aLieWbvumJtOWJjSB+MzAg5Y+qICsg5b6h5LiJ5a62ICsg5bi46KeB6bifL+iZqy/pvKDigJ3kvZzkuLrpqozor4Hpm4bvvJvkuI3opoHkuIDkuIrmnaXlgZogODAwKyDlj6rjgIINCi0g6IulIFNob3dkb3duIEdlbjcg5pWw5o2u5LiOIFVTVU0g5pyJ54mI5pys5beu5byC77yM5LulIFVTVU0g5ri45oiP5YaF5pWw5o2u5Li65YeG5L+u5q2j77yb6K6w5b2V5beu5byC77yM5LiN6Z2Z6buY5ZCe5o6J44CCDQoNCi0tLQ0KDQojIyA3LiDogZTmnLrkuI4gQW5kcm9pZA0KDQojIyMgNy4xIOWxgOWfn+e9kemmlueJiA0KDQotIFBDIOWQr+WKqCBKYXZhIOacjeWKoeerr++8jOaOp+WItuWPsOaYvuekuiBgaG9zdDpwb3J0YO+8m0FuZHJvaWQg5Zyo5ZCM5LiAIFdpLUZpIOS4i+Whq+WcsOWdgOOAgg0KLSDljY/orq7vvJpXZWJTb2NrZXTvvIjlsYDln5/nvZHlj6/lhYjnlKggYHdzOi8vYO+8ie+8m+a2iOaBr+eUqOS6jOi/m+WItuaIliBKU09OIOW4p++8m+mmlueJiCBKU09OIOS+v+S6juiwg+ivleOAgg0KLSDmnI3liqHnq6/mnYPlqIHvvJrkvY3nva7jgIHlnLDlm77liIfmjaLjgIHmiJjmlpfnu5PmnpzjgIHlrZjmoaPpg73nlLHmnI3liqHnq6/moKHpqozvvJvlrqLmiLfnq6/lj6rlgZrpooTmtYvlkozooajnjrDjgIINCi0g6aaW54mI5b+F6aG75YGa55qE5pyA5bCP6ZuG5ZCI77yaDQogIC0g55m75b2V77yI5pys5Zyw6LSm5Y+3ICsgdG9rZW7vvInvvJsNCiAgLSDov5vlhaXlkIzkuIDlvKDlnLDlm77vvJsNCiAgLSDnnIvliLDlhbbku5bnjqnlrrbnmoTkvY3nva4v5pyd5ZCRL+WQjeWtl++8mw0KICAtIOiBiuWkqe+8mw0KICAtIOWcsOWbvuWIh+aNouW5v+aSre+8mw0KICAtIOi/m+WFpS/pgIDlh7ogUHZFIOaImOaWl+OAgg0KLSDlj43kvZzlvIrpppbniYjlj6rlgZrigJzmnI3liqHnq6/kuI3kv6Hku7vlrqLmiLfnq6/kvKTlrrMv5L2N572u6Lez6LeD4oCd77yb5bGA5Z+f572R56eB5Lq6546p77yM5LiN5oqV5YWl5aSn6KeE5qih5Y+N5aSW5oyC44CCDQoNCiMjIyA3LjIgQW5kcm9pZCDlt6XnqIsNCg0KLSBHb2RvdCA0LjggKyBBbmRyb2lkIOaehOW7uu+8m0dEU2NyaXB0IOS4muWKoe+8m0phdmEgQUFSIOS7jiBHb2RvdCBBbmRyb2lkIOaPkuS7tuaOpeWFpeOAgg0KLSDlhYjlgZrigJxQQyBHb2RvdCDljp/lnovigJ3vvIzlho3kuIogQW5kcm9pZO+8m+S4jeimgeWcqOWwmuacqui3kemAmiBQQyDnm7jmnLov5Zyw5Zu+L+aImOaWl+aXtuWwseW8gOWni+iwgyBBbmRyb2lkIOaehOW7uuOAgg0KLSDpnIDopoEgR29kb3QgQW5kcm9pZCDlr7zlh7rmqKHmnb/vvJvlvZPliY3njq/looPmnIkgSkRLIDI1IOWSjCBBbmRyb2lkIFNES++8jOS9hiBBbmRyb2lkIEdyYWRsZSBQbHVnaW4g5a+5IEpESyDniYjmnKzmlY/mhJ/vvIzlu7rorq7nu5kgQW5kcm9pZCDmnoTlu7rlh4blpIcgSkRLIDE3LzIx77yM6YG/5YWN5ou/IEpESyAyNSDnoazkuIrjgIINCi0gQW5kcm9pZCDnq6/kuI3miZPljIUgQ0NJL2tleXPvvJvnvJPlrZjmlL4gYHVzZXI6Ly91c3VtL2DvvJvms6jmhI8gQW5kcm9pZCDlhoXpg6jlrZjlgqjlrrnph4/vvIzmj5DkvpvigJzmuIXnkIbnvJPlrZjigJ3lkozigJzlj6rkv53nlZnlvZPliY3lspvigJ3jgIINCi0g5paH5Lu26YCJ5oup55SoIFNBRu+8m+Wkp+aWh+S7tuivu+WPlueUqCBKYXZhIOeahCBgUGFyY2VsRmlsZURlc2NyaXB0b3JgL2BGaWxlQ2hhbm5lbGDvvIzkuI3opoHkuIDmrKHmgKfor7vov5vlhoXlrZjjgIINCi0g6aaW54mI55uu5qCH6K6+5aSH77ya5Lit56uvIEFuZHJvaWQg5bmz5p2/L+aJi+acuu+8jDcyMHDigJMxMDgwcO+8jDMwIEZQU++8m+S4jeimgeWcqOaJi+acuuS4iui3keWFqOWbvuaJgOacieaooeWei+OAgg0KDQotLS0NCg0KIyMgOC4g5Lqk5LuY6Zi25q615LiO6aqM5pS2DQoNCiMjIyBQaGFzZSAw77yI5b2T5YmN77yMMeKAkzIg5aSp77yJ77ya5Zyw5Z+6DQoNCioq5Lqk5LuYKioNCi0g5pys5pa55qGI77ybDQotIGB0b29scy91c3VtX3Byb2JlLnB5YO+8iOeglOeptuaOoumSiO+8ie+8mw0KLSBgdXN1bS1pbnZlbnRvcnkuanNvbmDvvIg3NDcg5paH5Lu244CBMzMzIEdBUkMg55qE5a6e5rWL5riF5Y2V77yJ77ybDQotIENDSSDnu5PmnoQv5p2h55uu6KGoL+ino+WOi+aIkOWKn+eahOivgeaNruOAgg0KDQoqKumqjOaUtioqDQotIOS7u+aEj+S4gOWPsOayoeijhSBrZXlzIOeahOeUteiEke+8jOeUqOaOoumSiOivu+WPlui/meS7vSBDQ0kg55qEIFJvbUZTIOW5tueUn+aIkOWQjOagt+eahOmhtuWxgue7n+iuoe+8mw0KLSBgYS8wLzgvNmDjgIFgYS8wLzgvMmDjgIFgYS8wLzkvNGDjgIFgYS8wLzkvOGAg55qE5p2h55uu5pWw5LiO5pys5pa55qGI5LiA6Ie044CCDQoNCiMjIyBQaGFzZSAx77yI57qmIDHigJMyIOWRqO+8ie+8mlBDIOWNleWcsOWbviAyLjVEIOWOn+Weiw0KDQoqKuS6pOS7mCoqDQotIOi9rOaNoiAxIOW8oOmYv+e9l+aLieWcsOWbvuS4uiBnbFRGICsg6LS05Zu+ICsg566A5YyW56Kw5pKe77ybDQotIEdvZG90IFBDIOeql+WPo++8muWbuuWumiA0NcKwIOmVnOWktOOAgeWPr+e8qeaUvuOAgeeOqeWutuiDtuWbiuS9k+ihjOi1sOOAgemrmOS9juW3ruWSjOWPsOmYtuWPr+i1sO+8mw0KLSAxIOS4qiBOUEPjgIExIOS4quinpuWPkeeCueOAgTEg5p2h6Ieq5Yqo5a+56K+d77ybDQotIOWcsOWbvui/nuaOpeeCuS/nm7jpgrvlnLDlm77pooTliqDovb3moYbmnrbvvIjlj6/lhYjnlKjkuKTlvKDlm77pqozor4HvvInjgIINCg0KKirpqozmlLYqKg0KLSDkuI3pu5HlsY/liIfmjaLkuKTlvKDlm77vvJsNCi0g6ZWc5aS05aeL57uI6IO955yL5riF6KeS6Imy5ZKM5YmN5pa56Lev5b6E77ybDQotIOebuOacuuS4jeS8muepv+i/m+W7uuetkeWGhemDqO+8mw0KLSAxIOWIhumSn+WGheWPr+WujOaIkOKAnOi/m+WFpeKGkui1sOS4gOWciOKGkuWIh+WbvuKGkuWGjei1sOS4gOWciOKAneOAgg0KDQoqKumHjeeCuemjjumZqSoq77yaQkcvQkNIIOi9rOaNouOAguiLpeebtOaOpeino+aekOmavuW6pumrmO+8jOWFgeiuuOWFiOeUqOaooeWei+afpeeci+WZqC/ovazmjaLlt6Xlhbflr7zlh7ogZ2xURu+8m+S9huW/hemhu+aKiuKAnOWTquS4quW3peWFt+OAgeS7gOS5iOeJiOacrOOAgeWTquW8oOWbvuKAneWGmei/m+iusOW9le+8jOS4jeiDveWPqueVmeaIkOWTgeS4jeeVmeadpea6kOOAgg0KDQojIyMgUGhhc2UgMu+8iOe6piAy4oCTNCDlkajvvInvvJpBbmRyb2lkICsg5bGA5Z+f572RDQoNCioq5Lqk5LuYKioNCi0gSmF2YSDlr7zlhaXmj5Lku7bvvJpTQUYg6YCJIENDSeOAgeino+aekOOAgeeUn+aIkOacgOWwj+e8k+WtmO+8mw0KLSBBbmRyb2lkIEFQS++8muWQr+WKqOOAgeWvvOWFpeeVjOmdouOAgeWQjOWcsOWbvuWkmuS6uuWPr+ingeOAgeiBiuWkqeOAgeS9jee9ruWQjOatpe+8mw0KLSBQQyDlsYDln5/nvZHmnI3liqHnq68gKyDotKblj7cv5a2Y5qGj44CCDQoNCioq6aqM5pS2KioNCi0g5Lik5Y+wIEFuZHJvaWTvvIjmiJbkuIDlj7AgQW5kcm9pZCArIOS4gOWPsCBQQyDlrqLmiLfnq6/vvInnmbvlvZXlkIzkuIDlnLDlm77vvIzkupLnm7jlj6/op4Hlubbog73nnIvliLDnp7vliqjvvJsNCi0g5YWz6Zet5pyN5Yqh56uv5ZCO5a6i5oi356uv57uZ5Ye65piO56Gu6ZSZ6K+v77yM5LiN5bSp5rqD77ybDQotIOmHjeaWsOeZu+W9leWQjuS9jee9ri/lrZjmoaPmgaLlpI3vvJsNCi0gQXBwIOS4jeWMheWQq+S7u+S9lSBrZXlz77yM5LiN6K+75Y+W5Lu75L2V6Z2e55So5oi36YCJ5oup55qE5paH5Lu244CCDQoNCiMjIyBQaGFzZSAz77yI57qmIDTigJM4IOWRqO+8ie+8mlB2RSDmiJjmlpfpl63njq8NCg0KKirkuqTku5gqKg0KLSBTaG93ZG93biBHZW43IHNpZGVjYXLvvJsNCi0gMXYxIOmHjueUn+aImOaWl++8mumAieaKgOiDveOAgeWbnuWQiOaOqOi/m+OAgeS8pOWusy/nirbmgIHjgIHmjZXojrfjgIHpgIPot5HjgIHnu5PnrpfvvJsNCi0g5oiY5paX57uT5p2f5ZCO54q25oCB5Zue5YaZ77yb562J57qnL+e7j+mqjOWFiOWBmuacgOWwj+eJiOOAgg0KDQoqKumqjOaUtioqDQotIOeUqOS4gOe7hOWbuuWumuWcuuaZr+WvueavlOKAnOa4uOaIj+WGhee7k+aenOKAneWSjOKAnOacjeWKoeerr+e7k+aenOKAne+8iOWxnuaAp+WFi+WItuOAgem6u+eXueOAgeedoeecoOOAgeWkqeawlOiHs+WwkeWQhCAzIOS+i++8ie+8mw0KLSDmlq3nur/ph43ov57og73mgaLlpI3liLDmiJjmlpflvZPliY3lm57lkIjvvJsNCi0g5a6i5oi356uv5LiN5Y+R6YCB4oCc5oiR6YCg5oiQ5LqG5aSa5bCR5Lyk5a6z4oCd77yM5Y+q5Y+R6YCB5oqA6IO96YCJ5oup44CCDQoNCiMjIyBQaGFzZSA077yI5LmL5ZCO77yJDQoNCi0g56ys5LqML+esrOS4ieWym+OAgeabtOWkmuWuneWPr+aipuOAgeiuree7g+WutuOAgVog5oub5byP44CBUHZQ44CB5YWs572R44CB5Y+N5aSW5oyC44CB6LSm5Y+35L2T57O744CCDQotIFN3aXRjaCDntKDmnZDnmoTlj6/ooYzmgKfor4TkvLDljZXni6zlvIDpopjvvJvkuI3lkowgVVNVTSDpppbniYjmt7flnKjkuIDotbfjgIINCg0KLS0tDQoNCiMjIDkuIOS4u+imgemjjumZqeS4juWkh+mAiQ0KDQp8IOmjjumZqSB8IOamgueOhyB8IOW9seWTjSB8IOWkh+mAiS/nvJPop6MgfA0KfC0tLXwtLS18LS0tfC0tLXwNCnwgQkcvQkNIIOWcsOWbvui9rOaNouavlOmihOacn+maviB8IOS4remrmCB8IOmmlueJiCAyLjVEIOWcuuaZr+WNoeS9jyB8IOeUqOeOsOaciSBCQ0gg5p+l55yLL+WvvOWHuuW3peWFt++8m+WFiOWBmiAxIOW8oOWbvu+8m+S4jeimgeWFiOWGmeWFqOWcsOWMuueuoee6vyB8DQp8IDNEUyDlnLDlm77ku47igJzljLrln5/liqDovb3igJ3lj5jigJzml6DnvJ3igJ3lkI7mjqXnvJ3popHlj5EgfCDpq5ggfCDkvZPpqozigJzljaHliqDovb3igJ0gfCDpppbniYjlj6rlgZrljZXljLrml6DnvJ3vvJvljLrln5/ov57mjqXnlKjpooTliqDovb0r55+t6L2s5Zy6IHwNCnwgQW5kcm9pZCDnq6/mgKfog70v5YaF5a2Y5LiN6LazIHwg5LitIHwg5peg5rOVIDMwIEZQUyB8IOWPquWvvOWFpeWNleWym++8m+i0tOWbvumZjemHh+agt++8m+aooeWeiyBMT0TvvJvlhYggUEMg5ZCO5omL5py6IHwNCnwg5a6d5Y+v5qKm5qih5Z6LL+i0tOWbvui9rOaNouWksei0pSB8IOS4rSB8IOaImOaWl+WPr+ingeaAp+WPl+W9seWTjSB8IOmmlueJiOWPr+S7peWFiOeUqCAyRCDnq4vnu5gv5Zu+5qCH77ybM0Qg5qih5Z6L5L2c5Li65aKe5by677yM5LiN6Zi75aGe5oiY5paXIHwNCnwgU2hvd2Rvd24gR2VuNyDmlbDmja7kuI4gVVNVTSDkuI3kuIDoh7QgfCDkuK0gfCDmiJjmlpfnu5PmnpzlgY/lt64gfCDku6XmuLjmiI/mlbDmja7kuLrlh4blu7rlt67lvILooajvvJvpppbniYjlj6rpgInpqozor4Hpm4YgfA0KfCAzRFMg5Yqg5a+GIENDSSDml6Dms5Xlr7zlhaUgfCDkuK0gfCDnlKjmiLfor6/pgInmlofku7YgfCDmmI7noa7mj5DnpLrigJzlhYjoh6rooYzop6Plr4bigJ3vvJvkuI3lhoXnva4ga2V5cyB8DQp8IOazleW+iy/liIblj5Hpo47pmakgfCDkuK0gfCDpobnnm67ooqvkuIvmnrYgfCDku4XkuKrkurov5bGA5Z+f572R5pyL5Y+L5L2/55So77yb5LiN5YWs5byA5YiG5Y+RIFJPTS/ntKDmnZDvvJvkuI3kuIrmnrYgfA0KfCBKREsvQW5kcm9pZCDmnoTlu7rpk77pl67popggfCDkuK0gfCBBUEsg5p6E5bu65aSx6LSlIHwg55SoIEdvZG90IOaOqOiNkCBKREvvvJvmnoTlu7rnjq/looPkuI7ov5DooYznjq/looPliIbnprsgfA0KDQotLS0NCg0KIyMgMTAuIOmcgOimgeS9oOehruiupOeahCAzIOS7tuS6iw0KDQoxLiAqKummlueJiOi1t+eCuSoq55So4oCc5aW95aWl5LmQ5biC4oCd6L+Y5piv4oCc5Yip5Yip5bCP6ZWH4oCd77yf5oiR6buY6K6k5aW95aWl5LmQ5biC77yb5a6D5a+55bqU5Zyw54K557yW5Y+3IGAweDEyYO+8jOS9huWunumZhei1hOa6kOanveS9jeWcqCBQaGFzZSBBIOmqjOivgeOAgg0KMi4gKirpppbniYjmmK/lkKblhYHorrjlhYjnlKjkuLTml7bkuLvop5LmqKHlnosv6IO25ZuK5L2TKirvvJ/miJHlu7rorq7lhYHorrjvvIzlhYjorqnkuJbnlYzlkozogZTmnLrot5HpgJrvvIzlho3mm7/mjaLmiJDmuLjmiI/lhoXkuLvop5LmqKHlnovjgIINCjMuICoqUEMg5pyN5Yqh56uv5piv5ZCm5bCx5pS+5Zyo6L+Z5Y+wIFdpbmRvd3Mg5py65Zmo5LiK5byA5Y+RKirvvJ/miJHlu7rorq7mmK/vvJrlsYDln5/nvZEgUEMg5byA5pyN77yMQW5kcm9pZCDlj6rlgZrlrqLmiLfnq6/vvJvlhaznvZHmlL7liLAgUGhhc2UgNOOAgg0KDQotLS0NCg0KIyMgMTEuIOS4i+S4gOatpe+8iOacrOaWueahiOehruiupOWQjuWNs+WPr+W8gOWni++8iQ0KDQoxLiDlu7ogYGltcG9ydC9gIEphdmEg5qih5Z2X6aqo5p6277yaTkNTRC9OQ0NIL1JvbUZTL0NSQUcvTFoxMSDor7vlj5blmajvvJvlhYjnlKggYGEvMC84LzZgIOWSjCBgYS8wLzkvNGAg5YGa5Y2V5rWL44CCDQoyLiDnlKggUGhhc2UgQSDnm67moIflnLDlm77lgZogQkcg4oaSIGdsVEYg55qE56ys5LiA5qyh6L2s5o2i77yb5ZCM5pe26K6w5b2V5a6e6ZmF5YWl5Y+j44CB6LS05Zu+5pWw44CB5LiJ6KeS6Z2i5pWw44CCDQozLiDmkK0gR29kb3QgMi41RCDnm7jmnLrljp/lnovvvJvmiorigJzlnLDlm74gKyDnorDmkp4gKyDooYzotbDigJ3ot5HpgJrjgIINCjQuIOaOpeWFpSBKYXZhIOacjeWKoeerr+acgOWwj+aIv+mXtO+8mueZu+W9leOAgeWQjOWbvuWQjOatpeOAgeiBiuWkqeOAgg0KNS4g5YaN5byA5aeLIFNob3dkb3duIHNpZGVjYXLvvJvkuI3opoHlnKjnrKzkuIDmraXlsLHmjqXmiJjmlpfjgIINCg0KPiDlj4LogIPlj5bor4HvvJpbVVNVTSDlnLDngrnntKLlvJUgMHgxMl0oaHR0cHM6Ly93aWtpLjUycG9rZS5jb20vd2lraS8lRTUlOUMlQjAlRTclODIlQjklRTclQkMlOTYlRTUlOEYlQjclRUYlQkMlODglRTclQUMlQUMlRTQlQjglODMlRTQlQjglOTYlRTQlQkIlQTMlRUYlQkMlODkp44CBW0dBUkMg6Kej5p6Q5Y+C6ICD77yIcm9ta2l077yJXShodHRwczovL2RvY3MucnMvcm9ta2l0LzAuMS4xL3NyYy9yb21raXQvZm9ybWF0cy9nYXJjLnJzLmh0bWwp44CBW0xaMTEg6Kej56CB5Y+C6ICDXShodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vbXRoZWFsbC9kZWNvbXByZXNzL21hc3Rlci9zb3VyY2UvbHoxMS5jKeOAguacrOacuuWunua1i+aVsOaNruingSBgdXN1bS1pbnZlbnRvcnkuanNvbmDvvJvmjqLpkojop4EgYHRvb2xzL3VzdW1fcHJvYmUucHlg44CCICANCj4g5pen54mI77yaW+WuieWNky1HZW41LeWQiOS8l+WunuaWveaWueahiC5tZF0o5a6J5Y2TLUdlbjUt5ZCI5LyX5a6e5pa95pa55qGILm1kKeOAgVvlrp3lj6/moqbnvZHmuLgt5oqA5pyv5pa55qGILm1kXSjlrp3lj6/moqbnvZHmuLgt5oqA5pyv5pa55qGILm1kKeOAgg0K
+# 安卓 / USUM·阿罗拉 2.5D 宝可梦网游实施方案（方案 A）
+
+> 版本：2026-12-25  
+> 状态：按你选定的“方案 A”改写。本文**取代**此前的 [安卓-Gen5-合众实施方案.md](安卓-Gen5-合众实施方案.md)；合众/Gen5 内容不再作为首版主线，但 NDS 管线仍可保留为后续“合众资料片”的入口。  
+> 首版基线：`D:\Pokemon.onl\精灵宝可梦：究极之日.cci`（3,695,591,424 字节，产品码 `CTR-P-A2AA`，Title ID `00040000001B5000`）。  
+> 已确认约束：Android App；客户端 GDScript；技术栈 Java；本地导入 ROM 并生成缓存；App 不内置 keys；局域网首版接受 PC 开服；首版战斗先做 PvE。  
+> 性质：个人、非公开分发的同人项目；不随包分发 ROM、官方素材或 keys。
+
+---
+
+## 0. 先校正五件事
+
+1. **USUM 是阿罗拉，不是合众。** `宝可梦 究极之日/究极之月` 是第七世代、阿罗拉地区；合众是第五世代 NDS 的 `黑/白/黑2/白2`。所以首版地区从“合众”改为“阿罗拉”，原方案里的“鹿子镇”也要换成阿罗拉起点。
+2. **首版不会再要求你先有合众 ROM。** 方案 A 的导入器只解析 `究极之日.cci`；NDS 导入器不进入首版范围。
+3. **阿罗拉的“2.5D 无缝地图 + 高低地形”有现成基础，但不是 2D 瓦片。** 地图是 3D 的 BG/BCH 模型，含真实坡度、台阶、桥、建筑。固定 45° 俯视镜头 + 可缩放，就是本项目的 2.5D 视角；这比用 Gen5 高度场重建更省工。
+4. **“无缝”要限定范围。** 3DS 原版仍以区域/地图为单位加载。首版做“单区域内部无缝 + 相邻区域预加载/短转场”，不承诺整个阿罗拉一键无读盘。完整四岛是后续目标。
+5. **这份 CCI 是已解密的。** 实测 NCCH 的 NoCrypto 标志已置位，本机不需要 keys 就能读出 `RomFS`。所以“App 不内置 keys”与“首版能直接导入这个文件”不冲突；以后导入其它加密 CCI 时，App 会提示“需要先自行解密”，不会要求内置 keys。
+
+另外，**这个 CCI 不能代表“3DS/Switch 官方素材都能直接用”**：USUM 的模型/地图是本作专用的 3DS 资源；Switch 的 `Let's Go`/`剑/盾`/`朱/紫` 是另一套格式和另一套地区，不能直接补阿罗拉。首版先把 USUM 吃透。
+
+---
+
+## 1. 首版到底做成什么
+
+| 你最初的目标 | 方案 A 的首版口径 |
+|---|---|
+| 2.5D 视角 | 3D 地图 + 固定俯视角（默认 yaw 45°、pitch 40°、FOV 30°；可缩放，不自由旋转） |
+| 类似 pokemonl 的无缝地图与高低地形 | 阿罗拉单岛屿内连续行走；高低差来自 3D 地形碰撞；相邻地图预加载；不承诺全地区一次载入 |
+| 类似 PokeMMO 的战斗系统 | 回合制、属性克制、能力变化、状态、天气、Z 招式等按第七世代规则；首版只做 PvE |
+| 用 ROM 减少地形/建筑工作量 | 地图 `a/0/8/6`、NPC `a/2/0/0`、宝可梦 `a/0/9/4` 等由本机 ROM 导入并转换；不自制阿罗拉全图 |
+| 自己玩的宝可梦网游 | PC 开服 + Android 客户端局域网；之后再做公网和 PvP |
+| Android App / GDScript / Java | Godot 4.8 Android + GDScript 客户端；Java 原生导入插件 + Java 服务端 |
+| 本地导入 ROM、不内置 keys | 用户用系统文件选择器选 CCI；导入器只在本机读取并生成缓存；不联网上传 ROM |
+| 3DS/Switch 素材做 3D 场景 | 首版只使用 USUM 资源；Switch 素材暂不考虑 |
+
+**首版起点**：默认“美乐美乐岛 · 好奥乐市”一带（好奥乐市在游戏内地点编号为 `0x12`，见 [地点编号（第七世代）](https://wiki.52poke.com/wiki/%E5%9C%B0%E7%82%B9%E7%BC%96%E5%8F%B7%EF%BC%88%E7%AC%AC%E4%B8%83%E4%B8%96%E4%BB%A3%EF%BC%89)）。**注意**：这是“地点编号”，不能直接当作 `a/0/8/6` 的资源槽位；Phase A 要用实际地图表/渲染结果对齐。若你更喜欢从“利利小镇”开始，可在 Phase A 开始时改，不影响架构。
+
+---
+
+## 2. USUM CCI 实测结果
+
+这份文件的结构和关键统计已经实测，不是照搬社区列表：
+
+| 项目 | 实测 |
+|---|---|
+| CCI 大小 | 3,695,591,424 字节（约 3.44 GiB） |
+| NCSD | 头在 `0x100`；分区表在 `0x120`；分区 0 偏移 `0x4000` |
+| NCCH | 基址 `0x4000`；magic 在基址 +0x100；产品码 `CTR-P-A2AA`；`NoCrypto` 已置位 |
+| RomFS | 绝对偏移 `0x641000`；大小 3,686,924,288 字节；文件数据基址 `0x64E420` |
+| 文件数 | 747 个（RomFS 内），合计 3,658,060,824 字节 |
+| GARC | 747 个文件中有 333 个 `CRAG`（GARC v6） |
+| 顶层目录 | `a/` 333 文件 / 2790.9 MiB；`data/` 271 / 515.9 MiB；`m/` 9 / 172.1 MiB；根目录 133 / 9.6 MiB |
+
+### 2.1 已确认的资源目录
+
+条目数为“总槽位 / 非空槽位”：
+
+| RomFS 路径 | 实测条目 | 大小 | 用途（结合魔数/字符串） |
+|---|---:|---:|---|
+| `a/0/8/6` | 1500 / 1118 | 77,505,016 B | **地图** BG 模型容器，含 `gfmodel`、`Map01_ground01GREF` 等 |
+| `a/0/8/2` | 3696 / 2752 | 483,096,584 B | 地图物件/场景资源混合：`BG`、`TR`、`AC`、`ED` 等 |
+| `a/0/8/7` | 6917 / 5438 | 178,763,096 B | Z 招式/战斗特效/入场资源，部分入口魔数 `SPBD` |
+| `a/0/9/4` | 10549 / 7906 | 1,334,871,316 B | **宝可梦模型**，PC v5 容器，如 `pm0001_00_BodyA1.tga` |
+| `a/0/9/8` | 1222 / 916 | 55,090,480 B | 阴影/特效材质 |
+| `a/1/7/4` | 316 / 233 | 114,500,600 B | 战斗/过场用 NPC 与道具模型（CM） |
+| `a/2/0/0` | 604 / 444 | 74,460,408 B | 大地图 NPC 模型（CM） |
+| `a/0/9/9` | 33 / 15 | 146,296,284 B | 布局/UI 资源（`ALYT` 等） |
+| `a/0/8/1` | 168 / 126 | 14,619,516 B | 战斗背景（如 `btl_G_kaza`） |
+| `a/0/3/0` | 127 / 95 | 2,972,496 B | 0x10 字节自定义头，待识别 |
+
+`a/0/8/3` 在这份 USUM 中为 0 字节；网上 Gen7 资源表里 `a/0/8/2`、`a/0/8/3` 会因版本互换，所以**不要用固定路径表写死**，必须以本机 `usum-inventory.json` 的实测为准。
+
+### 2.2 已确认的文件格式
+
+- **GARC 外层**：`CRAG`，头长 `header_size` 在 +0x04；文件数据偏移在 +0x10；OTAF 在 `头+header_size`，条目数在 OTAF +8（u16）；BTAF 在 OTAF 之后；每个条目的 BTAF 位置 = `BTAF起 + rel + 0xC`，先读 u32 `bits`，再读若干 `(start, end, length)`。
+- **LZ11**：首字节 `0x11`，随后 3 字节解压长度；标志位 **1=压缩块、0=字面量**；三种长度/位移编码要分别实现。实测地图/BG/PC 条目多数经 LZ11 压缩。
+- **RomFS 偏移**：`RomFSReader.data_offset = 0xD420`；文件实际位置 = `0x641000 + 0xD420 + 条目相对偏移`。早期按 `0x641000 + 条目 offset` 读出来的“乱码/非 GARC”都是漏加了 `data_offset`。
+- **地图**：`a/0/8/6` 条目解压后是 `BG` 类容器，内部是模型/纹理/材质引用；不是高度图，也没有“2D 地块”可直接抽。地图转换路线：BG/BCH → glTF/OBJ + 贴图；**Phase A 先验证“能转出一张图”，再谈全地区**。
+- **模型**：`PC` 系列容器（如 `PC\x05\x00`、`PC\x0b\x00`）里可带纹理名；宝可梦模型和场景模型都走这套。社区资料称 USUM 贴图为 PC v5；尚未用真机逐条验证，Phase A 需要做交叉验证。
+
+---
+
+## 3. 总体架构
+
+```
+┌──────────────────────────── Android 手机 ────────────────────────────┐
+│ Godot 4.8 (GDScript)                                                 │
+│  ├─ 2.5D 相机 / 输入 / 寻路 / 碰撞 / 角色表现                        │
+│  ├─ 战斗演出（消费 Showdown 事件流，不在手机内跑规则引擎）          │
+│  ├─ 世界/角色渲染：glTF + 贴图 + 动画                                │
+│  └─ Java 原生插件（AAR）                                             │
+│        ├─ SAF 选 CCI                                                │
+│        ├─ NCSD/NCCH/RomFS 解析（仅解密镜像，无 keys）                 │
+│        ├─ CRAG / LZ11 / PC / BG / BCH / ALYT / BFLIM 读取            │
+│        └─ 导入缓存（用户本地）                                       │
+└──────────────────────────────┬──────────────────────────────────────┘
+                               │ WebSocket / TCP（局域网；后续 TLS）
+┌──────────────────────────────▼──────────────────────────────────────┐
+│ 局域网 PC 服务端（Java）                                             │
+│  ├─ 账号/角色/存档（SQLite 或本地文件）                              │
+│  ├─ 世界状态：玩家位置、可见性、聊天、入口/地图切换                  │
+│  ├─ 战斗会话：PvE 编排，校验玩家指令，广播事件                       │
+│  └─ Showdown 第七世代规则 sidecar（本机 Node 进程，由 Java 服务端管理）│
+│        └─ 只做规则判定：伤害/命中/状态/天气/能力/Z 招式              │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+关键选择：
+
+- **表现与服务端分离**：Godot 不负责权威战斗结果；它只发送指令、播放事件。
+- **Showdown 只在服务端**：Android 端不集成 Showdown，也不在客户端算伤害；PVP 以后仍用同一服务端。
+- **Java 原生导入层**：吸收 CCI/GARC 的字节处理；GDScript 只拿“已解压、已转换或已索引”的资源。这样 Android 与 PC 开发版能共用同一个导入器。
+- **资源转换尽量离线/首次导入**：地图与模型在导入时转换；运行时只读转换后的缓存。首版不追求纯运行时从 CCI 实时渲染全部资源。
+
+---
+
+## 4. 导入与缓存管线
+
+### 4.1 输入层
+
+1. Android 用 SAF 选择 CCI（`application/octet-stream`），只拿文件描述符，不要求把 3.44 GiB 复制进 App 目录。
+2. Java 读 NCSD `0x100`、NCCH `0x4000`；校验 `NCCH`、产品码、NoCrypto。
+3. 若 NoCrypto 未置位：直接提示“该 CCI 已加密，请先自行解密”；**不实现密钥输入，不内置 keys，不联网取 key**。
+4. 解析 RomFS 目录树（首版只需读取，不必解出全部 3.66 GB）。建立 747 条路径索引和 GARC 目录表；输出可缓存的清单。
+
+### 4.2 格式层（Java）
+
+| 层 | 首版必须 | 说明 |
+|---|---|---|
+| NCSD/NCCH | 是 | 校验、分区、RomFS 偏移 |
+| RomFS | 是 | 目录树 + 文件定位 |
+| CRAG/GARC v6 | 是 | 读条目表、按需解压 |
+| LZ11 | 是 | 压缩条目解密 |
+| PC 容器 / BFLIM | 是 | 贴图与模型外壳 |
+| BG / BCH / CM | Phase A 验证 | 地图与角色模型；先转一张图 |
+| ALYT / SPBD / 0x10 头文件 | 否（首版跳过） | UI、特效等后续再说 |
+| GAME TEXT / 地点表 | 是（少量） | 对话、地名、宝可梦名；首版可只取所需文本 |
+
+**反例**：不要用本机 `pyctr` 作为生产依赖；它只用于研究。生产版是 Java，避免把“研究脚本能跑”误认为“Android 能跑”。
+
+### 4.3 缓存布局（建议）
+
+```
+files/cache/usum/
+  manifest.json            # 产品码、标题 ID、ROM 指纹、已导入版本
+  maps/<mapId>/
+    scene.gltf|.glb
+    textures/*.png|ktx
+    collision.bin|.json
+    meta.json              # 入口、NPC 点、传送点、BGM、遇敌表
+  species/<id>/
+    model.glb
+    textures/*
+  npcs/<id>/*
+  text/zh-hans.json
+  audio/*
+```
+
+- 首版只导入“美乐美乐岛用到的地图 + 约 30 个宝可梦模型 + 训练家/NPC 模型”，不做全量 3.44 GiB 复制。
+- 每个 `manifest.json` 记录原 CCI 的 SHA-256 或至少 size/标题 ID/产品码，避免缓存与 ROM 错配。
+- 缓存可删除重建；原始 CCI 永远只读。
+- 导入进度按“文件数/字节数”给 UI；耗时操作放 Java 线程，不要卡 Godot 主线程。
+
+---
+
+## 5. 2.5D 世界与“无缝”
+
+### 5.1 视觉
+
+- 地图使用 USUM 原始 3D 模型；镜头固定俯视，保留纵深和遮挡。
+- 角色用 `a/2/0/0` 大地图 NPC 模型；玩家角色优先用游戏内模型（需确认具体槽位），没有就先做临时胶囊体，避免卡在“等主角模型”。
+- 固定视角下，遮挡用“相机射线 + 透明/隐藏最近的遮挡物”解决，不做自由旋转。
+- 不叫 HD-2D，也不做像素化滤镜；就是“3D 低模 + 固定镜头”。
+
+### 5.2 地形与碰撞
+
+- 高低差来自 BG/BCH 网格本身，不再做 Gen5 那种 2D 高度图。
+- 碰撞可以先用“可行走三角面 + 高度采样”生成简化碰撞；爬坡、台阶用坡度阈值，不需要完整物理引擎。
+- 寻路用网格/导航网格，NPC 与玩家共用；首版只做“点到点走”，不做复杂跳跃/攀爬。
+- 地形边界和建筑入口先用人工标注的 `walkable` 区域修正；自动化提取做不到 100% 可用，不要指望“一键完美”。
+
+### 5.3 无缝的范围
+
+- **单区无缝**：好奥乐市内部、1 号道路内部不切图；玩家跨“地图连接点”时用 0.5–1 秒的淡入/镜头推移遮住加载。
+- **预加载**：站在连接点附近时，后台加载邻区；邻区资源未就绪则排队等待，不黑屏。
+- **区域图**：每个地图有 `neighbors[]`、`entrances[]`；由 `meta.json` 描述，不从硬编码里写地图 ID。
+- **后续扩展**：当四岛都能跑通，再做“同岛连续大世界”；跨岛用船/飞行，属于正常加载。
+
+### 5.4 Phase A 的地图目标
+
+- 目标先定为好奥乐市一带（地点编号 `0x12`），但实际 `a/0/8/6` 槽位需要对齐；**Phase A 的验收不是“已还原好奥乐市”，而是“任意一张阿罗拉地图能稳定转出、加载、行走、看镜头”**。
+- 对齐方法：用游戏内地点表或自带 map info 表交叉检查，再用渲染出的地标（招牌、建筑、道路）人工确认；不要直接把地点编号当资源索引。
+
+---
+
+## 6. 战斗：PvE 先行的稳妥边界
+
+### 6.1 为什么用 Showdown
+
+- 第七世代的属性、状态、天气、Z 招式、能力等级、命中/闪避、异常、道具等规则组合很多，自己写会长期“差一点”。
+- Showdown 的 Gen 7 规则已经过大量对战验证；把它当**服务端规则引擎**比自研更稳。
+- PvE 与 PvP 共用同一套规则，后续开 PvP 不需要重写战斗。
+
+### 6.2 首版 PvE 闭环（只做一条）
+
+```
+野外地图 → 触发一只野生宝可梦（固定表）
+→ 服务端创建 Showdown 单打会话（1v1）
+→ 客户端显示战斗场景、血条、技能按钮
+→ 玩家选技能/精灵球/逃跑 → 服务端校验并推进
+→ 事件流返回 → 客户端播放
+→ 击败/捕获/逃跑 → 回到地图，写存档
+```
+
+- 首版只做“1v1 野生、无训练家、无天气、无 Z 招式、无 Mega”；规则引擎仍可支持，但 UI 先不暴露。
+- 道具先只做精灵球；经验/升级/学习技能放第二阶段。
+- 训练家 AI 用服务端简单策略（最高伤害、优先克制、血量低时换/回复），不伪装成复杂 AI。
+- 战斗事件用结构化事件（而不是解析自然语言日志）；Showdown 的 `|...|` 协议可以转成事件枚举。
+
+### 6.3 数据一致性
+
+- 宝可梦名、招式名、特性、道具文本从 ROM 文本表导入；与 Showdown 的英文 ID 建立映射。
+- 首版用游戏内“阿罗拉图鉴前 ~30 只 + 御三家 + 常见鸟/虫/鼠”作为验证集；不要一上来做 800+ 只。
+- 若 Showdown Gen7 数据与 USUM 有版本差异，以 USUM 游戏内数据为准修正；记录差异，不静默吞掉。
+
+---
+
+## 7. 联机与 Android
+
+### 7.1 局域网首版
+
+- PC 启动 Java 服务端，控制台显示 `host:port`；Android 在同一 Wi-Fi 下填地址。
+- 协议：WebSocket（局域网可先用 `ws://`）；消息用二进制或 JSON 帧；首版 JSON 便于调试。
+- 服务端权威：位置、地图切换、战斗结果、存档都由服务端校验；客户端只做预测和表现。
+- 首版必须做的最小集合：
+  - 登录（本地账号 + token）；
+  - 进入同一张地图；
+  - 看到其他玩家的位置/朝向/名字；
+  - 聊天；
+  - 地图切换广播；
+  - 进入/退出 PvE 战斗。
+- 反作弊首版只做“服务端不信任客户端伤害/位置跳跃”；局域网私人玩，不投入大规模反外挂。
+
+### 7.2 Android 工程
+
+- Godot 4.8 + Android 构建；GDScript 业务；Java AAR 从 Godot Android 插件接入。
+- 先做“PC Godot 原型”，再上 Android；不要在尚未跑通 PC 相机/地图/战斗时就开始调 Android 构建。
+- 需要 Godot Android 导出模板；当前环境有 JDK 25 和 Android SDK，但 Android Gradle Plugin 对 JDK 版本敏感，建议给 Android 构建准备 JDK 17/21，避免拿 JDK 25 硬上。
+- Android 端不打包 CCI/keys；缓存放 `user://usum/`；注意 Android 内部存储容量，提供“清理缓存”和“只保留当前岛”。
+- 文件选择用 SAF；大文件读取用 Java 的 `ParcelFileDescriptor`/`FileChannel`，不要一次性读进内存。
+- 首版目标设备：中端 Android 平板/手机，720p–1080p，30 FPS；不要在手机上跑全图所有模型。
+
+---
+
+## 8. 交付阶段与验收
+
+### Phase 0（当前，1–2 天）：地基
+
+**交付**
+- 本方案；
+- `tools/usum_probe.py`（研究探针）；
+- `usum-inventory.json`（747 文件、333 GARC 的实测清单）；
+- CCI 结构/条目表/解压成功的证据。
+
+**验收**
+- 任意一台没装 keys 的电脑，用探针读取这份 CCI 的 RomFS 并生成同样的顶层统计；
+- `a/0/8/6`、`a/0/8/2`、`a/0/9/4`、`a/0/9/8` 的条目数与本方案一致。
+
+### Phase 1（约 1–2 周）：PC 单地图 2.5D 原型
+
+**交付**
+- 转换 1 张阿罗拉地图为 glTF + 贴图 + 简化碰撞；
+- Godot PC 窗口：固定 45° 镜头、可缩放、玩家胶囊体行走、高低差和台阶可走；
+- 1 个 NPC、1 个触发点、1 条自动对话；
+- 地图连接点/相邻地图预加载框架（可先用两张图验证）。
+
+**验收**
+- 不黑屏切换两张图；
+- 镜头始终能看清角色和前方路径；
+- 相机不会穿进建筑内部；
+- 1 分钟内可完成“进入→走一圈→切图→再走一圈”。
+
+**重点风险**：BG/BCH 转换。若直接解析难度高，允许先用模型查看器/转换工具导出 glTF；但必须把“哪个工具、什么版本、哪张图”写进记录，不能只留成品不留来源。
+
+### Phase 2（约 2–4 周）：Android + 局域网
+
+**交付**
+- Java 导入插件：SAF 选 CCI、解析、生成最小缓存；
+- Android APK：启动、导入界面、同地图多人可见、聊天、位置同步；
+- PC 局域网服务端 + 账号/存档。
+
+**验收**
+- 两台 Android（或一台 Android + 一台 PC 客户端）登录同一地图，互相可见并能看到移动；
+- 关闭服务端后客户端给出明确错误，不崩溃；
+- 重新登录后位置/存档恢复；
+- App 不包含任何 keys，不读取任何非用户选择的文件。
+
+### Phase 3（约 4–8 周）：PvE 战斗闭环
+
+**交付**
+- Showdown Gen7 sidecar；
+- 1v1 野生战斗：选技能、回合推进、伤害/状态、捕获、逃跑、结算；
+- 战斗结束后状态回写；等级/经验先做最小版。
+
+**验收**
+- 用一组固定场景对比“游戏内结果”和“服务端结果”（属性克制、麻痹、睡眠、天气至少各 3 例）；
+- 断线重连能恢复到战斗当前回合；
+- 客户端不发送“我造成了多少伤害”，只发送技能选择。
+
+### Phase 4（之后）
+
+- 第二/第三岛、更多宝可梦、训练家、Z 招式、PvP、公网、反外挂、账号体系。
+- Switch 素材的可行性评估单独开题；不和 USUM 首版混在一起。
+
+---
+
+## 9. 主要风险与备选
+
+| 风险 | 概率 | 影响 | 备选/缓解 |
+|---|---|---|---|
+| BG/BCH 地图转换比预期难 | 中高 | 首版 2.5D 场景卡住 | 用现有 BCH 查看/导出工具；先做 1 张图；不要先写全地区管线 |
+| 3DS 地图从“区域加载”变“无缝”后接缝频发 | 高 | 体验“卡加载” | 首版只做单区无缝；区域连接用预加载+短转场 |
+| Android 端性能/内存不足 | 中 | 无法 30 FPS | 只导入单岛；贴图降采样；模型 LOD；先 PC 后手机 |
+| 宝可梦模型/贴图转换失败 | 中 | 战斗可见性受影响 | 首版可以先用 2D 立绘/图标；3D 模型作为增强，不阻塞战斗 |
+| Showdown Gen7 数据与 USUM 不一致 | 中 | 战斗结果偏差 | 以游戏数据为准建差异表；首版只选验证集 |
+| 3DS 加密 CCI 无法导入 | 中 | 用户误选文件 | 明确提示“先自行解密”；不内置 keys |
+| 法律/分发风险 | 中 | 项目被下架 | 仅个人/局域网朋友使用；不公开分发 ROM/素材；不上架 |
+| JDK/Android 构建链问题 | 中 | APK 构建失败 | 用 Godot 推荐 JDK；构建环境与运行环境分离 |
+
+---
+
+## 10. 需要你确认的 3 件事
+
+1. **首版起点**用“好奥乐市”还是“利利小镇”？我默认好奥乐市；它对应地点编号 `0x12`，但实际资源槽位在 Phase A 验证。
+2. **首版是否允许先用临时主角模型/胶囊体**？我建议允许，先让世界和联机跑通，再替换成游戏内主角模型。
+3. **PC 服务端是否就放在这台 Windows 机器上开发**？我建议是：局域网 PC 开服，Android 只做客户端；公网放到 Phase 4。
+
+---
+
+## 11. 下一步（本方案确认后即可开始）
+
+1. 建 `import/` Java 模块骨架：NCSD/NCCH/RomFS/CRAG/LZ11 读取器；先用 `a/0/8/6` 和 `a/0/9/4` 做单测。
+2. 用 Phase A 目标地图做 BG → glTF 的第一次转换；同时记录实际入口、贴图数、三角面数。
+3. 搭 Godot 2.5D 相机原型；把“地图 + 碰撞 + 行走”跑通。
+4. 接入 Java 服务端最小房间：登录、同图同步、聊天。
+5. 再开始 Showdown sidecar；不要在第一步就接战斗。
+
+> 参考取证：[USUM 地点索引 0x12](https://wiki.52poke.com/wiki/%E5%9C%B0%E7%82%B9%E7%BC%96%E5%8F%B7%EF%BC%88%E7%AC%AC%E4%B8%83%E4%B8%96%E4%BB%A3%EF%BC%89)、[GARC 解析参考（romkit）](https://docs.rs/romkit/0.1.1/src/romkit/formats/garc.rs.html)、[LZ11 解码参考](https://raw.githubusercontent.com/mtheall/decompress/master/source/lz11.c)。本机实测数据见 `usum-inventory.json`；探针见 `tools/usum_probe.py`。  
+> 旧版：[安卓-Gen5-合众实施方案.md](安卓-Gen5-合众实施方案.md)、[宝可梦网游-技术方案.md](宝可梦网游-技术方案.md)。

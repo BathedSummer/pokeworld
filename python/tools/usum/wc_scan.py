@@ -1,1 +1,44 @@
-IiIiU2NhbiBhbGwgZW50cmllcyBvZiBhIEdBUkM6IGNvbGxlY3QgaGVhZCBtYWdpYyBjb3VudHMgKyBjb250YWluZXIgc2lnbmF0dXJlIGhpdHMuIiIiDQppbXBvcnQgc3lzDQppbXBvcnQgc3RydWN0DQppbXBvcnQgY29sbGVjdGlvbnMNCg0Kc3lzLnBhdGguaW5zZXJ0KDAsICJ0b29scy91c3VtIikNCmltcG9ydCB3Y19nYXJjDQoNClNJR1MgPSB7DQogICAgIkdGVGV4dHVyZSI6IGJ5dGVzLmZyb21oZXgoIjEzMTIwNDE1IiksDQogICAgIkdGTW9kZWwiOiBieXRlcy5mcm9taGV4KCIxNzIxMTIxNSIpLA0KICAgICJHRkxUXzE0MTIwNSI6IGJ5dGVzLmZyb21oZXgoIjAwMDUxMjE0IiksDQogICAgIkZMSU0iOiBiIkZMSU0iLA0KICAgICJCRyI6IGIiQkdceDAwXHgwMCIsDQp9DQoNCg0KZGVmIG1haW4oKToNCiAgICBwYXRoID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSAiYS8wLzgvNiINCiAgICBjY2kgPSB3Y19nYXJjLkNjaSgpDQogICAgZyA9IHdjX2dhcmMucGFyc2VfZ2FyYyhjY2kucmVhZChwYXRoKSkNCiAgICBoZWFkcyA9IGNvbGxlY3Rpb25zLkNvdW50ZXIoKQ0KICAgIGhpdHMgPSBjb2xsZWN0aW9ucy5kZWZhdWx0ZGljdChsaXN0KQ0KICAgIHRvdGFsX3JhdyA9IHRvdGFsX2RlYyA9IDANCiAgICBmb3IgZSBpbiBnWyJlbnRyaWVzIl06DQogICAgICAgIGlmIG5vdCBlWyJsZW5ndGgiXToNCiAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgIGV4ID0gd2NfZ2FyYy5nYXJjX2V4dHJhY3QoZywgZVsic2xvdCJdKQ0KICAgICAgICBkID0gZXhbImRhdGEiXQ0KICAgICAgICB0b3RhbF9yYXcgKz0gZVsibGVuZ3RoIl0NCiAgICAgICAgdG90YWxfZGVjICs9IGxlbihkKQ0KICAgICAgICBoZWFkc1tkWzo0XS5oZXgoKV0gKz0gMQ0KICAgICAgICBmb3IgbmFtZSwgc2lnIGluIFNJR1MuaXRlbXMoKToNCiAgICAgICAgICAgIGlmIHNpZyBpbiBkOg0KICAgICAgICAgICAgICAgIGhpdHNbbmFtZV0uYXBwZW5kKGVbInNsb3QiXSkNCiAgICBwcmludChwYXRoLCAicmF3IiwgdG90YWxfcmF3LCAiZGVjIiwgdG90YWxfZGVjLCAiZW50cmllcyIsIHN1bSgxIGZvciBlIGluIGdbImVudHJpZXMiXSBpZiBlWyJsZW5ndGgiXSkpDQogICAgcHJpbnQoImhlYWQgbWFnaWNzOiIsIGRpY3QoaGVhZHMubW9zdF9jb21tb24oMTIpKSkNCiAgICBmb3IgbmFtZSBpbiBTSUdTOg0KICAgICAgICBzID0gaGl0c1tuYW1lXQ0KICAgICAgICBwcmludChmIntuYW1lfToge2xlbihzKX0gc2xvdHMge3NbOjIwXX0iKQ0KDQoNCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6DQogICAgbWFpbigpDQo=
+"""Scan all entries of a GARC: collect head magic counts + container signature hits."""
+import sys
+import struct
+import collections
+
+sys.path.insert(0, "tools/usum")
+import wc_garc
+
+SIGS = {
+    "GFTexture": bytes.fromhex("13120415"),
+    "GFModel": bytes.fromhex("17211215"),
+    "GFLT_141205": bytes.fromhex("00051214"),
+    "FLIM": b"FLIM",
+    "BG": b"BG\x00\x00",
+}
+
+
+def main():
+    path = sys.argv[1] if len(sys.argv) > 1 else "a/0/8/6"
+    cci = wc_garc.Cci()
+    g = wc_garc.parse_garc(cci.read(path))
+    heads = collections.Counter()
+    hits = collections.defaultdict(list)
+    total_raw = total_dec = 0
+    for e in g["entries"]:
+        if not e["length"]:
+            continue
+        ex = wc_garc.garc_extract(g, e["slot"])
+        d = ex["data"]
+        total_raw += e["length"]
+        total_dec += len(d)
+        heads[d[:4].hex()] += 1
+        for name, sig in SIGS.items():
+            if sig in d:
+                hits[name].append(e["slot"])
+    print(path, "raw", total_raw, "dec", total_dec, "entries", sum(1 for e in g["entries"] if e["length"]))
+    print("head magics:", dict(heads.most_common(12)))
+    for name in SIGS:
+        s = hits[name]
+        print(f"{name}: {len(s)} slots {s[:20]}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,655 @@
-ZXh0ZW5kcyBSZWZDb3VudGVkDQojIyBVU1VNIG1hcCBsb2FkZXIgKEcxLTMgY2FjaGUgcmVhZCArIEcxLTQgcHJlbG9hZCBzb3VyY2UpLg0KIyMNCiMjIFJlYWRzIGB1c2VyOi8vdXN1bS9tYXBzLzxtYXBJZD4vYDoNCiMjICAgc2NlbmUuZ2xiIHwgc2NlbmUuZ2x0ZiAgICAgIC0+IEdMVEZEb2N1bWVudC5hcHBlbmRfZnJvbV9maWxlICsgZ2VuZXJhdGVfc2NlbmUNCiMjICAgbWV0YS5qc29uICAgICAgICAgICAgICAgICAgIC0+IGRpc3BsYXlOYW1lIC8gc3Bhd24gLyBuZWlnaGJvcnMgLyBlbnRyYW5jZXMNCiMjICAgY29sbGlzaW9uLmpzb24gICAgICAgICAgICAgIC0+IHN0YXRpYyBib3ggY29sbGlkZXJzIChmYWxsYmFjazogdHJpbWVzaCBvZiBtZXNoZXMpDQojIyAgIHdhbGthYmxlLmpzb24gICAgICAgICAgICAgICAtPiBib3VuZHMgLyB3YXRlciAvIGJsb2NrZWQgcmVjdHMgKHpvbmUgYmxvY2tpbmcpDQojIw0KIyMgTWlzc2luZyBjYWNoZSBmYWxscyBiYWNrIHRvIGEgYnVpbHQtaW4gcGxhY2Vob2xkZXIgbWFwIChzZWUNCiMjIHVzdW1fcGxhY2Vob2xkZXJfbWFwcy5nZCkgYW5kIHJlY29yZHMgYSB3YXJuaW5nLiBOb3RoaW5nIGlzIGhhcmRjb2RlZCBwZXINCiMjIG1hcCBpZDogZXZlcnkgbmFtZSwgc3Bhd24gYW5kIG5laWdoYm91ciBjb21lcyBmcm9tIG1ldGEuanNvbi4NCiMjDQojIyBUaGUgbG9hZGVyIHJ1bnMgaW4gc21hbGwgc3RlcHMgc28gdGhlIHdvcmxkIGNhbiBzcHJlYWQgYSBwcmVsb2FkIG92ZXIgc2V2ZXJhbA0KIyMgcGh5c2ljcyBmcmFtZXM6IGJlZ2luKCkgLT4gYWR2YW5jZSgpIHVudGlsIGl0IHJldHVybnMgdHJ1ZSAob3IgY29tcGxldGVfc3luYygpKS4NCg0KY29uc3QgUGxhY2Vob2xkZXJNYXBzIDo9IHByZWxvYWQoInJlczovL3NjcmlwdHMvdXN1bS91c3VtX3BsYWNlaG9sZGVyX21hcHMuZ2QiKQ0KDQpjb25zdCBDQUNIRV9ST09UIDo9ICJ1c2VyOi8vdXN1bSINCmNvbnN0IE1BUFNfRElSIDo9ICJ1c2VyOi8vdXN1bS9tYXBzIg0KY29uc3QgTUVUQV9GSUxFIDo9ICJtZXRhLmpzb24iDQpjb25zdCBDT0xMSVNJT05fRklMRSA6PSAiY29sbGlzaW9uLmpzb24iDQpjb25zdCBXQUxLQUJMRV9GSUxFIDo9ICJ3YWxrYWJsZS5qc29uIg0KY29uc3QgU0NFTkVfRklMRVMgOj0gWyJzY2VuZS5nbGIiLCAic2NlbmUuZ2x0ZiJdDQpjb25zdCBNQU5JRkVTVF9GSUxFIDo9ICJtYW5pZmVzdC5qc29uIg0KDQpjb25zdCBTVEFURV9SVU5OSU5HIDo9IDANCmNvbnN0IFNUQVRFX0RPTkUgOj0gMQ0KY29uc3QgU1RBVEVfRkFJTEVEIDo9IDINCg0KY29uc3QgREVGQVVMVF9FTlRFUl9SQURJVVMgOj0gMC44DQpjb25zdCBERUZBVUxUX1BSRUxPQURfUkFESVVTIDo9IDMuMA0KY29uc3QgREVGQVVMVF9CT1VORFMgOj0gUmVjdDIoLTEwMDAuMCwgLTEwMDAuMCwgMjAwMC4wLCAyMDAwLjApDQpjb25zdCBUUklNRVNIX1RSSUFOR0xFX0xJTUlUIDo9IDYwMDAwDQoNCmNvbnN0IExBWUVSX1RFUlJBSU4gOj0gMQ0KY29uc3QgTEFZRVJfT0NDTFVERVIgOj0gMg0KY29uc3QgTEFZRVJfU09MSURfT0NDTFVERVIgOj0gMw0KDQp2YXIgbWFwX2lkIDo9ICIiDQp2YXIgc3RhdGUgOj0gU1RBVEVfUlVOTklORw0KdmFyIGRlc2NyaXB0b3I6IERpY3Rpb25hcnkgPSB7fQ0KdmFyIG5vZGU6IE5vZGUzRA0KdmFyIHdhcm5pbmcgOj0gIiINCnZhciBzb3VyY2UgOj0gIiINCnZhciBjYWNoZV91c2VkIDo9IGZhbHNlDQp2YXIgc2NlbmVfcGF0aCA6PSAiIg0KdmFyIGNvbGxpc2lvbl9zaGFwZV9jb3VudCA6PSAwDQoNCnZhciBfc3RlcCA6PSAwDQoNCg0KZnVuYyBiZWdpbihyZXF1ZXN0ZWRfbWFwX2lkOiBTdHJpbmcpIC0+IHZvaWQ6DQoJbWFwX2lkID0gcmVxdWVzdGVkX21hcF9pZA0KCXN0YXRlID0gU1RBVEVfUlVOTklORw0KCWRlc2NyaXB0b3IgPSB7fQ0KCW5vZGUgPSBudWxsDQoJd2FybmluZyA9ICIiDQoJc291cmNlID0gIiINCgljYWNoZV91c2VkID0gZmFsc2UNCglzY2VuZV9wYXRoID0gIiINCgljb2xsaXNpb25fc2hhcGVfY291bnQgPSAwDQoJX3N0ZXAgPSAwDQoNCg0KIyMgQWR2YW5jZSBvbmUgc3RlcC4gUmV0dXJucyB0cnVlIHdoZW4gdGhlIGxvYWQgaXMgZmluaXNoZWQgKGRvbmUgb3IgZmFpbGVkKS4NCmZ1bmMgYWR2YW5jZSgpIC0+IGJvb2w6DQoJaWYgc3RhdGUgIT0gU1RBVEVfUlVOTklORzoNCgkJcmV0dXJuIHRydWUNCgltYXRjaCBfc3RlcDoNCgkJMDoNCgkJCV9zdGVwX2Rlc2NyaWJlKCkNCgkJMToNCgkJCWlmIHN0YXRlID09IFNUQVRFX1JVTk5JTkc6DQoJCQkJX3N0ZXBfYnVpbGQoKQ0KCQlfOg0KCQkJaWYgc3RhdGUgPT0gU1RBVEVfUlVOTklORzoNCgkJCQlfc3RlcF9maW5hbGl6ZSgpDQoJX3N0ZXAgKz0gMQ0KCWlmIF9zdGVwID4gMiBhbmQgc3RhdGUgPT0gU1RBVEVfUlVOTklORzoNCgkJc3RhdGUgPSBTVEFURV9ET05FDQoJcmV0dXJuIHN0YXRlICE9IFNUQVRFX1JVTk5JTkcNCg0KDQpmdW5jIGNvbXBsZXRlX3N5bmMoKSAtPiB2b2lkOg0KCXdoaWxlIG5vdCBhZHZhbmNlKCk6DQoJCXBhc3MNCg0KDQpmdW5jIGlzX2ZpbmlzaGVkKCkgLT4gYm9vbDoNCglyZXR1cm4gc3RhdGUgIT0gU1RBVEVfUlVOTklORw0KDQoNCmZ1bmMgaXNfZmFpbGVkKCkgLT4gYm9vbDoNCglyZXR1cm4gc3RhdGUgPT0gU1RBVEVfRkFJTEVEDQoNCg0KZnVuYyBoYXNfbm9kZSgpIC0+IGJvb2w6DQoJcmV0dXJuIG5vZGUgIT0gbnVsbCBhbmQgaXNfaW5zdGFuY2VfdmFsaWQobm9kZSkNCg0KDQpmdW5jIF93YXJuKG1zZzogU3RyaW5nKSAtPiB2b2lkOg0KCWlmIHdhcm5pbmcgPT0gIiI6DQoJCXdhcm5pbmcgPSBtc2cNCgllbHNlOg0KCQl3YXJuaW5nICs9ICIgfCAiICsgbXNnDQoNCg0KIyAtLS0gU3RhdGljIGhlbHBlcnMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCg0Kc3RhdGljIGZ1bmMgbWFwX2NhY2hlX2RpcihpZDogU3RyaW5nKSAtPiBTdHJpbmc6DQoJcmV0dXJuIE1BUFNfRElSLnBhdGhfam9pbihpZCkNCg0KDQpzdGF0aWMgZnVuYyBmaW5kX3NjZW5lX3BhdGgoaWQ6IFN0cmluZykgLT4gU3RyaW5nOg0KCXZhciBkaXIgOj0gbWFwX2NhY2hlX2RpcihpZCkNCglmb3IgZiBpbiBTQ0VORV9GSUxFUzoNCgkJdmFyIHA6IFN0cmluZyA9IGRpci5wYXRoX2pvaW4oZikNCgkJaWYgRmlsZUFjY2Vzcy5maWxlX2V4aXN0cyhwKToNCgkJCXJldHVybiBwDQoJcmV0dXJuICIiDQoNCg0Kc3RhdGljIGZ1bmMgY2FjaGVfZXhpc3RzKGlkOiBTdHJpbmcpIC0+IGJvb2w6DQoJcmV0dXJuIEZpbGVBY2Nlc3MuZmlsZV9leGlzdHMobWFwX2NhY2hlX2RpcihpZCkucGF0aF9qb2luKE1FVEFfRklMRSkpIG9yIGZpbmRfc2NlbmVfcGF0aChpZCkgIT0gIiINCg0KDQojIyBUcnVlIHdoZW4gdGhpcyBtYXAgY2FuIGJlIGxvYWRlZCBhdCBhbGwgKGNhY2hlIG9uIGRpc2sgb3IgYnVpbHQtaW4gcGxhY2Vob2xkZXIpLg0Kc3RhdGljIGZ1bmMgaGFzX21hcF9zb3VyY2UoaWQ6IFN0cmluZykgLT4gYm9vbDoNCglpZiBpZCA9PSAiIjoNCgkJcmV0dXJuIGZhbHNlDQoJcmV0dXJuIGNhY2hlX2V4aXN0cyhpZCkgb3IgUGxhY2Vob2xkZXJNYXBzLmhhcyhpZCkNCg0KDQojIyBGaXJzdCBtYXAgaWQgbGlzdGVkIGluIHVzZXI6Ly91c3VtL21hbmlmZXN0Lmpzb24gKCIiIHdoZW4gYWJzZW50L3VucmVhZGFibGUpLg0Kc3RhdGljIGZ1bmMgZGlzY292ZXJfcHJpbWFyeV9tYXAoKSAtPiBTdHJpbmc6DQoJdmFyIHBhdGggOj0gQ0FDSEVfUk9PVC5wYXRoX2pvaW4oTUFOSUZFU1RfRklMRSkNCglpZiBub3QgRmlsZUFjY2Vzcy5maWxlX2V4aXN0cyhwYXRoKToNCgkJcmV0dXJuICIiDQoJdmFyIHBhcnNlZDogVmFyaWFudCA9IF9yZWFkX2pzb24ocGF0aCkNCglpZiBub3QgKHBhcnNlZCBpcyBEaWN0aW9uYXJ5KToNCgkJcmV0dXJuICIiDQoJdmFyIG1hcHM6IFZhcmlhbnQgPSAocGFyc2VkIGFzIERpY3Rpb25hcnkpLmdldCgibWFwcyIsIFtdKQ0KCWlmIG5vdCAobWFwcyBpcyBBcnJheSk6DQoJCXJldHVybiAiIg0KCWZvciBpdGVtIGluIChtYXBzIGFzIEFycmF5KToNCgkJdmFyIGlkIDo9ICIiDQoJCWlmIGl0ZW0gaXMgRGljdGlvbmFyeToNCgkJCXZhciBkOiBEaWN0aW9uYXJ5ID0gaXRlbQ0KCQkJaWQgPSBzdHIoZC5nZXQoIm1hcElkIiwgZC5nZXQoIm1hcF9pZCIsIGQuZ2V0KCJpZCIsICIiKSkpKQ0KCQllbGlmIGl0ZW0gaXMgU3RyaW5nOg0KCQkJaWQgPSBzdHIoaXRlbSkNCgkJaWYgaWQgIT0gIiI6DQoJCQlyZXR1cm4gaWQNCglyZXR1cm4gIiINCg0KDQpzdGF0aWMgZnVuYyBfcmVhZF9qc29uKHBhdGg6IFN0cmluZykgLT4gVmFyaWFudDoNCglpZiBub3QgRmlsZUFjY2Vzcy5maWxlX2V4aXN0cyhwYXRoKToNCgkJcmV0dXJuIG51bGwNCgl2YXIgZiA6PSBGaWxlQWNjZXNzLm9wZW4ocGF0aCwgRmlsZUFjY2Vzcy5SRUFEKQ0KCWlmIGYgPT0gbnVsbDoNCgkJcmV0dXJuIG51bGwNCgl2YXIgdGV4dCA6PSBmLmdldF9hc190ZXh0KCkNCglmLmNsb3NlKCkNCgl2YXIganNvbiA6PSBKU09OLm5ldygpDQoJdmFyIGVyciA6PSBqc29uLnBhcnNlKHRleHQpDQoJaWYgZXJyICE9IE9LOg0KCQlyZXR1cm4gbnVsbA0KCXJldHVybiBqc29uLmRhdGENCg0KDQpzdGF0aWMgZnVuYyBfYXNfdmVjMyh2OiBWYXJpYW50LCBmYWxsYmFjazogVmVjdG9yMyA9IFZlY3RvcjMuWkVSTykgLT4gVmVjdG9yMzoNCglpZiB2IGlzIFZlY3RvcjM6DQoJCXJldHVybiB2IGFzIFZlY3RvcjMNCglpZiB2IGlzIEFycmF5Og0KCQl2YXIgYTogQXJyYXkgPSB2DQoJCWlmIGEuc2l6ZSgpID49IDM6DQoJCQlyZXR1cm4gVmVjdG9yMyhmbG9hdChhWzBdKSwgZmxvYXQoYVsxXSksIGZsb2F0KGFbMl0pKQ0KCQlpZiBhLnNpemUoKSA9PSAyOg0KCQkJcmV0dXJuIFZlY3RvcjMoZmxvYXQoYVswXSksIGZhbGxiYWNrLnksIGZsb2F0KGFbMV0pKQ0KCQlyZXR1cm4gZmFsbGJhY2sNCglpZiB2IGlzIERpY3Rpb25hcnk6DQoJCXZhciBkOiBEaWN0aW9uYXJ5ID0gdg0KCQlpZiBkLmhhcygicG9zaXRpb24iKToNCgkJCXJldHVybiBfYXNfdmVjMyhkWyJwb3NpdGlvbiJdLCBmYWxsYmFjaykNCgkJcmV0dXJuIFZlY3RvcjMoDQoJCQlmbG9hdChkLmdldCgieCIsIGZhbGxiYWNrLngpKSwNCgkJCWZsb2F0KGQuZ2V0KCJ5IiwgZmFsbGJhY2sueSkpLA0KCQkJZmxvYXQoZC5nZXQoInoiLCBmYWxsYmFjay56KSkNCgkJKQ0KCXJldHVybiBmYWxsYmFjaw0KDQoNCnN0YXRpYyBmdW5jIF9hc19yZWN0Mih2OiBWYXJpYW50KSAtPiBSZWN0MjoNCglpZiB2IGlzIFJlY3QyOg0KCQlyZXR1cm4gdiBhcyBSZWN0Mg0KCWlmIHYgaXMgQXJyYXk6DQoJCXZhciBhOiBBcnJheSA9IHYNCgkJaWYgYS5zaXplKCkgPj0gNDoNCgkJCXJldHVybiBSZWN0MihmbG9hdChhWzBdKSwgZmxvYXQoYVsxXSksIGZsb2F0KGFbMl0pLCBmbG9hdChhWzNdKSkNCgkJaWYgYS5zaXplKCkgPT0gMjoNCgkJCXJldHVybiBSZWN0MihmbG9hdChhWzBdKSwgZmxvYXQoYVsxXSksIDAuMCwgMC4wKQ0KCQlyZXR1cm4gUmVjdDIoKQ0KCWlmIHYgaXMgRGljdGlvbmFyeToNCgkJdmFyIGQ6IERpY3Rpb25hcnkgPSB2DQoJCWlmIGQuaGFzKCJtaW4iKSBhbmQgZC5oYXMoIm1heCIpOg0KCQkJdmFyIG1uIDo9IF9hc192ZWMzKGRbIm1pbiJdLCBWZWN0b3IzLlpFUk8pDQoJCQl2YXIgbXggOj0gX2FzX3ZlYzMoZFsibWF4Il0sIFZlY3RvcjMuWkVSTykNCgkJCSMgbWluL21heCBvbiBhIGdyb3VuZCBwbGFuZTogdGFrZSB4L3ogZnJvbSB0aGUgdmVjdG9ycy4NCgkJCXJldHVybiBSZWN0Mihtbi54LCBtbi56LCBteC54IC0gbW4ueCwgbXgueiAtIG1uLnopDQoJCXZhciB4IDo9IGZsb2F0KF9waWNrKGQsIFsieCIsICJsZWZ0IiwgIm1pblgiLCAibWluX3giXSwgMC4wKSkNCgkJdmFyIHogOj0gZmxvYXQoX3BpY2soZCwgWyJ6IiwgInkiLCAidG9wIiwgIm1pbloiLCAibWluX3oiXSwgMC4wKSkNCgkJdmFyIHcgOj0gZmxvYXQoX3BpY2soZCwgWyJ3IiwgIndpZHRoIiwgInNpemVYIiwgInNpemVfeCJdLCAwLjApKQ0KCQl2YXIgaCA6PSBmbG9hdChfcGljayhkLCBbImgiLCAiZCIsICJkZXB0aCIsICJoZWlnaHQiLCAic2l6ZVoiLCAic2l6ZV96Il0sIDAuMCkpDQoJCXJldHVybiBSZWN0Mih4LCB6LCB3LCBoKQ0KCXJldHVybiBSZWN0MigpDQoNCg0Kc3RhdGljIGZ1bmMgX3BpY2soZDogRGljdGlvbmFyeSwga2V5czogQXJyYXksIGZhbGxiYWNrOiBWYXJpYW50KSAtPiBWYXJpYW50Og0KCWZvciBrIGluIGtleXM6DQoJCWlmIGQuaGFzKGspOg0KCQkJcmV0dXJuIGRba10NCglyZXR1cm4gZmFsbGJhY2sNCg0KDQpzdGF0aWMgZnVuYyBfYXNfZmxvYXQodjogVmFyaWFudCwgZmFsbGJhY2s6IGZsb2F0KSAtPiBmbG9hdDoNCglpZiB2IGlzIGZsb2F0IG9yIHYgaXMgaW50Og0KCQlyZXR1cm4gZmxvYXQodikNCglyZXR1cm4gZmFsbGJhY2sNCg0KDQojIyBCdWlsZCBhIHdvcmxkIGRlc2NyaXB0b3IgZnJvbSBhIG1ldGEuanNvbiBkaWN0aW9uYXJ5LiBUb2xlcmFudCBvZiB0aGUNCiMjIGNvbW1vbiBmaWVsZC1uYW1lIHZhcmlhbnRzIChjYW1lbENhc2UgYXMgaW4gQURSLTAwMyBhbmQgc25ha2VfY2FzZSkuDQpzdGF0aWMgZnVuYyBkZXNjcmlwdG9yX2Zyb21fbWV0YShtZXRhOiBEaWN0aW9uYXJ5LCByZXF1ZXN0ZWRfbWFwX2lkOiBTdHJpbmcsIHdhcm46IENhbGxhYmxlID0gQ2FsbGFibGUoKSkgLT4gRGljdGlvbmFyeToNCgl2YXIgbWV0YV9tYXBfaWQgOj0gc3RyKG1ldGEuZ2V0KCJtYXBJZCIsIG1ldGEuZ2V0KCJtYXBfaWQiLCByZXF1ZXN0ZWRfbWFwX2lkKSkpDQoJaWYgbWV0YV9tYXBfaWQgPT0gIiI6DQoJCW1ldGFfbWFwX2lkID0gcmVxdWVzdGVkX21hcF9pZA0KCXZhciBkaXNwbGF5IDo9IHN0cihtZXRhLmdldCgiZGlzcGxheU5hbWUiLCBtZXRhLmdldCgiZGlzcGxheV9uYW1lIiwgbWV0YS5nZXQoIm5hbWUiLCAiIikpKSkNCglpZiBkaXNwbGF5ID09ICIiOg0KCQlkaXNwbGF5ID0gbWV0YV9tYXBfaWQNCgkJaWYgd2Fybi5pc192YWxpZCgpOg0KCQkJd2Fybi5jYWxsKCJtZXRhLmpzb24gZm9yICclcycgaGFzIG5vIGRpc3BsYXlOYW1lOyB1c2luZyBtYXAgaWQgYXMgZGlzcGxheSBuYW1lIiAlIG1ldGFfbWFwX2lkKQ0KDQoJdmFyIHNwYXduIDo9IF9hc192ZWMzKG1ldGEuZ2V0KCJzcGF3biIsIG1ldGEuZ2V0KCJwbGF5ZXJTcGF3biIsIG1ldGEuZ2V0KCJwbGF5ZXJfc3Bhd24iLCBudWxsKSkpLCBWZWN0b3IzLlpFUk8pDQoNCgl2YXIgbmVpZ2hib3JzOiBBcnJheSA9IFtdDQoJdmFyIHJhd19uZWlnaGJvcnM6IFZhcmlhbnQgPSBtZXRhLmdldCgibmVpZ2hib3JzIiwgW10pDQoJaWYgcmF3X25laWdoYm9ycyBpcyBBcnJheToNCgkJZm9yIG4gaW4gKHJhd19uZWlnaGJvcnMgYXMgQXJyYXkpOg0KCQkJaWYgbiBpcyBTdHJpbmc6DQoJCQkJbmVpZ2hib3JzLmFwcGVuZChzdHIobikpDQoJCQllbGlmIG4gaXMgRGljdGlvbmFyeToNCgkJCQl2YXIgbmQ6IERpY3Rpb25hcnkgPSBuDQoJCQkJdmFyIG5pZCA6PSBzdHIobmQuZ2V0KCJtYXBJZCIsIG5kLmdldCgibWFwX2lkIiwgbmQuZ2V0KCJpZCIsICIiKSkpKQ0KCQkJCWlmIG5pZCAhPSAiIjoNCgkJCQkJbmVpZ2hib3JzLmFwcGVuZChuaWQpDQoNCgl2YXIgZW50cmFuY2VzOiBBcnJheSA9IFtdDQoJdmFyIHJhd19lbnRyYW5jZXM6IFZhcmlhbnQgPSBtZXRhLmdldCgiZW50cmFuY2VzIiwgW10pDQoJaWYgcmF3X2VudHJhbmNlcyBpcyBBcnJheToNCgkJdmFyIGlkeCA6PSAwDQoJCWZvciByYXdfZSBpbiAocmF3X2VudHJhbmNlcyBhcyBBcnJheSk6DQoJCQlpZHggKz0gMQ0KCQkJaWYgbm90IChyYXdfZSBpcyBEaWN0aW9uYXJ5KToNCgkJCQljb250aW51ZQ0KCQkJdmFyIGU6IERpY3Rpb25hcnkgPSByYXdfZQ0KCQkJdmFyIHRhcmdldF9tYXAgOj0gc3RyKGUuZ2V0KCJ0YXJnZXRNYXBJZCIsIGUuZ2V0KCJ0YXJnZXRfbWFwX2lkIiwgZS5nZXQoIm1hcElkIiwgZS5nZXQoIm1hcF9pZCIsIGUuZ2V0KCJ0byIsICIiKSkpKSkpDQoJCQl2YXIgcG9zIDo9IF9hc192ZWMzKGUuZ2V0KCJwb3NpdGlvbiIsIGUuZ2V0KCJwb3MiLCBlLmdldCgicG9pbnQiLCBlLmdldCgiZnJvbSIsIG51bGwpKSkpLCBWZWN0b3IzLlpFUk8pDQoJCQl2YXIgaGFzX3RhcmdldF9zcGF3biA6PSBlLmhhcygidGFyZ2V0U3Bhd24iKSBvciBlLmhhcygidGFyZ2V0X3NwYXduIikgb3IgZS5oYXMoInRhcmdldFBvc2l0aW9uIikNCgkJCXZhciB0YXJnZXRfc3Bhd24gOj0gX2FzX3ZlYzMoZS5nZXQoInRhcmdldFNwYXduIiwgZS5nZXQoInRhcmdldF9zcGF3biIsIGUuZ2V0KCJ0YXJnZXRQb3NpdGlvbiIsIG51bGwpKSksIHBvcykNCgkJCWVudHJhbmNlcy5hcHBlbmQoew0KCQkJCSJpZCI6IHN0cihlLmdldCgiaWQiLCBlLmdldCgibmFtZSIsICJlbnRyYW5jZV8lZCIgJSBpZHgpKSksDQoJCQkJIm1hcF9pZCI6IHRhcmdldF9tYXAsDQoJCQkJInBvc2l0aW9uIjogcG9zLA0KCQkJCSJlbnRlcl9yYWRpdXMiOiBfYXNfZmxvYXQoZS5nZXQoImVudGVyUmFkaXVzIiwgZS5nZXQoImVudGVyX3JhZGl1cyIsIGUuZ2V0KCJyYWRpdXMiLCBudWxsKSkpLCBERUZBVUxUX0VOVEVSX1JBRElVUyksDQoJCQkJInByZWxvYWRfcmFkaXVzIjogX2FzX2Zsb2F0KGUuZ2V0KCJwcmVsb2FkUmFkaXVzIiwgZS5nZXQoInByZWxvYWRfcmFkaXVzIiwgbnVsbCkpLCBERUZBVUxUX1BSRUxPQURfUkFESVVTKSwNCgkJCQkidGFyZ2V0X3NwYXduIjogdGFyZ2V0X3NwYXduLA0KCQkJCSJoYXNfdGFyZ2V0X3NwYXduIjogaGFzX3RhcmdldF9zcGF3biwNCgkJCQkibGFiZWwiOiBzdHIoZS5nZXQoImxhYmVsIiwgZS5nZXQoImRpc3BsYXlOYW1lIiwgZS5nZXQoImRpc3BsYXlfbmFtZSIsICIiKSkpKSwNCgkJCX0pDQoNCgl2YXIgbnBjOiBEaWN0aW9uYXJ5ID0ge30NCgl2YXIgcmF3X25wYzogVmFyaWFudCA9IG1ldGEuZ2V0KCJucGMiLCBudWxsKQ0KCWlmIHJhd19ucGMgaXMgRGljdGlvbmFyeToNCgkJdmFyIG5kMjogRGljdGlvbmFyeSA9IHJhd19ucGMNCgkJbnBjID0gew0KCQkJIm5hbWUiOiBzdHIobmQyLmdldCgibmFtZSIsIG5kMi5nZXQoImRpc3BsYXlOYW1lIiwgIiIpKSksDQoJCQkicG9zaXRpb24iOiBfYXNfdmVjMyhuZDIuZ2V0KCJwb3NpdGlvbiIsIG5kMi5nZXQoInBvcyIsIG51bGwpKSwgVmVjdG9yMy5aRVJPKSwNCgkJCSJkaWFsb2d1ZSI6IHN0cihuZDIuZ2V0KCJkaWFsb2d1ZSIsIG5kMi5nZXQoInRleHQiLCAiIikpKSwNCgkJfQ0KDQoJdmFyIHRyaWdnZXI6IERpY3Rpb25hcnkgPSB7fQ0KCXZhciByYXdfdHJpZ2dlcjogVmFyaWFudCA9IG1ldGEuZ2V0KCJ0cmlnZ2VyIiwgbWV0YS5nZXQoInRyaWdnZXJQb2ludCIsIG51bGwpKQ0KCWlmIHJhd190cmlnZ2VyIGlzIERpY3Rpb25hcnk6DQoJCXZhciB0ZDogRGljdGlvbmFyeSA9IHJhd190cmlnZ2VyDQoJCXRyaWdnZXIgPSB7DQoJCQkicG9zaXRpb24iOiBfYXNfdmVjMyh0ZC5nZXQoInBvc2l0aW9uIiwgdGQuZ2V0KCJwb3MiLCBudWxsKSksIFZlY3RvcjMuWkVSTyksDQoJCQkicmFkaXVzIjogX2FzX2Zsb2F0KHRkLmdldCgicmFkaXVzIiwgbnVsbCksIDEuMiksDQoJCQkidGV4dCI6IHN0cih0ZC5nZXQoInRleHQiLCB0ZC5nZXQoImRpYWxvZ3VlIiwgdGQuZ2V0KCJtZXNzYWdlIiwgIiIpKSkpLA0KCQl9DQoNCglyZXR1cm4gew0KCQkibWFwX2lkIjogbWV0YV9tYXBfaWQsDQoJCSJyZXF1ZXN0ZWRfbWFwX2lkIjogcmVxdWVzdGVkX21hcF9pZCwNCgkJImRpc3BsYXlfbmFtZSI6IGRpc3BsYXksDQoJCSJzb3VyY2UiOiAiY2FjaGUiLA0KCQkic3Bhd24iOiBzcGF3biwNCgkJImJvdW5kcyI6IERFRkFVTFRfQk9VTkRTLA0KCQkiYm91bmRzX2VuYWJsZWQiOiBmYWxzZSwNCgkJIndhdGVyIjogW10sDQoJCSJibG9ja2VkIjogW10sDQoJCSJuZWlnaGJvcnMiOiBuZWlnaGJvcnMsDQoJCSJlbnRyYW5jZXMiOiBlbnRyYW5jZXMsDQoJCSJucGMiOiBucGMsDQoJCSJ0cmlnZ2VyIjogdHJpZ2dlciwNCgkJInBhdGgiOiBtYXBfY2FjaGVfZGlyKHJlcXVlc3RlZF9tYXBfaWQpLA0KCX0NCg0KDQpzdGF0aWMgZnVuYyBiYXNpY19jYWNoZV9kZXNjcmlwdG9yKHJlcXVlc3RlZF9tYXBfaWQ6IFN0cmluZykgLT4gRGljdGlvbmFyeToNCgkjIFNjZW5lIHByZXNlbnQgYnV0IG1ldGEuanNvbiBtaXNzaW5nL3VucmVhZGFibGU6IG5vIGhhcmRjb2RlZCBkaXNwbGF5IG5hbWUuDQoJcmV0dXJuIHsNCgkJIm1hcF9pZCI6IHJlcXVlc3RlZF9tYXBfaWQsDQoJCSJyZXF1ZXN0ZWRfbWFwX2lkIjogcmVxdWVzdGVkX21hcF9pZCwNCgkJImRpc3BsYXlfbmFtZSI6IHJlcXVlc3RlZF9tYXBfaWQsDQoJCSJzb3VyY2UiOiAiY2FjaGVfbm9fbWV0YSIsDQoJCSJzcGF3biI6IFZlY3RvcjMuWkVSTywNCgkJImJvdW5kcyI6IERFRkFVTFRfQk9VTkRTLA0KCQkiYm91bmRzX2VuYWJsZWQiOiBmYWxzZSwNCgkJIndhdGVyIjogW10sDQoJCSJibG9ja2VkIjogW10sDQoJCSJuZWlnaGJvcnMiOiBbXSwNCgkJImVudHJhbmNlcyI6IFtdLA0KCQkibnBjIjoge30sDQoJCSJ0cmlnZ2VyIjoge30sDQoJCSJwYXRoIjogbWFwX2NhY2hlX2RpcihyZXF1ZXN0ZWRfbWFwX2lkKSwNCgl9DQoNCg0KIyMgQXBwbHkgd2Fsa2FibGUuanNvbiB0byBhIGRlc2NyaXB0b3I6IGJvdW5kcyAvIHdhdGVyIC8gYmxvY2tlZCByZWN0cy4NCiMjIFJldHVybnMgdGhlIG51bWJlciBvZiB6b25lIHJlY3RzIGFwcGxpZWQuDQpzdGF0aWMgZnVuYyBhcHBseV93YWxrYWJsZShkZXNjOiBEaWN0aW9uYXJ5LCBkYXRhOiBWYXJpYW50KSAtPiBpbnQ6DQoJaWYgbm90IChkYXRhIGlzIERpY3Rpb25hcnkpOg0KCQlyZXR1cm4gMA0KCXZhciBkOiBEaWN0aW9uYXJ5ID0gZGF0YQ0KCXZhciBhcHBsaWVkIDo9IDANCgl2YXIgYm91bmRzX3Y6IFZhcmlhbnQgPSBkLmdldCgiYm91bmRzIiwgbnVsbCkNCglpZiBib3VuZHNfdiAhPSBudWxsOg0KCQl2YXIgciA6PSBfYXNfcmVjdDIoYm91bmRzX3YpDQoJCWlmIHIuc2l6ZS54ID4gMC4wIGFuZCByLnNpemUueSA+IDAuMDoNCgkJCWRlc2NbImJvdW5kcyJdID0gcg0KCQkJZGVzY1siYm91bmRzX2VuYWJsZWQiXSA9IHRydWUNCgkJCWFwcGxpZWQgKz0gMQ0KCXZhciB3YXRlcjogQXJyYXkgPSBbXQ0KCWZvciBrZXkgaW4gWyJ3YXRlciIsICJ3YXRlclJlY3RzIiwgIndhdGVyX3JlY3RzIl06DQoJCWlmIGQuaGFzKGtleSkgYW5kIGRba2V5XSBpcyBBcnJheToNCgkJCWZvciB3IGluIChkW2tleV0gYXMgQXJyYXkpOg0KCQkJCXZhciByIDo9IF9hc19yZWN0Mih3KQ0KCQkJCWlmIHIuc2l6ZS54ID4gMC4wIGFuZCByLnNpemUueSA+IDAuMDoNCgkJCQkJd2F0ZXIuYXBwZW5kKHIpDQoJCQkJCWFwcGxpZWQgKz0gMQ0KCQkJYnJlYWsNCglpZiBub3Qgd2F0ZXIuaXNfZW1wdHkoKToNCgkJZGVzY1sid2F0ZXIiXSA9IHdhdGVyDQoJdmFyIGJsb2NrZWQ6IEFycmF5ID0gW10NCglmb3Iga2V5IGluIFsiYmxvY2tlZCIsICJibG9ja2VkUmVjdHMiLCAib2JzdGFjbGVzIl06DQoJCWlmIGQuaGFzKGtleSkgYW5kIGRba2V5XSBpcyBBcnJheToNCgkJCWZvciBiIGluIChkW2tleV0gYXMgQXJyYXkpOg0KCQkJCXZhciByIDo9IF9hc19yZWN0MihiKQ0KCQkJCWlmIHIuc2l6ZS54ID4gMC4wIGFuZCByLnNpemUueSA+IDAuMDoNCgkJCQkJYmxvY2tlZC5hcHBlbmQocikNCgkJCQkJYXBwbGllZCArPSAxDQoJCQlicmVhaw0KCWlmIG5vdCBibG9ja2VkLmlzX2VtcHR5KCk6DQoJCWRlc2NbImJsb2NrZWQiXSA9IGJsb2NrZWQNCglyZXR1cm4gYXBwbGllZA0KDQoNCiMjIEV4dHJhY3QgYm94IHNwZWNzIGZyb20gYSBjb2xsaXNpb24uanNvbiBwYXlsb2FkLiBBY2NlcHRzDQojIyB7Ym94ZXM6Wy4uLl19IC8ge2NvbGxpZGVyczpbe3R5cGU6ImJveCIsLi4ufV19IC8gYSBiYXJlIGFycmF5Lg0KIyMgRWFjaCBib3g6IHtjZW50ZXIsIHNpemV9IG9yIHtwb3NpdGlvbiwgZXh0ZW50c3xoYWxmRXh0ZW50c30sIG9wdGlvbmFsIHJvdGF0aW9uLg0Kc3RhdGljIGZ1bmMgZXh0cmFjdF9jb2xsaXNpb25fYm94ZXMoZGF0YTogVmFyaWFudCkgLT4gQXJyYXk6DQoJdmFyIG91dDogQXJyYXkgPSBbXQ0KCXZhciBsaXN0OiBBcnJheSA9IFtdDQoJaWYgZGF0YSBpcyBBcnJheToNCgkJbGlzdCA9IGRhdGENCgllbGlmIGRhdGEgaXMgRGljdGlvbmFyeToNCgkJdmFyIGQ6IERpY3Rpb25hcnkgPSBkYXRhDQoJCWlmIGQuaGFzKCJib3hlcyIpIGFuZCBkWyJib3hlcyJdIGlzIEFycmF5Og0KCQkJbGlzdCA9IGRbImJveGVzIl0NCgkJZWxpZiBkLmhhcygiY29sbGlkZXJzIikgYW5kIGRbImNvbGxpZGVycyJdIGlzIEFycmF5Og0KCQkJbGlzdCA9IGRbImNvbGxpZGVycyJdDQoJCWVsaWYgZC5oYXMoInNoYXBlcyIpIGFuZCBkWyJzaGFwZXMiXSBpcyBBcnJheToNCgkJCWxpc3QgPSBkWyJzaGFwZXMiXQ0KCWZvciBpdGVtIGluIGxpc3Q6DQoJCWlmIG5vdCAoaXRlbSBpcyBEaWN0aW9uYXJ5KToNCgkJCWNvbnRpbnVlDQoJCXZhciBpdDogRGljdGlvbmFyeSA9IGl0ZW0NCgkJdmFyIGtpbmQgOj0gc3RyKGl0LmdldCgidHlwZSIsICJib3giKSkNCgkJaWYga2luZCAhPSAiYm94IiBhbmQga2luZCAhPSAiYWFiYiIgYW5kIGtpbmQgIT0gIiI6DQoJCQljb250aW51ZQ0KCQl2YXIgc2l6ZSA6PSBfYXNfdmVjMyhpdC5nZXQoInNpemUiLCBpdC5nZXQoImV4dGVudHMiLCBudWxsKSksIFZlY3RvcjMuWkVSTykNCgkJaWYgc2l6ZSA9PSBWZWN0b3IzLlpFUk8gYW5kIGl0LmhhcygiaGFsZkV4dGVudHMiKToNCgkJCXNpemUgPSBfYXNfdmVjMyhpdFsiaGFsZkV4dGVudHMiXSwgVmVjdG9yMy5aRVJPKSAqIDIuMA0KCQlpZiBzaXplID09IFZlY3RvcjMuWkVSTyBhbmQgaXQuaGFzKCJoYWxmX2V4dGVudHMiKToNCgkJCXNpemUgPSBfYXNfdmVjMyhpdFsiaGFsZl9leHRlbnRzIl0sIFZlY3RvcjMuWkVSTykgKiAyLjANCgkJaWYgc2l6ZS54IDw9IDAuMCBvciBzaXplLnkgPD0gMC4wIG9yIHNpemUueiA8PSAwLjA6DQoJCQljb250aW51ZQ0KCQl2YXIgY2VudGVyIDo9IF9hc192ZWMzKGl0LmdldCgiY2VudGVyIiwgaXQuZ2V0KCJwb3NpdGlvbiIsIGl0LmdldCgibWluIiwgbnVsbCkpKSwgVmVjdG9yMy5aRVJPKQ0KCQlvdXQuYXBwZW5kKHsNCgkJCSJjZW50ZXIiOiBjZW50ZXIsDQoJCQkic2l6ZSI6IHNpemUsDQoJCQkicm90YXRpb24iOiBpdC5nZXQoInJvdGF0aW9uIiwgaXQuZ2V0KCJyb3RhdGlvbkRlZyIsIGl0LmdldCgicm90YXRpb25fZGVnIiwgbnVsbCkpKSwNCgkJCSJyb3RhdGlvbl9yYWQiOiBpdC5nZXQoInJvdGF0aW9uUmFkIiwgaXQuZ2V0KCJyb3RhdGlvbl9yYWQiLCBudWxsKSksDQoJCQkicXVhdGVybmlvbiI6IGl0LmdldCgicXVhdGVybmlvbiIsIG51bGwpLA0KCQl9KQ0KCXJldHVybiBvdXQNCg0KDQpzdGF0aWMgZnVuYyBfcm90YXRpb25fZnJvbV9zcGVjKHNwZWM6IERpY3Rpb25hcnkpIC0+IFZlY3RvcjM6DQoJdmFyIHE6IFZhcmlhbnQgPSBzcGVjLmdldCgicXVhdGVybmlvbiIsIG51bGwpDQoJaWYgcSBpcyBBcnJheSBhbmQgKHEgYXMgQXJyYXkpLnNpemUoKSA9PSA0Og0KCQl2YXIgcWE6IEFycmF5ID0gcQ0KCQlyZXR1cm4gUXVhdGVybmlvbihmbG9hdChxYVswXSksIGZsb2F0KHFhWzFdKSwgZmxvYXQocWFbMl0pLCBmbG9hdChxYVszXSkpLmdldF9ldWxlcigpDQoJdmFyIHJhZDogVmFyaWFudCA9IHNwZWMuZ2V0KCJyb3RhdGlvbl9yYWQiLCBudWxsKQ0KCWlmIHJhZCAhPSBudWxsOg0KCQlyZXR1cm4gX2FzX3ZlYzMocmFkLCBWZWN0b3IzLlpFUk8pDQoJdmFyIGRlZzogVmFyaWFudCA9IHNwZWMuZ2V0KCJyb3RhdGlvbiIsIG51bGwpDQoJaWYgZGVnICE9IG51bGw6DQoJCXZhciBlIDo9IF9hc192ZWMzKGRlZywgVmVjdG9yMy5aRVJPKQ0KCQlyZXR1cm4gVmVjdG9yMyhkZWdfdG9fcmFkKGUueCksIGRlZ190b19yYWQoZS55KSwgZGVnX3RvX3JhZChlLnopKQ0KCXJldHVybiBWZWN0b3IzLlpFUk8NCg0KDQojIyBBZGQgYSBTdGF0aWNCb2R5M0Qgd2l0aCBvbmUgQm94U2hhcGUzRCBwZXIgYm94IHVuZGVyIGBwYXJlbnRgLg0KIyMgQm94ZXMgc2l0IG9uIGxheWVycyB0ZXJyYWluK29jY2x1ZGVyIHNvIHRoZSBjYW1lcmEgYWxzbyBhdm9pZHMgY2xpcHBpbmcuDQpzdGF0aWMgZnVuYyBhZGRfY29sbGlzaW9uX2JveGVzKHBhcmVudDogTm9kZTNELCBib3hlczogQXJyYXkpIC0+IGludDoNCglpZiBib3hlcy5pc19lbXB0eSgpOg0KCQlyZXR1cm4gMA0KCXZhciBib2R5IDo9IFN0YXRpY0JvZHkzRC5uZXcoKQ0KCWJvZHkubmFtZSA9ICJVc3VtQ29sbGlzaW9uIg0KCWJvZHkuY29sbGlzaW9uX2xheWVyID0gTEFZRVJfU09MSURfT0NDTFVERVINCglib2R5LmNvbGxpc2lvbl9tYXNrID0gMA0KCWJvZHkuc2V0X21ldGEoInVzdW1fY29sbGlzaW9uX3NvdXJjZSIsICJjb2xsaXNpb24uanNvbiIpDQoJdmFyIGNvdW50IDo9IDANCglmb3IgYiBpbiBib3hlczoNCgkJdmFyIGJkOiBEaWN0aW9uYXJ5ID0gYg0KCQl2YXIgc2hhcGUgOj0gQm94U2hhcGUzRC5uZXcoKQ0KCQlzaGFwZS5zaXplID0gYmRbInNpemUiXSBhcyBWZWN0b3IzDQoJCXZhciBjcyA6PSBDb2xsaXNpb25TaGFwZTNELm5ldygpDQoJCWNzLm5hbWUgPSAiQm94XyVkIiAlIGNvdW50DQoJCWNzLnNoYXBlID0gc2hhcGUNCgkJY3MucG9zaXRpb24gPSBiZFsiY2VudGVyIl0gYXMgVmVjdG9yMw0KCQljcy5yb3RhdGlvbiA9IF9yb3RhdGlvbl9mcm9tX3NwZWMoYmQpDQoJCWJvZHkuYWRkX2NoaWxkKGNzKQ0KCQljb3VudCArPSAxDQoJcGFyZW50LmFkZF9jaGlsZChib2R5KQ0KCXJldHVybiBjb3VudA0KDQoNCiMjIEZhbGxiYWNrIHdoZW4gY29sbGlzaW9uLmpzb24gaXMgYWJzZW50OiBjcmVhdGUgdHJpbWVzaCBjb2xsaWRlcnMgZm9yIGV2ZXJ5DQojIyBNZXNoSW5zdGFuY2UzRCBvZiB0aGUgbG9hZGVkIGdsVEYgc2NlbmUgKGJvdW5kZWQgYnkgYSB0cmlhbmdsZSBidWRnZXQpLg0Kc3RhdGljIGZ1bmMgYWRkX3RyaW1lc2hfY29sbGlzaW9uKHJvb3Q6IE5vZGUzRCkgLT4gaW50Og0KCXZhciBtZXNoZXM6IEFycmF5ID0gW10NCgl2YXIgdG90YWxfdHJpcyA6PSAwDQoJX2NvbGxlY3RfbWVzaGVzKHJvb3QsIG1lc2hlcywgWzBdKQ0KCWZvciBtIGluIG1lc2hlczoNCgkJdmFyIG1pIDo9IG0gYXMgTWVzaEluc3RhbmNlM0QNCgkJaWYgbWkubWVzaCA9PSBudWxsOg0KCQkJY29udGludWUNCgkJdG90YWxfdHJpcyArPSBfdHJpYW5nbGVfY291bnQobWkubWVzaCkNCglpZiB0b3RhbF90cmlzID4gVFJJTUVTSF9UUklBTkdMRV9MSU1JVDoNCgkJcmV0dXJuIC0xDQoJdmFyIG1hZGUgOj0gMA0KCWZvciBtIGluIG1lc2hlczoNCgkJdmFyIG1pIDo9IG0gYXMgTWVzaEluc3RhbmNlM0QNCgkJaWYgbWkubWVzaCA9PSBudWxsOg0KCQkJY29udGludWUNCgkJaWYgbm90IF9oYXNfdHJpYW5nbGVfc3VyZmFjZShtaS5tZXNoKToNCgkJCWNvbnRpbnVlDQoJCW1pLmNyZWF0ZV90cmltZXNoX2NvbGxpc2lvbigpDQoJCWZvciBjaGlsZCBpbiBtaS5nZXRfY2hpbGRyZW4oKToNCgkJCWlmIGNoaWxkIGlzIFN0YXRpY0JvZHkzRDoNCgkJCQl2YXIgc2IgOj0gY2hpbGQgYXMgU3RhdGljQm9keTNEDQoJCQkJc2IuY29sbGlzaW9uX2xheWVyID0gTEFZRVJfU09MSURfT0NDTFVERVINCgkJCQlzYi5jb2xsaXNpb25fbWFzayA9IDANCgkJCQlzYi5zZXRfbWV0YSgidXN1bV9vY2NsdWRlciIsIHRydWUpDQoJCQkJc2Iuc2V0X21ldGEoInVzdW1fb2NjbHVkZXJfbWVzaCIsIG1pLmdldF9wYXRoKCkpDQoJCQkJbWFkZSArPSAxDQoJcmV0dXJuIG1hZGUNCg0KDQpzdGF0aWMgZnVuYyBfaGFzX3RyaWFuZ2xlX3N1cmZhY2UobWVzaDogTWVzaCkgLT4gYm9vbDoNCglmb3IgaSBpbiByYW5nZShtZXNoLmdldF9zdXJmYWNlX2NvdW50KCkpOg0KCQlpZiBtZXNoLnN1cmZhY2VfZ2V0X3ByaW1pdGl2ZV90eXBlKGkpID09IE1lc2guUFJJTUlUSVZFX1RSSUFOR0xFUzoNCgkJCXJldHVybiB0cnVlDQoJcmV0dXJuIGZhbHNlDQoNCg0Kc3RhdGljIGZ1bmMgX2NvbGxlY3RfbWVzaGVzKG46IE5vZGUsIG91dDogQXJyYXksIGNvdW50ZXI6IEFycmF5KSAtPiB2b2lkOg0KCWlmIGNvdW50ZXJbMF0gPiA0MDk2Og0KCQlyZXR1cm4NCgljb3VudGVyWzBdICs9IDENCglpZiBuIGlzIE1lc2hJbnN0YW5jZTNEIGFuZCAobiBhcyBNZXNoSW5zdGFuY2UzRCkubWVzaCAhPSBudWxsOg0KCQlvdXQuYXBwZW5kKG4pDQoJZm9yIGMgaW4gbi5nZXRfY2hpbGRyZW4oKToNCgkJX2NvbGxlY3RfbWVzaGVzKGMsIG91dCwgY291bnRlcikNCg0KDQpzdGF0aWMgZnVuYyBfdHJpYW5nbGVfY291bnQobWVzaDogTWVzaCkgLT4gaW50Og0KCXZhciB0b3RhbCA6PSAwDQoJZm9yIGkgaW4gcmFuZ2UobWVzaC5nZXRfc3VyZmFjZV9jb3VudCgpKToNCgkJdmFyIGFycmF5cyA6PSBtZXNoLnN1cmZhY2VfZ2V0X2FycmF5cyhpKQ0KCQlpZiBhcnJheXMuc2l6ZSgpID4gTWVzaC5BUlJBWV9JTkRFWCBhbmQgYXJyYXlzW01lc2guQVJSQVlfSU5ERVhdICE9IG51bGw6DQoJCQl0b3RhbCArPSAoYXJyYXlzW01lc2guQVJSQVlfSU5ERVhdIGFzIFBhY2tlZEludDMyQXJyYXkpLnNpemUoKSAvIDMNCgkJZWxpZiBhcnJheXMuc2l6ZSgpID4gTWVzaC5BUlJBWV9WRVJURVggYW5kIGFycmF5c1tNZXNoLkFSUkFZX1ZFUlRFWF0gIT0gbnVsbDoNCgkJCXRvdGFsICs9IChhcnJheXNbTWVzaC5BUlJBWV9WRVJURVhdIGFzIFBhY2tlZFZlY3RvcjNBcnJheSkuc2l6ZSgpIC8gMw0KCXJldHVybiB0b3RhbA0KDQoNCiMjIExvYWQgYSAuZ2xiIC8gLmdsdGYgZnJvbSBhbnkgcGF0aCAodXNlcjovLyBpbmNsdWRlZCkgaW50byBhIE5vZGUzRC4NCnN0YXRpYyBmdW5jIGxvYWRfc2NlbmVfZmlsZShwYXRoOiBTdHJpbmcpIC0+IE5vZGUzRDoNCglpZiBwYXRoID09ICIiIG9yIG5vdCBGaWxlQWNjZXNzLmZpbGVfZXhpc3RzKHBhdGgpOg0KCQlyZXR1cm4gbnVsbA0KCXZhciBkb2MgOj0gR0xURkRvY3VtZW50Lm5ldygpDQoJdmFyIGdzdGF0ZSA6PSBHTFRGU3RhdGUubmV3KCkNCgl2YXIgZXJyIDo9IGRvYy5hcHBlbmRfZnJvbV9maWxlKHBhdGgsIGdzdGF0ZSkNCglpZiBlcnIgPT0gT0s6DQoJCXZhciBnZW5lcmF0ZWQ6IE5vZGUgPSBkb2MuZ2VuZXJhdGVfc2NlbmUoZ3N0YXRlKQ0KCQlpZiBnZW5lcmF0ZWQgaXMgTm9kZTNEOg0KCQkJcmV0dXJuIGdlbmVyYXRlZCBhcyBOb2RlM0QNCgkJaWYgZ2VuZXJhdGVkICE9IG51bGw6DQoJCQlnZW5lcmF0ZWQuZnJlZSgpDQoJIyBGYWxsYmFjazogUmVzb3VyY2VMb2FkZXIgKHdvcmtzIGZvciBpbXBvcnRlZCByZXNvdXJjZXMpLg0KCWlmIFJlc291cmNlTG9hZGVyLmV4aXN0cyhwYXRoKToNCgkJdmFyIHJlczogUmVzb3VyY2UgPSBSZXNvdXJjZUxvYWRlci5sb2FkKHBhdGgpDQoJCWlmIHJlcyBpcyBQYWNrZWRTY2VuZToNCgkJCXZhciBpbnN0OiBOb2RlID0gKHJlcyBhcyBQYWNrZWRTY2VuZSkuaW5zdGFudGlhdGUoKQ0KCQkJaWYgaW5zdCBpcyBOb2RlM0Q6DQoJCQkJcmV0dXJuIGluc3QgYXMgTm9kZTNEDQoJCQlpZiBpbnN0ICE9IG51bGw6DQoJCQkJaW5zdC5mcmVlKCkNCglyZXR1cm4gbnVsbA0KDQoNCiMgLS0tIEluc3RhbmNlIHN0ZXBzIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNCmZ1bmMgX3N0ZXBfZGVzY3JpYmUoKSAtPiB2b2lkOg0KCXZhciBzY2VuZSA6PSBmaW5kX3NjZW5lX3BhdGgobWFwX2lkKQ0KCXZhciBtZXRhX3BhdGggOj0gbWFwX2NhY2hlX2RpcihtYXBfaWQpLnBhdGhfam9pbihNRVRBX0ZJTEUpDQoJdmFyIG1ldGE6IERpY3Rpb25hcnkgPSB7fQ0KCXZhciBtZXRhX2Vycm9yIDo9ICIiDQoJaWYgRmlsZUFjY2Vzcy5maWxlX2V4aXN0cyhtZXRhX3BhdGgpOg0KCQl2YXIgcGFyc2VkOiBWYXJpYW50ID0gX3JlYWRfanNvbihtZXRhX3BhdGgpDQoJCWlmIHBhcnNlZCBpcyBEaWN0aW9uYXJ5Og0KCQkJbWV0YSA9IHBhcnNlZCBhcyBEaWN0aW9uYXJ5DQoJCWVsc2U6DQoJCQltZXRhX2Vycm9yID0gIm1ldGEuanNvbiB1bnJlYWRhYmxlIG9yIGludmFsaWQgZm9yICclcyciICUgbWFwX2lkDQoNCglpZiBub3QgbWV0YS5pc19lbXB0eSgpIGFuZCBzY2VuZSAhPSAiIjoNCgkJZGVzY3JpcHRvciA9IGRlc2NyaXB0b3JfZnJvbV9tZXRhKG1ldGEsIG1hcF9pZCwgQ2FsbGFibGUoc2VsZiwgIl93YXJuIikpDQoJCXNjZW5lX3BhdGggPSBzY2VuZQ0KCQljYWNoZV91c2VkID0gdHJ1ZQ0KCQlzb3VyY2UgPSAiY2FjaGVfIiArIHNjZW5lLmdldF9leHRlbnNpb24oKQ0KCQlyZXR1cm4NCg0KCWlmIHNjZW5lICE9ICIiOg0KCQkjIFNjZW5lIHByZXNlbnQgYnV0IG1ldGEuanNvbiBtaXNzaW5nL2ludmFsaWQuDQoJCWlmIFBsYWNlaG9sZGVyTWFwcy5oYXMobWFwX2lkKToNCgkJCV9mYWxsYmFja190b19wbGFjZWhvbGRlcihtZXRhX2Vycm9yIGlmIG1ldGFfZXJyb3IgIT0gIiIgZWxzZSAibWV0YS5qc29uIG1pc3NpbmcgZm9yICclcyc7IGZhbGxpbmcgYmFjayB0byBwbGFjZWhvbGRlciIgJSBtYXBfaWQpDQoJCQlyZXR1cm4NCgkJX3dhcm4obWV0YV9lcnJvciBpZiBtZXRhX2Vycm9yICE9ICIiIGVsc2UgIm1ldGEuanNvbiBtaXNzaW5nIGZvciAnJXMnOyBsb2FkaW5nIHNjZW5lIHdpdGhvdXQgbWV0YSIgJSBtYXBfaWQpDQoJCWRlc2NyaXB0b3IgPSBiYXNpY19jYWNoZV9kZXNjcmlwdG9yKG1hcF9pZCkNCgkJc2NlbmVfcGF0aCA9IHNjZW5lDQoJCWNhY2hlX3VzZWQgPSB0cnVlDQoJCXNvdXJjZSA9ICJjYWNoZV9ub19tZXRhIg0KCQlyZXR1cm4NCg0KCWlmIG1ldGEuaXNfZW1wdHkoKSBhbmQgbWV0YV9lcnJvciA9PSAiIiBhbmQgbm90IEZpbGVBY2Nlc3MuZmlsZV9leGlzdHMobWV0YV9wYXRoKToNCgkJIyBDb21wbGV0ZWx5IG1pc3NpbmcgY2FjaGU6IG5vcm1hbCBmb3IgYnVpbHQtaW4gcGxhY2Vob2xkZXIgbWFwcy4NCgkJaWYgUGxhY2Vob2xkZXJNYXBzLmhhcyhtYXBfaWQpOg0KCQkJZGVzY3JpcHRvciA9IFBsYWNlaG9sZGVyTWFwcy5kZXNjcmlwdG9yKG1hcF9pZCkNCgkJCXNvdXJjZSA9ICJwbGFjZWhvbGRlciINCgkJCXJldHVybg0KCQlfd2FybigibWFwIGNhY2hlIG1pc3NpbmcgZm9yICclcyc7IGZhbGxpbmcgYmFjayB0byBwbGFjZWhvbGRlciAnJXMnIiAlIFttYXBfaWQsIFBsYWNlaG9sZGVyTWFwcy5ERUZBVUxUX01BUF0pDQoJCWRlc2NyaXB0b3IgPSBQbGFjZWhvbGRlck1hcHMuZGVzY3JpcHRvcihQbGFjZWhvbGRlck1hcHMuREVGQVVMVF9NQVApDQoJCXNvdXJjZSA9ICJwbGFjZWhvbGRlcl9mYWxsYmFjayINCgkJcmV0dXJuDQoNCgkjIG1ldGEuanNvbiBwcmVzZW50IGJ1dCBubyBzY2VuZSBmaWxlLg0KCV9mYWxsYmFja190b19wbGFjZWhvbGRlcihtZXRhX2Vycm9yIGlmIG1ldGFfZXJyb3IgIT0gIiIgZWxzZSAic2NlbmUgZmlsZSBtaXNzaW5nIGZvciAnJXMnOyBmYWxsaW5nIGJhY2sgdG8gcGxhY2Vob2xkZXIiICUgbWFwX2lkKQ0KDQoNCmZ1bmMgX2ZhbGxiYWNrX3RvX3BsYWNlaG9sZGVyKHJlYXNvbjogU3RyaW5nKSAtPiB2b2lkOg0KCV93YXJuKHJlYXNvbikNCglzY2VuZV9wYXRoID0gIiINCgljYWNoZV91c2VkID0gZmFsc2UNCglpZiBQbGFjZWhvbGRlck1hcHMuaGFzKG1hcF9pZCk6DQoJCWRlc2NyaXB0b3IgPSBQbGFjZWhvbGRlck1hcHMuZGVzY3JpcHRvcihtYXBfaWQpDQoJCXNvdXJjZSA9ICJwbGFjZWhvbGRlciINCgllbHNlOg0KCQlkZXNjcmlwdG9yID0gUGxhY2Vob2xkZXJNYXBzLmRlc2NyaXB0b3IoUGxhY2Vob2xkZXJNYXBzLkRFRkFVTFRfTUFQKQ0KCQlzb3VyY2UgPSAicGxhY2Vob2xkZXJfZmFsbGJhY2siDQoNCg0KZnVuYyBfc3RlcF9idWlsZCgpIC0+IHZvaWQ6DQoJaWYgc2NlbmVfcGF0aCAhPSAiIiBhbmQgY2FjaGVfdXNlZDoNCgkJdmFyIGxvYWRlZCA6PSBsb2FkX3NjZW5lX2ZpbGUoc2NlbmVfcGF0aCkNCgkJaWYgbG9hZGVkICE9IG51bGw6DQoJCQlub2RlID0gbG9hZGVkDQoJCWVsc2U6DQoJCQlpZiBQbGFjZWhvbGRlck1hcHMuaGFzKG1hcF9pZCk6DQoJCQkJX2ZhbGxiYWNrX3RvX3BsYWNlaG9sZGVyKCJmYWlsZWQgdG8gbG9hZCBnbFRGIHNjZW5lICclcyc7IGZhbGxpbmcgYmFjayB0byBwbGFjZWhvbGRlciIgJSBzY2VuZV9wYXRoKQ0KCQkJCW5vZGUgPSBQbGFjZWhvbGRlck1hcHMuYnVpbGQoZGVzY3JpcHRvcikNCgkJCWVsaWYgUGxhY2Vob2xkZXJNYXBzLmhhcyhQbGFjZWhvbGRlck1hcHMuREVGQVVMVF9NQVApOg0KCQkJCV9mYWxsYmFja190b19wbGFjZWhvbGRlcigiZmFpbGVkIHRvIGxvYWQgZ2xURiBzY2VuZSAnJXMnOyBmYWxsaW5nIGJhY2sgdG8gcGxhY2Vob2xkZXIgJyVzJyIgJSBbc2NlbmVfcGF0aCwgUGxhY2Vob2xkZXJNYXBzLkRFRkFVTFRfTUFQXSkNCgkJCQlub2RlID0gUGxhY2Vob2xkZXJNYXBzLmJ1aWxkKGRlc2NyaXB0b3IpDQoJCQllbHNlOg0KCQkJCV93YXJuKCJmYWlsZWQgdG8gbG9hZCBnbFRGIHNjZW5lICclcyciICUgc2NlbmVfcGF0aCkNCgkJCQlzdGF0ZSA9IFNUQVRFX0ZBSUxFRA0KCQlyZXR1cm4NCglpZiBub2RlID09IG51bGw6DQoJCW5vZGUgPSBQbGFjZWhvbGRlck1hcHMuYnVpbGQoZGVzY3JpcHRvcikNCg0KDQpmdW5jIF9zdGVwX2ZpbmFsaXplKCkgLT4gdm9pZDoNCglpZiBub2RlID09IG51bGw6DQoJCXN0YXRlID0gU1RBVEVfRkFJTEVEDQoJCXJldHVybg0KCW5vZGUubmFtZSA9ICJNYXBfIiArIHN0cihkZXNjcmlwdG9yLmdldCgibWFwX2lkIiwgbWFwX2lkKSkNCglub2RlLnNldF9tZXRhKCJ1c3VtX21hcF9pZCIsIHN0cihkZXNjcmlwdG9yLmdldCgibWFwX2lkIiwgbWFwX2lkKSkpDQoNCgl2YXIgZGlyIDo9IG1hcF9jYWNoZV9kaXIobWFwX2lkKQ0KCWlmIGNhY2hlX3VzZWQ6DQoJCXZhciBjb2xsX3BhdGggOj0gZGlyLnBhdGhfam9pbihDT0xMSVNJT05fRklMRSkNCgkJdmFyIGJveGVzX2FwcGxpZWQgOj0gMA0KCQlpZiBGaWxlQWNjZXNzLmZpbGVfZXhpc3RzKGNvbGxfcGF0aCk6DQoJCQl2YXIgY2RhdGE6IFZhcmlhbnQgPSBfcmVhZF9qc29uKGNvbGxfcGF0aCkNCgkJCWlmIGNkYXRhICE9IG51bGw6DQoJCQkJdmFyIGJveGVzIDo9IGV4dHJhY3RfY29sbGlzaW9uX2JveGVzKGNkYXRhKQ0KCQkJCWJveGVzX2FwcGxpZWQgPSBhZGRfY29sbGlzaW9uX2JveGVzKG5vZGUsIGJveGVzKQ0KCQlpZiBib3hlc19hcHBsaWVkID09IDA6DQoJCQl2YXIgdHJpbWVzaF9tYWRlIDo9IGFkZF90cmltZXNoX2NvbGxpc2lvbihub2RlKQ0KCQkJaWYgdHJpbWVzaF9tYWRlIDwgMDoNCgkJCQlfd2Fybigic2NlbmUgaGFzIHRvbyBtYW55IHRyaWFuZ2xlcyBmb3IgYXV0b21hdGljIHRyaW1lc2ggY29sbGlzaW9uIGFuZCBubyBjb2xsaXNpb24uanNvbiBib3hlczsgbWFwIGhhcyBubyBjb2xsaXNpb24iKQ0KCQljb2xsaXNpb25fc2hhcGVfY291bnQgPSBib3hlc19hcHBsaWVkDQoNCgl2YXIgd2Fsa19wYXRoIDo9IGRpci5wYXRoX2pvaW4oV0FMS0FCTEVfRklMRSkNCglpZiBGaWxlQWNjZXNzLmZpbGVfZXhpc3RzKHdhbGtfcGF0aCk6DQoJCXZhciB3ZGF0YTogVmFyaWFudCA9IF9yZWFkX2pzb24od2Fsa19wYXRoKQ0KCQlpZiB3ZGF0YSAhPSBudWxsOg0KCQkJYXBwbHlfd2Fsa2FibGUoZGVzY3JpcHRvciwgd2RhdGEpDQoJCWVsc2U6DQoJCQlfd2Fybigid2Fsa2FibGUuanNvbiB1bnJlYWRhYmxlIGZvciAnJXMnIiAlIG1hcF9pZCkNCg==
+extends RefCounted
+## USUM map loader (G1-3 cache read + G1-4 preload source).
+##
+## Reads `user://usum/maps/<mapId>/`:
+##   scene.glb | scene.gltf      -> GLTFDocument.append_from_file + generate_scene
+##   meta.json                   -> displayName / spawn / neighbors / entrances
+##   collision.json              -> static box colliders (fallback: trimesh of meshes)
+##   walkable.json               -> bounds / water / blocked rects (zone blocking)
+##
+## Missing cache falls back to a built-in placeholder map (see
+## usum_placeholder_maps.gd) and records a warning. Nothing is hardcoded per
+## map id: every name, spawn and neighbour comes from meta.json.
+##
+## The loader runs in small steps so the world can spread a preload over several
+## physics frames: begin() -> advance() until it returns true (or complete_sync()).
+
+const PlaceholderMaps := preload("res://scripts/usum/usum_placeholder_maps.gd")
+
+const CACHE_ROOT := "user://usum"
+const MAPS_DIR := "user://usum/maps"
+const META_FILE := "meta.json"
+const COLLISION_FILE := "collision.json"
+const WALKABLE_FILE := "walkable.json"
+const SCENE_FILES := ["scene.glb", "scene.gltf"]
+const MANIFEST_FILE := "manifest.json"
+
+const STATE_RUNNING := 0
+const STATE_DONE := 1
+const STATE_FAILED := 2
+
+const DEFAULT_ENTER_RADIUS := 0.8
+const DEFAULT_PRELOAD_RADIUS := 3.0
+const DEFAULT_BOUNDS := Rect2(-1000.0, -1000.0, 2000.0, 2000.0)
+const TRIMESH_TRIANGLE_LIMIT := 60000
+
+const LAYER_TERRAIN := 1
+const LAYER_OCCLUDER := 2
+const LAYER_SOLID_OCCLUDER := 3
+
+var map_id := ""
+var state := STATE_RUNNING
+var descriptor: Dictionary = {}
+var node: Node3D
+var warning := ""
+var source := ""
+var cache_used := false
+var scene_path := ""
+var collision_shape_count := 0
+
+var _step := 0
+
+
+func begin(requested_map_id: String) -> void:
+	map_id = requested_map_id
+	state = STATE_RUNNING
+	descriptor = {}
+	node = null
+	warning = ""
+	source = ""
+	cache_used = false
+	scene_path = ""
+	collision_shape_count = 0
+	_step = 0
+
+
+## Advance one step. Returns true when the load is finished (done or failed).
+func advance() -> bool:
+	if state != STATE_RUNNING:
+		return true
+	match _step:
+		0:
+			_step_describe()
+		1:
+			if state == STATE_RUNNING:
+				_step_build()
+		_:
+			if state == STATE_RUNNING:
+				_step_finalize()
+	_step += 1
+	if _step > 2 and state == STATE_RUNNING:
+		state = STATE_DONE
+	return state != STATE_RUNNING
+
+
+func complete_sync() -> void:
+	while not advance():
+		pass
+
+
+func is_finished() -> bool:
+	return state != STATE_RUNNING
+
+
+func is_failed() -> bool:
+	return state == STATE_FAILED
+
+
+func has_node() -> bool:
+	return node != null and is_instance_valid(node)
+
+
+func _warn(msg: String) -> void:
+	if warning == "":
+		warning = msg
+	else:
+		warning += " | " + msg
+
+
+# --- Static helpers -----------------------------------------------------------
+
+static func map_cache_dir(id: String) -> String:
+	return MAPS_DIR.path_join(id)
+
+
+static func find_scene_path(id: String) -> String:
+	var dir := map_cache_dir(id)
+	for f in SCENE_FILES:
+		var p: String = dir.path_join(f)
+		if FileAccess.file_exists(p):
+			return p
+	return ""
+
+
+static func cache_exists(id: String) -> bool:
+	return FileAccess.file_exists(map_cache_dir(id).path_join(META_FILE)) or find_scene_path(id) != ""
+
+
+## True when this map can be loaded at all (cache on disk or built-in placeholder).
+static func has_map_source(id: String) -> bool:
+	if id == "":
+		return false
+	return cache_exists(id) or PlaceholderMaps.has(id)
+
+
+## First map id listed in user://usum/manifest.json ("" when absent/unreadable).
+static func discover_primary_map() -> String:
+	var path := CACHE_ROOT.path_join(MANIFEST_FILE)
+	if not FileAccess.file_exists(path):
+		return ""
+	var parsed: Variant = _read_json(path)
+	if not (parsed is Dictionary):
+		return ""
+	var maps: Variant = (parsed as Dictionary).get("maps", [])
+	if not (maps is Array):
+		return ""
+	for item in (maps as Array):
+		var id := ""
+		if item is Dictionary:
+			var d: Dictionary = item
+			id = str(d.get("mapId", d.get("map_id", d.get("id", ""))))
+		elif item is String:
+			id = str(item)
+		if id != "":
+			return id
+	return ""
+
+
+static func _read_json(path: String) -> Variant:
+	if not FileAccess.file_exists(path):
+		return null
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null:
+		return null
+	var text := f.get_as_text()
+	f.close()
+	var json := JSON.new()
+	var err := json.parse(text)
+	if err != OK:
+		return null
+	return json.data
+
+
+static func _as_vec3(v: Variant, fallback: Vector3 = Vector3.ZERO) -> Vector3:
+	if v is Vector3:
+		return v as Vector3
+	if v is Array:
+		var a: Array = v
+		if a.size() >= 3:
+			return Vector3(float(a[0]), float(a[1]), float(a[2]))
+		if a.size() == 2:
+			return Vector3(float(a[0]), fallback.y, float(a[1]))
+		return fallback
+	if v is Dictionary:
+		var d: Dictionary = v
+		if d.has("position"):
+			return _as_vec3(d["position"], fallback)
+		return Vector3(
+			float(d.get("x", fallback.x)),
+			float(d.get("y", fallback.y)),
+			float(d.get("z", fallback.z))
+		)
+	return fallback
+
+
+static func _as_rect2(v: Variant) -> Rect2:
+	if v is Rect2:
+		return v as Rect2
+	if v is Array:
+		var a: Array = v
+		if a.size() >= 4:
+			return Rect2(float(a[0]), float(a[1]), float(a[2]), float(a[3]))
+		if a.size() == 2:
+			return Rect2(float(a[0]), float(a[1]), 0.0, 0.0)
+		return Rect2()
+	if v is Dictionary:
+		var d: Dictionary = v
+		if d.has("min") and d.has("max"):
+			var mn := _as_vec3(d["min"], Vector3.ZERO)
+			var mx := _as_vec3(d["max"], Vector3.ZERO)
+			# min/max on a ground plane: take x/z from the vectors.
+			return Rect2(mn.x, mn.z, mx.x - mn.x, mx.z - mn.z)
+		var x := float(_pick(d, ["x", "left", "minX", "min_x"], 0.0))
+		var z := float(_pick(d, ["z", "y", "top", "minZ", "min_z"], 0.0))
+		var w := float(_pick(d, ["w", "width", "sizeX", "size_x"], 0.0))
+		var h := float(_pick(d, ["h", "d", "depth", "height", "sizeZ", "size_z"], 0.0))
+		return Rect2(x, z, w, h)
+	return Rect2()
+
+
+static func _pick(d: Dictionary, keys: Array, fallback: Variant) -> Variant:
+	for k in keys:
+		if d.has(k):
+			return d[k]
+	return fallback
+
+
+static func _as_float(v: Variant, fallback: float) -> float:
+	if v is float or v is int:
+		return float(v)
+	return fallback
+
+
+## Build a world descriptor from a meta.json dictionary. Tolerant of the
+## common field-name variants (camelCase as in ADR-003 and snake_case).
+static func descriptor_from_meta(meta: Dictionary, requested_map_id: String, warn: Callable = Callable()) -> Dictionary:
+	var meta_map_id := str(meta.get("mapId", meta.get("map_id", requested_map_id)))
+	if meta_map_id == "":
+		meta_map_id = requested_map_id
+	var display := str(meta.get("displayName", meta.get("display_name", meta.get("name", ""))))
+	if display == "":
+		display = meta_map_id
+		if warn.is_valid():
+			warn.call("meta.json for '%s' has no displayName; using map id as display name" % meta_map_id)
+
+	var spawn := _as_vec3(meta.get("spawn", meta.get("playerSpawn", meta.get("player_spawn", null))), Vector3.ZERO)
+
+	var neighbors: Array = []
+	var raw_neighbors: Variant = meta.get("neighbors", [])
+	if raw_neighbors is Array:
+		for n in (raw_neighbors as Array):
+			if n is String:
+				neighbors.append(str(n))
+			elif n is Dictionary:
+				var nd: Dictionary = n
+				var nid := str(nd.get("mapId", nd.get("map_id", nd.get("id", ""))))
+				if nid != "":
+					neighbors.append(nid)
+
+	var entrances: Array = []
+	var raw_entrances: Variant = meta.get("entrances", [])
+	if raw_entrances is Array:
+		var idx := 0
+		for raw_e in (raw_entrances as Array):
+			idx += 1
+			if not (raw_e is Dictionary):
+				continue
+			var e: Dictionary = raw_e
+			var target_map := str(e.get("targetMapId", e.get("target_map_id", e.get("mapId", e.get("map_id", e.get("to", ""))))))
+			var pos := _as_vec3(e.get("position", e.get("pos", e.get("point", e.get("from", null)))), Vector3.ZERO)
+			var has_target_spawn := e.has("targetSpawn") or e.has("target_spawn") or e.has("targetPosition")
+			var target_spawn := _as_vec3(e.get("targetSpawn", e.get("target_spawn", e.get("targetPosition", null))), pos)
+			entrances.append({
+				"id": str(e.get("id", e.get("name", "entrance_%d" % idx))),
+				"map_id": target_map,
+				"position": pos,
+				"enter_radius": _as_float(e.get("enterRadius", e.get("enter_radius", e.get("radius", null))), DEFAULT_ENTER_RADIUS),
+				"preload_radius": _as_float(e.get("preloadRadius", e.get("preload_radius", null)), DEFAULT_PRELOAD_RADIUS),
+				"target_spawn": target_spawn,
+				"has_target_spawn": has_target_spawn,
+				"label": str(e.get("label", e.get("displayName", e.get("display_name", "")))),
+			})
+
+	var npc: Dictionary = {}
+	var raw_npc: Variant = meta.get("npc", null)
+	if raw_npc is Dictionary:
+		var nd2: Dictionary = raw_npc
+		npc = {
+			"name": str(nd2.get("name", nd2.get("displayName", ""))),
+			"position": _as_vec3(nd2.get("position", nd2.get("pos", null)), Vector3.ZERO),
+			"dialogue": str(nd2.get("dialogue", nd2.get("text", ""))),
+		}
+
+	var trigger: Dictionary = {}
+	var raw_trigger: Variant = meta.get("trigger", meta.get("triggerPoint", null))
+	if raw_trigger is Dictionary:
+		var td: Dictionary = raw_trigger
+		trigger = {
+			"position": _as_vec3(td.get("position", td.get("pos", null)), Vector3.ZERO),
+			"radius": _as_float(td.get("radius", null), 1.2),
+			"text": str(td.get("text", td.get("dialogue", td.get("message", "")))),
+		}
+
+	return {
+		"map_id": meta_map_id,
+		"requested_map_id": requested_map_id,
+		"display_name": display,
+		"source": "cache",
+		"spawn": spawn,
+		"bounds": DEFAULT_BOUNDS,
+		"bounds_enabled": false,
+		"water": [],
+		"blocked": [],
+		"neighbors": neighbors,
+		"entrances": entrances,
+		"npc": npc,
+		"trigger": trigger,
+		"path": map_cache_dir(requested_map_id),
+	}
+
+
+static func basic_cache_descriptor(requested_map_id: String) -> Dictionary:
+	# Scene present but meta.json missing/unreadable: no hardcoded display name.
+	return {
+		"map_id": requested_map_id,
+		"requested_map_id": requested_map_id,
+		"display_name": requested_map_id,
+		"source": "cache_no_meta",
+		"spawn": Vector3.ZERO,
+		"bounds": DEFAULT_BOUNDS,
+		"bounds_enabled": false,
+		"water": [],
+		"blocked": [],
+		"neighbors": [],
+		"entrances": [],
+		"npc": {},
+		"trigger": {},
+		"path": map_cache_dir(requested_map_id),
+	}
+
+
+## Apply walkable.json to a descriptor: bounds / water / blocked rects.
+## Returns the number of zone rects applied.
+static func apply_walkable(desc: Dictionary, data: Variant) -> int:
+	if not (data is Dictionary):
+		return 0
+	var d: Dictionary = data
+	var applied := 0
+	var bounds_v: Variant = d.get("bounds", null)
+	if bounds_v != null:
+		var r := _as_rect2(bounds_v)
+		if r.size.x > 0.0 and r.size.y > 0.0:
+			desc["bounds"] = r
+			desc["bounds_enabled"] = true
+			applied += 1
+	var water: Array = []
+	for key in ["water", "waterRects", "water_rects"]:
+		if d.has(key) and d[key] is Array:
+			for w in (d[key] as Array):
+				var r := _as_rect2(w)
+				if r.size.x > 0.0 and r.size.y > 0.0:
+					water.append(r)
+					applied += 1
+			break
+	if not water.is_empty():
+		desc["water"] = water
+	var blocked: Array = []
+	for key in ["blocked", "blockedRects", "obstacles"]:
+		if d.has(key) and d[key] is Array:
+			for b in (d[key] as Array):
+				var r := _as_rect2(b)
+				if r.size.x > 0.0 and r.size.y > 0.0:
+					blocked.append(r)
+					applied += 1
+			break
+	if not blocked.is_empty():
+		desc["blocked"] = blocked
+	return applied
+
+
+## Extract box specs from a collision.json payload. Accepts
+## {boxes:[...]} / {colliders:[{type:"box",...}]} / a bare array.
+## Each box: {center, size} or {position, extents|halfExtents}, optional rotation.
+static func extract_collision_boxes(data: Variant) -> Array:
+	var out: Array = []
+	var list: Array = []
+	if data is Array:
+		list = data
+	elif data is Dictionary:
+		var d: Dictionary = data
+		if d.has("boxes") and d["boxes"] is Array:
+			list = d["boxes"]
+		elif d.has("colliders") and d["colliders"] is Array:
+			list = d["colliders"]
+		elif d.has("shapes") and d["shapes"] is Array:
+			list = d["shapes"]
+	for item in list:
+		if not (item is Dictionary):
+			continue
+		var it: Dictionary = item
+		var kind := str(it.get("type", "box"))
+		if kind != "box" and kind != "aabb" and kind != "":
+			continue
+		var size := _as_vec3(it.get("size", it.get("extents", null)), Vector3.ZERO)
+		if size == Vector3.ZERO and it.has("halfExtents"):
+			size = _as_vec3(it["halfExtents"], Vector3.ZERO) * 2.0
+		if size == Vector3.ZERO and it.has("half_extents"):
+			size = _as_vec3(it["half_extents"], Vector3.ZERO) * 2.0
+		if size.x <= 0.0 or size.y <= 0.0 or size.z <= 0.0:
+			continue
+		var center := _as_vec3(it.get("center", it.get("position", it.get("min", null))), Vector3.ZERO)
+		out.append({
+			"center": center,
+			"size": size,
+			"rotation": it.get("rotation", it.get("rotationDeg", it.get("rotation_deg", null))),
+			"rotation_rad": it.get("rotationRad", it.get("rotation_rad", null)),
+			"quaternion": it.get("quaternion", null),
+		})
+	return out
+
+
+static func _rotation_from_spec(spec: Dictionary) -> Vector3:
+	var q: Variant = spec.get("quaternion", null)
+	if q is Array and (q as Array).size() == 4:
+		var qa: Array = q
+		return Quaternion(float(qa[0]), float(qa[1]), float(qa[2]), float(qa[3])).get_euler()
+	var rad: Variant = spec.get("rotation_rad", null)
+	if rad != null:
+		return _as_vec3(rad, Vector3.ZERO)
+	var deg: Variant = spec.get("rotation", null)
+	if deg != null:
+		var e := _as_vec3(deg, Vector3.ZERO)
+		return Vector3(deg_to_rad(e.x), deg_to_rad(e.y), deg_to_rad(e.z))
+	return Vector3.ZERO
+
+
+## Add a StaticBody3D with one BoxShape3D per box under `parent`.
+## Boxes sit on layers terrain+occluder so the camera also avoids clipping.
+static func add_collision_boxes(parent: Node3D, boxes: Array) -> int:
+	if boxes.is_empty():
+		return 0
+	var body := StaticBody3D.new()
+	body.name = "UsumCollision"
+	body.collision_layer = LAYER_SOLID_OCCLUDER
+	body.collision_mask = 0
+	body.set_meta("usum_collision_source", "collision.json")
+	var count := 0
+	for b in boxes:
+		var bd: Dictionary = b
+		var shape := BoxShape3D.new()
+		shape.size = bd["size"] as Vector3
+		var cs := CollisionShape3D.new()
+		cs.name = "Box_%d" % count
+		cs.shape = shape
+		cs.position = bd["center"] as Vector3
+		cs.rotation = _rotation_from_spec(bd)
+		body.add_child(cs)
+		count += 1
+	parent.add_child(body)
+	return count
+
+
+## Fallback when collision.json is absent: create trimesh colliders for every
+## MeshInstance3D of the loaded glTF scene (bounded by a triangle budget).
+static func add_trimesh_collision(root: Node3D) -> int:
+	var meshes: Array = []
+	var total_tris := 0
+	_collect_meshes(root, meshes, [0])
+	for m in meshes:
+		var mi := m as MeshInstance3D
+		if mi.mesh == null:
+			continue
+		total_tris += _triangle_count(mi.mesh)
+	if total_tris > TRIMESH_TRIANGLE_LIMIT:
+		return -1
+	var made := 0
+	for m in meshes:
+		var mi := m as MeshInstance3D
+		if mi.mesh == null:
+			continue
+		if not _has_triangle_surface(mi.mesh):
+			continue
+		mi.create_trimesh_collision()
+		for child in mi.get_children():
+			if child is StaticBody3D:
+				var sb := child as StaticBody3D
+				sb.collision_layer = LAYER_SOLID_OCCLUDER
+				sb.collision_mask = 0
+				sb.set_meta("usum_occluder", true)
+				sb.set_meta("usum_occluder_mesh", mi.get_path())
+				made += 1
+	return made
+
+
+static func _has_triangle_surface(mesh: Mesh) -> bool:
+	for i in range(mesh.get_surface_count()):
+		if mesh.surface_get_primitive_type(i) == Mesh.PRIMITIVE_TRIANGLES:
+			return true
+	return false
+
+
+static func _collect_meshes(n: Node, out: Array, counter: Array) -> void:
+	if counter[0] > 4096:
+		return
+	counter[0] += 1
+	if n is MeshInstance3D and (n as MeshInstance3D).mesh != null:
+		out.append(n)
+	for c in n.get_children():
+		_collect_meshes(c, out, counter)
+
+
+static func _triangle_count(mesh: Mesh) -> int:
+	var total := 0
+	for i in range(mesh.get_surface_count()):
+		var arrays := mesh.surface_get_arrays(i)
+		if arrays.size() > Mesh.ARRAY_INDEX and arrays[Mesh.ARRAY_INDEX] != null:
+			total += (arrays[Mesh.ARRAY_INDEX] as PackedInt32Array).size() / 3
+		elif arrays.size() > Mesh.ARRAY_VERTEX and arrays[Mesh.ARRAY_VERTEX] != null:
+			total += (arrays[Mesh.ARRAY_VERTEX] as PackedVector3Array).size() / 3
+	return total
+
+
+## Load a .glb / .gltf from any path (user:// included) into a Node3D.
+static func load_scene_file(path: String) -> Node3D:
+	if path == "" or not FileAccess.file_exists(path):
+		return null
+	var doc := GLTFDocument.new()
+	var gstate := GLTFState.new()
+	var err := doc.append_from_file(path, gstate)
+	if err == OK:
+		var generated: Node = doc.generate_scene(gstate)
+		if generated is Node3D:
+			return generated as Node3D
+		if generated != null:
+			generated.free()
+	# Fallback: ResourceLoader (works for imported resources).
+	if ResourceLoader.exists(path):
+		var res: Resource = ResourceLoader.load(path)
+		if res is PackedScene:
+			var inst: Node = (res as PackedScene).instantiate()
+			if inst is Node3D:
+				return inst as Node3D
+			if inst != null:
+				inst.free()
+	return null
+
+
+# --- Instance steps -----------------------------------------------------------
+
+func _step_describe() -> void:
+	var scene := find_scene_path(map_id)
+	var meta_path := map_cache_dir(map_id).path_join(META_FILE)
+	var meta: Dictionary = {}
+	var meta_error := ""
+	if FileAccess.file_exists(meta_path):
+		var parsed: Variant = _read_json(meta_path)
+		if parsed is Dictionary:
+			meta = parsed as Dictionary
+		else:
+			meta_error = "meta.json unreadable or invalid for '%s'" % map_id
+
+	if not meta.is_empty() and scene != "":
+		descriptor = descriptor_from_meta(meta, map_id, Callable(self, "_warn"))
+		scene_path = scene
+		cache_used = true
+		source = "cache_" + scene.get_extension()
+		return
+
+	if scene != "":
+		# Scene present but meta.json missing/invalid.
+		if PlaceholderMaps.has(map_id):
+			_fallback_to_placeholder(meta_error if meta_error != "" else "meta.json missing for '%s'; falling back to placeholder" % map_id)
+			return
+		_warn(meta_error if meta_error != "" else "meta.json missing for '%s'; loading scene without meta" % map_id)
+		descriptor = basic_cache_descriptor(map_id)
+		scene_path = scene
+		cache_used = true
+		source = "cache_no_meta"
+		return
+
+	if meta.is_empty() and meta_error == "" and not FileAccess.file_exists(meta_path):
+		# Completely missing cache: normal for built-in placeholder maps.
+		if PlaceholderMaps.has(map_id):
+			descriptor = PlaceholderMaps.descriptor(map_id)
+			source = "placeholder"
+			return
+		_warn("map cache missing for '%s'; falling back to placeholder '%s'" % [map_id, PlaceholderMaps.DEFAULT_MAP])
+		descriptor = PlaceholderMaps.descriptor(PlaceholderMaps.DEFAULT_MAP)
+		source = "placeholder_fallback"
+		return
+
+	# meta.json present but no scene file.
+	_fallback_to_placeholder(meta_error if meta_error != "" else "scene file missing for '%s'; falling back to placeholder" % map_id)
+
+
+func _fallback_to_placeholder(reason: String) -> void:
+	_warn(reason)
+	scene_path = ""
+	cache_used = false
+	if PlaceholderMaps.has(map_id):
+		descriptor = PlaceholderMaps.descriptor(map_id)
+		source = "placeholder"
+	else:
+		descriptor = PlaceholderMaps.descriptor(PlaceholderMaps.DEFAULT_MAP)
+		source = "placeholder_fallback"
+
+
+func _step_build() -> void:
+	if scene_path != "" and cache_used:
+		var loaded := load_scene_file(scene_path)
+		if loaded != null:
+			node = loaded
+		else:
+			if PlaceholderMaps.has(map_id):
+				_fallback_to_placeholder("failed to load glTF scene '%s'; falling back to placeholder" % scene_path)
+				node = PlaceholderMaps.build(descriptor)
+			elif PlaceholderMaps.has(PlaceholderMaps.DEFAULT_MAP):
+				_fallback_to_placeholder("failed to load glTF scene '%s'; falling back to placeholder '%s'" % [scene_path, PlaceholderMaps.DEFAULT_MAP])
+				node = PlaceholderMaps.build(descriptor)
+			else:
+				_warn("failed to load glTF scene '%s'" % scene_path)
+				state = STATE_FAILED
+		return
+	if node == null:
+		node = PlaceholderMaps.build(descriptor)
+
+
+func _step_finalize() -> void:
+	if node == null:
+		state = STATE_FAILED
+		return
+	node.name = "Map_" + str(descriptor.get("map_id", map_id))
+	node.set_meta("usum_map_id", str(descriptor.get("map_id", map_id)))
+
+	var dir := map_cache_dir(map_id)
+	if cache_used:
+		var coll_path := dir.path_join(COLLISION_FILE)
+		var boxes_applied := 0
+		if FileAccess.file_exists(coll_path):
+			var cdata: Variant = _read_json(coll_path)
+			if cdata != null:
+				var boxes := extract_collision_boxes(cdata)
+				boxes_applied = add_collision_boxes(node, boxes)
+		if boxes_applied == 0:
+			var trimesh_made := add_trimesh_collision(node)
+			if trimesh_made < 0:
+				_warn("scene has too many triangles for automatic trimesh collision and no collision.json boxes; map has no collision")
+		collision_shape_count = boxes_applied
+
+	var walk_path := dir.path_join(WALKABLE_FILE)
+	if FileAccess.file_exists(walk_path):
+		var wdata: Variant = _read_json(walk_path)
+		if wdata != null:
+			apply_walkable(descriptor, wdata)
+		else:
+			_warn("walkable.json unreadable for '%s'" % map_id)

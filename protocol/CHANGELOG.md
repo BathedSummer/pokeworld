@@ -1,1 +1,7 @@
-IyDljY/orq7lj5jmm7TorrDlvZUNCg0K5qC85byP77ya5pel5pyfIC8g54mI5pysIC8g5Y+Y5pu057G75Z6L77yIYWRkIHwgY2xhcmlmeSB8IGJyZWFraW5n77yJLyDor7TmmI7jgIINCg0KfCDml6XmnJ8gfCDniYjmnKwgfCDnsbvlnosgfCDor7TmmI4gfA0KfC0tLXwtLS18LS0tfC0tLXwNCnwgMjAyNi0xMi0yNSB8IHYxIHwgYWRkIHwg5Yid5aeL5Ya757uT77ya5L+h5bCBICsgMTYg56eN5raI5oGv77yIYXV0aCAvIHdvcmxkIC8gcGxheWVyLm1vdmUgLyBjaGF0IC8gYmF0dGxlIC8gcGluZy1wb25nIC8gZXJyb3LvvInvvJtKU09OIFNjaGVtYSDkuI7moLfkvovjgIIgfA0K
+# 协议变更记录
+
+格式：日期 / 版本 / 变更类型（add | clarify | breaking）/ 说明。
+
+| 日期 | 版本 | 类型 | 说明 |
+|---|---|---|---|
+| 2026-12-25 | v1 | add | 初始冻结：信封 + 16 种消息（auth / world / player.move / chat / battle / ping-pong / error）；JSON Schema 与样例。 |

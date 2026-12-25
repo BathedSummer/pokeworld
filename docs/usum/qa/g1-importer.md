@@ -1,1 +1,123 @@
-IyBHMS0xIOWvvOWFpeWZqOaguOW/gyBRQSDorrDlvZXvvIhJbXBvcnRlcu+8iQ0KDQotIOaXpeacn++8mjIwMjYtMTItMjXvvIhBc2lhL1NoYW5naGFp77yJDQotIOiMg+WbtO+8mmBpbXBvcnRlci1qYXZhL3VzdW0tY29yZS9zcmMvbWFpbi9qYXZhL3Bva2V3b3JsZC91c3VtL2NvcmUvYOOAgWBpbXBvcnRlci1qYXZhL2NsaS9g44CBYGltcG9ydGVyLWphdmEvYnVpbGQucHMxYOOAgWBpbXBvcnRlci1qYXZhL3VzdW0tY29yZS9zcmMvdGVzdC9qYXZhL3Bva2V3b3JsZC91c3VtL2NvcmUvYOOAgWBpbXBvcnRlci1qYXZhL1JFQURNRS5tZGANCi0g546v5aKD77yaV2luZG93c++8m0pCUiAyNe+8iGBEOlxEZXZUb29sXEFuZHJvaWRcQW5kcm9pZCBTdHVkaW9camJyYO+8ie+8jGBqYXZhYyAtLXJlbGVhc2UgMTdg77yb5pegIEdyYWRsZeOAgembtuesrOS4ieaWueS+nei1luOAgg0KLSDnnJ/lrp4gUk9N77yaYEQ6XFBva2Vtb24ub25sXOeyvueBteWuneWPr+aipu+8mueptuaegeS5i+aXpS5jY2lg77yI5Y+q6K+777yM5pyq5aSN5Yi25YWl5bqT77yM5pyq5pS55Yqo77yJ44CCDQoNCiMjIOe7k+iuug0KDQp8IOajgOafpemhuSB8IOe7k+aenCB8DQp8IC0tLSB8IC0tLSB8DQp8IGBidWlsZC5wczEgLVRhc2sgYnVpbGRgIHwg6YCa6L+H77yIY29yZStjbGkgMjAg5Liq5rqQ5paH5Lu277yM57qmIDEuMSBz77yJIHwNCnwgYGJ1aWxkLnBzMSAtVGFzayB0ZXN0YO+8iOaXoCBST03vvIkgfCAqKjc0IOmAmui/hyAvIDAg5aSx6LSlKirvvIxDY2lJbnRlZ3JhdGlvblRlc3Qg5omT5Y2wIFNLSVAgfA0KfCBgYnVpbGQucHMxIC1UYXNrIHRlc3Rg77yI5bimIGBQT0tFV09STERfVVNVTV9DQ0lg77yJIHwgKio3NiDpgJrov4cgLyAwIOWksei0pSoq77yINzQg5Y2V5rWLICsgMiDpm4bmiJDvvInvvIznuqYgMi4zIHMgfA0KfCBgaW52ZW50b3J5YCB8IOmAmui/h++8mjc0NyDmlofku7YgLyAzMzMgR0FSQyAvIOS6p+WTgeeggSBgQ1RSLVAtQTJBQWAgLyBUaXRsZSBJRCBgMDAwNDAwMDAwMDFCNTAwMGAgfA0KfCBgZXh0cmFjdGDvvIhHQVJDIOWIl+ihqOOAgUdBUkMg5p2h55uuIExaMTHjgIHpnZ4gR0FSQyDmlofku7bvvIkgfCDpgJrov4fvvJpgYS8wLzgvNmAgZW50cnkgMSBzdWIgMCDop6Plh7ogMTQyMDgg5a2X6IqC77ybYEFuYWlUZXN0LmNyb2AgODE5MiDlrZfoioIgfA0KfCBgY2FjaGVgIC8gYGNhY2hlLWluZm9gIHwg6YCa6L+H77yaYG1hbmlmZXN0Lmpzb25gIOWtl+auteWujOaVtOWPr+ivu+WbniB8DQoNCiMjIOa1i+ivleaYjue7hg0KDQpgYnVpbGQucHMxIC1UYXNrIHRlc3Rg77yI5bimIENDSe+8ieWQhOWll+S7tuaWreiogOaVsO+8iFRFU1Qg6KGM6K6h5pWw77yJ77yaDQoNCnwg5aWX5Lu2IHwg5pat6KiA5pWwIHwg6KaG55uWIHwNCnwgLS0tIHwgLS0tOiB8IC0tLSB8DQp8IEx6MTFUZXN0IHwgMjEgfCDlrZfpnaLph4/jgIHkuInnp43liIbmlK/vvIg4LzE2IOS9jeS9jeenu+OAgeWkp+mVv+W6puaJqeWxle+8ieOAgTQg5a2X6IqC5omp5bGV6ZW/5bqm44CB6YeN5Y+g5ou36LSd44CB6Z2e5rOVL+aIquaWrS/otornlYzovpPlhaXjgIFgbG9va3NDb21wcmVzc2VkYCB8DQp8IE5jc2ROY2NoVGVzdCB8IDEwIHwgMHgxMDAvMHgxMjAg5YiG5Yy66KGo44CB5aqS5L2T5Y2V5YWD5o2i566X44CBTkNDSCBtYWdpYy/kuqflk4HnoIEvZmxhZ3MvTm9DcnlwdG8g5L2NL+WKoOWvhuajgOa1i+OAgVJvbUZTIOWBj+enu+Wkp+WwjyB8DQp8IFJvbUZzVGVzdCB8IDEzIHwg55uu5b2V5qCR44CBVVRGLTE2TEUg5ZCN5a2X44CB5YWE5byfL+aWh+S7tuaMh+mSiOOAgei3r+W+hOinhOiMg+WMluOAgWBsb29rdXBg44CB5qC555uu5b2V5paH5Lu2IHwNCnwgR2FyY1Rlc3QgfCAxNSB8IENSQUcg5aS077yI54mI5pysIHUxNiDlpKfnq6/jgIFieXRlT3JkZXLvvInjgIFGQVRPL09UQUYvQlRBRuOAgeadoeebruihqOOAgeepuuadoeebri/lpJrlrZDmlofku7bjgIFMWjExIOS4jiBSQVcg6YCJ5oup44CB6LaK55WMIHwNCnwgRXJyb3JzVGVzdCB8IDkgfCDlkITnp43pnZ7ms5XovpPlhaXnmoTlj6/or7vkuK3mloflvILluLjjgIFoZXhVNjTjgIHlr7npvZDnrYkgfA0KfCBTeW50aGV0aWNDY2lUZXN0IHwgNiB8IOWGheWtmOWQiOaIkOWujOaVtCBDQ0nvvJpvcGVuIC8gaW52ZW50b3J5IC8gZXh0cmFjdEdhcmNFbnRyeSAvIE1hbmlmZXN0IC8gTm9DcnlwdG8g5pyq572u5L2NIC8g6ZqP5py65pWw5o2uIHwNCnwgQ2NpSW50ZWdyYXRpb25UZXN0IHwgMiB8IOecn+WuniBDQ0kg5Y+q6K+76ZuG5oiQ77yI5LuFIGBQT0tFV09STERfVVNVTV9DQ0lgIOiuvue9ruaXtui/kOihjO+8iSB8DQp8IOWQiOiuoSB8ICoqNzYqKu+8iDc0ICsgMu+8iSB8IOWksei0pSAwIHwNCg0K5pegIFJPTSDov5DooYzml7bnmoTmsYfmgLvovpPlh7rvvJpg5rWL6K+V5rGH5oC7OiDpgJrov4cgNzTvvIzlpLHotKUgMGDvvJvpm4bmiJDlpZfku7booYzkuLogYFNLSVAgIOacquiuvue9rueOr+Wig+WPmOmHjyBQT0tFV09STERfVVNVTV9DQ0nvvIzot7Pov4fnnJ/lrp4gQ0NJIOmbhuaIkOa1i+ivlWDvvIhTS0lQIOiuoeS4uumAmui/h++8jOS4jeaJp+ihjOaWreiogO+8ieOAgg0KDQojIyDnnJ/lrp4gQ0NJIOWunua1i++8iOWPquivu++8iQ0KDQojIyMgaW52ZW50b3J5IOi+k+WHuu+8iGAtVGFzayBpbnZlbnRvcnlg77yJDQoNCmBgYA0K6ZWc5YOP5aSn5bCPOiAzNjk1NTkxNDI0IOWtl+iKgg0KTkNDSCDlgY/np7s6IDE2Mzg0ICgweDQwMDAp77yM5YiG5Yy65aSn5bCPIDM2OTM0NjU2MDAg5a2X6IqCDQrkuqflk4HnoIE6IENUUi1QLUEyQUENClRpdGxlIElEOiAwMDA0MDAwMDAwMUI1MDAwDQpOQ0NIIGZsYWdzOiAwMDAwMDAwMDAxMDMwMDA077yITm9DcnlwdG89dHJ1Ze+8jGNyeXB0b01ldGhvZD0w77yJDQpSb21GUyDlgY/np7s6IDY1NTc2OTYgKDB4NjQxMDAwKe+8jOWkp+WwjyAzNjg2OTI0Mjg4IOWtl+iKgg0KUm9tRlMgTGV2ZWwzIOWBj+enuzogMHgxMDAw77yM5pWw5o2u5YGP56e7IDB4ZDQyMO+8jOaVsOaNruWfuuWdgCA2NjEyMDAwICgweDY0ZTQyMCkNCuaWh+S7tjogNzQ377yM5oC75a2X6IqCOiAzNjU4MDYwODI0DQpHQVJDOiAzMzPvvIjlj6/op6PmnpAgMjY477yMMCDlrZfoioLliKvlkI0gNjXvvJvmnaHnm67lkIjorqEgNzc5OTTvvIxtYXNrIOmdnuepuiA3Nzk5NO+8jOacieaVsOaNriA3NzM0Nu+8jOWQq+WkmuS4quWtkOaWh+S7tueahOadoeebriA4N++8iQ0K6aG25bGC55uu5b2VOg0KICAuY3JyICAgICAgICAgICAxIOaWh+S7tiAgICAgICAgICAgMzI3Njgg5a2X6IqCDQogIGEgICAgICAgICAgICAzMzMg5paH5Lu2ICAgICAgMjkyNjUxNzcxNiDlrZfoioINCiAgZGF0YSAgICAgICAgIDI3MSDmlofku7YgICAgICAgNTQwOTMwNDQwIOWtl+iKgg0KICBtICAgICAgICAgICAgICA5IOaWh+S7tiAgICAgICAxODA0ODMyNjAg5a2X6IqCDQogIChyb290KSAgICAgICAxMzMg5paH5Lu2ICAgICAgICAxMDA5NjY0MCDlrZfoioINCmBgYA0KDQotIOS4jiBgZG9jcy91c3VtL2ltcGxlbWVudGF0aW9uLXBsYW4tQS5tZGAgwqcy77ya5paH5Lu25pWwIDc0N+OAgUdBUkMgMzMzIOS4gOiHtO+8m+mhtuWxguebruW9leWkp+Wwj+S4juinhOWIku+8iDI3OTAuOSAvIDUxNS45IC8gMTcyLjEgLyA5LjYgTWlC77yJ5LiA6Ie077yIYT0yOTI2NTE3NzE24oaSMjc5MS4wIE1pQuOAgWRhdGE9NTQwOTMwNDQw4oaSNTE1LjkgTWlC44CBbT0xODA0ODMyNjDihpIxNzIuMSBNaULjgIFyb290PTEwMDk2NjQw4oaSOS42MyBNaULvvJtgLmNycmAg5Li66KeE5YiS5pyq5Y2V5YiX55qEIDMyIEtpQiDlsI/nm67lvZXvvInjgIINCi0g6ICX5pe277yI5Ya377yJ77yab3BlbiA0IG1z77yMaW52ZW50b3J5IDE4NCBtc++8m2AtVGFzayBpbnZlbnRvcnlgIOaAu+iAl+aXtiAyNjMgbXPvvIjlkKsgSlZNIOWQr+WKqOS4juWGmSBKU09O77yJ44CCDQotIGBpbnZlbnRvcnlgIEpTT04g6aG25bGC6ZSu77yaYHRvb2wsIGltcG9ydGVyX3ZlcnNpb24sIGNjaSwgc2l6ZSwgbmNjaF9vZmZzZXQsIHBhcnRpdGlvbl9zaXplLCBwcm9kdWN0X2NvZGUsIHRpdGxlX2lkLCBuY2NoX2ZsYWdzLCBub2NyeXB0bywgY3J5cHRvX21ldGhvZCwgcm9tZnNfb2Zmc2V0LCByb21mc19zaXplLCByb21mc19sZXZlbDNfb2Zmc2V0LCByb21mc19kYXRhX29mZnNldCwgcm9tZnNfZGF0YV9iYXNlLCBmaWxlX2NvdW50LCBmaWxlX2J5dGVzLCBnYXJjX2NvdW50LCBnYXJjX3BhcnNlZF9jb3VudCwgZ2FyY196ZXJvX3NpemVfYWxpYXNfY291bnQsIGdhcmNfZW50cnlfdG90YWwsIGdhcmNfbm9uZW1wdHlfdG90YWwsIGdhcmNfZGF0YV9lbnRyeV90b3RhbCwgZ2FyY19tdWx0aV9zdWJfZW50cmllcywgdG9wX2RpcnMsIGZpbGVzLCBnYXJjcywgZ2FyY19hbGlhc19wYXRoc2DjgILlhpnliLAgYCVURU1QJVxnMS1pbnZlbnRvcnkuanNvbmDvvIzmnKrlhaXlupPjgIINCg0KIyMjIGEvMC84LzYgR0FSQyDkuI7op6PljosNCg0KYGBgDQphLzAvOC82OiBDUkFHIHY277yMZW50cmllcz0xNTAw77yMbWFzayDpnZ7pm7Y9MTUwMO+8jOW4puaVsOaNrj04NTLvvIjlhajpg6ggTFoxMe+8ie+8jDAg6ZW/5bqm5Y2g5L2NPTY0OO+8jOWkmuWtkOaWh+S7tuadoeebrj0wDQpkYXRhT2Zmc2V0PTB4NzU3OO+8iDMwMDcy77yJ77yMY29udGFpbmVyU2l6ZT03NzUwNTAxNu+8jGRhdGFTaXplPTc3NDc0OTQ077yMc3ViIOWOn+Wni+Wtl+iKguWSjD03NzQ3NDk0NO+8iD0gZGF0YVNpemXvvIzoh6rmtL3vvIkNCmVudHJ5IDA6IDAg6ZW/5bqmIGVtcHR577ybZW50cnkgMTogMC4uMzU4NCBMWjExIOKGkiDop6PljosgMTQyMDgg5a2X6IqC77ybZW50cnkgMjogMzU4NC4uNzE2OCBMWjExIOKGkiAxMzE4NCDlrZfoioINCuino+WHuiBhLzAvOC82IGVudHJ5PTEgc3ViPTDvvJpyYXcgMzU4NCDihpIgMTQyMDgg5a2X6IqC77yM5aS0IDQyNDcwODAwODAwMDAwMDA4MDA5MDAwMDgwMDkwMDAwDQpTSEEtMjU2KGVudHJ5MS5iaW4pID0gRTczMUI0OUM1REE4MzI2NkNDMUZBMDFDNDY2MjBBMzcyMzM5NkM3MDAxRkY2NDA4RjA5MTVDRkQyRUJCQzVBOO+8iOWGmeWIsCAlVEVNUCVcZzEtZW50cnkxLmJpbu+8iQ0KYGBgDQoNCuWFtuS7luWunua1i++8mmBhLzAvMS8xYCDkuLogMSDmnaHnm67vvIhyYXcgMzIwODTvvIxHQVJDIHNpemUgNDgwOO+8ie+8m2BhLzAvOS80YCDkuLogMTA1NDkg5p2h55uu77yIMTA1NDggTFoxMSArIDEgUkFX77yJ77yMc3ViIOWOn+Wni+Wtl+iKguWSjCA9IGRhdGFTaXplID0gMTMzNDY2MDI2NOOAgg0KDQojIyMgZXh0cmFjdCDlhbbku5bovpPlh7oNCg0KLSBgLVRhc2sgZXh0cmFjdCAtUGF0aCAnYS8wLzgvNicgLUxpc3QgLUxpbWl0IDZg77ya5q2j5bi45omT5Y2w5p2h55uu6KGo77yI6KGo5aS0IGBlbnRyeSBzdWIgc3RhcnQgZW5kIHJhdyBraW5kIGRlY29tcHJlc3NlZGDvvInvvIzogJfml7YgMjM2IG1z44CCDQotIGAtVGFzayBleHRyYWN0IC1QYXRoICdBbmFpVGVzdC5jcm8nIC1PdXRGaWxlICVURU1QJVxnMS1hbmFpdHRlc3QuY3JvYO+8mjgxOTIg5a2X6IqC77yMU0hBLTI1NiBgQjk5Njc4N0YyQkY1QUI2MTgyQ0JEMDQ3MEVBMTgwMUQ1QkYwRUU3RTE1RTk2QjQ5QzVCNTNBNzg1REM2NjAzNGDvvIzogJfml7YgMjA1IG1z44CCDQotIOino+WHuiBHQVJDIOadoeebruWIsCBgJVRFTVAlXGcxLWVudHJ5MS5iaW5g77ya6ICX5pe2IDE5NCBtc+OAgg0KDQojIyMgY2FjaGUgLyBjYWNoZS1pbmZvDQoNCmAtVGFzayBjYWNoZSAtT3V0RGlyICVURU1QJVx1c3VtLWNhY2hlLWcxIC1TaGEyNTZg77yI6ICX5pe2IDUxMDIgbXPvvIxTSEEtMjU2IOivu+WujOaVtCAzLjQgR2lCIOe6piA1IHPvvInvvJoNCg0KYGBganNvbg0Kew0KICAibWFuaWZlc3RWZXJzaW9uIjogMSwNCiAgImltcG9ydGVyVmVyc2lvbiI6ICIxLjAuMCIsDQogICJjYWNoZVZlcnNpb24iOiAxLA0KICAicHJvZHVjdENvZGUiOiAiQ1RSLVAtQTJBQSIsDQogICJ0aXRsZUlkIjogIjAwMDQwMDAwMDAxQjUwMDAiLA0KICAic291cmNlIjogew0KICAgICJzaXplIjogMzY5NTU5MTQyNCwNCiAgICAic2hhMjU2IjogIjI5YjQ3N2QzNDZiNWY4ZjY3YWQ1MGVmZWM1ZWU4MTFjYjNhNzZiYmMwMGMxZDM5YWU4YjMzOWVjY2I2OGFkNDYiDQogIH0sDQogICJpbXBvcnRlZEF0IjogIjIwMjYtMTItMjVUMjM6MDI6MTUrMDg6MDAiLA0KICAibWFwcyI6IFtdDQp9DQpgYGANCg0KYGNhY2hlLWluZm8gLS1kaXIgJVRFTVAlXHVzdW0tY2FjaGUtZzFgIOivu+WbnuW5tuagoemqjOeJiOacrO+8iG1hbmlmZXN0VmVyc2lvbiAx44CBY2FjaGVWZXJzaW9uIDHvvInvvIxtYXBzIDAg6aG577yIRzEtMSDlj6rlhpnmnIDlsI8gbWFuaWZlc3TvvIzlnLDlm77mnaHnm67nlLHlkI7nu63pmLbmrrXloavlhYXvvInjgIINCg0KIyMg5LiOIGV2aWRlbmNlIC8g6KeE5YiS5Y+j5b6E55qE5beu5byC77yI6YeN6KaB77yJDQoNCjEuICoqYGV2aWRlbmNlL3VzdW0taW52ZW50b3J5Lmpzb25gIOeahCBgbm9uZW1wdHlgIOWBj+S9ju+8iDExMTggdnMg5a6e5rWLIDE1MDDvvIxhLzAvOC8277yJKirvvJpgdG9vbHMvdXN1bS91c3VtX3Byb2JlLnB5YCDorqHnrpcgT1RBRiDmnaHnm67lgY/np7vooajml7bln7rlnYDnlKjkuoYgYGJ0YWZfYWJzICsgMHhDYO+8jOato+ehruW6lOS4uiBgb3RhZl9hYnMgKyAweENg77yIT1RBRiDkuI4gQlRBRiDotbfngrnkuI3lkIzvvInvvJvlm6DmraTor6XlrZfmrrXkuI3lj6/nlKjkvZwgZ3JvdW5kIHRydXRo44CC5pys5a6e546w5oyJ5q2j56Gu5Z+65Z2A6Kej5p6Q5ZCO77yaYGEvMC84LzZgIDE1MDAg5p2h55uu5YWo6YOoIG1hc2sg6Z2e6Zu277yM5YW25LitIDg1MiDmnaHluKbmlbDmja7jgIE2NDgg5p2h5Li6IDAg6ZW/5bqm5Y2g5L2N77yM5a2Q5paH5Lu25Yy66Ze05LmL5ZKMKirmgbDnrYnkuo4qKuaVsOaNruauteWkp+WwjyA3NzQ3NDk0NO+8iOW8uuiHqua0veivgeaNru+8ieOAgmB0b29scy91c3VtL2Ag5LiOIGV2aWRlbmNlIOaWh+S7tuWdh+acquaUueWKqOOAgg0KMi4gKiozMzMgR0FSQyDljIXlkKsgNjUg5LiqIDAg5a2X6IqC44CM5Yir5ZCN44CN5paH5Lu2KirvvJpSb21GUyDph4wgYGEvMC8wLzBgIOKApiDnrYkgNjUg5Liq5paH5Lu25aSn5bCP5Li6IDDvvIzlhbblgY/np7vkuI7mn5DkuKrlj6/op6PmnpAgR0FSQyDnmoTotbfngrnnm7jlkIzvvIjlpoLkuI4gYGEvMC8xLzFgIOWQjOS4uiAxMDEyOTQwOO+8ie+8m+aOoumSiOivu+WIsCBDUkFHIOWktOS5n+iuoeWFpeOAguacrOWunueOsOWMuuWIhiBgZ2FyY19wYXJzZWRfY291bnQ9MjY4YCDkuI4gYGdhcmNfemVyb19zaXplX2FsaWFzX2NvdW50PTY1YO+8jOWQiOiuoSBgZ2FyY19jb3VudD0zMzNg77yM5LiOIGV2aWRlbmNlL+inhOWIkuS4gOiHtO+8jOWQjOaXtiBgZ2FyY3NbXWAg5Y+q5YiX5Y+v6Kej5p6Q55qEIDI2OCDkuKrvvIzliKvlkI3ot6/lvoTliJflnKggYGdhcmNfYWxpYXNfcGF0aHNbXWDvvIjkvpvlkI7nu63ovazmjaLpmLbmrrXlpI3nlKjvvIzpgb/lhY3ph43lpI3op6PmnpDvvInjgIINCjMuICoqR0FSQyDniYjmnKzlrZfmrrXlrZfoioLluo8qKu+8muejgeebmCBgKzB4MEFgIOS4uiB1MTYgKirlpKfnq68qKu+8iGBhLzAvMS8xYCDlrZfoioIgYDAwIDA2YCDihpIgNu+8m+aMieWwj+err+S8muivu+aIkCAweDA2MDDvvInvvIzlt7Lkv67mraPlubbku6XnnJ/lrp7mlbDmja7pqozor4HjgIINCjQuICoq5p2h55uu6K+t5LmJKirvvJpgbm9uRW1wdHlFbnRyeUNvdW50KClgID0gbWFzayDpnZ7pm7bmnaHnm67vvIjlr7npvZAgZXZpZGVuY2Ug55qEIGBub25lbXB0eWAg5Y+j5b6E77yJ77yb5Y+m5o+Q5L6bIGBkYXRhRW50cnlDb3VudCgpYCA9IOiHs+WwkeacieWtkOaWh+S7tiBlbmQ+c3RhcnQg55qE5p2h55uu77yI5YWoIFJPTSA3NzM0NiAvIDc3OTk077yM5aSa5a2Q5paH5Lu25p2h55uuIDg377yJ44CCDQoNCiMjIOmBh+WIsOeahOmXrumimOS4juWkhOeQhg0KDQotIOeOr+Wig+aXoCBHcmFkbGXjgIFgc2VydmljZXMuZ3JhZGxlLm9yZ2Ag5LiN5Y+v6L6+IOKGkiDoh6rlhpkgYGJ1aWxkLnBzMWAg55u05o6l6LCD55SoIEpCUiBgamF2YWMgLS1yZWxlYXNlIDE3YCAvIGBqYXZhYO+8jOe8luivkeaXtuaYvuW8j+WPquWIlyBjb3JlIOWMheS4jiBjbGkg5rqQ5paH5Lu277yM5LiN6Kem56Kw5bm26KGM55qEIGBjb252ZXJ0L2DjgIINCi0gYGJ1aWxkLnBzMWAg5b+F6aG75a2Y5Li6ICoqVVRGLTggd2l0aCBCT00qKu+8mldpbmRvd3MgUG93ZXJTaGVsbCA1LjEg6K+75pegIEJPTSDnmoQgVVRGLTgg6ISa5pys5Lya5oqK5Lit5paH5o+Q56S65b2TIEFOU0kg6Kej56CB5bm25a+86Ie06K+t5rOV6ZSZ6K+v77yI5bey5oqKIEJPTSDlhpnlm57vvIxgcG93ZXJzaGVsbCAtTm9Qcm9maWxlIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlYCDpqozor4HpgJrov4fvvInjgIINCi0gUG93ZXJTaGVsbCDlj5jph4/lpKflsI/lhpnkuI3mlY/mhJ/vvJrohJrmnKzlhoXkuqfniannm67lvZXmnIDliJ3lkb3lkI0gYCRvdXREaXJgIOimhuebluS6huWPguaVsCBgJE91dERpcmDvvIzlt7LmlLnlkI0gYCRvdXRSb290YCDlubblpI3mtYsgYGNhY2hlYC9gY2FjaGUtaW5mb2Ag5q2j56Gu5YaZ5YWlIGAlVEVNUCVcdXN1bS1jYWNoZS1nMWDjgIINCi0g6aaW5qyh6ZuG5oiQ5rWL6K+V55So6KeE5YiSL2V2aWRlbmNlIOeahCAxMTE4IOaWreiogOWksei0pe+8jOe7j+aguOWvueS4uuaOoumSiOWPo+W+hCBidWfvvIjop4HkuIrvvInvvIzmlLnkuLrlrp7mtYvoh6rmtL3lgLwgMTUwMC84NTLvvIzlubbkv53nlZkgZXZpZGVuY2Ug5Y+j5b6E6K+05piO44CCDQotIOW8gOWPkeS4reS4tOaXtuaOoumSiOaWh+S7tu+8iGBvdXQvcHJvYmUvKi5qYXZhYO+8ieWcqCBnaXRpZ25vcmVkIOeahCBgb3V0L2Ag5LiL77yM5pyq5YWl5bqT44CCDQoNCiMjIOacquWujOaIkCAvIOWQjue7rQ0KDQotIOacquWcqOS7k+W6k+WGheWBmiBnaXQgY29tbWl0IC8g5YiG5pSv5pON5L2c77yI5oyJ57qm5a6a55SxIExlYWQg6Zi25q615pyr57uf5LiA5o+Q5Lqk77yJ44CCDQotIGBtYW5pZmVzdC5qc29uYCDnmoQgYG1hcHNbXWAg5Li656m677yIRzEtMSDlj6rlhpnmnIDlsI8gbWFuaWZlc3TvvInvvJtQb2tlV29ybGQg5L6n57yT5a2Y5YaZ5YWl77yIYHVzZXI6Ly91c3VtL2DvvInkuI4gYGNvbnZlcnQvYCDovazmjaLnlLHlkI7nu63ku7vliqEvV29ybGQtQ29udmVydCDotJ/otKPjgIINCi0gYGV4dHJhY3RgIOS4gOasoeWPquino+WHuuS4gOS4qiBHQVJDIOadoeebri/lrZDmlofku7bliLDljZXkuKrovpPlh7rvvJvmibnph4/lr7zlh7ov5pW05qO1IEdBUkMg6Kej5YyF5pyq5YGa77yI5LiN5ZyoIEcxLTEg6aqM5pS26IyD5Zu077yJ44CCDQotIOecn+WuniBDQ0kg5YiG5pSv5Y+q6aqM6K+B5LqGIGBhLzAvOC82YCDnmoQgTFoxMSDop6PljovkuI7lrZfmrrXvvJtgYS8wLzkvNGAg562J5LuF6aqM6K+B5LqG5p2h55uu57uf6K6h5LiO5a2X6IqC5ZKM6Ieq5rS977yI5YWo6YeP6Kej5Y6L5LiN5Zyo5pys5qyh6IyD5Zu077yJ44CCDQotIGBoYXNfcm9tYCDnsbvnprvnur8gQ0nvvJrml6AgUk9NIOeOr+Wig+WPqui3kSA3NCDpobnljZXmtYvvvIzpm4bmiJDmtYvor5Xoh6rliqggc2tpcOOAgg0K
+# G1-1 导入器核心 QA 记录（Importer）
+
+- 日期：2026-12-25（Asia/Shanghai）
+- 范围：`importer-java/usum-core/src/main/java/pokeworld/usum/core/`、`importer-java/cli/`、`importer-java/build.ps1`、`importer-java/usum-core/src/test/java/pokeworld/usum/core/`、`importer-java/README.md`
+- 环境：Windows；JBR 25（`D:\DevTool\Android\Android Studio\jbr`），`javac --release 17`；无 Gradle、零第三方依赖。
+- 真实 ROM：`D:\Pokemon.onl\精灵宝可梦：究极之日.cci`（只读，未复制入库，未改动）。
+
+## 结论
+
+| 检查项 | 结果 |
+| --- | --- |
+| `build.ps1 -Task build` | 通过（core+cli 20 个源文件，约 1.1 s） |
+| `build.ps1 -Task test`（无 ROM） | **74 通过 / 0 失败**，CciIntegrationTest 打印 SKIP |
+| `build.ps1 -Task test`（带 `POKEWORLD_USUM_CCI`） | **76 通过 / 0 失败**（74 单测 + 2 集成），约 2.3 s |
+| `inventory` | 通过：747 文件 / 333 GARC / 产品码 `CTR-P-A2AA` / Title ID `00040000001B5000` |
+| `extract`（GARC 列表、GARC 条目 LZ11、非 GARC 文件） | 通过：`a/0/8/6` entry 1 sub 0 解出 14208 字节；`AnaiTest.cro` 8192 字节 |
+| `cache` / `cache-info` | 通过：`manifest.json` 字段完整可读回 |
+
+## 测试明细
+
+`build.ps1 -Task test`（带 CCI）各套件断言数（TEST 行计数）：
+
+| 套件 | 断言数 | 覆盖 |
+| --- | ---: | --- |
+| Lz11Test | 21 | 字面量、三种分支（8/16 位位移、大长度扩展）、4 字节扩展长度、重叠拷贝、非法/截断/越界输入、`looksCompressed` |
+| NcsdNcchTest | 10 | 0x100/0x120 分区表、媒体单元换算、NCCH magic/产品码/flags/NoCrypto 位/加密检测、RomFS 偏移大小 |
+| RomFsTest | 13 | 目录树、UTF-16LE 名字、兄弟/文件指针、路径规范化、`lookup`、根目录文件 |
+| GarcTest | 15 | CRAG 头（版本 u16 大端、byteOrder）、FATO/OTAF/BTAF、条目表、空条目/多子文件、LZ11 与 RAW 选择、越界 |
+| ErrorsTest | 9 | 各种非法输入的可读中文异常、hexU64、对齐等 |
+| SyntheticCciTest | 6 | 内存合成完整 CCI：open / inventory / extractGarcEntry / Manifest / NoCrypto 未置位 / 随机数据 |
+| CciIntegrationTest | 2 | 真实 CCI 只读集成（仅 `POKEWORLD_USUM_CCI` 设置时运行） |
+| 合计 | **76**（74 + 2） | 失败 0 |
+
+无 ROM 运行时的汇总输出：`测试汇总: 通过 74，失败 0`；集成套件行为 `SKIP  未设置环境变量 POKEWORLD_USUM_CCI，跳过真实 CCI 集成测试`（SKIP 计为通过，不执行断言）。
+
+## 真实 CCI 实测（只读）
+
+### inventory 输出（`-Task inventory`）
+
+```
+镜像大小: 3695591424 字节
+NCCH 偏移: 16384 (0x4000)，分区大小 3693465600 字节
+产品码: CTR-P-A2AA
+Title ID: 00040000001B5000
+NCCH flags: 0000000001030004（NoCrypto=true，cryptoMethod=0）
+RomFS 偏移: 6557696 (0x641000)，大小 3686924288 字节
+RomFS Level3 偏移: 0x1000，数据偏移 0xd420，数据基址 6612000 (0x64e420)
+文件: 747，总字节: 3658060824
+GARC: 333（可解析 268，0 字节别名 65；条目合计 77994，mask 非空 77994，有数据 77346，含多个子文件的条目 87）
+顶层目录:
+  .crr           1 文件           32768 字节
+  a            333 文件      2926517716 字节
+  data         271 文件       540930440 字节
+  m              9 文件       180483260 字节
+  (root)       133 文件        10096640 字节
+```
+
+- 与 `docs/usum/implementation-plan-A.md` §2：文件数 747、GARC 333 一致；顶层目录大小与规划（2790.9 / 515.9 / 172.1 / 9.6 MiB）一致（a=2926517716→2791.0 MiB、data=540930440→515.9 MiB、m=180483260→172.1 MiB、root=10096640→9.63 MiB；`.crr` 为规划未单列的 32 KiB 小目录）。
+- 耗时（冷）：open 4 ms，inventory 184 ms；`-Task inventory` 总耗时 263 ms（含 JVM 启动与写 JSON）。
+- `inventory` JSON 顶层键：`tool, importer_version, cci, size, ncch_offset, partition_size, product_code, title_id, ncch_flags, nocrypto, crypto_method, romfs_offset, romfs_size, romfs_level3_offset, romfs_data_offset, romfs_data_base, file_count, file_bytes, garc_count, garc_parsed_count, garc_zero_size_alias_count, garc_entry_total, garc_nonempty_total, garc_data_entry_total, garc_multi_sub_entries, top_dirs, files, garcs, garc_alias_paths`。写到 `%TEMP%\g1-inventory.json`，未入库。
+
+### a/0/8/6 GARC 与解压
+
+```
+a/0/8/6: CRAG v6，entries=1500，mask 非零=1500，带数据=852（全部 LZ11），0 长度占位=648，多子文件条目=0
+dataOffset=0x7578（30072），containerSize=77505016，dataSize=77474944，sub 原始字节和=77474944（= dataSize，自洽）
+entry 0: 0 长度 empty；entry 1: 0..3584 LZ11 → 解压 14208 字节；entry 2: 3584..7168 LZ11 → 13184 字节
+解出 a/0/8/6 entry=1 sub=0：raw 3584 → 14208 字节，头 42470800800000008009000080090000
+SHA-256(entry1.bin) = E731B49C5DA83266CC1FA01C46620A3723396C7001FF6408F0915CFD2EBBC5A8（写到 %TEMP%\g1-entry1.bin）
+```
+
+其他实测：`a/0/1/1` 为 1 条目（raw 32084，GARC size 4808）；`a/0/9/4` 为 10549 条目（10548 LZ11 + 1 RAW），sub 原始字节和 = dataSize = 1334660264。
+
+### extract 其他输出
+
+- `-Task extract -Path 'a/0/8/6' -List -Limit 6`：正常打印条目表（表头 `entry sub start end raw kind decompressed`），耗时 236 ms。
+- `-Task extract -Path 'AnaiTest.cro' -OutFile %TEMP%\g1-anaittest.cro`：8192 字节，SHA-256 `B996787F2BF5AB6182CBD0470EA1801D5BF0EE7E15E96B49C5B53A785DC66034`，耗时 205 ms。
+- 解出 GARC 条目到 `%TEMP%\g1-entry1.bin`：耗时 194 ms。
+
+### cache / cache-info
+
+`-Task cache -OutDir %TEMP%\usum-cache-g1 -Sha256`（耗时 5102 ms，SHA-256 读完整 3.4 GiB 约 5 s）：
+
+```json
+{
+  "manifestVersion": 1,
+  "importerVersion": "1.0.0",
+  "cacheVersion": 1,
+  "productCode": "CTR-P-A2AA",
+  "titleId": "00040000001B5000",
+  "source": {
+    "size": 3695591424,
+    "sha256": "29b477d346b5f8f67ad50efec5ee811cb3a76bbc00c1d39ae8b339eccb68ad46"
+  },
+  "importedAt": "2026-12-25T23:02:15+08:00",
+  "maps": []
+}
+```
+
+`cache-info --dir %TEMP%\usum-cache-g1` 读回并校验版本（manifestVersion 1、cacheVersion 1），maps 0 项（G1-1 只写最小 manifest，地图条目由后续阶段填充）。
+
+## 与 evidence / 规划口径的差异（重要）
+
+1. **`evidence/usum-inventory.json` 的 `nonempty` 偏低（1118 vs 实测 1500，a/0/8/6）**：`tools/usum/usum_probe.py` 计算 OTAF 条目偏移表时基址用了 `btaf_abs + 0xC`，正确应为 `otaf_abs + 0xC`（OTAF 与 BTAF 起点不同）；因此该字段不可用作 ground truth。本实现按正确基址解析后：`a/0/8/6` 1500 条目全部 mask 非零，其中 852 条带数据、648 条为 0 长度占位，子文件区间之和**恰等于**数据段大小 77474944（强自洽证据）。`tools/usum/` 与 evidence 文件均未改动。
+2. **333 GARC 包含 65 个 0 字节「别名」文件**：RomFS 里 `a/0/0/0` … 等 65 个文件大小为 0，其偏移与某个可解析 GARC 的起点相同（如与 `a/0/1/1` 同为 10129408）；探针读到 CRAG 头也计入。本实现区分 `garc_parsed_count=268` 与 `garc_zero_size_alias_count=65`，合计 `garc_count=333`，与 evidence/规划一致，同时 `garcs[]` 只列可解析的 268 个，别名路径列在 `garc_alias_paths[]`（供后续转换阶段复用，避免重复解析）。
+3. **GARC 版本字段字节序**：磁盘 `+0x0A` 为 u16 **大端**（`a/0/1/1` 字节 `00 06` → 6；按小端会读成 0x0600），已修正并以真实数据验证。
+4. **条目语义**：`nonEmptyEntryCount()` = mask 非零条目（对齐 evidence 的 `nonempty` 口径）；另提供 `dataEntryCount()` = 至少有子文件 end>start 的条目（全 ROM 77346 / 77994，多子文件条目 87）。
+
+## 遇到的问题与处理
+
+- 环境无 Gradle、`services.gradle.org` 不可达 → 自写 `build.ps1` 直接调用 JBR `javac --release 17` / `java`，编译时显式只列 core 包与 cli 源文件，不触碰并行的 `convert/`。
+- `build.ps1` 必须存为 **UTF-8 with BOM**：Windows PowerShell 5.1 读无 BOM 的 UTF-8 脚本会把中文提示当 ANSI 解码并导致语法错误（已把 BOM 写回，`powershell -NoProfile -ExecutionPolicy Bypass -File` 验证通过）。
+- PowerShell 变量大小写不敏感：脚本内产物目录最初命名 `$outDir` 覆盖了参数 `$OutDir`，已改名 `$outRoot` 并复测 `cache`/`cache-info` 正确写入 `%TEMP%\usum-cache-g1`。
+- 首次集成测试用规划/evidence 的 1118 断言失败，经核对为探针口径 bug（见上），改为实测自洽值 1500/852，并保留 evidence 口径说明。
+- 开发中临时探针文件（`out/probe/*.java`）在 gitignored 的 `out/` 下，未入库。
+
+## 未完成 / 后续
+
+- 未在仓库内做 git commit / 分支操作（按约定由 Lead 阶段末统一提交）。
+- `manifest.json` 的 `maps[]` 为空（G1-1 只写最小 manifest）；PokeWorld 侧缓存写入（`user://usum/`）与 `convert/` 转换由后续任务/World-Convert 负责。
+- `extract` 一次只解出一个 GARC 条目/子文件到单个输出；批量导出/整棵 GARC 解包未做（不在 G1-1 验收范围）。
+- 真实 CCI 分支只验证了 `a/0/8/6` 的 LZ11 解压与字段；`a/0/9/4` 等仅验证了条目统计与字节和自洽（全量解压不在本次范围）。
+- `has_rom` 类离线 CI：无 ROM 环境只跑 74 项单测，集成测试自动 skip。
