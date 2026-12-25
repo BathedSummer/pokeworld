@@ -26,12 +26,12 @@
 | 输出目录 | `C:\Users\1\AppData\Roaming\Godot\app_userdata\pokeworld\usum\maps\area_3070\` |
 
 文件（字节）：
-`scene.glb` 31,620；`textures/all_world_rmlight.png` 104（32×32）、`textures/dummy.png` 154（64×64）、`textures/all_world_rmbg.png` 424（128×128）、`textures/f0701ph0201_ev01.png` 4,287（128×128）；`collision.json` 704；`meta.json` 610；`walkable.json` 774；`conversion-report.json` 3,861。
+`scene.glb` 31,628；`textures/all_world_rmlight.png` 104（32×32）、`textures/dummy.png` 154（64×64）、`textures/all_world_rmbg.png` 424（128×128）、`textures/f0701ph0201_ev01.png` 4,287（128×128）；**不写 `collision.json`**（loader 走 trimesh 回退）；`meta.json` 1,027；`walkable.json` 1,083；`conversion-report.json` 5,252。
 
-数字：三角面 **412**、顶点 437、mesh 2（`f0701ph0201_ev01` 379 面 + `all_world_rmlight` 33 面；`all_world_rmbg` 48 面默认跳过，背景壳）、材质 3、贴图 4、坐标范围 min `[1848.377, -20.0, 1870.233]` max `[2351.623, 335.0, 2391.220]`、spawn `(2100.0, -20.0, 2130.7265)`（AABB 中心，Y 取地面）、`failures=[]`。
+数字：三角面 **412**、顶点 437、mesh 2（`f0701ph0201_ev01` 379 面 + `all_world_rmlight` 33 面；`all_world_rmbg` 48 面默认跳过，背景壳）、材质 3、贴图 4、展示空间（米）坐标范围 min `[-31.453, 0.0, -32.562]` max `[31.453, 44.375, 32.562]`、源空间范围 min `[1848.377, -20.0, 1870.233]` max `[2351.623, 335.0, 2391.220]`、spawn `(0.0471, 2.55, -0.0617)`（几何采样自由地面：0.5 m XZ 网格、每列最低表面为地面、地面高度中位数 2.5 ±1 m、地面以上 1.8 m 净空、离归一化原点最近、抬高 0.05 m；`spawnSource` 写明方法）、`failures=[]`。
 
 验证：
-- `wc_verify.py` → `{"ok": true, "glbBytes": 31620, "triangles": 412, "vertices": 437, "meshes": 2, "materials": 3, "textures": 4, "imageDims": [[64,64],[128,128],[128,128],[32,32]], "jsonChunk": "valid", "accessorBounds": "ok", "reportConsistency": "ok"}`。
+- `wc_verify.py` → `{"ok": true, "glbBytes": 31628, "triangles": 412, "vertices": 437, "meshes": 2, "materials": 3, "textures": 4, "imageDims": [[64,64],[128,128],[128,128],[32,32]], "jsonChunk": "valid", "accessorBounds": "ok", "reportConsistency": "ok", "units": "meters", "loaderCompat": "ok", "spawn": [0.0471, 2.55, -0.0617], "collisionBoxes": 0, "collisionMode": "trimesh"}`。
 - Godot 4.8（`D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe`）headless：`GLTFDocument.append_from_file` 载入该 glb → `append err=0`、`meshes=2 tris=412`、2 个 mesh 的材质都取到 albedo 贴图（`texturedMats=2`），退出码 0。（测试工程放在 `%TEMP%\pokeworld-wc\godotcheck`，不在仓库。）
 
 ### 2.2 a/0/8/6 条目（环境包，无贴图）
@@ -73,8 +73,8 @@ uv run python python/usum/wc_convert.py --garc a/2/0/0 --slot 2 --map-id npc_tr0
 |---|---|
 | `wc_garc.py`（前序） | CCI→RomFS→GARC 解析/条目解压（LZ11/stored），`Cci().read(romfs路径[, offset, size])` |
 | `wc_parse.py` | 纯 Python：BG 展开、GFModel（gfmodel/material/mesh 段）、材质解码（贴图单元+变换+渲染状态）、mesh/顶点/索引解码、贴图容器解码（ETC1/ETC1A4/RGBA8/L8…） |
-| `wc_convert.py` | 单位展开（BG/PC/CM/ModelPack 统一 `collect_unit`）、glTF 2.0 二进制（手写 GLB，PNG 内嵌、材质/贴图/采样器）、`scene.glb` + `textures/*.png` + `meta.json`（schemaVersion 1）+ `conversion-report.json` + `collision.json` + `walkable.json`；`TOOL_VERSION 0.1.0` |
-| `wc_verify.py` | 独立校验 GLB 结构/accessor 范围/索引/贴图 PNG/报告一致性 |
+| `wc_convert.py` | 单位展开（BG/PC/CM/ModelPack 统一 `collect_unit`）、glTF 2.0 二进制（手写 GLB，PNG 内嵌、材质/贴图/采样器）、`scene.glb` + `textures/*.png` + `meta.json`（schemaVersion 1）+ `conversion-report.json` + `walkable.json`；spawn 由几何采样（`pick_spawn`）；不写 `collision.json`（loader trimesh 回退）；`TOOL_VERSION 0.1.0` |
+| `wc_verify.py` | 独立校验 GLB 结构/accessor 范围/索引/贴图 PNG/报告一致性；`collision.json` 可缺省（缺省时报告须声明 `collision.mode="trimesh"`） |
 | `wc_inspect.py` `wc_texindex.py` `wc_arch.py` `wc_scan.py` `wc_peek.py`（前序） | 条目/贴图索引/容器/魔数探查脚本 |
 
 格式依据（字节验证过，非猜测）：USUM-Studio 源码 `src_formats_model.cpp`（GFModel / ModelPack）、`model_decoder.h`（材质）、`skinning.cpp`（mesh/顶点属性）、`src_formats_texture_codec.cpp`（贴图解码）；均对照真实字节核对（`a/0/8/2[3070]`、`a/0/9/4[1][2]`、`a/2/0/0[2]`）。
@@ -86,8 +86,8 @@ uv run python python/usum/wc_convert.py --garc a/2/0/0 --slot 2 --map-id npc_tr0
 3. **贴图过滤/寻址未写入 glTF**：采样器用固定 LINEAR/REPEAT，未按材质里的 wrap/mag/min 生成（数值都在 report 的 `materials[].units` 里）。
 4. **UV 变换未应用**（`sx/sy/rot/tx/ty` 目前全是单位变换，所以暂时无影响）；**法线**：模型没有法线属性时用面法线平滑累计计算（`normals="computed"`），有法线的模型直接用源数据。
 5. **a/0/8/6 / a/0/9/4 的贴图引用是名字字符串**，单槽转换时如果贴图不在同一容器就进 `missingTextures`（a/0/8/6[672] 即如此）。要做完整地图/模型集，需要按名合并 `a/0/8/2` 贴图池或整包索引。
-6. **`meta.json` 是占位**：`neighbors/entrances/bgm/encounterTable` 为空，`spawn` 是 AABB 中心、`spawnSource` 已注明占位；区域表/刷怪表还没解。
-7. **collision/walkable 是粗略占位**：collision = 每个 submesh 的 AABB 盒；walkable = submesh XZ 包围矩形，取面积最大的当主区域（`method` 已标注）。Client-World 应把它们当参考而非最终碰撞体。
+6. **`meta.json` 仍是占位**：`neighbors/entrances/bgm/encounterTable` 为空；`spawn` 是几何采样出的自由地面点（不是区域表里的真实出生点，`spawnSource` 已注明方法）；区域表/刷怪表还没解。
+7. **collision/walkable 是粗略占位**：不写 `collision.json`，由 loader 对每个 `MeshInstance3D` 建 trimesh（area_3070 仅 412 三角面，远低于 `TRIMESH_TRIANGLE_LIMIT=60000`）；该图面绕序不一致（175 竖直 / 117 朝上 / 120 朝下），trimesh 碰撞的实际手感需由 Client-World 跑场景验证。walkable = 几何 XZ 包围矩形占位（`water/blocked` 为空）。
 8. **Godot 导入只验证了 headless GLTFDocument 载入 + 贴图计数/面数**，没有在编辑器视口里看渲染效果；未测试 2.5D 相机实际游玩视角。
 9. **a/0/8/6 全量 / 多地图没有跑**：只验证了 a/0/8/2[3070]（完整）、a/0/8/6[672]（无贴图）、a/0/9/4[1] + [2]、a/2/0/0[2]。
 10. 贴图宽高只接受 8 的倍数（实测都是 2 的幂次，OK）；shader 只做透传记录，未解析指令；SPA/skin 的 palette 权重未用。

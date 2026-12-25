@@ -11,14 +11,16 @@
 产物（全部写到 --out，绝不在仓库内落数据）：
   scene.glb               glTF 2.0 二进制（几何 + 内嵌 PNG 贴图，**展示空间：米**）
   textures/<name>.png     解码后的贴图（3DS 瓦片/ETC1 → RGBA8888）
-  collision.json          {boxes:[{center,size}]}（usum_map_loader 兼容，归一化米）
+  （不写 collision.json：loader 缺该文件时对每个 MeshInstance3D 建 trimesh 碰撞；
+    整图地面板/整图 AABB 盒子会把 spawn 包在实心盒里，已弃用）
   walkable.json           {bounds:[x,z,w,h], water:[], blocked:[]}（usum_map_loader 兼容）
   meta.json               schemaVersion=1（ADR-003 字段 + units/sourceBounds/transform）
   conversion-report.json  ADR-003 §2 字段齐全的转换报告（含 sourceBounds/transform/units）
 
 坐标：展示空间 = (源坐标 - offset) * scale；offset = 源 AABB 的 [中心X, 地面minY, 中心Z]，
 scale 默认 1/8（XZ 最大跨度超过 100 m 时改为 100/跨度，并写进 transform.rule）。
-spawn 在展示空间里是 (0,0,0)（= 源 AABB XZ 中心、地面）。源坐标/变换参数都保留在 meta/report 里。
+spawn 由几何采样选出：0.5 m XZ 网格，每列最低表面为地面；地面高度取可站列中位数 ±1 m，地面以上 1.8 m 内无几何，离归一化原点最近，再抬高 0.05 m。
+源坐标/变换参数都保留在 meta/report 里。
 
 格式依据：python/usum/wc_parse.py 头注释；与 USUM-Studio 源码交叉验证。
 """
@@ -50,7 +52,6 @@ DEFAULT_SKIP_MATERIALS = ("all_world_rmbg",)
 DISPLAY_SCALE = 1.0 / 8.0
 DISPLAY_MAX_XZ_SPAN = 100.0
 META_REQUIRED = ("mapId", "displayName", "neighbors", "entrances", "spawn", "bgm", "encounterTable")
-BOX_MIN_SIZE = 0.05
 
 
 def normalize_transform(src_min, src_max) -> dict:
@@ -66,6 +67,85 @@ def normalize_transform(src_min, src_max) -> dict:
     offset = [(src_min[0] + src_max[0]) / 2.0, src_min[1], (src_min[2] + src_max[2]) / 2.0]
     return {"scale": scale, "offset": offset, "sourceSpan": span,
             "rule": "display-space normalization: (p - offset) * scale; origin = AABB center XZ + ground (min Y); " + rule}
+
+
+# --------------------------------------------------------------------------- spawn 采样（展示空间米）
+SPAWN_GRID_STEP = 0.5          # XZ 采样步长（米）
+SPAWN_BLOCK_LOW = 0.3          # 地面以上“净空检查”的下界（排除同高度的重复地面片/贴地装饰）
+SPAWN_CLEARANCE = 1.8          # 净空：地面以上 1.8 m 内不得有几何
+SPAWN_LIFT = 0.05              # spawn 抬高（防贴地穿透）
+SPAWN_LEVEL_TOLERANCE = 1.0    # 优先选与“中位地面高度”相差不超过该值的候选（米）
+SPAWN_METHOD = ("geometry-sampled free ground: 0.5m XZ grid; ground = lowest surface hit per column; "
+                "prefer ground level within +/-1.0m of median column ground; "
+                "no geometry in (ground+0.3, ground+1.8]; nearest to normalized origin; +0.05m lift")
+
+
+def collect_triangles(pending, norm) -> list:
+    """展平 pending 子网格为展示空间三角形 [(a, b, c)]（a/b/c 为 (x, y, z)）。"""
+    tris = []
+    for rec in pending:
+        pos = [norm(p) for p in rec["positions"]]
+        idx = rec["indices"]
+        for i in range(0, len(idx) - 2, 3):
+            tris.append((pos[idx[i]], pos[idx[i + 1]], pos[idx[i + 2]]))
+    return tris
+
+
+def _column_hits(tris, x: float, z: float) -> list:
+    """竖直线 (x, z) 与所有三角形的交点 y 列表（XZ 重心坐标判定）。"""
+    ys = []
+    for (ax, ay, az), (bx, by, bz), (cx, cy, cz) in tris:
+        d = (bz - cz) * (ax - cx) + (cx - bx) * (az - cz)
+        if abs(d) < 1e-12:
+            continue
+        w0 = ((bz - cz) * (x - cx) + (cx - bx) * (z - cz)) / d
+        w1 = ((cz - az) * (x - cx) + (ax - cx) * (z - cz)) / d
+        w2 = 1.0 - w0 - w1
+        if w0 >= -1e-6 and w1 >= -1e-6 and w2 >= -1e-6:
+            ys.append(w0 * ay + w1 * by + w2 * cy)
+    return ys
+
+
+def pick_spawn(tris, bmin, bmax) -> dict:
+    """几何采样挑 spawn；无候选时回退 (0,0,0) 并把方法写清楚。
+
+    地面 = 该列所有交点里最低的表面 y（地图归一化后最低水平面不一定在 y=0，例如 area_3070 在 2.5）。
+    净空 = ground+0.3 .. ground+1.8 内无几何（站着有头顶空间）。
+    地面高度优先取所有可站列的中位数 ± SPAWN_LEVEL_TOLERANCE（避免选到屋顶/高台），
+    再按离归一化原点（XZ 中心）最近排序。
+    """
+    step = SPAWN_GRID_STEP
+    cx, cz = (bmin[0] + bmax[0]) / 2.0, (bmin[2] + bmax[2]) / 2.0
+    columns = []   # (x, z, groundY, free)
+    nx = int(math.floor((bmax[0] - bmin[0]) / step))
+    nz = int(math.floor((bmax[2] - bmin[2]) / step))
+    for ix in range(nx + 1):
+        x = bmin[0] + ix * step
+        if x > bmax[0] + 1e-6:
+            break
+        for iz in range(nz + 1):
+            z = bmin[2] + iz * step
+            if z > bmax[2] + 1e-6:
+                break
+            ys = _column_hits(tris, x, z)
+            if not ys:
+                continue
+            g = min(ys)
+            free = not any(g + SPAWN_BLOCK_LOW < y <= g + SPAWN_CLEARANCE for y in ys)
+            columns.append((x, z, g, free))
+    free_cols = [(x, z, g) for x, z, g, free in columns if free]
+    if not free_cols:
+        return {"position": [0.0, 0.0, 0.0], "groundY": 0.0, "groundLevelMedian": None,
+                "method": "fallback: no free ground sampled; spawn=(0,0,0)",
+                "candidates": len(columns), "validCandidates": 0}
+    levels = sorted(g for _, _, g in free_cols)
+    median = levels[len(levels) // 2]
+    in_level = [c for c in free_cols if abs(c[2] - median) <= SPAWN_LEVEL_TOLERANCE]
+    pool = in_level or free_cols
+    best = min(pool, key=lambda c: (math.hypot(c[0], c[1]), math.hypot(c[0] - cx, c[1] - cz)))
+    bx, bz, bg = best
+    return {"position": [bx, bg + SPAWN_LIFT, bz], "groundY": bg, "groundLevelMedian": median,
+            "method": SPAWN_METHOD, "candidates": len(columns), "validCandidates": len(pool)}
 
 
 def default_maps_root() -> Path | None:
@@ -524,44 +604,22 @@ def convert(garc_path: str, slot: int, map_id: str, display_name: str, out_dir: 
     glb_bytes = glb.build(map_id, root)
     (out_dir / "scene.glb").write_bytes(glb_bytes)
 
-    # ---- 5. 坐标范围 / spawn（归一化展示空间，米）
+    # ---- 5. 坐标范围 / spawn（归一化展示空间，米；几何采样见 pick_spawn）
     if not mesh_reports:
         all_min, all_max = [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]
     center = [(all_min[i] + all_max[i]) / 2 for i in range(3)]
+    spawn_info = pick_spawn(collect_triangles(pending, _norm), all_min, all_max)
+    spawn = spawn_info["position"]
 
-    # ---- 6. collision / walkable（spike 占位）
-    # collision.json —— usum_map_loader.extract_collision_boxes 兼容：{boxes:[{center,size[,rotation]}]}
-    # 重要：per-submesh AABB 不能直接当盒子 —— 主地形 submesh 的 AABB 覆盖整张地图（且 spawn 在盒内），
-    # 加载器会把它变成实心 StaticBody，玩家出生就被卡死/被挤出。spike 占位改为只给一块“地面板”：
-    # 顶面 = 展示空间 y=0（= 源 min Y = 地面），覆盖全部 XZ 包围盒；墙体/台阶/坡面暂不碰撞。
-    # （实测 Godot trimesh 回退对这张图也不可靠：面绕序不一致，75/88 个三角面法线朝下，射线打不到 y=0 地面。）
-    slab_thickness = 0.5
-    slab_center = [(all_min[0] + all_max[0]) / 2.0,
-                   all_min[1] - slab_thickness / 2.0,
-                   (all_min[2] + all_max[2]) / 2.0]
-    slab_size = [max(all_max[0] - all_min[0], BOX_MIN_SIZE), slab_thickness,
-                 max(all_max[2] - all_min[2], BOX_MIN_SIZE)]
-    boxes = [{
-        "name": "ground_slab", "type": "box",
-        "center": slab_center, "size": slab_size,
-        "halfExtents": [s / 2.0 for s in slab_size],
-        "rotation": [0.0, 0.0, 0.0],
-        "min": [slab_center[i] - slab_size[i] / 2.0 for i in range(3)],
-        "max": [slab_center[i] + slab_size[i] / 2.0 for i in range(3)],
-    }]
+    # ---- 6. collision / walkable
+    # 不写 collision.json：usum_map_loader 在缺该文件时对每个 MeshInstance3D 建 trimesh 碰撞
+    # （TRIMESH_TRIANGLE_LIMIT=60000；area_3070 仅 412 三角面）。整图地面板/整图 AABB 盒子会把
+    # spawn 包在实心 StaticBody 里（玩家被卡死），已弃用；若缓存里留有旧 collision.json 则删除。
+    coll_path = out_dir / "collision.json"
+    if coll_path.exists():
+        coll_path.unlink()
     submesh_aabbs = [{"name": b["name"], "material": b["material"],
                       "min": b["min"], "max": b["max"]} for b in collision_boxes]
-    collision = {
-        "schemaVersion": 1, "mapId": map_id, "units": "meters",
-        "format": "usum_map_loader.extract_collision_boxes: {boxes:[{center,size[,rotation]}]}",
-        "method": "spike placeholder: one ground slab box (top face at y=0 = source ground); walls/stairs/slopes are "
-                  "NOT collided. Per-submesh AABBs are deliberately NOT emitted as boxes: the terrain submesh AABB "
-                  "encloses the spawn and the whole map, so the loader's solid StaticBody would trap the player; "
-                  "they are kept under debugSubmeshAabbs for reference.",
-        "boxes": boxes,
-        "debugSubmeshAabbs": submesh_aabbs,
-    }
-    (out_dir / "collision.json").write_text(json.dumps(collision, ensure_ascii=False, indent=1), encoding="utf-8")
 
     # walkable.json —— usum_map_loader.apply_walkable 兼容：{bounds: rect, water:[rect...], blocked:[rect...]}
     # rect 用 [x, z, w, h]（loader 的 _as_rect2 也接受 {min,max}）。
@@ -592,9 +650,9 @@ def convert(garc_path: str, slot: int, map_id: str, display_name: str, out_dir: 
         "displayName": display_name,
         "neighbors": [],
         "entrances": [],
-        # 归一化原点 = 源 AABB 的 XZ 中心 + 地面（min Y）；spawn 在展示空间（米）里就是 (0,0,0)
-        "spawn": {"x": 0.0, "y": 0.0, "z": 0.0},
-        "spawnSource": "normalized origin: source AABB center XZ + ground (min Y); placeholder (no zone/area table decoded)",
+        # spawn：几何采样出的自由地面点（见 pick_spawn；不是源数据里的玩家出生点，区域表未解）
+        "spawn": {"x": spawn[0], "y": spawn[1], "z": spawn[2]},
+        "spawnSource": spawn_info["method"],
         "bgm": "",
         "encounterTable": [],
         "units": "meters",
@@ -637,18 +695,21 @@ def convert(garc_path: str, slot: int, map_id: str, display_name: str, out_dir: 
         "sourceBounds": {"min": src_min, "max": src_max, "units": "source model units"},
         "transform": {"scale": scale, "offset": offset, "rule": transform["rule"],
                       "defaultScale": DISPLAY_SCALE, "maxXZSpanMeters": DISPLAY_MAX_XZ_SPAN},
-        "spawn": {"x": 0.0, "y": 0.0, "z": 0.0},
-        "collision": {"file": "collision.json", "units": "meters", "boxCount": len(boxes),
-                      "kind": "ground slab placeholder (top at y=0, rotation [0,0,0]); walls not collided",
+        "spawn": {"x": spawn[0], "y": spawn[1], "z": spawn[2],
+                  "groundY": spawn_info["groundY"], "groundLevelMedian": spawn_info["groundLevelMedian"],
+                  "method": spawn_info["method"],
+                  "candidates": spawn_info["candidates"], "validCandidates": spawn_info["validCandidates"]},
+        "collision": {"file": None, "units": "meters", "boxCount": 0, "mode": "trimesh",
+                      "kind": "no collision.json emitted; usum_map_loader falls back to trimesh colliders per "
+                              "MeshInstance3D (TRIMESH_TRIANGLE_LIMIT=60000)",
                       "debugSubmeshAabbCount": len(submesh_aabbs),
-                      "format": "boxes[{center,size[,rotation]}] — usum_map_loader.extract_collision_boxes compatible",
                       "placeholder": True},
         "walkable": {"file": "walkable.json", "units": "meters", "bounds": walkable["bounds"],
                      "water": 0, "blocked": 0,
                      "format": "bounds/water/blocked rects [x,z,w,h] — usum_map_loader.apply_walkable compatible",
                      "placeholder": True},
         "files": {"scene": "scene.glb", "sceneBytes": len(glb_bytes), "texturesDir": "textures",
-                  "meta": "meta.json", "collision": "collision.json", "walkable": "walkable.json"},
+                  "meta": "meta.json", "collision": None, "walkable": "walkable.json"},
         "tool": {"name": TOOL_NAME, "version": TOOL_VERSION, "script": "python/usum/wc_convert.py",
                  "parser": "python/usum/wc_parse.py", "python": sys.version.split()[0],
                  "formatReference": "USUM-Studio source (ByteMe6/USUM-Studio) field model/texture codecs"},

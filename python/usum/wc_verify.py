@@ -130,7 +130,8 @@ def main(argv):
         w, h = png_dims(p.read_bytes())
         assert (w, h) == (t["width"], t["height"]), "texture dims mismatch " + t["file"]
     meta = json.loads((cache / "meta.json").read_text(encoding="utf-8"))
-    collision = json.loads((cache / "collision.json").read_text(encoding="utf-8"))
+    coll_path = cache / "collision.json"
+    collision = json.loads(coll_path.read_text(encoding="utf-8")) if coll_path.is_file() else None
     walkable = json.loads((cache / "walkable.json").read_text(encoding="utf-8"))
 
     # ---- 展示空间（米）与 loader 兼容性（gdscript/usum/usum_map_loader.gd）
@@ -149,14 +150,20 @@ def main(argv):
         assert abs(gmin[k] - report["bounds"]["min"][k]) < 1e-3, "glb min != report.bounds.min"
         assert abs(gmax[k] - report["bounds"]["max"][k]) < 1e-3, "glb max != report.bounds.max"
 
-    boxes = collision.get("boxes")
-    assert isinstance(boxes, list) and len(boxes) >= 1, "collision.json has no boxes"
-    for b in boxes:
-        assert len(b.get("center", [])) == 3 and len(b.get("size", [])) == 3, "collision box needs center/size[3]"
-        assert all(float(s) > 0 for s in b["size"]), "collision box size must be > 0 for the loader"
-        for i in range(3):
-            assert abs(b["center"][i] - (b["min"][i] + b["max"][i]) / 2) < 1e-6
-            assert abs(b["size"][i] - (b["max"][i] - b["min"][i])) < 1e-6
+    # collision.json 可缺省：缺省时 usum_map_loader 走 trimesh 回退，报告必须声明 mode=trimesh 且 boxCount=0
+    boxes = []
+    if collision is not None:
+        boxes = collision.get("boxes")
+        assert isinstance(boxes, list) and len(boxes) >= 1, "collision.json has no boxes"
+        for b in boxes:
+            assert len(b.get("center", [])) == 3 and len(b.get("size", [])) == 3, "collision box needs center/size[3]"
+            assert all(float(s) > 0 for s in b["size"]), "collision box size must be > 0 for the loader"
+            for i in range(3):
+                assert abs(b["center"][i] - (b["min"][i] + b["max"][i]) / 2) < 1e-6
+                assert abs(b["size"][i] - (b["max"][i] - b["min"][i])) < 1e-6
+    else:
+        assert report.get("collision", {}).get("mode") == "trimesh", "collision.json absent but report does not declare trimesh fallback"
+    assert report.get("collision", {}).get("boxCount", 0) == len(boxes), "report collision.boxCount mismatch"
 
     wb = walkable.get("bounds")
     if isinstance(wb, dict):
@@ -188,7 +195,8 @@ def main(argv):
         "imageDims": img_dims, "jsonChunk": "valid", "accessorBounds": "ok",
         "reportConsistency": "ok", "units": "meters", "loaderCompat": "ok",
         "bounds": {"min": gmin, "max": gmax}, "spawn": [sx, sy, sz],
-        "collisionBoxes": len(boxes), "walkableBounds": [bx, bz, bw, bh],
+        "collisionBoxes": len(boxes), "collisionMode": "trimesh" if collision is None else "boxes",
+        "walkableBounds": [bx, bz, bw, bh],
     }, ensure_ascii=False))
     return 0
 

@@ -345,5 +345,5 @@ files/cache/usum/
 4. 接入 Java 服务端最小房间：登录、同图同步、聊天。
 5. 再开始 Showdown sidecar；不要在第一步就接战斗。
 
-> 参考取证：[USUM 地点索引 0x12](https://wiki.52poke.com/wiki/%E5%9C%B0%E7%82%B9%E7%BC%96%E5%8F%B7%EF%BC%88%E7%AC%AC%E4%B8%83%E4%B8%96%E4%BB%A3%EF%BC%89)、[GARC 解析参考（romkit）](https://docs.rs/romkit/0.1.1/src/romkit/formats/garc.rs.html)、[LZ11 解码参考](https://raw.githubusercontent.com/mtheall/decompress/master/source/lz11.c)。本机实测数据见 `usum-inventory.json`；探针见 `tools/usum_probe.py`。  
+> 参考取证：[USUM 地点索引 0x12](https://wiki.52poke.com/wiki/%E5%9C%B0%E7%82%B9%E7%BC%96%E5%8F%B7%EF%BC%88%E7%AC%AC%E4%B8%83%E4%B8%96%E4%BB%A3%EF%BC%89)、[GARC 解析参考（romkit）](https://docs.rs/romkit/0.1.1/src/romkit/formats/garc.rs.html)、[LZ11 解码参考](https://raw.githubusercontent.com/mtheall/decompress/master/source/lz11.c)。本机实测数据见 `usum-inventory.json`；探针见 `python/usum/usum_probe.py`。  
 > 旧版：[安卓-Gen5-合众实施方案.md](安卓-Gen5-合众实施方案.md)、[宝可梦网游-技术方案.md](宝可梦网游-技术方案.md)。
