@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G3 / Phase 3 完成（v3.3.0）· 下一阶段待规划**
+> 当前阶段：**G3.5 完成（v3.4.0）：本地官方素材接入 + 3D 战斗舞台 · 下一阶段 G4 待规划**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -16,6 +16,7 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 | G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ✅ 完成 |
 | G2 / Phase 2 | Android SAF 导入 + Java 权威服务端 + Godot 局域网联机客户端 | `v3.2.0` | ✅ 完成 |
 | G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | ✅ 完成 |
+| G3.5 / Phase 3.5 | 本地官方素材接入正式工程 + 战斗 3D 可视化（素材不入库） | `v3.4.0` | ✅ 完成 |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
 
@@ -31,7 +32,8 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
   gdscript/                         GDScript 代码
     usum/                           [G1] USUM 地图加载、缓存读取、世界元数据
     net/                            [G2] WebSocket 客户端、消息编解码
-    battle/                         [G3] 战斗表现、事件队列
+    assets/                         [G3.5] 本地官方素材读取（不入库素材本体）
+    battle/                         [G3/G3.5] 战斗状态机、UI、3D 舞台与事件队列
     ui/                             [G2/G3] 登录 / 导入 / 战斗 / HUD
     tests/                          [G1] 合成向量、Godot 冒烟、集成测试
   java/                             Java 代码
@@ -112,6 +114,15 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - 客户端冒烟：`res://gdscript/tests/battle/test_battle_logic.gd`、`test_battle_ui.tscn`、`test_battle_world.tscn`、`test_battle_e2e.tscn`（真实服务端，可选）
 - 战斗契约与 QA：`docs/usum/battle/`、`docs/usum/qa/g3-server.md`、`docs/usum/qa/g3-client.md`
 
+### G3.5 入口（本地素材，不入库）
+
+- 素材读取：`gdscript/assets/local_assets.gd`；约定与映射见 [`gdscript/assets/README.md`](gdscript/assets/README.md)
+- 3D 战斗舞台：`gdscript/battle/battle_stage_3d.gd`；玩家外观替换：`gdscript/usum/usum_player.gd`
+- 素材根默认 `D:/Pokemon.onl/usum-local`，可用环境变量 `POKEWORLD_LOCAL_ASSETS` 或 `user://usum/local-assets.json` 覆盖；缺素材时自动回退胶囊占位
+- 本地验证：`res://gdscript/tests/battle/test_local_assets.tscn`；QA 记录 [`docs/usum/qa/g3-local-assets.md`](docs/usum/qa/g3-local-assets.md)
+- 本机独立查看器（仓库外）：`D:\Pokemon.onl\usum-local\godot-viewer`；本地解析/转换产物均在 `D:\Pokemon.onl\usum-local`
+- **硬规则不变**：ROM、keys、提取的模型/贴图/文本/音频、截图均不提交 git
+
 ## 文档索引
 
 - [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0 项目规划（唯一执行版）
@@ -122,6 +133,7 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - [docs/usum/android-saf.md](docs/usum/android-saf.md) — Android SAF 导入插件与无 Gradle 构建
 - [docs/usum/qa/g2-server.md](docs/usum/qa/g2-server.md) · [docs/usum/qa/g2-client.md](docs/usum/qa/g2-client.md) · [docs/usum/qa/g2-android.md](docs/usum/qa/g2-android.md) — G2 分项 QA
 - [docs/usum/qa/g3-server.md](docs/usum/qa/g3-server.md) · [docs/usum/qa/g3-client.md](docs/usum/qa/g3-client.md) — G3 分项 QA
+- [docs/usum/qa/g3-local-assets.md](docs/usum/qa/g3-local-assets.md) — G3.5 本地素材解析与 Godot 验证
 - [docs/usum/battle/sidecar-protocol.md](docs/usum/battle/sidecar-protocol.md) — 服务端 ↔ Showdown sidecar 协议与事件归一化约定
 - `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
 - [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）

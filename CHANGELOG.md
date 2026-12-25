@@ -1,7 +1,27 @@
 # 更新记录（大版本修改说明）
 
-> 规则：每个大阶段（G0 / G1 / G2 / G3）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
+> 规则：每个大阶段（G0 / G1 / G2 / G3 / G3.5）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
+
+## v3.4.0 — G3.5 / Phase 3.5：本地官方素材接入 + 3D 战斗舞台（2026-12-26）
+
+**主线**：把本地解析/转换的 USUM 官方模型、贴图、文本、音频接入正式 Godot 工程，战斗从纯 UI 升级为 3D 舞台 + 简化事件演出，并用本地训练家模型替换玩家胶囊外观。**所有 ROM/keys/提取素材均只留在仓库外**（默认 `D:/Pokemon.onl/usum-local`），缺素材时完整回退占位；协议、服务端、sidecar 不改。G3.5 提交到 `feature/g3-local-assets`。
+
+### 新增
+
+- **素材读取层（`gdscript/assets/`）**：`local_assets.gd` 按 `POKEWORLD_LOCAL_ASSETS` → `user://usum/local-assets.json` → 默认本机目录解析素材根；提供物种/训练家到模型目录的映射（10 个已核对物种 + trainer_2…trainer_12）、`load_model()`、`cry_path()`、`load_text()` 与失败回退；说明见 `gdscript/assets/README.md`。
+- **3D 战斗舞台（`gdscript/battle/battle_stage_3d.gd`）**：独立 SubViewport + World3D、圆台、相机和灯光；用 GLB 包围盒按高度归一化（我方 1.15 m / 敌方 0.95 m）并居中落地；按 `event_queued` 顺序播放 `move` 冲刺 + 叫声、`damage` 抖动 + 飘字、`heal/status/switch/faint/end` 简化表现；无模型回退胶囊。
+- **战斗 UI/控制器集成**：`battle_ui.gd` 左侧 60% 保留原中文面板、右侧 40% 为 `StageHost`；`battle_controller.gd` 创建舞台并把 `battle.start` / 事件 / 清空转发给舞台；结果面板收在左 60%，不遮挡模型。
+- **玩家外观**：`usum_player.gd` 在 `_ready()` 用 `LocalAssets` 加载 `trainer`（trainer_2）GLB，按 1.62 m 归一化并底部对齐，失败时保留原胶囊；碰撞/移动逻辑不变。
+- **测试**：新增 `gdscript/tests/battle/test_local_assets.tscn`（56 通过 / 0 失败：映射、真实 GLB 加载、文本、舞台事件、回退）；`test_battle_ui` 165/0、`test_battle_world` 58/0、`test_battle_logic` 207/0、真实服务端 E2E 15/0 保持通过。
+- **文档/证据**：`docs/usum/qa/g3-local-assets.md` 记录本地解析方法、正确 USUM 模型槽位（Pikachu 334、Charizard 64、Rattata 235、Rowlet 9307、Decidueye 9325、Mimikyu 10198、Solgaleo 10351、Necrozma 10432 等）、文本/音频处理与验证结果；本地查看器与截图在仓库外 `D:\Pokemon.onl\usum-local`。
+
+### 已知边界 / 下一步
+
+- 转换器只处理静态网格，UV 变换/采样器未完全应用，无骨骼/蒙皮动画；舞台演出为简化位移/抖动/飘字。
+- 模型映射只覆盖 10 个已核对物种与训练家槽位；其余物种回退占位。`species_zh.json` 的私用区字符尚未映射，战斗 UI 名称仍以 Showdown id 为主。
+- 音频只验证 BGM/ME 与部分从 BCSAR 切出的 CWAV，音效编号未映射官方名称；Android 真机/APK 与 SAF 全链路仍未验证。
+- 下一步：继续补全资源管线与素材映射，再进入 G4 规划；本机可运行独立查看器 `D:\Pokemon.onl\usum-local\godot-viewer` 查看 10 个模型与 Pikachu vs Rattata 战斗。
 
 ## v3.3.0 — G3 / Phase 3：1v1 野生 PvE 战斗闭环（Showdown Gen7）（2026-12-26）
 
