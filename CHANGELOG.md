@@ -3,13 +3,23 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3 / G3.5）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## 未发布 — G3.7 好奥乐市 ↔ 1 号道路可玩闭环（2026-12-26）
+
+- **新增 `gdscript/usum/usum_route_1.gd`**：内置 `route_1` 野外场景（起伏草原、4 块高草区、树木/岩石/路牌、东侧水域、城市入口），`WildTrigger_*` 触发区带 `battle=true` meta，城市/道路双向预加载与过图。
+- **城市补全（`gdscript/usum/usum_heahea_city.gd`）**：新增北口 `to_route_1` 与 `route_1` 邻居；7 个可交互物（海风导游、宝可梦中心、好奥乐市场、海风民居、棕榈之家、北出口路牌、港口导览牌），`E` 触发；宝可梦中心治疗并计数。
+- **客户端（`gdscript/usum/usum_world.gd` / `usum_placeholder_maps.gd`）**：草丛触发改为联网请求战斗（离线提示、不计数），设施 `heal`/对话交互接入；注册 `heahea_city`/`route_1` 并互指入口；提示文案更新。
+- **服务端**：`Maps.java` 增加 `heahea_city`（边界 ±34）与 `route_1`（X ±20 / Z ±22）及入口出生点；`BattleRules.java` 增加 `route_1` 遭遇 `pikipek`（tackle/growl/quickattack）；旧占位地图行为不变。
+- **测试**：`heahea_city_smoke` 15/0；新增 `route_1_smoke` 13/0；`java/server/test.ps1` 818/0；临时 Java 冒烟验证新地图出生/入口/遇敌；G1 回归 `usum_world_smoke` 54/0、`usum_transition_smoke` 54/0。
+- **文档**：新增 `docs/usum/qa/g3.7-town-route.md`，更新根 README、`docs/usum/README.md`。
+- **状态/边界**：仅提交到 `feature/g37-town-route`，不推送 release，等待用户下一步；场景仍为低精度程序化体，商店仅对话占位、NPC 不移动、高草遇敌需联网。
+
 ## 未发布 — G3.6 好奥乐市程序化 3D 街区（2026-12-26）
 
 - **新增 `gdscript/usum/usum_heahea_city.gd`**：内置 `heahea_city` 地图，纯程序化网格，不读取 ROM/缓存。`height_at()` 提供带丘陵/海岸起伏的地形高度，广场与每栋房屋用平滑垫层压平；生成地形网格与 trimesh 碰撞、水面、主街/横街/港口路、广场喷泉、9 栋带屋顶/门窗/碰撞与名称牌的房屋、树木、路灯、码头与 Label3D。
 - **地址街道布局**：`House_West_South`、`House_East_South`、`House_West_North`、`House_East_North`、`House_South_West`、`House_South_East`、`House_Hill`，以及 `Shop_Market`、`Pokemon_Center`；店铺/宝可梦中心位于广场西北与东北方向，民居沿主街与南侧排布。
 - **地图接入**：`usum_placeholder_maps.gd` 的 `has/descriptor/build` 增加 `heahea_city` 分支；`scenes/usum/usum_test.tscn` 根节点设置 `start_map_id = "heahea_city"`；`project.godot` 的 `run/main_scene` 仍为 `res://scenes/usum/usum_test.tscn`（G3.5 已切换）。
 - **验证**：`gdscript/tests/heahea_city_smoke.tscn` 无头通过 10/0（默认地图、地标节点、地形起伏、出生落地、短距离行走）；`godot_run_headless` 主场景 5 帧无错误；实际渲染截图确认房屋、道路、水面、树木和玩家可见、玩家可沿路移动。
-- **已知边界**：建筑/植被为低精度占位几何，碰撞与相机遮挡较简化；`heahea_city` 未加入 Java 服务端地图表，联机时服务端仍只识别 `placeholder_a`/`placeholder_b`；本次不涉及协议、服务端、战斗和素材本体。
+- **已知边界**：建筑/植被为低精度占位几何，碰撞与相机遮挡较简化；`heahea_city` 当时未加入 Java 服务端地图表（G3.7 已接入并新增 `route_1`）；本次不涉及协议、服务端、战斗和素材本体。
 
 ## 未发布 — 移除丰缘 legacy、切换主场景、追加素材与动画约束（2026-12-26）
 

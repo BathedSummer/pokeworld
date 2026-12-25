@@ -11,6 +11,7 @@ extends RefCounted
 ##   4 = player (CharacterBody3D)          8 = free
 
 const HeaheaCity := preload("res://gdscript/usum/usum_heahea_city.gd")
+const Route1 := preload("res://gdscript/usum/usum_route_1.gd")
 
 const MAP_A := "placeholder_a"
 const MAP_B := "placeholder_b"
@@ -76,12 +77,26 @@ const TRIGGER_B_TEXT := "（占位触发）东岸镇的风里有海盐味……"
 
 
 static func has(map_id: String) -> bool:
-	return map_id == MAP_A or map_id == MAP_B or HeaheaCity.has(map_id)
+	return map_id == MAP_A or map_id == MAP_B or HeaheaCity.has(map_id) or Route1.has(map_id)
+
+
+static func _patch_target_spawn(desc: Dictionary, target_map_id: String, target_spawn: Vector3) -> void:
+	for raw_e in (desc.get("entrances", []) as Array):
+		var e: Dictionary = raw_e as Dictionary
+		if str(e.get("map_id", "")) == target_map_id:
+			e["target_spawn"] = target_spawn
+			e["has_target_spawn"] = true
 
 
 static func descriptor(map_id: String) -> Dictionary:
 	if HeaheaCity.has(map_id):
-		return HeaheaCity.descriptor()
+		var city_desc := HeaheaCity.descriptor()
+		_patch_target_spawn(city_desc, Route1.MAP_ID, Route1.arrival_from_city())
+		return city_desc
+	if Route1.has(map_id):
+		var route_desc := Route1.descriptor()
+		_patch_target_spawn(route_desc, HeaheaCity.MAP_ID, HeaheaCity.arrival_from_route())
+		return route_desc
 	if map_id == MAP_B:
 		return {
 			"map_id": MAP_B,
@@ -169,6 +184,8 @@ static func build(desc: Dictionary) -> Node3D:
 	var map_id := str(desc.get("map_id", MAP_A))
 	if HeaheaCity.has(map_id):
 		return HeaheaCity.build(desc)
+	if Route1.has(map_id):
+		return Route1.build(desc)
 	var is_b := map_id == MAP_B
 	var root := Node3D.new()
 	root.name = "Map_" + map_id

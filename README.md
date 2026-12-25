@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G3.6 开发中：好奥乐市程序化街区（地形 / 道路 / 房屋 / 植被，默认主场景）**
+> 当前阶段：**G3.7 可玩闭环完成（未发布）：好奥乐市 ↔ 1 号道路、联网草丛遇敌、可交互设施；等待下一步指示**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0.1，2026-12-26）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -17,7 +17,8 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 | G2 / Phase 2 | Android SAF 导入 + Java 权威服务端 + Godot 局域网联机客户端 | `v3.2.0` | ✅ 完成 |
 | G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | ✅ 完成 |
 | G3.5 / Phase 3.5 | 本地官方素材接入正式工程 + 战斗 3D 可视化（素材不入库） | `v3.4.0` | ✅ 完成 |
-| G3.6 / Phase 3.6 | 好奥乐市程序化 3D 街区（地形起伏 / 道路 / 房屋 / 树木，默认主场景） | 未发布 | 🚧 开发中 |
+| G3.6 / Phase 3.6 | 好奥乐市程序化 3D 街区（地形起伏 / 道路 / 房屋 / 树木，默认主场景） | 未发布 | ✅ 完成（feature/g36-heahea-city） |
+| G3.7 / Phase 3.7 | 好奥乐市 ↔ 1 号道路可玩闭环（野外草地、遇敌、设施交互、服务端地图） | 未发布 | ✅ 完成（feature/g37-town-route） |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
 
@@ -35,6 +36,7 @@ D:\Code\pokeworld-new\                 ← 仓库根 = Godot 工程根（不迁 
   gdscript/                         GDScript 代码
     usum/                           [G1] USUM 地图加载、缓存读取、世界元数据
                                     [G3.6] usum_heahea_city.gd 程序化好奥乐市街区（地形/道路/房屋/植被）
+                                    [G3.7] usum_route_1.gd 1 号道路原型（丘陵/高草/岩石/路牌/城市入口）
     net/                            [G2] WebSocket 客户端、消息编解码
     android/                        [G2] Android SAF 包装脚本
     assets/                         [G3.5] 本地素材读取（不入库素材本体）
@@ -77,7 +79,7 @@ D:\Code\pokeworld-new\                 ← 仓库根 = Godot 工程根（不迁 
 
 `godot_run_headless` 等价调用示例：`project_path = D:\Code\pokeworld-new`，`scene = res://scenes/usum/usum_test.tscn`，`quit_after = 30`。
 
-当前主场景就是 `res://scenes/usum/usum_test.tscn`（WASD/方向键移动，Shift 冲刺，滚轮缩放，E 交互，B 遇敌战斗，T 聊天）。
+当前主场景就是 `res://scenes/usum/usum_test.tscn`（WASD/方向键移动，Shift 冲刺，滚轮缩放，E 交互，T 聊天；1 号道路高草联网后触发遇敌，B 键仍可直接请求战斗）。
 
 ### G1 入口
 
@@ -122,7 +124,16 @@ D:\Code\pokeworld-new\                 ← 仓库根 = Godot 工程根（不迁 
 - 地图注册：`gdscript/usum/usum_placeholder_maps.gd` 将 `heahea_city` 与占位地图一起分发；`usum_world.gd` 的 `start_map_id` 选图
 - 默认主场景：`res://scenes/usum/usum_test.tscn`（`project.godot` 的 `run/main_scene`），根节点 `start_map_id = "heahea_city"`，出生点位于广场南侧主街
 - 简单冒烟：`res://gdscript/tests/heahea_city_smoke.tscn`（地图选择、地标节点、地形起伏、出生落地、短距离行走）
-- 说明：当前为低精度程序化几何，房屋/树木/道路不做精细模型；NPC 与触发点仍复用 G1 占位交互，联机/战斗逻辑不变
+- 说明：当前为低精度程序化几何，房屋/树木/道路不做精细模型；城市已有导游、宝可梦中心（E 治疗）、商店、路牌与入口标记（G3.7 接入）
+
+### G3.7 入口（好奥乐市 ↔ 1 号道路可玩闭环）
+
+- 野外场景：`gdscript/usum/usum_route_1.gd`（内置 `route_1`，丘陵起伏、4 个高草区、树木/岩石/路牌、东侧水域、返回城市入口）
+- 双向传送：城市北口 `to_route_1` ↔ 道路南口 `to_heahea_city`；`gdscript/usum/usum_placeholder_maps.gd` 统一注册，`usum_world.gd` 负责预加载与过图
+- 城市设施：宝可梦中心（E 治疗并计数）、商店/导游/路牌（E 交互显示对话）；草丛触发请求战斗（离线提示连接服务器）
+- 服务端：`Maps.java` 增加 `heahea_city` / `route_1` 与入口出生点；`BattleRules.java` 的 `route_1` 遇敌为 `pikipek`（tackle / growl / quickattack）
+- 简单冒烟：`res://gdscript/tests/heahea_city_smoke.tscn`（15 项）、`res://gdscript/tests/route_1_smoke.tscn`（13 项）
+- 实现说明与已知边界：[docs/usum/qa/g3.7-town-route.md](docs/usum/qa/g3.7-town-route.md)
 
 ## 文档索引
 
@@ -135,6 +146,7 @@ D:\Code\pokeworld-new\                 ← 仓库根 = Godot 工程根（不迁 
 - [docs/usum/qa/g2-server.md](docs/usum/qa/g2-server.md) · [docs/usum/qa/g2-client.md](docs/usum/qa/g2-client.md) · [docs/usum/qa/g2-android.md](docs/usum/qa/g2-android.md) — G2 分项 QA
 - [docs/usum/qa/g3-server.md](docs/usum/qa/g3-server.md) · [docs/usum/qa/g3-client.md](docs/usum/qa/g3-client.md) — G3 分项 QA
 - [docs/usum/qa/g3-local-assets.md](docs/usum/qa/g3-local-assets.md) — G3.5 本地素材解析与 Godot 验证
+- [docs/usum/qa/g3.7-town-route.md](docs/usum/qa/g3.7-town-route.md) — G3.7 好奥乐市 ↔ 1 号道路可玩闭环
 - [docs/usum/battle/sidecar-protocol.md](docs/usum/battle/sidecar-protocol.md) — 服务端 ↔ Showdown sidecar 协议与事件归一化约定
 - `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
 - [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）

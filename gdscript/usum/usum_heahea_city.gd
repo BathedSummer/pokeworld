@@ -40,17 +40,74 @@ static func has(map_id: String) -> bool:
 	return map_id == MAP_ID
 
 
+static func arrival_from_route() -> Vector3:
+	return Vector3(0.0, height_at(0.0, -18.2) + 0.02, -18.2)
+
+
+static func portal_to_route() -> Vector3:
+	return Vector3(0.0, height_at(0.0, -21.2) + 0.02, -21.2)
+
+
+static func _entrances() -> Array:
+	return [{
+		"id": "to_route_1",
+		"map_id": "route_1",
+		"position": portal_to_route(),
+		"enter_radius": 1.1,
+		"preload_radius": 3.2,
+		"target_spawn": Vector3(0.0, 0.25, 18.2),
+		"has_target_spawn": true,
+		"label": "前往 1 号道路",
+	}]
+
+
+static func _interactables() -> Array:
+	return [
+		{
+			"name": "海风导游", "kind": "npc",
+			"position": Vector3(4.2, height_at(4.2, 4.2) + 0.02, 4.2),
+			"dialogue": "欢迎来到好奥乐市！沿着中央大街往南是港口，北边 1 号道路的草丛里有野生的宝可梦。",
+		},
+		{
+			"name": "宝可梦中心 · 乔伊", "kind": "heal",
+			"position": Vector3(13.0, height_at(13.0, -12.8) + 0.02, -12.8),
+			"dialogue": "欢迎来到宝可梦中心。让我为你的宝可梦恢复精神吧。",
+		},
+		{
+			"name": "好奥乐市场 · 店员", "kind": "shop",
+			"position": Vector3(-14.6, height_at(-14.6, -2.2) + 0.02, -2.2),
+			"dialogue": "好奥乐市场今天也营业中！精灵球和伤药都已经摆上货架了。",
+		},
+		{
+			"name": "海风民居", "kind": "house",
+			"position": Vector3(-6.7, height_at(-6.7, 8.5) + 0.02, 8.5),
+			"dialogue": "屋主正在午睡，门口的小牌子写着：请勿打扰。",
+		},
+		{
+			"name": "棕榈之家", "kind": "house",
+			"position": Vector3(-6.7, height_at(-6.7, -7.5) + 0.02, -7.5),
+			"dialogue": "窗帘后传来电视的声音，看来这家人正在看宝可梦对战节目。",
+		},
+		{
+			"name": "北出口路牌", "kind": "sign",
+			"position": Vector3(-2.4, height_at(-2.4, -19.0) + 0.02, -19.0),
+			"dialogue": "北边：1 号道路。南边：海风广场与港口。",
+		},
+		{
+			"name": "港口导览牌", "kind": "sign",
+			"position": Vector3(2.8, height_at(2.8, 17.2) + 0.02, 17.2),
+			"dialogue": "好奥乐港：海风、栈桥与来往的渡船。栈桥目前只作观赏。",
+		},
+	]
+
+
 static func descriptor() -> Dictionary:
 	var spawn_y := height_at(SPAWN_X, SPAWN_Z) + 0.02
-	var npc := {
-		"name": "海风导游",
-		"position": Vector3(4.2, height_at(4.2, 4.2) + 0.02, 4.2),
-		"dialogue": "欢迎来到好奥乐市！沿着中央大街往南是港口，北边有宝可梦中心。",
-	}
-	var trigger := {
-		"position": Vector3(-5.2, height_at(-5.2, -4.8) + 0.02, -4.8),
-		"radius": 1.25,
-		"text": "草丛沙沙作响……（好奥乐市场景测试触发点）",
+	var items := _interactables()
+	var npc: Dictionary = {
+		"name": str((items[0] as Dictionary)["name"]),
+		"position": (items[0] as Dictionary)["position"],
+		"dialogue": str((items[0] as Dictionary)["dialogue"]),
 	}
 	return {
 		"map_id": MAP_ID,
@@ -62,10 +119,11 @@ static func descriptor() -> Dictionary:
 		"bounds_enabled": true,
 		"water": _water_rects(),
 		"blocked": [],
-		"neighbors": [],
-		"entrances": [],
+		"neighbors": ["route_1"],
+		"entrances": _entrances(),
 		"npc": npc,
-		"trigger": trigger,
+		"trigger": {},
+		"interactables": items,
 		"path": "",
 	}
 
@@ -258,6 +316,8 @@ static func build(_desc: Dictionary) -> Node3D:
 		_add_tree(root, tree)
 	_build_lamps(root)
 	_build_pier(root)
+	_build_entrance_markers(root)
+	_build_interactables(root)
 	return root
 
 
@@ -860,6 +920,133 @@ static func _build_pier(root: Node3D) -> void:
 	mast_mi.mesh = mast
 	mast_mi.position = Vector3(2.9, 1.4, 6.6)
 	pier.add_child(mast_mi)
+
+
+static func _build_entrance_markers(root: Node3D) -> void:
+	for raw_e in _entrances():
+		var e: Dictionary = raw_e as Dictionary
+		var pos: Vector3 = e.get("position", Vector3.ZERO) as Vector3
+		var mi := MeshInstance3D.new()
+		mi.name = "Portal_" + str(e.get("id", "entrance"))
+		var cyl := CylinderMesh.new()
+		cyl.top_radius = 0.8
+		cyl.bottom_radius = 0.8
+		cyl.height = 0.05
+		var mat := StandardMaterial3D.new()
+		mat.albedo_color = Color(0.25, 0.9, 0.95, 0.55)
+		mat.emission_enabled = true
+		mat.emission = Color(0.18, 0.72, 0.82)
+		mat.emission_energy_multiplier = 1.2
+		mat.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		cyl.material = mat
+		mi.mesh = cyl
+		mi.position = Vector3(pos.x, pos.y + 0.03, pos.z)
+		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		root.add_child(mi)
+		var label := Label3D.new()
+		label.name = "PortalLabel"
+		label.text = str(e.get("label", "前往"))
+		label.position = Vector3(pos.x, pos.y + 1.7, pos.z)
+		_style_label(label, 30, 0.006)
+		root.add_child(label)
+
+
+static func _build_interactables(root: Node3D) -> void:
+	for raw_item in _interactables():
+		_add_interactable(root, raw_item as Dictionary)
+
+
+static func _interactable_color(kind: String) -> Color:
+	match kind:
+		"heal":
+			return Color("ef8fa8")
+		"shop":
+			return Color("e0a13a")
+		"house":
+			return Color("7ab6c8")
+		"sign":
+			return Color("d6bb86")
+		_:
+			return Color("e8933a")
+
+
+static func _add_interactable(root: Node3D, spec: Dictionary) -> void:
+	var pos: Vector3 = spec.get("position", Vector3.ZERO) as Vector3
+	var kind := str(spec.get("kind", "npc"))
+	var body := StaticBody3D.new()
+	body.name = "Interactable_" + kind
+	body.position = pos
+	body.collision_layer = LAYER_TERRAIN
+	body.collision_mask = 0
+	body.add_to_group("usum_npc")
+	body.set_meta("npc_name", str(spec.get("name", "NPC")))
+	body.set_meta("dialogue", str(spec.get("dialogue", "……")))
+	body.set_meta("interact_kind", kind)
+	root.add_child(body)
+
+	if kind == "sign":
+		var post := CylinderMesh.new()
+		post.top_radius = 0.06
+		post.bottom_radius = 0.08
+		post.height = 1.5
+		post.radial_segments = 8
+		post.material = _simple_material(Color("6f5337"), 0.9)
+		var post_mi := MeshInstance3D.new()
+		post_mi.mesh = post
+		post_mi.position = Vector3(0.0, 0.75, 0.0)
+		body.add_child(post_mi)
+		var board := BoxMesh.new()
+		board.size = Vector3(1.25, 0.62, 0.08)
+		board.material = _simple_material(Color("d6bb86"), 0.9)
+		var board_mi := MeshInstance3D.new()
+		board_mi.mesh = board
+		board_mi.position = Vector3(0.0, 1.45, 0.0)
+		body.add_child(board_mi)
+		var shape := BoxShape3D.new()
+		shape.size = Vector3(1.25, 1.7, 0.25)
+		var cs := CollisionShape3D.new()
+		cs.shape = shape
+		cs.position = Vector3(0.0, 0.85, 0.0)
+		body.add_child(cs)
+	else:
+		var shape := CapsuleShape3D.new()
+		shape.radius = 0.3
+		shape.height = 1.3
+		var cs := CollisionShape3D.new()
+		cs.shape = shape
+		cs.position = Vector3(0.0, 0.65, 0.0)
+		body.add_child(cs)
+		var cap := CapsuleMesh.new()
+		cap.radius = 0.3
+		cap.height = 1.3
+		cap.material = _simple_material(_interactable_color(kind), 0.8)
+		var cap_mi := MeshInstance3D.new()
+		cap_mi.mesh = cap
+		cap_mi.position = Vector3(0.0, 0.65, 0.0)
+		body.add_child(cap_mi)
+		if kind == "heal" or kind == "shop":
+			var ring := CylinderMesh.new()
+			ring.top_radius = 0.62
+			ring.bottom_radius = 0.62
+			ring.height = 0.03
+			var ring_mat := StandardMaterial3D.new()
+			ring_mat.albedo_color = _interactable_color(kind)
+			ring_mat.emission_enabled = true
+			ring_mat.emission = _interactable_color(kind)
+			ring_mat.emission_energy_multiplier = 0.8
+			ring.material = ring_mat
+			var ring_mi := MeshInstance3D.new()
+			ring_mi.mesh = ring
+			ring_mi.position = Vector3(0.0, 0.025, 0.0)
+			ring_mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+			body.add_child(ring_mi)
+
+	var label := Label3D.new()
+	label.name = "NameLabel"
+	label.text = str(spec.get("name", "NPC"))
+	label.position = Vector3(0.0, 2.05 if kind == "sign" else 1.75, 0.0)
+	_style_label(label, 30 if kind == "sign" else 34, 0.0055 if kind == "sign" else 0.006)
+	body.add_child(label)
 
 
 # --- Materials / labels ------------------------------------------------------

@@ -29,7 +29,8 @@ public final class BattleRules {
 
     private static final Map<String, Encounter> ENCOUNTERS = Map.of(
             Maps.PLACEHOLDER_A, new Encounter("rattata", List.of("tackle", "tailwhip"), "runaway"),
-            Maps.PLACEHOLDER_B, new Encounter("pidgey", List.of("tackle", "sandattack"), "keeneye"));
+            Maps.PLACEHOLDER_B, new Encounter("pidgey", List.of("tackle", "sandattack"), "keeneye"),
+            Maps.ROUTE_1, new Encounter("pikipek", List.of("tackle", "growl", "quickattack"), "keeneye"));
 
     /** The wild encounter table for a map, or null when the map has none. */
     public static Encounter encounterFor(String mapId) {

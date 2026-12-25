@@ -44,6 +44,18 @@ func _run() -> void:
 	_check("map_root_built", root != null and root.get_child_count() > 20, "children=%d" % (root.get_child_count() if root != null else -1))
 	for node_name in ["House_West_South", "House_East_North", "Shop_Market", "Pokemon_Center"]:
 		_check("landmark_%s" % node_name, root != null and root.find_child(node_name, true, false) != null)
+	var desc: Dictionary = City.descriptor()
+	_check("neighbor_route_1", (desc.get("neighbors", []) as Array).has("route_1"))
+	var entrances: Array = desc.get("entrances", []) as Array
+	_check("entrance_to_route_1", entrances.size() == 1 and str((entrances[0] as Dictionary).get("map_id", "")) == "route_1" and bool((entrances[0] as Dictionary).get("has_target_spawn", false)))
+	_check("portal_node_built", root != null and root.find_child("Portal_to_route_1", true, false) != null)
+	var interactable_count: int = 0
+	if root != null:
+		for npc_node in get_tree().get_nodes_in_group("usum_npc"):
+			if root.is_ancestor_of(npc_node):
+				interactable_count += 1
+	_check("interactables_built", interactable_count >= 7, "count=%d" % interactable_count)
+	_check("guide_and_sign_exist", root != null and root.find_child("Interactable_npc", true, false) != null and root.find_child("Interactable_sign*", true, false) != null)
 
 	# Terrain relief: the northern hills must stay clearly above the coast.
 	var north_h := City.height_at(-16.0, -20.0)

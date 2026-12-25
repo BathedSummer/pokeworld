@@ -76,6 +76,7 @@ var transition_swap_count := 0
 var transition_completed_count := 0
 var interact_count := 0
 var trigger_count := 0
+var heal_count := 0
 
 var _current_spawn := Vector3.ZERO
 var _staged_root: Node3D
@@ -219,7 +220,7 @@ func _build_ui() -> void:
 	_hint_label = Label.new()
 	_hint_label.name = "HintLabel"
 	_hint_label.position = Vector2(24.0, 48.0)
-	_hint_label.text = "WASD/方向键 移动 · Shift 冲刺 · 滚轮缩放 · E 交互 · B 遇敌战斗 · T 聊天"
+	_hint_label.text = "WASD/方向键 移动 · Shift 冲刺 · 滚轮缩放 · E 交互 · 1号道路草丛遇敌（需联网）· T 聊天"
 	_hint_label.add_theme_font_size_override("font_size", 15)
 	root.add_child(_hint_label)
 
@@ -399,6 +400,17 @@ func _on_trigger_body_entered(body: Node3D, area: Area3D) -> void:
 func _handle_trigger_area(area: Area3D) -> bool:
 	if area == null or not is_instance_valid(area):
 		return false
+	if bool(area.get_meta("battle", false)):
+		if net == null or not net.has_method("request_battle") or not net.has_method("is_battle_active"):
+			_show_dialogue("离线模式：连接服务器后才能进行野外战斗。")
+			return false
+		if bool(net.is_battle_active()):
+			return false
+		if not bool(net.request_battle()):
+			_show_dialogue("无法开始野外战斗：请先在右上角连接服务器并登录。")
+			return false
+		trigger_count += 1
+		return true
 	if area.has_meta("trigger_fired"):
 		return false
 	area.set_meta("trigger_fired", true)
@@ -668,9 +680,17 @@ func try_interact() -> bool:
 		return false
 	var npc_name := str(npc.get_meta("npc_name", "NPC"))
 	var dialogue := str(npc.get_meta("dialogue", "……"))
+	var kind := str(npc.get_meta("interact_kind", "npc"))
 	if dialogue == "":
 		dialogue = "……"
 	interact_count += 1
+	if kind == "heal":
+		heal_count += 1
+		_show_dialogue("%s：你的宝可梦恢复了精神！" % npc_name)
+		return true
+	if kind == "sign":
+		_show_dialogue("%s：%s" % [npc_name, dialogue])
+		return true
 	_show_dialogue("%s：%s" % [npc_name, dialogue])
 	return true
 
