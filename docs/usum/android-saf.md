@@ -2,14 +2,14 @@
 
 - 日期：2026-12-25（Asia/Shanghai）
 - 状态：**编译 + JVM 单测 + Godot 包装自检通过；AAR 已产出；未实机验证（无 Android 真机/AVD，无 Godot 4.8 Android 导出模板）**
-- 相关文件：`java/importer/android/**`（源码、`build.ps1`、`README.md`）、`godot/android/plugins/pokeworld-saf-import.{aar,gdap}`、`godot/scripts/android/usum_saf_import*.gd`、`docs/usum/qa/g2-android.md`
+- 相关文件：`java/importer/android/**`（源码、`build.ps1`、`README.md`）、`android/plugins/pokeworld-saf-import.{aar,gdap}`、`gdscript/android/usum_saf_import*.gd`、`docs/usum/qa/g2-android.md`
 - 规划依据：`docs/project-plan/project-plan-v3.md` 第 94 行「Android SAF；只拿文件描述符，不把 3.4 GiB 整个复制进 App 目录」；G2-1 任务表「Android AAR + SAF 导入｜Importer｜真机选 CCI、生成缓存、可清理、无 keys」
 
 ## 1. 架构
 
 ```
 Godot 场景 / HUD
-   │  preload("res://scripts/android/usum_saf_import.gd") → pick_and_import() / read_range() / open_uri()
+   │  preload("res://gdscript/android/usum_saf_import.gd") → pick_and_import() / read_range() / open_uri()
    ▼
 usum_saf_import.gd（Node 包装；桌面/无插件时 is_available()=false，返回 E_UNAVAILABLE，不崩溃）
    │  Engine.get_singleton("PokeWorldSafImport")（仅 Android）
@@ -52,7 +52,7 @@ SafImportSession  ←—— 只读文件描述符（ParcelFileDescriptor / AutoC
 ## 3. 构建与安装步骤
 
 ```powershell
-# 1) 构建 + 测试 + 部署 AAR 到 godot/android/plugins/
+# 1) 构建 + 测试 + 部署 AAR 到 android/plugins/
 powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.ps1 -Task all
 
 # 2) 只跑纯 JVM 核心测试（不需要 SDK/godot-lib）
@@ -64,13 +64,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 
 产物与校验（`-Task all` / `aar` 自动做）：
 
-- `java/importer/android/build/pokeworld-saf-import.aar` → 复制到 `godot/android/plugins/pokeworld-saf-import.aar`
+- `java/importer/android/build/pokeworld-saf-import.aar` → 复制到 `android/plugins/pokeworld-saf-import.aar`
 - 脚本校验 AAR 条目只有 `classes.jar` + `AndroidManifest.xml`；`classes.jar` 必须含 `PokeWorldSafImport.class`、`SafImportSession.class`、`AppPrivatePaths.class`、`SafByteSource.class`、`core/ImportCore.class`、`core/FileChannelRangeSource.class`、`core/RangeSource.class`、`pokeworld/usum/core/ByteSource.class`、`Ncsd.class`、`UsumException.class`；清单必须有 `org.godotengine.plugin.v1.PokeWorldSafImport` 且**不得**含 `uses-permission`；最后打印大小与 SHA-256。
-- 最近一次结果：**69,649 字节（68.0 KB）**，SHA-256 `fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea`（`build/` 与 `godot/android/plugins/` 两份一致；AAR 的 zip 时间戳会让每次重建的大小/SHA-256 略有变化，以脚本输出为准）。
+- 最近一次结果：**69,649 字节（68.0 KB）**，SHA-256 `fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea`（`build/` 与 `android/plugins/` 两份一致；AAR 的 zip 时间戳会让每次重建的大小/SHA-256 略有变化，以脚本输出为准）。
 
 安装 / 启用（Godot 编辑器，本环境未做，见第 9 节限制）：
 
-1. 仓库里 `godot/` 是 Godot 工程根；`godot/android/plugins/` 即 `res://android/plugins/`，`.gdap` 与 AAR 已就位。
+1. 仓库根即 Godot 工程根；`android/plugins/` 即 `res://android/plugins/`，`.gdap` 与 AAR 已就位。
 2. 重启 Godot 编辑器（或重新打开工程），Android 导出预设的 **Plugins** 小节应出现 `PokeWorldSafImport` 并勾选。
 3. 导出预设保持 `Use Gradle Build` **不勾选**（v1 预编译 AAR 走预构建模板打包；v2 Gradle 插件路径本环境不可用）。
 4. 导出 APK / 真机运行；插件单例在 GDScript 里是 `Engine.get_singleton("PokeWorldSafImport")`（`Engine.has_singleton` 先判）。
@@ -78,7 +78,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 ## 4. 权限与存储策略
 
 - **权限**：不声明任何 Android 权限。读取权限由 SAF 按 URI 授予（`ACTION_OPEN_DOCUMENT` + `FLAG_GRANT_READ_URI_PERMISSION`），并用 `takePersistableUriPermission(uri, FLAG_GRANT_READ_URI_PERMISSION)` 持久化；提供方拒绝持久化时 `import_picked` 的 `persisted=false`，当前进程仍可读，重启后需重新选择。
-- **不复制 keys/ROM**：AAR / APK 里只有代码与清单；仓库不提交任何 ROM/KEY/CCI；测试只用临时随机字节文件；`build/` 被忽略，`godot/android/plugins/pokeworld-saf-import.aar` 是 68 KB 的纯代码包。
+- **不复制 keys/ROM**：AAR / APK 里只有代码与清单；仓库不提交任何 ROM/KEY/CCI；测试只用临时随机字节文件；`build/` 被忽略，`android/plugins/pokeworld-saf-import.aar` 是 68 KB 的纯代码包。
 - **app 私有目录**：回退复制的目标必须落在 `AppPrivatePaths` 列出的根（`files` / `noBackupFiles` / `cache` / `externalFiles` / `externalCache`）之内，并经 `ImportCore.resolveDestination` 的 `toRealPath` 规范化、拒绝 `..` 与符号链接逃逸；`user://` 在 Godot Android 上位于 `files` 或 `externalFiles` 下，因此 `ProjectSettings.globalize_path("user://usum/import/")` 合法。
 - **提取缓存位置**：`user://usum/`（G2 后续的提取核心写入 `.bin` 等缓存）；插件本身只会在回退复制时写 `user://usum/import/<显示名>`，默认模式不写任何 CCI 数据。
 - **minSdk**：清单为 26（核心用了 `java.nio.file`），合并后应用最低 API 变为 26（Android 8.0）。
@@ -90,7 +90,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 
 ```gdscript
 func clear_usum_cache() -> void:
-    var saf := preload("res://scripts/android/usum_saf_import.gd")
+    var saf := preload("res://gdscript/android/usum_saf_import.gd")
     # 先释放 SAF 文件描述符；CCI 本身不在 user:// 下，不会被删
     var wrapper: Node = get_node_or_null("SafImport")
     if wrapper:
@@ -115,7 +115,7 @@ func _rm_tree(abs_path: String) -> void:
 
 ## 6. Godot 插件配置
 
-`godot/android/plugins/pokeworld-saf-import.gdap`（v1/local 预编译 AAR）：
+`android/plugins/pokeworld-saf-import.gdap`（v1/local 预编译 AAR）：
 
 ```ini
 [config]
@@ -134,7 +134,7 @@ custom_maven_repos=[]
 
 ## 7. Godot 侧调用（包装 API）
 
-`godot/scripts/android/usum_saf_import.gd`（`extends Node`，preload 当类用，无 `class_name`）：
+`gdscript/android/usum_saf_import.gd`（`extends Node`，preload 当类用，无 `class_name`）：
 
 | 成员 | 说明 |
 | --- | --- |
@@ -152,7 +152,7 @@ custom_maven_repos=[]
 调用示例：
 
 ```gdscript
-const SafImport := preload("res://scripts/android/usum_saf_import.gd")
+const SafImport := preload("res://gdscript/android/usum_saf_import.gd")
 var importer: Node
 
 func _ready() -> void:
@@ -181,7 +181,7 @@ func read_head(n: int) -> PackedByteArray:
 | 层面 | 命令 / 方法 | 结果 |
 | --- | --- | --- |
 | JVM 核心单测 | `build.ps1 -Task test` | 104 通过 / 0 失败（约 0.2 s） |
-| Godot 包装自检（桌面） | `Godot_v4.8-stable_win64_console.exe --headless --path godot --script res://scripts/android/usum_saf_import_selftest.gd` | 35 通过 / 0 失败（Android=false 时全部走安全降级分支） |
+| Godot 包装自检（桌面） | `Godot_v4.8-stable_win64_console.exe --headless --path . --script res://gdscript/android/usum_saf_import_selftest.gd` | 35 通过 / 0 失败（Android=false 时全部走安全降级分支） |
 | 编译 | `build.ps1 -Task all`（javac --release 17，android.jar + godot-classes.jar + usum-core 类） | 通过，仅有 godot-classes.jar 的若干「missing kotlin.Metadata/SourceDebugExtension」类文件警告 |
 | AAR 打包 | 同上，`jar --create` + 校验 | 通过（68.0 KB） |
 | 真机 | 需要 Android 真机/AVD + 导出的 APK | **未执行**（见第 9 节） |
@@ -212,4 +212,4 @@ func read_head(n: int) -> PackedByteArray:
 1. **真机或 AVD**：装一版用预构建模板 + 本插件导出的 APK 做第 8 节清单（或直接给一台 Android 设备 + 安装权限）。
 2. **Godot 4.8 Android 导出模板**：安装后确认 `.gdap` v1 插件在导出预设 Plugins 里可见；若 4.8 拒绝 v1，需要 lead 决定是否引入 Gradle/AGP 建 v2 模块（本机 Gradle 分发不可达，需要镜像或离线 Gradle）。
 3. **`usum-core` 的 ByteSource 入口**：在 `java/importer/usum-core` 增加 `UsumCci.open(ByteSource)`（或等价的工厂），并把 `getByteSource()` 接上；这是 G2 后续「Android 上真正导入 CCI 并生成 `user://usum/` 缓存」的关键一步。
-4. 是否保留 AAR 内嵌的 `pokeworld.usum.core.*`，以及 `.gitignore` 是否需要为 `godot/android/plugins/*.aar` 增加例外/忽略规则（当前 `build/` 已忽略，AAR 小文件可入库）。
+4. 是否保留 AAR 内嵌的 `pokeworld.usum.core.*`，以及 `.gitignore` 是否需要为 `android/plugins/*.aar` 增加例外/忽略规则（当前 `build/` 已忽略，AAR 小文件可入库）。

@@ -1,13 +1,13 @@
 extends SceneTree
 ## Headless self-test for the G2-1 Android SAF importer wrapper (desktop-safe).
 ##
-## Run: godot --headless --path godot --script res://scripts/android/usum_saf_import_selftest.gd
+## Run: godot --headless --path . --script res://gdscript/android/usum_saf_import_selftest.gd
 ## On a desktop platform the plugin singleton is absent, so the test verifies the
 ## graceful "Android only" path: no crash, clear error codes, default directories.
 ## On Android with the plugin loaded it only reports availability (device/SAF
 ## interaction is manual; see docs/usum/qa/g2-android.md).
 
-const SafImport := preload("res://scripts/android/usum_saf_import.gd")
+const SafImport := preload("res://gdscript/android/usum_saf_import.gd")
 
 var _passed := 0
 var _failed := 0

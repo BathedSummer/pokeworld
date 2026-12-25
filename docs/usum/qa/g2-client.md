@@ -1,17 +1,17 @@
 # G2-3 网络客户端（Godot）实现与验收记录
 
-分支：`feature/g2-android-online`　范围：`godot/scripts/net/**`、`godot/tests/net/**`、`godot/scripts/usum/usum_world.gd` 最小挂接、本文件。
+分支：`feature/g2-android-online`　范围：`gdscript/net/**`、`gdscript/tests/net/**`、`gdscript/usum/usum_world.gd` 最小挂接、本文件。
 
 ## 1. 实现结构
 
 | 文件 | 行数 | 职责 |
 |---|---|---|
-| `godot/scripts/net/net_protocol.gd` | 304 | 信封/消息编解码与容错：`make_id()`（`c-...`，匹配 `^[cs]-[A-Za-z0-9_.-]+$`）、`make_envelope()`、`to_json()`、`parse_message()`（坏 JSON / 非字典 / 缺字段 / 版本不符 → 返回结构错误，不抛异常）、`is_valid_id()`、`is_valid_pos()`/`to_vec3()`、服务器/客户端消息字段校验辅助 |
-| `godot/scripts/net/net_ws_transport.gd` | 82 | `WebSocketPeer` 薄封装（RefCounted，宿主是 NetSession 的 `_process` 轮询）：`connect_url(url)`、`poll()`（把 WebSocketPeer 事件归一化为 `{type:"open"|"message"|"closed", data}` 列表）、`send_text()`、`close()`、`is_open()`、`close_reason()`；不阻塞主线程，不创建节点 |
-| `godot/scripts/net/net_session.gd` | 571 | 会话状态机：`DISCONNECTED / CONNECTING / CONNECTED / RECONNECTING`；`start(username,password)` → `auth.login` → `auth.ok` → `world.enter` → `world.snapshot`；`stop / retry_now / poll(now) / tick_move(pos,yaw,now) / send_chat / send_map_change`；指数退避 1,2,4,8,15s 封顶 15s；连接超时 8s、握手超时 10s；心跳 ping/pong（10s 间隔，45s 无 pong 判死）；10Hz 移动上报；聊天节流 |
-| `godot/scripts/net/net_remote_players.gd` | 149 | 远程玩家 3D 层（Node3D 子节点）：每个 `characterId` 一个胶囊体（共享 CapsuleMesh + 共享材质）+ Label3D 中文名牌；`apply_snapshot(players, self_id)` 做差分（新增/更新/移除不在列表者），`apply_move(move)` 只改目标位置/yaw，`_process` 线性插值；`clear()` 在断线/切图时清空；每帧不创建节点/材质 |
-| `godot/scripts/net/net_ui.gd` | 387 | 代码创建的 CanvasLayer：登录面板（服务器 URL、用户名、密码、连接/断开按钮、状态文字、在线/同图人数、当前角色/地图）、聊天面板（RichTextLabel 记录 + LineEdit 输入，Enter 发送）、横幅（重连倒计时/可重试、错误提示可关闭） |
-| `godot/scripts/net/net_controller.gd` | 284 | 会话控制器（Node）：解析 `--server-url= / --net-user= / --net-pass=`；把 session 信号接到世界（`apply_net_self_snapshot` / `apply_net_map_changed`）与远程层/UI；每物理帧 `session.poll()` + `session.tick_move(world.get_player_feet(), world.get_player_yaw())`；按 `T` 聚焦聊天；UI 聚焦时让世界锁定玩家输入 |
+| `gdscript/net/net_protocol.gd` | 304 | 信封/消息编解码与容错：`make_id()`（`c-...`，匹配 `^[cs]-[A-Za-z0-9_.-]+$`）、`make_envelope()`、`to_json()`、`parse_message()`（坏 JSON / 非字典 / 缺字段 / 版本不符 → 返回结构错误，不抛异常）、`is_valid_id()`、`is_valid_pos()`/`to_vec3()`、服务器/客户端消息字段校验辅助 |
+| `gdscript/net/net_ws_transport.gd` | 82 | `WebSocketPeer` 薄封装（RefCounted，宿主是 NetSession 的 `_process` 轮询）：`connect_url(url)`、`poll()`（把 WebSocketPeer 事件归一化为 `{type:"open"|"message"|"closed", data}` 列表）、`send_text()`、`close()`、`is_open()`、`close_reason()`；不阻塞主线程，不创建节点 |
+| `gdscript/net/net_session.gd` | 571 | 会话状态机：`DISCONNECTED / CONNECTING / CONNECTED / RECONNECTING`；`start(username,password)` → `auth.login` → `auth.ok` → `world.enter` → `world.snapshot`；`stop / retry_now / poll(now) / tick_move(pos,yaw,now) / send_chat / send_map_change`；指数退避 1,2,4,8,15s 封顶 15s；连接超时 8s、握手超时 10s；心跳 ping/pong（10s 间隔，45s 无 pong 判死）；10Hz 移动上报；聊天节流 |
+| `gdscript/net/net_remote_players.gd` | 149 | 远程玩家 3D 层（Node3D 子节点）：每个 `characterId` 一个胶囊体（共享 CapsuleMesh + 共享材质）+ Label3D 中文名牌；`apply_snapshot(players, self_id)` 做差分（新增/更新/移除不在列表者），`apply_move(move)` 只改目标位置/yaw，`_process` 线性插值；`clear()` 在断线/切图时清空；每帧不创建节点/材质 |
+| `gdscript/net/net_ui.gd` | 387 | 代码创建的 CanvasLayer：登录面板（服务器 URL、用户名、密码、连接/断开按钮、状态文字、在线/同图人数、当前角色/地图）、聊天面板（RichTextLabel 记录 + LineEdit 输入，Enter 发送）、横幅（重连倒计时/可重试、错误提示可关闭） |
+| `gdscript/net/net_controller.gd` | 284 | 会话控制器（Node）：解析 `--server-url= / --net-user= / --net-pass=`；把 session 信号接到世界（`apply_net_self_snapshot` / `apply_net_map_changed`）与远程层/UI；每物理帧 `session.poll()` + `session.tick_move(world.get_player_feet(), world.get_player_yaw())`；按 `T` 聚焦聊天；UI 聚焦时让世界锁定玩家输入 |
 
 ### 会话细节
 
@@ -34,7 +34,7 @@
 
 - 默认服务器 URL：`ws://127.0.0.1:8765`，登录面板上可直接改。
 - 命令行（编辑器 / 真机调试 / CI 直接起 godot 时）：
-  `godot --path godot -- --server-url=ws://127.0.0.1:8765 --net-user=<user> --net-pass=<pass>`
+  `godot --path . -- --server-url=ws://127.0.0.1:8765 --net-user=<user> --net-pass=<pass>`
   （`--net-user` + `--net-pass` 同时给出时启动后自动连接；否则点登录面板"连接"）。
 - 游戏内：`T` 聚焦聊天输入框，Enter 发送，Esc 释放焦点；F5 等其余输入不变。
 - 不连接服务器时与 G1 完全一致：占位地图可移动/传送，只显示"离线"状态，不报错。
@@ -47,7 +47,7 @@
 |---|---|---|
 | 纯逻辑单测 | `scene=tests/net/test_net_logic.tscn` | **333 pass / 0 fail**（信封 id 合法性、JSON 构造/解析与坏消息容错、snapshot 应用（players 不含 self、远程节点差分增删改）、move 10Hz 限速/seq 递增、重连退避状态机（假时钟+假连接，1/2/4/8/15/15s）、聊天节流 5 条/2 秒、心跳超时等） |
 | 世界集成测试 | `scene=tests/net/test_net_world.tscn` | **36 pass / 0 fail**（真实 `usum_test.tscn` 世界 + 假连接：snapshot 自身定位、map_changed 定位、离线不崩、输入锁、远程层挂接） |
-| 真实服务端冒烟 | `scene=tests/net/net_smoke.tscn` | **41 pass / 0 fail**：lead 在真实 Java 服务端（8765）跑过一轮；本子智能体另起随机空闲端口 52852 的临时服务端 + 临时 DB 跑过一轮，结果 `NET SMOKE SUMMARY passed=41 failed=0`。覆盖：auth/world.enter 快照、self 应用、players 不含 self/自己不是远程节点、本地移动 seq 递增且无 BAD_MOVE、第二个真实客户端上线→快照广播→远程节点出现→移动中继、聊天双向（含发送者回显）、切图 `placeholder_a→b→a` 往返（服务端 spawn 应用、旧图玩家移除、回图后对方重新可见）、断开清空远程层并隐藏横幅、全程无 error 帧 |
+| 真实服务端冒烟 | `scene=res://gdscript/tests/net/net_smoke.tscn` | **41 pass / 0 fail**：lead 在真实 Java 服务端（8765）跑过一轮；本子智能体另起随机空闲端口 52852 的临时服务端 + 临时 DB 跑过一轮，结果 `NET SMOKE SUMMARY passed=41 failed=0`。覆盖：auth/world.enter 快照、self 应用、players 不含 self/自己不是远程节点、本地移动 seq 递增且无 BAD_MOVE、第二个真实客户端上线→快照广播→远程节点出现→移动中继、聊天双向（含发送者回显）、切图 `placeholder_a→b→a` 往返（服务端 spawn 应用、旧图玩家移除、回图后对方重新可见）、断开清空远程层并隐藏横幅、全程无 error 帧 |
 | G1 回归 | `scene=tests/usum/usum_world_smoke.tscn`；`scene=tests/usum/usum_transition_smoke.tscn` | 均 exit 0：9/9 pass；`SUMMARY pass=54 fail=0`（只有一条预期的未知地图 WARNING） |
 
 ### 真实服务端冒烟怎么跑
@@ -56,7 +56,7 @@
    - `pwsh -File java/server/run.ps1 -Port <空闲端口> -Db <临时 db>`（`-NoBuild` 可跳过构建；若 PowerShell 执行策略禁止脚本，改用 `powershell -NoProfile -ExecutionPolicy Bypass -File ...` 或直接 `java -cp "java\server\out;java\server\lib\*" pokeworld.server.Main --host 127.0.0.1 --port <端口> --db <临时 db>`）。
    - JDK 在 `D:\DevTool\Android\Android Studio\jbr\bin\java.exe`（`java` 不一定在 PATH）。
 2. 运行冒烟（客户端会用 `smoke_<ticks>_a/_b` 两个一次性账号，服务端开发模式自动注册）：
-   - 普通 godot CLI：`godot --headless --path godot tests/net/net_smoke.tscn -- --server-url=ws://127.0.0.1:<端口> --smoke-timeout=10`
+   - 普通 godot CLI：`godot --headless --path . res://gdscript/tests/net/net_smoke.tscn -- --server-url=ws://127.0.0.1:<端口> --smoke-timeout=10`
    - 若运行器无法把 `--` 之后的参数传给场景（本会话的 `godot_run_headless` 的 `args` 未透传，实测 argv 无参数），写 `%TEMP%\pw_net_smoke.json`：
      `{"serverUrl":"ws://127.0.0.1:<端口>","timeout":10}`（可选 `"user"/"pass"/"user2"/"pass2"`；命令行参数优先于该文件）。
 3. 退出码：0 全过，1 有失败，2 服务端不可达（打印 `NET SMOKE SKIPPED`）。跑完删掉临时 DB 与 `%TEMP%\pw_net_smoke.json`。

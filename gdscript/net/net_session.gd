@@ -19,8 +19,8 @@ extends RefCounted
 ## frame stops the reconnect loop and drops to DISCONNECTED so a wrong password
 ## does not hammer the server. Errors after that only raise error_received.
 
-const Protocol := preload("res://scripts/net/net_protocol.gd")
-const WsTransport := preload("res://scripts/net/net_ws_transport.gd")
+const Protocol := preload("res://gdscript/net/net_protocol.gd")
+const WsTransport := preload("res://gdscript/net/net_ws_transport.gd")
 
 const STATE_DISCONNECTED := 0
 const STATE_CONNECTING := 1

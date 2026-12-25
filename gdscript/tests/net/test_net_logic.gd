@@ -3,15 +3,15 @@ extends Node
 ## needed): protocol codec, session state machine + reconnect backoff, move /
 ## chat throttling, remote-player diff + interpolation, UI signals, controller.
 ##
-## Run: godot --headless --path godot res://tests/net/test_net_logic.tscn
+## Run: godot --headless --path . res://gdscript/tests/net/test_net_logic.tscn
 ## The scene calls get_tree().quit(1) if any check failed.
 
-const Protocol := preload("res://scripts/net/net_protocol.gd")
-const NetSession := preload("res://scripts/net/net_session.gd")
-const RemotePlayers := preload("res://scripts/net/net_remote_players.gd")
-const NetUI := preload("res://scripts/net/net_ui.gd")
-const NetController := preload("res://scripts/net/net_controller.gd")
-const FakeTransport := preload("res://tests/net/fake_transport.gd")
+const Protocol := preload("res://gdscript/net/net_protocol.gd")
+const NetSession := preload("res://gdscript/net/net_session.gd")
+const RemotePlayers := preload("res://gdscript/net/net_remote_players.gd")
+const NetUI := preload("res://gdscript/net/net_ui.gd")
+const NetController := preload("res://gdscript/net/net_controller.gd")
+const FakeTransport := preload("res://gdscript/tests/net/fake_transport.gd")
 
 
 class FakeClock:

@@ -4,9 +4,9 @@ extends Node
 ## Needs a running PokeWorld server (java/server). Start a throwaway one first:
 ##   pwsh -File java/server/run.ps1 -Port <free port> -Db <temp db>
 ## then run:
-##   godot --headless --path godot tests/net/net_smoke.tscn -- \
+##   godot --headless --path . res://gdscript/tests/net/net_smoke.tscn -- \
 ##       --server-url=ws://127.0.0.1:<port> [--net-user=...] [--net-pass=...]
-##   (or via the godot_run_headless tool: scene=tests/net/net_smoke.tscn and
+##   (or via the godot_run_headless tool: scene=res://gdscript/tests/net/net_smoke.tscn and
 ##    put the same flags after `--`; the tool's args go onto the command line)
 ##
 ## The script boots the REAL world scene (res://scenes/usum/usum_test.tscn), so
@@ -25,7 +25,7 @@ extends Node
 ## default throwaway names (smoke_<ticks>_a/_b) are safe; use a throwaway DB
 ## anyway so nothing touches a real save.
 
-const NetSession := preload("res://scripts/net/net_session.gd")
+const NetSession := preload("res://gdscript/net/net_session.gd")
 const WORLD_SCENE := "res://scenes/usum/usum_test.tscn"
 const DEFAULT_SERVER_URL := "ws://127.0.0.1:8765"
 const MAP_A := "placeholder_a"
@@ -123,6 +123,10 @@ func _run() -> void:
 		_finish()
 		return
 	var world: Node = packed.instantiate()
+	# The smoke test is about protocol/network behaviour, not the caller's
+	# personal map cache; pin it to the built-in placeholder map so a local
+	# user://usum cache (e.g. area_3070) cannot change the expected map ids.
+	world.set("start_map_id", MAP_A)
 	add_child(world)
 	await _frames(8)
 

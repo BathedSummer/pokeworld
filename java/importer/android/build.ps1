@@ -9,7 +9,7 @@
     src/test/java/.../ImportCoreTest.java              standalone JVM test (main(), no framework)
     src/main/AndroidManifest.xml                       library manifest (v2 Godot plugin meta-data, no permissions)
     build/pokeworld-saf-import.aar                     build output
-    godot/android/plugins/pokeworld-saf-import.aar     deployed copy (unless -NoDeploy)
+    android/plugins/pokeworld-saf-import.aar     deployed copy (unless -NoDeploy)
 
   Toolchain (no Gradle, no network access to services.gradle.org needed):
     - JDK 17+ (javac/jar/java). Default: JBR shipped with Android Studio, or $env:JAVA_HOME.
@@ -73,7 +73,7 @@ $aarOut = Join-Path $buildDir 'pokeworld-saf-import.aar'
 $aarName = 'pokeworld-saf-import.aar'
 if (-not $DeployDir) {
     $repoRoot = Split-Path -Parent (Split-Path -Parent (Split-Path -Parent $root))
-    $DeployDir = Join-Path $repoRoot 'godot\android\plugins'
+    $DeployDir = Join-Path $repoRoot 'android\plugins'
 }
 
 function Write-Step([string]$Message) {

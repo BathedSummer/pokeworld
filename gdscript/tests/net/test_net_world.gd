@@ -11,9 +11,9 @@ extends Node
 ##     "服务器不可用" banner, keeps the player movable, and Disconnect returns to
 ##     DISCONNECTED with remotes cleared
 ##
-## Run: godot --headless --path godot res://tests/net/test_net_world.tscn
+## Run: godot --headless --path . res://gdscript/tests/net/test_net_world.tscn
 
-const NetSession := preload("res://scripts/net/net_session.gd")
+const NetSession := preload("res://gdscript/net/net_session.gd")
 
 var _passed := 0
 var _failed := 0

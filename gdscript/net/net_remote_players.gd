@@ -6,7 +6,7 @@ extends Node3D
 ## diff (add / update / remove), and interpolation runs in _process so the
 ## scene tree and resources are never rebuilt per frame.
 
-const PlaceholderMaps := preload("res://scripts/usum/usum_placeholder_maps.gd")
+const PlaceholderMaps := preload("res://gdscript/usum/usum_placeholder_maps.gd")
 
 const CAPSULE_RADIUS := 0.32
 const CAPSULE_HEIGHT := 1.35

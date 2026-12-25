@@ -3,6 +3,30 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## v3.2.0 — G2 / Phase 2：Android SAF 导入 + 局域网联机最小闭环（2026-12-26）
+
+**主线**：在 G1 单机原型的按语言分目录基线上，补齐 Android SAF 只读文件描述符导入入口、Java 权威服务端与 Godot 同图联机客户端（认证、快照、移动、聊天、切图、SQLite 持久化）；G2 先提交到 `feature/g2-android-online`，验收后合并 `release` 与 `main`。
+
+### 新增
+
+- **Android SAF 导入（`java/importer/android/` + `gdscript/android/`）**：无 Gradle 插件 `PokeWorldSafImport`（`GodotPlugin`、`SafImportSession`、`SafByteSource`、`AppPrivatePaths`、`ImportCore`、`RangeSource`/`FileChannelRangeSource`）；`ACTION_OPEN_DOCUMENT` 只打开只读文件描述符，默认不复制 3.4 GiB CCI；清单无权限、无 Activity/Service/Receiver/Provider，minSdk 26。AAR 位于 `android/plugins/pokeworld-saf-import.aar`（69,649 字节，SHA-256 `fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea`）与 `.gdap`；桌面包装无插件时返回 `E_UNAVAILABLE`。
+- **Java 权威服务端（`java/server/`）**：11 个源文件（`Main`、`GameServer`、`WsEndpoint`、`Protocol`、`ProtocolError`、`Database`、`PasswordHasher`、`Maps`、`GameMap`、`ClientSession`、`ServerConfig`），Java-WebSocket 1.6.1 + sqlite-jdbc 3.55.0.0 + Gson 2.13.2；实现 `auth.login`（首次自动注册、PBKDF2-SHA256 120000 次）、`auth.ok`、`world.enter`、`world.snapshot`（玩家列表不含自己）、`player.move`（10 Hz 转发、seq/速度/边界校验、不回显发送者）、`chat.send`/`chat.message`（同图广播含发送者，5 条/2 秒）、`world.map_change`/`world.map_changed`（`entranceId` 必填）、`ping`/`pong`、`error`。SQLite 持久化账号/角色/位置；`battle.action` 返回 `NOT_SUPPORTED`。运行脚本 `build.ps1`、`test.ps1`、`run.ps1`；默认 `0.0.0.0:8765`、`java/server/data/pokeworld.db`。
+- **Godot 网络客户端（`gdscript/net/`）**：`net_protocol`（信封/JSON 容错）、`net_ws_transport`（`WebSocketPeer` 封装）、`net_session`（认证、10 Hz 移动、指数退避 1/2/4/8/15 s、心跳）、`net_remote_players`（胶囊 + Label3D 中文名牌、差异更新与插值）、`net_ui`（登录/聊天/错误横幅）、`net_controller`（世界接入、输入锁）；世界挂接位于 `gdscript/usum/usum_world.gd`（`_setup_net`、`_sync_net_input_lock`、`apply_net_self_snapshot`、`apply_net_map_changed`、`_apply_net_pose`）。登录默认 `ws://127.0.0.1:8765`；`T` 聚焦聊天。
+- **测试**：网络逻辑 333 通过 / 0 失败；世界集成 36 / 0；真实服务端 `net_smoke` 41 / 0（认证/快照/双客户端互见与移动/聊天/切图往返）；G1 回归 `usum_world_smoke` 54 / 0、`usum_transition_smoke` 54 / 0、`usum_cache_smoke` 17 / 0；Android `ImportCoreTest` 104 / 0、Godot 包装自检 35 / 0；服务端 `ServerTest` 24 场景 / 352 断言 / 0 失败。
+- **文档**：`docs/usum/android-saf.md`、`docs/usum/qa/g2-android.md`、`docs/usum/qa/g2-server.md`、`docs/usum/qa/g2-client.md`；更新根 `README.md` 与 `docs/usum/README.md`。
+
+### 变更
+
+- 将 release 分支的 G2 内容合入 main 的按语言分目录布局：`gdscript/net/`、`gdscript/tests/net/`、`gdscript/android/`、`android/plugins/`；移除重复的 `godot/` 工程副本，G2 的 `res://` 路径与测试命令同步更新。
+- `.gitignore` 调整：不再忽略整个 `/android/`，改由 AAR 目录入库；追加服务端运行产物 `java/server/out-test/`、`java/server/data/`、`java/server/lib/` 与 `*.iml` 忽略规则。
+- `run.ps1` 移除 `[CmdletBinding()]`，修复 `-Db` 与 PowerShell 内置 `-Debug` 别名冲突。
+
+### 已知边界 / 下一步（G3）
+
+- Android 真机 SAF 实际回调与 APK 打包未验证；当前无 WSS/TLS；服务端中途 kill 后的自动重连恢复链未在真实冒烟覆盖；跨机局域网/防火墙未验证。
+- Godot 侧完整 SAF → ImportCore → 全部地图/角色资源转换 → `user://usum` 缓存与 manifest 自动写入仍待接；真实缓存目前只验证了单张 `area_3070` 地图。
+- G3：接入 Showdown Gen7 sidecar，完成 1v1 野生 PvE 战斗闭环（服务端 `battle.action` 当前 `NOT_SUPPORTED`）。
+
 ## v3.1.0 — G1 / Phase 1：PC 单地图 2.5D 原型（2026-12-25）
 
 **主线**：CCI → Java 导入器 → World-Convert（GFModel → glTF）→ Godot 2.5D 世界（真实 `area_3070` 缓存加载 + 60 s 行走）首次贯通；双图预加载/短转场、占位 NPC/触发点/对话、相机遮挡与高度差冒烟全绿。

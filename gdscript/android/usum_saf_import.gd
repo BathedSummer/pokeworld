@@ -1,7 +1,7 @@
 extends Node
 ## G2-1 Android SAF CCI importer — Godot-side wrapper around the PokeWorldSafImport Android plugin.
 ##
-## The Android plugin (godot/android/plugins/pokeworld-saf-import.aar, singleton
+## The Android plugin (android/plugins/pokeworld-saf-import.aar, singleton
 ## "PokeWorldSafImport") opens the system document picker (Intent.ACTION_OPEN_DOCUMENT),
 ## keeps a persistable read permission for the picked .cci URI and opens a read-only
 ## FileChannel/ParcelFileDescriptor. The default (and planned) mode never copies the
@@ -12,7 +12,7 @@ extends Node
 ## (copy_source = true); it is NOT the default and is not used by the game flow.
 ##
 ## Usage (from any scene):
-##   const SafImport := preload("res://scripts/android/usum_saf_import.gd")
+##   const SafImport := preload("res://gdscript/android/usum_saf_import.gd")
 ##   var importer := SafImport.new()
 ##   add_child(importer)
 ##   importer.failed.connect(func(code, msg): _show_error(code, msg))

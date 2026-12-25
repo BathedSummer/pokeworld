@@ -15,7 +15,7 @@
 | Godot 包装无头自检（桌面） | **passed=35 failed=0**，exit 0（日志 `java/importer/android/build/gd-selftest-log.txt`） |
 | javac 编译（core + G1 usum-core + Android 层 + GodotPlugin + SafByteSource） | 通过；仅 godot-classes.jar 的「missing kotlin.Metadata / SourceDebugExtension」类文件警告（godot-lib 自带 Kotlin 元数据、javac 不识别，无害） |
 | AAR 打包 + 校验 | 通过；条目仅 `classes.jar`、`AndroidManifest.xml`；无 `uses-permission`；v1 meta-data 在 |
-| 产物 | `godot/android/plugins/pokeworld-saf-import.aar` **69,649 字节（68.0 KB）**，SHA-256 `fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea`（与 `build/` 副本一致；zip 时间戳会让重建后的数值变化） |
+| 产物 | `android/plugins/pokeworld-saf-import.aar` **69,649 字节（68.0 KB）**，SHA-256 `fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea`（与 `build/` 副本一致；zip 时间戳会让重建后的数值变化） |
 | 真机 / APK 导出 | **未验证**（无真机/AVD、无 4.8 导出模板） |
 
 ## 实测命令与结果
@@ -42,7 +42,7 @@ RESULT: passed=104 failed=0 elapsedMs=213
   file:   D:\Code\pokeworld-new\java\importer\android\build\pokeworld-saf-import.aar
   size:   69649 bytes (68.0 KB)
   sha256: fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea
-  file:   D:\Code\pokeworld-new\godot\android\plugins\pokeworld-saf-import.aar
+  file:   android/plugins/pokeworld-saf-import.aar
   size:   69649 bytes (68.0 KB)
   sha256: fb8f2ebec4bf4f18fc82f0fe50eb41dd6515dfb86bd953f28434da6a99b071ea
 ```
@@ -81,7 +81,7 @@ RESULT: passed=104 failed=0 elapsedMs=213
 
 ```powershell
 & 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' `
-  --headless --path D:\Code\pokeworld-new\godot --script res://scripts/android/usum_saf_import_selftest.gd
+  --headless --path D:\Code\pokeworld-new --script res://gdscript/android/usum_saf_import_selftest.gd
 # EXIT=0
 ```
 
@@ -102,8 +102,8 @@ RESULT: passed=104 failed=0 elapsedMs=213
 | 提取缓存写 `user://usum/` | 本插件只提供目标目录/校验原语；提取核心（写缓存）属 G2 后续 | 待接（见阻塞） |
 | APK 不含 keys/ROM；缓存可清理 | 清单无权限/组件；AAR 仅代码；测试仅临时随机字节；`ImportCore.deleteTree` + 文档清理片段 | 已满足（仓库层）；APK 层待导出验证 |
 | 构建（无 Gradle） | `build.ps1`（javac --release 17 + jar） | 通过 |
-| `.gdap` 配置 | `godot/android/plugins/pokeworld-saf-import.gdap`（v1/local） | 已产出，未在导出器验证 |
-| AAR 产物 | `godot/android/plugins/pokeworld-saf-import.aar`（69,649 B，sha256 见上） | **已产出** |
+| `.gdap` 配置 | `android/plugins/pokeworld-saf-import.gdap`（v1/local） | 已产出，未在导出器验证 |
+| AAR 产物 | `android/plugins/pokeworld-saf-import.aar`（69,649 B，sha256 见上） | **已产出** |
 
 ## 阻塞项
 
@@ -123,5 +123,5 @@ RESULT: passed=104 failed=0 elapsedMs=213
 
 1. 提供 Android 真机/AVD + 导出模板（或确认验收口径为编译+JVM 单测）。
 2. 在 `usum-core` 加 `UsumCci.open(ByteSource)`（或确认由插件内部组合 `Ncsd/Ncch/RomFs/Garc` 的 parse）。
-3. 决定 AAR 是否继续内嵌 `pokeworld.usum.core.*`、以及是否把 `godot/android/plugins/pokeworld-saf-import.aar`（68 KB）纳入版本库（目前未忽略、未提交；`build/` 已忽略）。
+3. 决定 AAR 是否继续内嵌 `pokeworld.usum.core.*`、以及是否把 `android/plugins/pokeworld-saf-import.aar`（68 KB）纳入版本库（目前未忽略、未提交；`build/` 已忽略）。
 4. 若将来有 `usum_saf_import.gd` 的 HUD 接入：先在真机按 `docs/usum/android-saf.md` 第 8 节清单跑一遍，再改主场景。

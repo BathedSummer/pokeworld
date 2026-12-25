@@ -96,7 +96,7 @@ java -cp "java\server\out;java\server\lib\*" pokeworld.server.Main --help
 
 ## 未解决项 / 未验证
 
-1. **Godot 客户端端到端**：未与 `godot/scripts/net/` 客户端联调；服务端语义（`players` 不含 self、move 不回显、snapshot 广播、`map_change` 要求 `entranceId` 必填）需 lead 在客户端侧对齐后实测。若客户端 `world.map_change` 不带 `entranceId` 会收到 `BAD_MESSAGE`（按 schema 该字段必填）。
+1. **Godot 客户端端到端**：未与 `gdscript/net/` 客户端联调；服务端语义（`players` 不含 self、move 不回显、snapshot 广播、`map_change` 要求 `entranceId` 必填）需 lead 在客户端侧对齐后实测。若客户端 `world.map_change` 不带 `entranceId` 会收到 `BAD_MESSAGE`（按 schema 该字段必填）。
 2. **真实 8765 端口 / 局域网 / 防火墙**：未实际监听默认端口；未验证跨机连接与 Windows 防火墙放行。跨机联调需允许 TCP 8765。
 3. **超大帧关闭路径未自动化覆盖**：16 KB 文本限制（`BAD_MESSAGE` + close 1009）与 64 KB 帧上限由库直接 1009 的两条路径没有写成测试断言，只做了代码审阅。
 4. **并发与稳定性**：并发只测 3 个客户端；未做长时间运行、心跳超时（30 s）、大量玩家广播压力测试。

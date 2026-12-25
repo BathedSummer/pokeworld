@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G1 / Phase 1 完成（v3.1.0）· 下一步 G2**
+> 当前阶段：**G2 / Phase 2 完成（v3.2.0）· 下一步 G3**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -14,7 +14,7 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 |---|---|---|---|
 | G0 / Phase 0 | 冻结旧工程、建立新结构、总纲与契约文档 | `v3.0.0` | ✅ 完成 |
 | G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ✅ 完成 |
-| G2 / Phase 2 | Android + 局域网联机 | `v3.2.0` | ⏳ 下一步 |
+| G2 / Phase 2 | Android SAF 导入 + Java 权威服务端 + Godot 局域网联机客户端 | `v3.2.0` | ✅ 完成 |
 | G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | 未开始 |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
@@ -95,6 +95,15 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - 协议：`protocol/v1/schema.json`
 - 缓存目录：`user://usum/maps/<mapId>/`（见 `gdscript/usum/usum_map_loader.gd`）
 
+### G2 入口
+
+- Android SAF 插件：`android/plugins/pokeworld-saf-import.aar` + `.gdap`；包装脚本 `gdscript/android/usum_saf_import.gd`；插件源码 `java/importer/android/`（说明见 `docs/usum/android-saf.md`）
+- Java 服务端：`java/server/`（`build.ps1` / `test.ps1` / `run.ps1`，默认 `0.0.0.0:8765`，见 `java/server/README.md`）
+- 联机客户端：`gdscript/net/`（`net_session.gd` / `net_controller.gd` / `net_ui.gd` 等）；世界挂接在 `gdscript/usum/usum_world.gd`
+- 客户端冒烟：`res://gdscript/tests/net/test_net_logic.tscn`、`res://gdscript/tests/net/test_net_world.tscn`、`res://gdscript/tests/net/net_smoke.tscn`（真实服务端，需先启动 `java/server`）
+- Android 包装自检：`res://gdscript/android/usum_saf_import_selftest.gd`
+- G2 验收记录：`docs/usum/qa/g2-android.md`、`docs/usum/qa/g2-server.md`、`docs/usum/qa/g2-client.md`
+
 ## 文档索引
 
 - [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0 项目规划（唯一执行版）
@@ -102,6 +111,8 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - [docs/usum/environment.md](docs/usum/environment.md) — 本机环境基线（已确认 / 缺口）
 - [docs/usum/team.md](docs/usum/team.md) — 角色、所有权、G1 分工、工作规则
 - [docs/usum/qa/g0-baseline.md](docs/usum/qa/g0-baseline.md) — G0 验收证据
+- [docs/usum/android-saf.md](docs/usum/android-saf.md) — Android SAF 导入插件与无 Gradle 构建
+- [docs/usum/qa/g2-server.md](docs/usum/qa/g2-server.md) · [docs/usum/qa/g2-client.md](docs/usum/qa/g2-client.md) · [docs/usum/qa/g2-android.md](docs/usum/qa/g2-android.md) — G2 分项 QA
 - `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
 - [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）
 - legacy 文档：`docs/m1-*.md`、`docs/stage2-*.md`、`docs/world-tools.md`、`docs/littleroot-*.md`（索引见 [docs/legacy/README.md](docs/legacy/README.md)）

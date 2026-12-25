@@ -27,10 +27,10 @@ java/importer/android/
   src/main/AndroidManifest.xml   v1/gdap 插件 meta-data；不声明任何权限/组件
   src/test/java/com/pokeworld/importer/core/ImportCoreTest.java   纯 JVM 测试（main）
   build.ps1                   无 Gradle 构建脚本（javac --release 17 + jar）
-godot/android/plugins/
+android/plugins/
   pokeworld-saf-import.aar    构建产物部署位置（由 build.ps1 -Task all 复制）
   pokeworld-saf-import.gdap   Godot 4 Android 插件配置（v1/local binary）
-godot/scripts/android/
+gdscript/android/
   usum_saf_import.gd          Godot 侧包装（检测插件、信号转发、错误文案、默认目录）
   usum_saf_import_selftest.gd 无头自检（桌面安全降级）
 ```
@@ -58,11 +58,11 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 | --- | --- |
 | `test` | 编译纯 Java core + `ImportCoreTest` 并运行（不需要 Android/godot-lib） |
 | `compile` | 编译 core、G1 usum-core、Android 层、`PokeWorldSafImport`（需要 godot-lib）；**缺 godot-lib 时**只编译非插件部分（`SafImportSession`/`AppPrivatePaths`/`SafByteSource` + core）并以 0 退出，打印阻塞提示 |
-| `aar` | 打包 `classes.jar` + `AndroidManifest.xml` 为 AAR，校验条目/类/v1 meta-data/无权限，输出摘要并复制到 `godot/android/plugins/`；**缺 godot-lib 时**以 3 退出、不产出 AAR |
+| `aar` | 打包 `classes.jar` + `AndroidManifest.xml` 为 AAR，校验条目/类/v1 meta-data/无权限，输出摘要并复制到 `android/plugins/`；**缺 godot-lib 时**以 3 退出、不产出 AAR |
 | `all` | `test` → `compile` → `aar`（默认） |
 | `clean` | 删除 `build/` |
 
-其他参数：`-NoDownload`（不联网下载 godot-lib）、`-NoDeploy`（不复制到 `godot/android/plugins/`）、`-DeployDir`、`-GodotLibVersion`（默认 `4.8.0.stable`）、`-GodotLibUrl`。
+其他参数：`-NoDownload`（不联网下载 godot-lib）、`-NoDeploy`（不复制到 `android/plugins/`）、`-DeployDir`、`-GodotLibVersion`（默认 `4.8.0.stable`）、`-GodotLibUrl`。
 
 获取 godot-lib 的方式（三选一）：
 
@@ -74,7 +74,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 产物：
 
 - `java/importer/android/build/pokeworld-saf-import.aar`（中间产物）
-- `godot/android/plugins/pokeworld-saf-import.aar`（部署位置，插件实际加载的文件）
+- `android/plugins/pokeworld-saf-import.aar`（部署位置，插件实际加载的文件）
 - AAR 内容：`classes.jar`（`com/pokeworld/importer/**` + 随包内嵌的 G1 `pokeworld/usum/core/**` 类）+ `AndroidManifest.xml`；无 `res/`、无权限、无组件。
 - 因为 `SafByteSource` 直接实现 `pokeworld.usum.core.ByteSource`，AAR 内嵌了 G1 usum-core 的类。若后续 G2 另有一个包含 `pokeworld.usum.core.*` 的产物，需要去重（二选一：只保留一处，或给 build.ps1 加开关）。
 
@@ -107,7 +107,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 | `openUri(uri: String)` | 按 URI 重新打开（进程重启后仍持有持久化权限时可用），成功发 `import_picked`，失败发 `import_failed` |
 | `getState()` / `getVersion()` | 状态机字符串 / `1.0.0` |
 
-信号在 Godot 侧：`import_picked`、`import_progress`、`import_finished`、`import_failed`、`import_cancelled`、`import_state_changed`。状态机：`idle → picking → source_ready → (copying →) finished | cancelled | failed`。顶层 `godot/scripts/android/usum_saf_import.gd` 负责信号连接与文案，并把 `read_range`/`open_uri`/`get_source_uri`/`get_last_range_error` 暴露给 GDScript。
+信号在 Godot 侧：`import_picked`、`import_progress`、`import_finished`、`import_failed`、`import_cancelled`、`import_state_changed`。状态机：`idle → picking → source_ready → (copying →) finished | cancelled | failed`。顶层 `gdscript/android/usum_saf_import.gd` 负责信号连接与文案，并把 `read_range`/`open_uri`/`get_source_uri`/`get_last_range_error` 暴露给 GDScript。
 
 ## 测试
 
@@ -117,7 +117,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File java\importer\android\build.
 
 # Godot 包装自检（桌面安全降级，无头）
 & 'D:\DevTool\Godot_v4.8-stable_win64.exe\Godot_v4.8-stable_win64_console.exe' --headless `
-  --path godot --script res://scripts/android/usum_saf_import_selftest.gd
+  --path . --script res://gdscript/android/usum_saf_import_selftest.gd
 ```
 
 `ImportCoreTest` 只使用临时目录里随机生成的字节文件（最大 5 MiB），覆盖：文件名清洗、目标解析与路径穿越/符号链接拒绝、64 KiB 分块复制与字节一致、非整倍数大小的进度步进、未知总长（-1）、已存在目标不覆盖、复制中取消、预取消令牌、流中途 I/O 失败、空监听/空取消令牌、`FileChannelRangeSource` 位置读与越界/EOF、从 `RangeSource` 复制（含未知大小拒绝）、`deleteTree` 清理。

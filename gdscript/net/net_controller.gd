@@ -1,4 +1,4 @@
-﻿extends Node
+extends Node
 ## Online controller for the G2-3 network layer. Owned by usum_world.gd:
 ##   - wires the session (net_session.gd) to the UI (net_ui.gd) and remote
 ##     player visuals (net_remote_players.gd);
@@ -10,9 +10,9 @@
 ## It never rewrites G1 movement / map / transition code: offline the world
 ## behaves exactly as before and the session simply stays DISCONNECTED.
 
-const NetSession := preload("res://scripts/net/net_session.gd")
-const RemotePlayers := preload("res://scripts/net/net_remote_players.gd")
-const NetUI := preload("res://scripts/net/net_ui.gd")
+const NetSession := preload("res://gdscript/net/net_session.gd")
+const RemotePlayers := preload("res://gdscript/net/net_remote_players.gd")
+const NetUI := preload("res://gdscript/net/net_ui.gd")
 
 const DEFAULT_SERVER_URL := "ws://127.0.0.1:8765"
 ## Chat focus key (T) — E / Enter are the G1 interact keys.

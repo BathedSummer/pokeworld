@@ -4,7 +4,7 @@ extends CanvasLayer
 ## the G1 HUD. Purely presentational: it emits signals and never talks to the
 ## network itself.
 
-const PlaceholderMaps := preload("res://scripts/usum/usum_placeholder_maps.gd")
+const PlaceholderMaps := preload("res://gdscript/usum/usum_placeholder_maps.gd")
 
 const PANEL_BG := Color(0.05, 0.08, 0.12, 0.86)
 const PANEL_BORDER := Color(0.35, 0.5, 0.68, 0.55)
