@@ -25,6 +25,8 @@ const CameraScript := preload("res://scripts/usum/usum_camera.gd")
 const PlayerScript := preload("res://scripts/usum/usum_player.gd")
 const TransitionScript := preload("res://scripts/usum/usum_transition.gd")
 const OcclusionScript := preload("res://scripts/usum/usum_occlusion.gd")
+## G2-3 online layer (optional: the world runs offline without a server).
+const NetControllerScript := preload("res://scripts/net/net_controller.gd")
 
 const PRELOAD_IDLE := 0
 const PRELOAD_LOADING := 1
@@ -98,6 +100,19 @@ var _dialogue_text := ""
 var _auto_interact_accum := 0.0
 var _status_accum := 0.0
 
+## G2-3 online layer. `net` is null until `_ready` finishes setup, so every hook
+## below tolerates a null controller (tests that call step_* directly, or a
+## world built without the online layer).
+var net: Node
+## True while the online layer itself asks load_map/teleport — the resulting
+## map_changed signal must not be reported back to the server as a player
+## request (that would loop world.map_change -> world.map_changed forever).
+var _net_applying_map := false
+## Entrance id of the local portal transition, sent with world.map_change.
+var _pending_net_entrance_id := "entrance"
+## Last entranceId received in world.map_changed (diagnostics / tests).
+var net_map_entrance_id := ""
+
 
 # --- Lifecycle -----------------------------------------------------------------
 
@@ -111,6 +126,29 @@ func _ready() -> void:
 		if wanted == "":
 			wanted = PlaceholderMaps.DEFAULT_MAP
 	load_map(wanted)
+	_setup_net()
+
+
+## Create the online controller once the local player/camera/map exist. The
+## controller is offline-safe: with no server it only shows the login panel and
+## the G1 game keeps working unchanged.
+func _setup_net() -> void:
+	if net != null:
+		return
+	net = NetControllerScript.new()
+	net.name = "Net"
+	add_child(net)
+	net.setup(self, player)
+	if not map_changed.is_connected(_on_map_changed_for_net):
+		map_changed.connect(_on_map_changed_for_net)
+
+
+func _on_map_changed_for_net(_map_id: String, _display_name: String) -> void:
+	if _net_applying_map or net == null:
+		return
+	if not _pending_net_entrance_id.is_empty():
+		net.on_local_map_changed(get_map_id(), _pending_net_entrance_id)
+	_pending_net_entrance_id = "entrance"
 
 
 func _build_stage() -> void:
@@ -229,7 +267,20 @@ func _process(delta: float) -> void:
 func _physics_process(delta: float) -> void:
 	if control_mode == MODE_TEST_STEP:
 		return
+	_sync_net_input_lock()
 	step_all(delta)
+
+
+## The only input lock owner in physics mode: transition or chat typing. The
+## net layer never writes player.input_locked directly, so the G1 transition
+## state machine and the UI can never unlock each other by accident.
+func _sync_net_input_lock() -> void:
+	if player == null:
+		return
+	var locked := _transitioning or (transition != null and transition.active)
+	if net != null and net.is_ui_typing():
+		locked = true
+	player.input_locked = locked
 
 
 # --- Stepping (physics and test modes share these) ------------------------------
@@ -521,6 +572,8 @@ func _begin_transition(entrance: Dictionary) -> bool:
 	if target != preload_map_id:
 		return false
 	_transition_to_map = target
+	var entrance_id := str(entrance.get("id", ""))
+	_pending_net_entrance_id = entrance_id if entrance_id != "" else "entrance"
 	_pending_has_target_spawn = bool(entrance.get("has_target_spawn", false))
 	_pending_target_spawn = entrance.get("target_spawn", Vector3.ZERO) as Vector3
 	player.input_locked = true
@@ -563,6 +616,7 @@ func _end_transition() -> void:
 	_pending_target_spawn = Vector3.ZERO
 	var map_id := str(descriptor.get("map_id", ""))
 	_transition_to_map = ""
+	_pending_net_entrance_id = "entrance"
 	transition_completed_count += 1
 	transition_finished.emit(map_id)
 
@@ -633,6 +687,8 @@ func simulate_action(action_name: String) -> bool:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+	if net != null and net.is_ui_typing():
+		return
 	if event is InputEventKey and event.pressed and not event.echo:
 		var key := event as InputEventKey
 		if key.keycode == KEY_E or key.keycode == KEY_ENTER:
@@ -712,6 +768,72 @@ func get_hud_layer() -> CanvasLayer:
 
 func get_player_feet() -> Vector3:
 	return player.get_feet_position()
+
+
+func get_player_yaw() -> float:
+	var facing: Vector3 = player.get_facing_direction()
+	return atan2(-facing.x, -facing.z)
+
+
+# --- G2-3 online hooks (called by net_controller.gd) --------------------------------
+
+## Apply world.snapshot.self (enter / reconnect). The server position is only
+## written here, never on every frame, so local physics movement is never
+## fought by stale snapshots. The map swap caused by this must not be reported
+## back as a player-requested world.map_change.
+func apply_net_self_snapshot(map_id: String, pos: Vector3, yaw: float) -> void:
+	if player == null:
+		return
+	_net_applying_map = true
+	if map_id != "" and map_id != get_map_id():
+		if load_map(map_id, pos, "net"):
+			_apply_net_pose(pos, yaw)
+	else:
+		_apply_net_pose(pos, yaw)
+	_net_applying_map = false
+
+
+## Apply world.map_changed (server-authoritative map + spawn for the local
+## player). Same-map messages only move the player to the spawn; a different
+## map is loaded first.
+func apply_net_map_changed(map_id: String, entrance_id: String, spawn: Vector3, yaw: float) -> void:
+	if player == null:
+		return
+	net_map_entrance_id = entrance_id
+	_net_applying_map = true
+	var target_map := map_id if map_id != "" else get_map_id()
+	if target_map != get_map_id():
+		if load_map(target_map, spawn, "entrance"):
+			_apply_net_pose(spawn, yaw)
+	else:
+		_apply_net_pose(spawn, yaw)
+	_net_applying_map = false
+
+
+## Teleport to a server-provided feet position + facing yaw (radians, same
+## convention as player._visual.rotation.y). Non-finite, out-of-bounds or
+## permanently blocked positions are rejected and the local pose is kept.
+func _apply_net_pose(feet: Vector3, yaw: float) -> bool:
+	if not (is_finite(feet.x) and is_finite(feet.y) and is_finite(feet.z) and is_finite(yaw)):
+		return false
+	if absf(feet.x) > PlayerScript.SAFETY_LIMIT or absf(feet.z) > PlayerScript.SAFETY_LIMIT or feet.y < FALL_RESET_Y:
+		return false
+	var target := feet
+	if _is_position_blocked(target + Vector3(0.0, 0.05, 0.0)):
+		target = Vector3(target.x, target.y + FALLBACK_HEIGHT, target.z)
+	if _is_position_blocked(target + Vector3(0.0, 0.05, 0.0)):
+		return false
+	_current_spawn = target
+	player.set_feet_position(target)
+	player.velocity = Vector3.ZERO
+	player.last_move_direction = Vector3.ZERO
+	var facing := Vector3(-sin(yaw), 0.0, -cos(yaw))
+	if facing.length_squared() > 0.0:
+		player._facing = facing
+		player._visual.rotation.y = yaw
+	camera.snap_to_target()
+	_guard_until_frame = Engine.get_physics_frames() + ENTRANCE_GUARD_FRAMES
+	return true
 
 
 func get_map_node_count() -> int:
