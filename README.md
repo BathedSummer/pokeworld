@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G3.5 完成（v3.4.0）：本地官方素材接入 + 3D 战斗舞台 · 下一阶段 G4 待规划**
+> 当前阶段：**G3.6 开发中：好奥乐市程序化街区（地形 / 道路 / 房屋 / 植被，默认主场景）**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0.1，2026-12-26）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -17,6 +17,7 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 | G2 / Phase 2 | Android SAF 导入 + Java 权威服务端 + Godot 局域网联机客户端 | `v3.2.0` | ✅ 完成 |
 | G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | ✅ 完成 |
 | G3.5 / Phase 3.5 | 本地官方素材接入正式工程 + 战斗 3D 可视化（素材不入库） | `v3.4.0` | ✅ 完成 |
+| G3.6 / Phase 3.6 | 好奥乐市程序化 3D 街区（地形起伏 / 道路 / 房屋 / 树木，默认主场景） | 未发布 | 🚧 开发中 |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
 
@@ -26,13 +27,14 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 > 2026-12-26：旧丰缘 legacy 的 Godot 代码、场景、素材、测试、工具与数据已删除；`project.godot` 的 `run/main_scene` 为 `res://scenes/usum/usum_test.tscn`。历史文档仅作记录，旧路径不再可运行。
 
 ```text
-D:\Code\pokeworld-new-new\             ← 仓库根 = Godot 工程根（不迁 client/）
+D:\Code\pokeworld-new\                 ← 仓库根 = Godot 工程根（不迁 client/）
   project.godot                     Godot 4.8 主工程（main_scene = usum_test.tscn）
   icon.svg                         项目图标
   addons/                           godot_ai（Godot 4.8 AI-MCP 插件，不改）
   android/plugins/                  G2 Android SAF 插件（AAR + .gdap）
   gdscript/                         GDScript 代码
     usum/                           [G1] USUM 地图加载、缓存读取、世界元数据
+                                    [G3.6] usum_heahea_city.gd 程序化好奥乐市街区（地形/道路/房屋/植被）
     net/                            [G2] WebSocket 客户端、消息编解码
     android/                        [G2] Android SAF 包装脚本
     assets/                         [G3.5] 本地素材读取（不入库素材本体）
@@ -113,6 +115,14 @@ D:\Code\pokeworld-new-new\             ← 仓库根 = Godot 工程根（不迁 
 - 本地验证：`res://gdscript/tests/battle/test_local_assets.tscn`；QA 记录 [`docs/usum/qa/g3-local-assets.md`](docs/usum/qa/g3-local-assets.md)
 - 本机独立查看器（仓库外）：`D:\Pokemon.onl\usum-local\godot-viewer`；本地解析/转换产物均在 `D:\Pokemon.onl\usum-local`
 - **硬规则不变**：ROM、keys、提取的模型/贴图/文本/音频、截图均不提交 git
+
+### G3.6 入口（好奥乐市街区原型）
+
+- 程序化场景：`gdscript/usum/usum_heahea_city.gd`（内置 `heahea_city`，不依赖 ROM 或缓存；丘陵/海岸地形、主干道与支路、广场喷泉、9 栋民居/商店/宝可梦中心、树木与路灯、码头）
+- 地图注册：`gdscript/usum/usum_placeholder_maps.gd` 将 `heahea_city` 与占位地图一起分发；`usum_world.gd` 的 `start_map_id` 选图
+- 默认主场景：`res://scenes/usum/usum_test.tscn`（`project.godot` 的 `run/main_scene`），根节点 `start_map_id = "heahea_city"`，出生点位于广场南侧主街
+- 简单冒烟：`res://gdscript/tests/heahea_city_smoke.tscn`（地图选择、地标节点、地形起伏、出生落地、短距离行走）
+- 说明：当前为低精度程序化几何，房屋/树木/道路不做精细模型；NPC 与触发点仍复用 G1 占位交互，联机/战斗逻辑不变
 
 ## 文档索引
 

@@ -3,6 +3,14 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3 / G3.5）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## 未发布 — G3.6 好奥乐市程序化 3D 街区（2026-12-26）
+
+- **新增 `gdscript/usum/usum_heahea_city.gd`**：内置 `heahea_city` 地图，纯程序化网格，不读取 ROM/缓存。`height_at()` 提供带丘陵/海岸起伏的地形高度，广场与每栋房屋用平滑垫层压平；生成地形网格与 trimesh 碰撞、水面、主街/横街/港口路、广场喷泉、9 栋带屋顶/门窗/碰撞与名称牌的房屋、树木、路灯、码头与 Label3D。
+- **地址街道布局**：`House_West_South`、`House_East_South`、`House_West_North`、`House_East_North`、`House_South_West`、`House_South_East`、`House_Hill`，以及 `Shop_Market`、`Pokemon_Center`；店铺/宝可梦中心位于广场西北与东北方向，民居沿主街与南侧排布。
+- **地图接入**：`usum_placeholder_maps.gd` 的 `has/descriptor/build` 增加 `heahea_city` 分支；`scenes/usum/usum_test.tscn` 根节点设置 `start_map_id = "heahea_city"`；`project.godot` 的 `run/main_scene` 仍为 `res://scenes/usum/usum_test.tscn`（G3.5 已切换）。
+- **验证**：`gdscript/tests/heahea_city_smoke.tscn` 无头通过 10/0（默认地图、地标节点、地形起伏、出生落地、短距离行走）；`godot_run_headless` 主场景 5 帧无错误；实际渲染截图确认房屋、道路、水面、树木和玩家可见、玩家可沿路移动。
+- **已知边界**：建筑/植被为低精度占位几何，碰撞与相机遮挡较简化；`heahea_city` 未加入 Java 服务端地图表，联机时服务端仍只识别 `placeholder_a`/`placeholder_b`；本次不涉及协议、服务端、战斗和素材本体。
+
 ## 未发布 — 移除丰缘 legacy、切换主场景、追加素材与动画约束（2026-12-26）
 
 - **删除 Godot 工程中的旧丰缘内容**：`scenes/main.tscn`、`scenes/player.tscn`、`scenes/littleroot/`、`scripts/`、`assets/littleroot/`、`tests/`、`tools/`、`shaders/stage2/`、`data/world/`、`_legacy/` 及残留 `godot/`；历史文档与 git 历史保留。

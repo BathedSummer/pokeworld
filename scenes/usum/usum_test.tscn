@@ -4,3 +4,4 @@
 
 [node name="UsumTestWorld" type="Node3D"]
 script = ExtResource("1_world")
+start_map_id = "heahea_city"

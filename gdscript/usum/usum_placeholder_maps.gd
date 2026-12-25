@@ -10,6 +10,8 @@ extends RefCounted
 ##   1 = terrain / walkable collision      2 = occluders (also solid for the player)
 ##   4 = player (CharacterBody3D)          8 = free
 
+const HeaheaCity := preload("res://gdscript/usum/usum_heahea_city.gd")
+
 const MAP_A := "placeholder_a"
 const MAP_B := "placeholder_b"
 const DEFAULT_MAP := MAP_A
@@ -74,10 +76,12 @@ const TRIGGER_B_TEXT := "（占位触发）东岸镇的风里有海盐味……"
 
 
 static func has(map_id: String) -> bool:
-	return map_id == MAP_A or map_id == MAP_B
+	return map_id == MAP_A or map_id == MAP_B or HeaheaCity.has(map_id)
 
 
 static func descriptor(map_id: String) -> Dictionary:
+	if HeaheaCity.has(map_id):
+		return HeaheaCity.descriptor()
 	if map_id == MAP_B:
 		return {
 			"map_id": MAP_B,
@@ -163,6 +167,8 @@ static func ramp_center() -> Vector3:
 
 static func build(desc: Dictionary) -> Node3D:
 	var map_id := str(desc.get("map_id", MAP_A))
+	if HeaheaCity.has(map_id):
+		return HeaheaCity.build(desc)
 	var is_b := map_id == MAP_B
 	var root := Node3D.new()
 	root.name = "Map_" + map_id
