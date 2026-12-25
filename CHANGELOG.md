@@ -3,6 +3,42 @@
 > 规则：每个大阶段（G0 / G1 / G2 / G3）结束时才推送一次远程仓库，并在此文件追加该阶段的**大版本修改说明**。
 > 阶段内只做本地提交；不推送。
 
+## v3.2.0 — G2 / Phase 2：局域网联机 + Android 导入插件层（2026-12-26）
+
+**主线**：Java 局域网服务端（登录/角色/世界入口/切图/玩家同步/聊天/SQLite 存档）+ Godot 网络客户端（连接/自动重连/快照插值/远端占位/聊天 HUD）在 PC 上真实联调打通；Android 导入插件层（SAF 选 CCI、流式导入、缓存清理、GDScript 桥、导出插件模板）代码完成，离线编译检查与 JVM 单测通过；**AAR/APK 构建与真机验证因环境阻塞列为 G2 遗留**。
+
+### 新增
+
+- **服务端（`java/server/`，Java 17）**：`Main` / `ServerConfig` / `WsServer`（自研 RFC6455 WebSocket，零第三方依赖，除 SQLite JDBC）/ `Json` / `Db`（SQLite 持久化：accounts/characters/player_state/party/inventory/flags/battle_sessions）/ `GameHub`（世界入口、地图广播、移动校验、聊天限流、500 ms 节流持久化）/ `ProtocolHandler`（协议 v1 信封与消息分发）；`build.ps1 -Task build|test`（`--release 17`，`-Xlint:all` 无告警）、`run.ps1 -Port/-Database/-Maps`；启动 `ws://0.0.0.0:7777`；`libs/sqlite-jdbc-3.46.1.3.jar` 入库（根 `.gitignore` 加 `!java/server/libs/sqlite-jdbc-*.jar` 例外）。
+- **网络客户端（`gdscript/net/`）**：`usum_net_client.gd`（信封 v1 编解码、连接状态机、请求-响应配对、自动重连 + 指数退避）、`usum_net_interpolator.gd`（两帧 100 ms 延迟插值）、`usum_net_peer_view.gd`（远端角色占位显示）、`usum_net_session.gd`（`scenes/usum/usum_test.tscn` 新增 `NetSession` 节点：登录/进图/移动上报/快照应用/重连恢复位置/聊天与状态 HUD）。
+- **联机测试（`gdscript/tests/`）**：`usum_net_client_smoke.*`（mock 服务端，120 项）、`usum_net_mock_server.gd`、`usum_net_live.*`（真实服务端单客户端，20 项）、`usum_net_multiplayer_live.*`（同进程三客户端同图，15 项）、`usum_net_reconnect_live.*`（真实停服 6 s 后重连恢复位置，11 项）、`tools/pw_server_ctl.ps1` 与 `tools/reconnect_outage.ps1`（外部编排停服/重启）。
+- **Android 导入插件层（`android/`、`gdscript/android/`）**：Gradle 工程（`settings.gradle.kts`、`build.gradle.kts`、`usum-importer/`：`UsumImporterPlugin.java`、`UsumImportJob.java`、`SafUriStreams.java`、`AndroidManifest.xml`、`compileStub/`、`src/test/`）；`compile-check.ps1`（javac 离线编译检查 + JVM 单测 10 项）；`plugin-addon/`（Godot v2 导出插件模板）；`gdscript/android/usum_android_bridge.gd` 与桌面自测 `usum_android_bridge_selftest.gd`（16 项）；`android/README.md` 构建/测试/阻塞说明。
+- **文档**：`docs/usum/qa/g2-acceptance.md`（G2 验收汇总）、`g2-server.md`、`g2-client-net.md`、`g2-android.md`；`java/server/README.md`、`android/README.md`。
+
+### 变更
+
+- `.gitignore`：移除 `/android/`（Android 源码入库；`build/`、`.gradle/`、`local.properties` 仍忽略）；新增 `!java/server/libs/sqlite-jdbc-*.jar`。
+- `scenes/usum/usum_test.tscn` 挂 `NetSession`（未配置服务器时 `auto_connect` 默认关闭，不影响 G1 场景行为）。
+- 服务端运行参数 `run.ps1 -Database`（避免 `-Db` 与 PowerShell `-Debug` 别名冲突）；`build.ps1`/`run.ps1` 需 `-ExecutionPolicy Bypass`。
+
+### 修复
+
+- `usum_net_session.gd`：`pass` 为 GDScript 关键字，登录参数改名 `secret`；进图时加 `_loading_from_server` 防重入。
+- 断线测试编排：Godot 内 `OS.execute` 启动服务端脚本会继承子进程管道导致阻塞 → 改为外部 PowerShell 编排（`reconnect_outage.ps1` 后台驱动，Godot 场景只连接与服务端交互）。
+
+### 验证（2026-12-26，本机）
+
+- 服务端：`build.ps1 -Clean -Test` → `SUMMARY pass=52 fail=0`，`BUILD OK`。
+- 网络客户端：mock 冒烟 `120/120`；真实服务端单客户端 `20/20`；同图三人 `15/15`（互见、行走 3.20 m、远端占位跟随 3.211 vs 3.247、聊天回显、三客户端 peer_count=2/2/2）；断线重连 `11/11`（状态 `connected→authenticating→in_world→reconnecting→in_world`，位置恢复 delta=0.000 m）。
+- Android：`compile-check.ps1` → `COMPILE-CHECK PASSED`、JVM 单测 `10/10`；桥桌面自测 `16/16`；GDScript 校验 `usum_android_bridge.gd` valid。
+- G1 回归：`usum_world_smoke` 54/54、`usum_transition_smoke` 54/54、`usum_cache_smoke` 17/17。
+
+### 已知限制 / 下一步
+
+- **Android 未完成（G2 遗留）**：本机无 Gradle、`services.gradle.org` 不可达、无 Godot 4.8 导出模板（`godot-lib.aar`）、无设备/AVD → AAR 构建、APK 导出、SAF/真机联调、真机帧率/内存/导入耗时均未测（§2 第 3、4 条与任务 4）。解阻塞步骤见 `docs/usum/qa/g2-acceptance.md` §8。
+- 服务端：明文 `ws://` 无 TLS；token 仅内存；反作弊仅速度/seq/坐标范围；party/inventory/flags/battle_sessions 仅建表未接协议；聊天不持久化；无 CI。联机仅本机回环实测，局域网跨机未测。
+- 下一步：G3（Showdown Gen7 sidecar、1v1 野生 PvE、战斗断线重连）；同时补 Android 构建链与真机验证。
+
 ## v3.1.0 — G1 / Phase 1：PC 单地图 2.5D 原型（2026-12-25）
 
 **主线**：CCI → Java 导入器 → World-Convert（GFModel → glTF）→ Godot 2.5D 世界（真实 `area_3070` 缓存加载 + 60 s 行走）首次贯通；双图预加载/短转场、占位 NPC/触发点/对话、相机遮挡与高度差冒烟全绿。

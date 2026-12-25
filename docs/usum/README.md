@@ -15,6 +15,8 @@
 | [qa/g0-baseline.md](qa/g0-baseline.md) | G0 验收证据（git、测试、目录） |
 | [qa/g1-acceptance.md](qa/g1-acceptance.md) | G1 验收汇总（导入器 / 世界转换 / Godot 世界 / 60 s 行走 / 性能读数） |
 | [qa/g1-importer.md](qa/g1-importer.md) · [qa/g1-world-convert.md](qa/g1-world-convert.md) · [qa/g1-client-world.md](qa/g1-client-world.md) | G1 分项 QA 记录 |
+| [qa/g2-acceptance.md](qa/g2-acceptance.md) | G2 验收汇总（PC 联机闭环实测通过；Android 插件层完成、构建/真机遗留） |
+| [qa/g2-server.md](qa/g2-server.md) · [qa/g2-client-net.md](qa/g2-client-net.md) · [qa/g2-android.md](qa/g2-android.md) | G2 分项 QA 记录 |
 | [decisions/ADR-004-language-directories.md](decisions/ADR-004-language-directories.md) | 代码按编程语言分目录 |
 | [evidence/usum-inventory.json](evidence/usum-inventory.json) | 2026-12-25 对本地 CCI 的实测清单（747 文件 / 333 GARC） |
 

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PokeWorld · USUM 导入层 · usum-importer 库模块的清单。
+     Godot 4.x Android library 插件（v2）不需要声明自己的 Activity：
+     宿主 GodotActivity 在启动时通过反射加载本模块里的 GodotPlugin 子类（UsumImporterPlugin）。
+     package 由 build.gradle.kts 的 namespace = "pokeworld.android.usum" 决定。
+     本插件不申请任何 Android 权限：文件访问完全走 SAF 授权（ACTION_OPEN_DOCUMENT）。 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Godot 4.2+ Android library 插件（v2）通过这段 meta-data 发现插件入口类。
+         name 里的 UsumImporter 必须与 GodotPlugin.getPluginName() 的返回值一致
+         （也就是 GDScript 里 Engine.has_singleton("UsumImporter") 用的单例名）。 -->
+    <application>
+        <meta-data
+            android:name="org.godotengine.plugin.v2.UsumImporter"
+            android:value="pokeworld.android.usum.UsumImporterPlugin" />
+    </application>
+</manifest>

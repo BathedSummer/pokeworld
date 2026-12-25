@@ -1,0 +1,3 @@
+# G2 server local build outputs and runtime data (SQLite databases)
+build/
+data/

@@ -1,6 +1,6 @@
 # PokemonWorld V3.0 · USUM / 阿罗拉 2.5D 宝可梦（个人局域网项目）
 
-> 当前阶段：**G1 / Phase 1 完成（v3.1.0）· 下一步 G2**
+> 当前阶段：**G2 / Phase 2 · PC 局域网联机闭环完成（v3.2.0）· Android 构建/真机待环境 · 下一步 G3**
 > 唯一执行规划：[docs/project-plan-v3.md](docs/project-plan-v3.md)（V3.0，2026-12-25）
 > 主方案：[docs/usum/implementation-plan-A.md](docs/usum/implementation-plan-A.md)
 
@@ -14,7 +14,7 @@ Godot 4.8 + GDScript 客户端 + Java 导入器/服务端 + Node.js Showdown Gen
 |---|---|---|---|
 | G0 / Phase 0 | 冻结旧工程、建立新结构、总纲与契约文档 | `v3.0.0` | ✅ 完成 |
 | G1 / Phase 1 | PC 单地图 2.5D 原型（导入器核心 + BG 转换 + 2.5D 场景） | `v3.1.0` | ✅ 完成 |
-| G2 / Phase 2 | Android + 局域网联机 | `v3.2.0` | ⏳ 下一步 |
+| G2 / Phase 2 | Android + 局域网联机 | `v3.2.0` | ✅ PC 侧完成；Android 构建/真机待环境（遗留） |
 | G3 / Phase 3 | PvE 战斗闭环（Showdown Gen7） | `v3.3.0` | 未开始 |
 
 发布规则：**每个大阶段结束时才推送一次**到 GitHub `BathedSummer/pokeworld`，并附带 `CHANGELOG.md` 大版本修改说明与 `v3.x.0` tag。阶段内只做本地提交，不推远程。
@@ -95,6 +95,18 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - 协议：`protocol/v1/schema.json`
 - 缓存目录：`user://usum/maps/<mapId>/`（见 `gdscript/usum/usum_map_loader.gd`）
 
+### G2 入口
+
+- 服务端：`java/server/` — `build.ps1 -Clean -Test`（52 项）；`run.ps1 -Port 7777`（默认 DB `java/server/build/data/pokeworld.db`），见 `java/server/README.md`
+- 网络客户端：`gdscript/net/usum_net_client.gd`、`usum_net_interpolator.gd`、`usum_net_peer_view.gd`、`usum_net_session.gd`（挂 `scenes/usum/usum_test.tscn` 的 `NetSession` 节点，`auto_connect` 默认关闭；可用 `--pw-net` 参数或 `NetSession.start_session()`）
+- 联机测试（需先起服务端在 7777）：
+  - `res://gdscript/tests/usum_net_client_smoke.tscn`（mock，120 项）
+  - `res://gdscript/tests/usum_net_live.tscn`（单客户端真实联调，20 项）
+  - `res://gdscript/tests/usum_net_multiplayer_live.tscn`（同图三人，15 项）
+  - `res://gdscript/tests/usum_net_reconnect_live.tscn`（断线重连，11 项；配合 `gdscript/tests/tools/reconnect_outage.ps1` 外部停服编排）
+- Android：`android/`（Gradle 工程 + 导入插件层）、`gdscript/android/usum_android_bridge.gd` + `usum_android_bridge_selftest.gd`（桌面自测 16 项）、`android/compile-check.ps1`（离线编译检查 + JVM 单测 10 项）、`android/plugin-addon/`（Godot 导出插件模板）
+- G2 验收汇总：`docs/usum/qa/g2-acceptance.md`（含 Android 阻塞项与解阻塞步骤）
+
 ## 文档索引
 
 - [docs/project-plan-v3.md](docs/project-plan-v3.md) — V3.0 项目规划（唯一执行版）
@@ -102,7 +114,9 @@ D:\Code\pokeworld\                 ← 仓库根 = Godot 工程根（不迁 clie
 - [docs/usum/environment.md](docs/usum/environment.md) — 本机环境基线（已确认 / 缺口）
 - [docs/usum/team.md](docs/usum/team.md) — 角色、所有权、G1 分工、工作规则
 - [docs/usum/qa/g0-baseline.md](docs/usum/qa/g0-baseline.md) — G0 验收证据
-- `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本
+- `docs/usum/qa/g1-acceptance.md` — G1 验收汇总
+- `docs/usum/qa/g2-acceptance.md` — G2 验收汇总（联机实测 / Android 插件层 / 遗留项）
+- `docs/usum/decisions/` — ADR-001 范围 / ADR-002 目录 / ADR-003 协议与缓存版本 / ADR-004 语言目录
 - [protocol/README.md](protocol/README.md) — 协议 v1（信封、消息、版本规则、样例）
 - legacy 文档：`docs/m1-*.md`、`docs/stage2-*.md`、`docs/world-tools.md`、`docs/littleroot-*.md`（索引见 [docs/legacy/README.md](docs/legacy/README.md)）
 - 证据：`docs/usum/evidence/`（inventory）、`docs/evidence/`（legacy QA 日志）、`docs/screenshots/`（legacy 截图）
